@@ -1,0 +1,133 @@
+{
+  "support": {
+    "subtitle": "Recetes sense connexió, el vostre llibre de receptes i la importació des de vídeos de cuina",
+    "contact": "Una pregunta, una idea o un problema amb l'aplicació? Escriviu-me:<br>{email}",
+    "faq": [
+      {
+        "q": "Per on començar?",
+        "a": "Fait-tout té quatre pestanyes. « Recetes » conté les 1.233 recetes que venen amb l'aplicació, llegibles sense connexió. « Favorits » guarda les que us agraden. « Les meves receptes » organitza les recetes que escriviu, copieu o importeu d'un vídeo. « Compras » és la vostra llista de compres."
+      },
+      {
+        "q": "Com trobar una recepta?",
+        "a": "A la pestanya Recetes, escriviu un nom o un ingredient al camp « Receta o ingredient ». També podeu navegar per les « Categories » (entrees, plats principals, postres, begudes…) i toqueu « Filtre » per mantenir, per exemple, només les recetes preparades en 30 minuts o aquelles que tenen una foto."
+      },
+      {
+        "q": "Com adaptar les quantitats?",
+        "a": "A una recepta, canvieu el « Nombre de porcions »: totes les quantitats dels ingredients es recalculen. Quan la recepta no indica per a quants persones està pensada, useu « Multiplica les quantitats ». El text dels passos, en canvi, no es modifica."
+      },
+      {
+        "q": "Què és el mode cuinar?",
+        "a": "Toca « Comença a cuinar » en una recepta: les passes es mostren una a una, en gran, amb « Següent » i « Anterior ». La pantalla roman encesa mentre el mode cuinar està obert, perquè no cal tocar-la amb les mans plenes de farina."
+      },
+      {
+        "q": "Com funciona la llista de compres?",
+        "a": "En una recepta, toca « Més » (el cercle amb tres punts) i després « Afegir a la llista de compres »: els seus ingredients passen a la pestanya Compras. Marca els articles a mesura que els vas afegint, i després toca « Eliminar elements marcats ». També pots afegir un article manualment o enviar la llista per missatge amb « Comparteix la llista »."
+      },
+      {
+        "q": "Com afegir les meves pròpies receptes?",
+        "a": "A la pestanya Les meves receptes, toca « Escriu una recepta »: nom, foto, ingredients, passes, tempos i notes. Per començar des d'una recepta del catàleg, obre-la, toca « Més » i després « Copia a les meves receptes »: la còpia és teva i pots modificar-la lliurement."
+      },
+      {
+        "q": "Com importar una recepta d'un vídeo de TikTok o Instagram?",
+        "a": "El més senzill: a TikTok, Instagram o Safari, toca « Compartir » i després « Fait-tout ». Si « Fait-tout » no apareix, desplaça la fila d'aplicacions fins a « Més »; a TikTok, primer tria l'opció que obri el menú de compartició de l'iPhone (sovent « Més » o « Altres »). Després obre « Fait-tout »: la recepta es llegeix i s'obre com a borrador. També pots copiar el link del vídeo, llavors, a Les meves receptes, toca « Importar d'un vídeo », enganxa-ho i toca « Importa la publicació ». Sempre revisa el borrador abans de desar-lo: s'omple automàticament i pot contenir errors. Les receptes importades es guarden a « Importades de vídeos », amb el link del vídeo original."
+      },
+      {
+        "q": "L'import no ha trobat res o la recepta està incompleta. Per què?",
+        "a": "Fait-tot llegeix el que la publicació mostra públicament: la llegenda i, a TikTok, els subtítols automàtics. Si la recepta només es diu en veu sense subtítols o només apareix en una imatge, no hi ha res a llegir. Una publicació privada no es pot llegir. En aquest cas, copieu la llegenda i enganxeu-la a la part « Text » de la pantalla d'importació, després toqueu « Converteix en recepta ». TikTok i Instagram canvien de vegades les seves pàgines: si l'importació deixés de funcionar del tot, escriviu-me."
+      },
+      {
+        "q": "Puc importar un vídeo emmagatzemat al meu iPhone?",
+        "a": "Sí: a la pantalla d'importació, toqueu « Tria un vídeo ». Fait-tot llegeix el text que apareix a la pantalla i escolta el que es diu, directament al dispositiu. La primera vegada, iOS demana permís per a la reconeixença de veu; sense aquest permís, només es llegeix el text de la pantalla. Si el vostre dispositiu no sap reconèixer la veu sense connexió en la llengua del vídeo, les paraules no s'escriviran."
+      },
+      {
+        "q": "D'on venen les receptes del catàleg?",
+        "a": "Del « Llibre de cuina » de Wikilivres, escrit per voluntaris i publicat amb llicència CC BY-SA 4.0. Les fotos provenen de Wikimedia Commons, només quan la seva llicència ho permet. Cada recepta cita la seva font i l'autor de la foto; « Mostra la pàgina original » obre la pàgina de Wikilivres. Les receptes estan escrites en francès; en altres idiomes, són traduccions automàtiques: en cas de dubte, la pàgina original té preferència."
+      },
+      {
+        "q": "On es guarden les meves dades i què passa si canvio d'iPhone?",
+        "a": "Les vostres receptes, favorits i llista de compres només es guarden al vostre dispositiu; no hi ha cap compte ni servidor. Formen part de la còpia de seguretat d'iCloud o local del dispositiu: restaurar aquesta còpia de seguretat en un nou iPhone les torna a recuperar. Esborrar l'aplicació les esborra."
+      }
+    ],
+    "privacy_summary": "Fait-tot no recull cap dada. El que emmagatzemeu a l'aplicació roman al vostre iPhone o iPad."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "En resum",
+        "blocks": [
+          {
+            "p": "Fait-tot no recull cap dada. El que emmagatzemeu a l'aplicació roman al vostre iPhone o iPad."
+          },
+          {
+            "ul": [
+              "Cap compte, cap publicitat, cap seguiment: l'aplicació no conté cap eina d'anàlisi ni de publicitat, i no us identifica de cap manera.",
+              "Les recetes del catàleg venen amb l'aplicació: llegir-les no requereix cap connexió."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Les vostres recetes, els vostres favorits i les vostres compres",
+        "blocks": [
+          {
+            "p": "Les vostres recetes, les seves fotos, els vostres favorits i la vostra llista de compres es guarden al magatzem privat de l'aplicació, al vostre dispositiu. No s'envien a ningú, ni tan sols al desenvolupador."
+          },
+          {
+            "p": "Eliminar l'aplicació esborra aquestes dades. Poden incloure's en les còpies de seguretat d'iCloud o locals del vostre dispositiu, que gestioneu vosaltres mateixos als ajustaments d'Apple."
+          }
+        ]
+      },
+      {
+        "h": "Importar des de TikTok o Instagram",
+        "blocks": [
+          {
+            "p": "Quan compartiu o enganxeu el link d'una publicació de TikTok o Instagram, l'aplicació baixa la pàgina pública d'aquesta publicació i la seva imatge directament des de TikTok o Instagram, com ho faria un navegador, per llegir la llegenda i els subtítols. TikTok o Instagram reben aquesta sol·licitud, amb l'adreça IP de la vostra connexió, segons les seves pròpies normes de privacitat. No s'envia cap altra informació, i res no passa pel desenvolupador. La pròpia vídeo mai no es baixa."
+          },
+          {
+            "p": "El link compartit cap a Fait-tout es manté a l'apparell fins a l'obertura de l'aplicació, després s'esborra."
+          }
+        ]
+      },
+      {
+        "h": "Vídeos de la biblioteca i reconeixement vocal",
+        "blocks": [
+          {
+            "p": "Quan trieu una vídeo, l'aplicació només pot accedir a aquesta vídeo. El text a pantalla es llegeix i la veu es reconeix únicament a l'apparell: la vídeo, la seva imatge i el seu so no s'envien cap on. Si el vostre apparell ofereix Apple Intelligence, pot ajudar a estructurar la recepta, també a l'apparell."
+          }
+        ]
+      },
+      {
+        "h": "Enllaços d'ajuda",
+        "blocks": [
+          {
+            "p": "Els enllaços « Ajuda i contacte » i « Privacitat » de la pantalla Sobre, com « Veure la pàgina original » i « Mostra el vídeo original », s'obren al vostre navegador. L'aplicació no transmet cap informació a ells."
+          }
+        ]
+      },
+      {
+        "h": "Nens",
+        "blocks": [
+          {
+            "p": "Fait-tout no recull cap dada, incloent-hi les de nens. El catàleg conté receptes de coctels alcohòlics."
+          }
+        ]
+      },
+      {
+        "h": "Modificacions",
+        "blocks": [
+          {
+            "p": "Si aquesta política canvia, la nova versió es publicarà en aquesta pàgina amb la seva data d'actualització."
+          }
+        ]
+      },
+      {
+        "h": "Contacte",
+        "blocks": [
+          {
+            "p": "Per a qualsevol pregunta sobre aquesta política: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

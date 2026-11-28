@@ -1,0 +1,133 @@
+{
+  "support": {
+    "subtitle": "Offline recipes, your own recipe book, and recipes imported from cooking videos",
+    "contact": "A question, an idea or a problem with the app? Write to me:<br>{email}",
+    "faq": [
+      {
+        "q": "Where do I start?",
+        "a": "Fait-tout has four tabs. “Recipes” holds the 1,233 recipes that come with the app, readable without a connection. “Favorites” keeps the ones you like. “My recipes” holds the recipes you write, copy or import from a video. “Shopping” is your shopping list."
+      },
+      {
+        "q": "How do I find a recipe?",
+        "a": "In the Recipes tab, type a name or an ingredient in the “Recipe or ingredient” field. You can also browse the “Categories” (starters, main dishes, desserts, drinks…) and tap “Filter” to keep, for example, only recipes ready in 30 minutes or those with a photo."
+      },
+      {
+        "q": "How do I adjust the quantities?",
+        "a": "On a recipe, change the “Number of servings”: every ingredient quantity is recalculated. When the recipe does not say how many people it serves, use “Multiply the quantities”. The text of the steps is not changed."
+      },
+      {
+        "q": "What is cooking mode?",
+        "a": "Tap “Start cooking” on a recipe: the steps appear one at a time, in large type, with “Next” and “Previous”. The screen stays on while cooking mode is open, so you don't have to touch it with floury hands."
+      },
+      {
+        "q": "How does the shopping list work?",
+        "a": "On a recipe, tap “More” (the circle with three dots), then “Add to shopping list”: its ingredients go to the Shopping tab. Check items off as you go, then tap “Remove checked items”. You can also add an item by hand, or send the list by message with “Share the list”."
+      },
+      {
+        "q": "How do I add my own recipes?",
+        "a": "In the My recipes tab, tap “Write a recipe”: name, photo, ingredients, steps, times and notes. To start from a recipe in the collection, open it, tap “More”, then “Copy to my recipes”: the copy is yours to change as you like."
+      },
+      {
+        "q": "How do I import a recipe from a TikTok or Instagram video?",
+        "a": "The easiest way: in TikTok, Instagram or Safari, tap Share, then Fait-tout. If Fait-tout is not shown, scroll the row of apps to “More”; in TikTok, first choose the option that opens the iPhone share menu (often “More” or “Other”). Then open Fait-tout: the recipe is read and opens as a draft. You can also copy the video's link, then, in My recipes, tap “Import from a video”, paste it and tap “Import the post”. Always check the draft before saving it: it is filled in automatically and may contain mistakes. Imported recipes are kept under “Imported from videos”, with the link to the original video."
+      },
+      {
+        "q": "The import found nothing, or the recipe is incomplete. Why?",
+        "a": "Fait-tout reads what the post shows publicly: the caption and, on TikTok, the automatic subtitles. If the recipe is only spoken without subtitles, or only shown in a picture, there is nothing to read. A private post cannot be read. In that case, copy the caption, paste it in the “Text” part of the import screen and tap “Turn into a recipe”. TikTok and Instagram sometimes change their pages: if importing stops working altogether, write to me."
+      },
+      {
+        "q": "Can I import a video saved on my iPhone?",
+        "a": "Yes: on the import screen, tap “Choose a video”. Fait-tout reads the text shown on screen and listens to what is said, right on the device. The first time, iOS asks for permission for speech recognition; without it, only the on-screen text is read. If your device cannot recognize speech offline in the language of the video, the speech is not transcribed."
+      },
+      {
+        "q": "Where do the recipes come from?",
+        "a": "From the Cookbook of the French Wikibooks (Wikilivres), written by volunteers and published under the CC BY-SA 4.0 license. The photos come from Wikimedia Commons, only when their license allows it. Each recipe credits its source and the author of its photo; “View the original page” opens the Wikibooks page. The recipes were written in French; in other languages they are machine translations: when in doubt, the original page prevails."
+      },
+      {
+        "q": "Where is my data stored, and what happens if I change iPhones?",
+        "a": "Your recipes, favorites and shopping list are stored only on your device; there is no account and no server. They are part of your device's iCloud or computer backup: restoring that backup on a new iPhone brings them back. Deleting the app erases them."
+      }
+    ],
+    "privacy_summary": "Fait-tout collects no data. What you save in the app stays on your iPhone or iPad."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "In short",
+        "blocks": [
+          {
+            "p": "Fait-tout collects no data. What you save in the app stays on your iPhone or iPad."
+          },
+          {
+            "ul": [
+              "No account, no ads, no tracking: the app contains no analytics or advertising tools, and does not identify you in any way.",
+              "The recipes in the collection come with the app: reading them needs no connection."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Your recipes, favorites and shopping list",
+        "blocks": [
+          {
+            "p": "Your recipes, their photos, your favorites and your shopping list are stored in the app's private storage, on your device. They are sent to no one, not even the developer."
+          },
+          {
+            "p": "Deleting the app erases this data. It may be included in your device's iCloud or computer backups, which you manage yourself in Apple's settings."
+          }
+        ]
+      },
+      {
+        "h": "Importing from TikTok or Instagram",
+        "blocks": [
+          {
+            "p": "When you share or paste the link to a TikTok or Instagram post, the app downloads that post's public page and its image directly from TikTok or Instagram, as a web browser would, to read the caption and subtitles. TikTok or Instagram therefore receive this request, with your connection's IP address, under their own privacy rules. No other information is sent, and nothing goes through the developer. The video itself is never downloaded."
+          },
+          {
+            "p": "A link shared to Fait-tout is kept on the device until the app opens, then erased."
+          }
+        ]
+      },
+      {
+        "h": "Videos from your library and speech recognition",
+        "blocks": [
+          {
+            "p": "When you choose a video, the app can only access that video. On-screen text is read and speech is recognized on the device only: the video, its picture and its sound are sent nowhere. If your device offers Apple Intelligence, it may help put the recipe together, also on the device."
+          }
+        ]
+      },
+      {
+        "h": "Help links",
+        "blocks": [
+          {
+            "p": "The “Help and Contact” and “Privacy” links on the About screen, like “View the original page” and “View the original video”, open in your web browser. The app sends no information to them."
+          }
+        ]
+      },
+      {
+        "h": "Children",
+        "blocks": [
+          {
+            "p": "Fait-tout collects no data, including from children. The collection contains recipes for alcoholic cocktails."
+          }
+        ]
+      },
+      {
+        "h": "Changes",
+        "blocks": [
+          {
+            "p": "If this policy changes, the new version will be published on this page with its update date."
+          }
+        ]
+      },
+      {
+        "h": "Contact",
+        "blocks": [
+          {
+            "p": "For any question about this policy: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

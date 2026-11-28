@@ -1,0 +1,133 @@
+{
+  "support": {
+    "subtitle": "Các công thức ngoại tuyến, sổ tay công thức của bạn và nhập từ video nấu ăn",
+    "contact": "Có câu hỏi, ý tưởng hay vấn đề với ứng dụng? Gửi tin nhắn cho tôi:<br>{email}",
+    "faq": [
+      {
+        "q": "Bắt đầu từ đâu?",
+        "a": "Fait-tout có bốn tab. “Công thức” chứa 1.233 công thức đi kèm ứng dụng, đọc được mà không cần kết nối mạng. “Yêu thích” lưu lại những công thức bạn yêu thích. “Công thức của tôi” lưu các công thức bạn viết, sao chép hoặc nhập từ video. “Mua sắm” là danh sách mua sắm của bạn."
+      },
+      {
+        "q": "Làm thế nào để tìm một công thức?",
+        "a": "Trong tab Công thức, gõ tên hoặc nguyên liệu vào ô “Công thức hoặc nguyên liệu”. Bạn cũng có thể lướt qua các “Thể loại” (món khai vị, món chính, món tráng miệng, đồ uống…) và chạm vào “Lọc” để chỉ giữ lại, ví dụ như những công thức hoàn thành trong 30 phút hoặc những công thức có hình ảnh."
+      },
+      {
+        "q": "Làm thế nào để điều chỉnh lượng nguyên liệu?",
+        "a": "Trên một công thức, thay đổi “Số phần ăn”: tất cả các lượng nguyên liệu sẽ được tính lại. Khi công thức không ghi rõ dành cho bao nhiêu người, hãy dùng “Nhân đôi lượng nguyên liệu”. Văn bản các bước nấu sẽ không bị thay đổi."
+      },
+      {
+        "q": "Chế độ nấu ăn là gì?",
+        "a": "Nhấn vào \"Bắt đầu nấu\" trong một công thức: các bước sẽ hiện lần lượt, lớn hơn, kèm theo nút \"Tiếp theo\" và \"Trước\". Màn hình sẽ luôn sáng khi chế độ nấu đang mở, để bạn không cần chạm vào nó bằng tay đầy bột."
+      },
+      {
+        "q": "Danh sách mua sắm hoạt động như thế nào?",
+        "a": "Trong một công thức, nhấn vào \"Thêm\" (vòng tròn có ba chấm), rồi chọn \"Thêm vào danh sách mua sắm\": các nguyên liệu sẽ được chuyển sang tab Mua sắm. Chọn từng món khi bạn đã mua, rồi nhấn vào \"Xóa các mục đã chọn\". Bạn cũng có thể thêm một món bằng tay, hoặc gửi danh sách qua tin nhắn bằng cách nhấn vào \"Chia sẻ danh sách\"."
+      },
+      {
+        "q": "Làm thế nào để thêm công thức của riêng tôi?",
+        "a": "Trong tab Công thức của tôi, nhấn vào \"Viết công thức\": tên, ảnh, nguyên liệu, các bước, thời gian và ghi chú. Để bắt đầu từ một công thức trong danh mục, mở nó ra, nhấn vào \"Thêm\", rồi chọn \"Sao chép vào món của tôi\": bản sao này thuộc về bạn và có thể chỉnh sửa tùy ý."
+      },
+      {
+        "q": "Làm thế nào để nhập công thức từ video TikTok hoặc Instagram?",
+        "a": "Cách đơn giản nhất: trong TikTok, Instagram hoặc Safari, nhấn vào \"Chia sẻ\", rồi chọn Fait-tout. Nếu Fait-tout không xuất hiện, hãy cuộn sang phải đến \"Thêm\"; trong TikTok, trước tiên hãy chọn tùy chọn mở menu chia sẻ của iPhone (thường là \"Thêm\" hoặc \"Khác\"). Sau đó mở Fait-tout: công thức sẽ được đọc và mở dưới dạng nháp. Bạn cũng có thể sao chép liên kết video, rồi trong Công thức của tôi, nhấn vào \"Nhập từ video\", dán liên kết và chọn \"Nhập bài đăng\". Hãy kiểm tra lại nháp trước khi lưu: nội dung được điền tự động và có thể chứa lỗi. Các công thức đã nhập sẽ được lưu trong mục \"Nhập từ video\", kèm theo liên kết đến video gốc."
+      },
+      {
+        "q": "Nhập liệu không tìm thấy gì hoặc công thức chưa hoàn chỉnh, tại sao?",
+        "a": "Fait-tout đọc những gì bài đăng hiển thị công khai: chú thích và, trên TikTok, phụ đề tự động. Nếu công thức chỉ được nói mà không có phụ đề, hoặc chỉ xuất hiện trong hình ảnh, sẽ không có gì để đọc. Bài đăng riêng tư không thể đọc được. Trong trường hợp đó, hãy sao chép chú thích, dán vào phần « Văn bản » trên màn hình nhập, rồi chạm vào « Chuyển thành công thức ». TikTok và Instagram đôi khi thay đổi trang của họ: nếu việc nhập bị lỗi hoàn toàn, hãy gửi tin nhắn cho tôi."
+      },
+      {
+        "q": "Tôi có thể nhập một video đã lưu trên iPhone không?",
+        "a": "Có: trên màn hình nhập, chạm vào « Chọn video ». Fait-tout đọc văn bản hiển thị trên màn hình và nghe những gì được nói, ngay trên thiết bị. Lần đầu sử dụng, iOS sẽ yêu cầu cấp quyền nhận dạng giọng nói; nếu không có quyền này, chỉ văn bản trên màn hình mới được đọc. Nếu thiết bị của bạn không thể nhận diện giọng nói ngoại tuyến bằng ngôn ngữ video, lời thoại sẽ không được chuyển thành văn bản."
+      },
+      {
+        "q": "Các công thức trong danh sách đến từ đâu?",
+        "a": "Từ « Sách nấu ăn » của Wikilivres, được viết bởi tình nguyện viên và xuất bản theo giấy phép CC BY-SA 4.0. Ảnh được lấy từ Wikimedia Commons, chỉ khi giấy phép cho phép. Mỗi công thức đều ghi rõ nguồn và tác giả ảnh; chạm vào « Xem trang gốc » để mở trang Wikilivres. Các công thức được viết bằng tiếng Pháp; trong các ngôn ngữ khác, chúng là bản dịch tự động: nếu có thắc mắc, trang gốc sẽ là cơ sở chính xác."
+      },
+      {
+        "q": "Dữ liệu của tôi được lưu ở đâu, và điều gì xảy ra nếu tôi đổi iPhone?",
+        "a": "Các công thức, yêu thích và danh sách mua sắm của bạn chỉ được lưu trên thiết bị của bạn; không có tài khoản hay máy chủ nào. Chúng là một phần của bản sao lưu iCloud hoặc cục bộ của thiết bị: khôi phục bản sao lưu đó trên iPhone mới sẽ lấy lại được dữ liệu. Xóa ứng dụng sẽ xóa toàn bộ dữ liệu."
+      }
+    ],
+    "privacy_summary": "Fait-tout không thu thập bất kỳ dữ liệu nào. Những gì bạn lưu trong ứng dụng sẽ luôn nằm trên iPhone hoặc iPad của bạn."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Tóm lại",
+        "blocks": [
+          {
+            "p": "Fait-tout không thu thập bất kỳ dữ liệu nào. Những gì bạn lưu trong ứng dụng sẽ luôn nằm trên iPhone hoặc iPad của bạn."
+          },
+          {
+            "ul": [
+              "Không cần tài khoản, không quảng cáo, không theo dõi: ứng dụng không chứa công cụ phân tích hay quảng cáo nào, và không xác định danh tính bạn dưới bất kỳ hình thức nào.",
+              "Các công thức trong thư viện được cung cấp cùng với ứng dụng: đọc chúng không cần kết nối mạng."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Công thức của bạn, yêu thích và mua sắm",
+        "blocks": [
+          {
+            "p": "Các công thức của bạn, ảnh của chúng, các mục yêu thích và danh sách mua sắm được lưu trong bộ nhớ riêng tư của ứng dụng, trên thiết bị của bạn. Chúng không được gửi cho bất kỳ ai, kể cả nhà phát triển."
+          },
+          {
+            "p": "Gỡ cài đặt ứng dụng sẽ xóa dữ liệu này. Dữ liệu có thể được bao gồm trong bản sao lưu iCloud hoặc máy tính của thiết bị, mà bạn quản lý riêng trong cài đặt Apple."
+          }
+        ]
+      },
+      {
+        "h": "Nhập từ TikTok hoặc Instagram",
+        "blocks": [
+          {
+            "p": "Khi bạn chia sẻ hoặc dán liên kết bài đăng TikTok hoặc Instagram, ứng dụng sẽ tải trang công khai và hình ảnh của bài đăng đó trực tiếp từ TikTok hoặc Instagram, giống như một trình duyệt web, để đọc chú thích và phụ đề. Do đó, TikTok hoặc Instagram sẽ nhận yêu cầu này, kèm theo địa chỉ IP kết nối của bạn, theo chính sách bảo mật riêng của họ. Không có thông tin nào khác được gửi đi, và không có dữ liệu nào đi qua nhà phát triển. Video gốc sẽ không bao giờ được tải xuống."
+          },
+          {
+            "p": "Liên kết được chia sẻ đến Fait-tout sẽ được lưu trên thiết bị cho đến khi mở ứng dụng, sau đó sẽ bị xóa."
+          }
+        ]
+      },
+      {
+        "h": "Video từ thư viện ảnh và nhận dạng giọng nói",
+        "blocks": [
+          {
+            "p": "Khi bạn chọn một video, ứng dụng chỉ có thể truy cập vào video đó. Văn bản hiển thị trên màn hình được đọc và giọng nói được nhận diện chỉ trên thiết bị: video, hình ảnh và âm thanh của nó sẽ không được gửi đi đâu cả. Nếu thiết bị của bạn hỗ trợ Apple Intelligence, nó có thể giúp sắp xếp công thức một cách hiệu quả hơn, cũng hoàn toàn trên thiết bị."
+          }
+        ]
+      },
+      {
+        "h": "Liên kết trợ giúp",
+        "blocks": [
+          {
+            "p": "Các liên kết « Trợ giúp và liên hệ » và « Bảo mật » trên màn hình Giới thiệu, cũng như « Xem trang gốc » và « Xem video gốc », sẽ mở trong trình duyệt của bạn. Ứng dụng không gửi bất kỳ thông tin nào đến các liên kết này."
+          }
+        ]
+      },
+      {
+        "h": "Trẻ em",
+        "blocks": [
+          {
+            "p": "Fait-tout không thu thập bất kỳ dữ liệu nào, kể cả từ trẻ em. Bộ sưu tập chứa các công thức đồ uống có cồn."
+          }
+        ]
+      },
+      {
+        "h": "Thay đổi",
+        "blocks": [
+          {
+            "p": "Nếu chính sách này thay đổi, bản cập nhật mới sẽ được đăng trên trang này cùng ngày cập nhật."
+          }
+        ]
+      },
+      {
+        "h": "Liên hệ",
+        "blocks": [
+          {
+            "p": "Nếu bạn có bất kỳ câu hỏi nào về chính sách này: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

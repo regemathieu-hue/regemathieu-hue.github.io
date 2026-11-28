@@ -1,0 +1,133 @@
+{
+  "support": {
+    "subtitle": "Çevrimdışı tarifler, kendi tarif defteriniz ve mutlaka pişirme videolarından içeri aktarılan tarifler",
+    "contact": "Uygulama ile ilgili bir sorun, fikir veya problem var mı? Bana yazın:<br>{email}",
+    "faq": [
+      {
+        "q": "Nereden başlamalıyım?",
+        "a": "Fait-tout dört sekmeden oluşur. « Tarifler » uygulamaya dahil edilen 1.233 tarifi içerir ve bağlantı olmadan okunabilir. « Favoriler » beğendiğiniz tarifleri saklar. « Tariflerim » yazdığınız, kopyaladığınız veya bir videodan içeri aktardığınız tarifleri tutar. « Alışveriş » alışveriş listenizdir."
+      },
+      {
+        "q": "Bir tarif nasıl bulunur?",
+        "a": "« Tarifler » sekmesinde, « Tarif veya malzeme » alanına bir isim ya da malzeme yazın. Ayrıca « Kategoriler » (ana yemekler, çorbalar, tatlılar, içecekler…) arasında gezinip « Filtrele »ye dokunarak örneğin 30 dakikada hazır olanlar veya fotoğrafı olan tarifleri yalnızca görebilirsiniz."
+      },
+      {
+        "q": "Miktarları nasıl ayarlarım?",
+        "a": "Bir tarif üzerinde « Kişi sayısı » değerini değiştirin: tüm malzeme miktarları yeniden hesaplanır. Tarif kaç kişi için hazırlandığını belirtmiyorsa, « Miktarları çoğalt » seçeneğini kullanın. Adımların metni ise değiştirilmez."
+      },
+      {
+        "q": "Pişirme modu nedir?",
+        "a": "Bir tarifte « Pişirmeye başla » düğmesine dokunun: adımlar birer birer büyük yazıyla, « İleri » ve « Önceki » ile gösterilir. Pişirme modu açıkken ekran kapalı kalmaz, böylece unlu ellerinizle dokunmak zorunda kalmazsınız."
+      },
+      {
+        "q": "Alışveriş listesi nasıl çalışır?",
+        "a": "Bir tarifte « Daha fazla » (üç noktalı daire) düğmesine dokunun, ardından « Alışveriş listesine ekle »: malzemeler alışveriş sekmesine eklenir. Malzemeleri ilerledikçe işaretle, sonra « İşaretli öğeleri kaldır » düğmesine dokunun. Ayrıca bir öğeyi elle de ekleyebilirsiniz ya da « Listeyi paylaş » ile listeyi mesajla gönderebilirsiniz."
+      },
+      {
+        "q": "Kendi tariflerimi nasıl eklerim?",
+        "a": "Tariflerim sekmesinde « Bir tarif yaz » düğmesine dokunun: isim, fotoğraf, malzemeler, adımlar, süreler ve notlar. Koleksiyondan bir tarife başlamak isterseniz, onu açın, « Daha fazla » düğmesine dokunun, ardından « Kendi tariflerime kopyala »: kopya sizin olur ve istediğiniz gibi değiştirilebilir."
+      },
+      {
+        "q": "TikTok ya da Instagram videosundan bir tarif nasıl içeri aktarırım?",
+        "a": "En kolay yolu: TikTok, Instagram veya Safari'de « Paylaş » düğmesine dokunun, ardından « Fait-tout » seçin. Eğer « Fait-tout » görünmüyorsa, uygulama satırını « Daha fazla »'ya kadar kaydırın; TikTok'ta önce iPhone paylaşım menüsünü açan seçeneğe (genellikle « Daha fazla » ya da « Diğer ») dokunun. Ardından « Fait-tout » uygulamasını açın: tarif okunur ve taslak olarak açılır. Ayrıca video bağlantısını kopyalayabilir, sonra Tariflerim sekmesinde « Bir videodan içeri aktar» düğmesine dokunup bağlantıyı yapıştırıp « Gönderiyi içe aktar» düğmesine dokunabilirsiniz. Her zaman kaydetmeden önce taslağı kontrol edin: otomatik doldurulmuş olup hatalar içerebilir. İçeri aktarılan tarifler, orijinal video bağlantısıyla birlikte « Videolardan içeri aktarıldı » klasörüne kaydedilir."
+      },
+      {
+        "q": "İçe aktarma hiçbir şey bulamadı veya tarif eksik neden olabilir?",
+        "a": "Fait-tout, gönderinin açıkça gösterdiği şeyi okur: açıklama metni ve TikTok'ta otomatik altyazılardır. Tarif yalnızca altyazı olmadan sözlü olarak verilmişse veya sadece bir resimde gösterilmişse, okunacak hiçbir şey yoktur. Özel gönderiler okunamaz. Bu durumda, açıklamayı kopyalayıp içe aktarma ekranının «Metin» kısmına yapıştırın ve ardından «Tarife dönüştür» tuşuna dokunun. TikTok ve Instagram bazen sayfalarını değiştirir: eğer içe aktarma tamamen çalışmazsa, bana yazın."
+      },
+      {
+        "q": "iPhone’umda kayıtlı bir videoyu içe aktarabilir miyim?",
+        "a": "Evet: içe aktarma ekranında «Bir video seçin» tuşuna dokunun. Fait-tout, ekran üzerinde görünen metni okur ve cihazda doğrudan konuşulanları dinler. İlk kullanımınızda iOS, ses tanıma izni isteyecektir; bu izne sahip olmazsanız yalnızca ekrandaki metin okunur. Cihazınız video dilinde bağlantısız olarak konuşma tanımayı bilmiyorsa, konuşmalar metne dönüştürülmeyebilir."
+      },
+      {
+        "q": "Kataloğun tarifleri nereden geliyor?",
+        "a": "Fransız Wikibooks (Wikilivres) 'in «Yemek kitabı»ndan, gönüllüler tarafından yazılmış ve CC BY-SA 4.0 lisansı altında yayınlanmıştır. Fotoğraflar, yalnızca lisansları bunu izin verdiğinde Wikimedia Commons'tan gelir. Her tarif, kaynağını ve fotoğrafının yazarını belirtir; «Orijinal sayfayı görüntüle» tuşu Wikilivres sayfasını açar. Tarifler Fransızca yazılmıştır; diğer dillerdeki versiyonlar otomatik çevrilmiştir: şüphe duyduğunuzda, orijinal sayfa geçerlidir."
+      },
+      {
+        "q": "Verilerim nerede kaydedilir ve yeni bir iPhone’a geçiş yaparsam ne olur?",
+        "a": "Tarifleriniz, favorileriniz ve alışveriş listeleriniz yalnızca cihazınızda saklanır; hiçbir hesap veya sunucu yoktur. Cihazınızın iCloud veya bilgisayar yedeklemesinin bir parçasıdır: bu yedeklemeyi yeni bir iPhone’a geri yüklerseniz, tüm verileriniz yeniden bulunur. Uygulamayı silmek, verilerinizi siler."
+      }
+    ],
+    "privacy_summary": "Fait-tout hiçbir veri toplamaz. Uygulamada kaydettiğiniz şeyler, cihazınızda kalır."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Özetle",
+        "blocks": [
+          {
+            "p": "Fait-tout hiçbir veri toplamaz. Uygulamada kaydettiğiniz şeyler, cihazınızda kalır."
+          },
+          {
+            "ul": [
+              "Hesap yok, reklam yok, izleme yok: uygulama herhangi bir analitik veya reklam aracı içermiyor ve sizinle hiçbir şekilde ilişkili olmuyor.",
+              "Kataloğun tarifleri uygulamayla birlikte gelir: okumak için herhangi bir bağlantı gerekmez."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Tarifleriniz, favorileriniz ve alışveriş listeleriniz",
+        "blocks": [
+          {
+            "p": "Tarifleriniz, fotoğrafları, favorileriniz ve alışveriş listeniz, uygulamanın özel depolama alanına, cihazınızda kaydedilir. Hiçbirine aktarılmaz, hatta geliştiriciye bile."
+          },
+          {
+            "p": "Uygulamayı silmek bu verileri siler. Bu veriler, Apple ayarlarında kendiniz yönettiğiniz iCloud veya bilgisayar yedeklemelerine dahil edilebilir."
+          }
+        ]
+      },
+      {
+        "h": "TikTok veya Instagram'dan içeri aktarma",
+        "blocks": [
+          {
+            "p": "Bir TikTok veya Instagram gönderisine bağlantı paylaştığınızda veya yapıştırdığınızda, uygulama bu gönderinin kamuya açık sayfasını ve resmini doğrudan TikTok veya Instagram'dan bir tarayıcı gibi indirir; böylece açıklamayı ve altyazıyı okuyabilir. Bu nedenle TikTok veya Instagram, bağlantıya erişim isteğini, bağlanmanızın IP adresiyle birlikte kendi gizlilik kurallarına göre alır. Başka herhangi bir bilgi gönderilmez ve hiçbir şey geliştirici üzerinden geçmez. Video kendisi asla indirilmez."
+          },
+          {
+            "p": "Fait-tout'a paylaşılan bağlantı, uygulama açılıncaya kadar cihazda saklanır ve ardından silinir."
+          }
+        ]
+      },
+      {
+        "h": "Fotoğraf kütüphanesinden videolar ve ses tanıma",
+        "blocks": [
+          {
+            "p": "Bir video seçtiğinizde, uygulama yalnızca bu videoya erişebilir. Ekran metni sadece cihazda okunur ve konuşma sadece cihazda tanımlanır; video, resmi ve sesi hiçbir yere gönderilmez. Cihazınız Apple Intelligence destekliyorsa, tarifi düzenlemeye de bu cihazda yardımcı olabilir."
+          }
+        ]
+      },
+      {
+        "h": "Yardım bağlantıları",
+        "blocks": [
+          {
+            "p": "Hakkında ekranındaki \"Yardım ve İletişim\" ve \"Gizlilik\" bağlantıları ile \"Orijinal sayfayı görüntüle\" ve \"Orijinal videoyu görüntüle\" gibi bağlantılar, tarayıcınızda açılır. Uygulama bu bağlantılara herhangi bir bilgi iletmez."
+          }
+        ]
+      },
+      {
+        "h": "Çocuklar",
+        "blocks": [
+          {
+            "p": "Fait-tout hiçbir veri toplamaz, çocuklardan bile toplamaz. Koleksiyon, alkolik içecek tarifleri içerir."
+          }
+        ]
+      },
+      {
+        "h": "Değişiklikler",
+        "blocks": [
+          {
+            "p": "Bu politika değişirse, yeni versiyon bu sayfada güncelleme tarihiyle birlikte yayınlanacaktır."
+          }
+        ]
+      },
+      {
+        "h": "İletişim",
+        "blocks": [
+          {
+            "p": "Bu politika ile ilgili herhangi bir sorunuz varsa: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

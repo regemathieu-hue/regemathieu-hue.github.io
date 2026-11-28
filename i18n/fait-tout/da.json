@@ -1,0 +1,133 @@
+{
+  "support": {
+    "subtitle": "Offline opskrifter, din egen opskriftsbog og import fra kogte videoer",
+    "contact": "Har du en spørgsmål, en idé eller et problem med appen? Skriv til mig:<br>{email}",
+    "faq": [
+      {
+        "q": "Hvor starter jeg?",
+        "a": "Fait-tout har fire faneblade. « Opskrifter » indeholder de 1.233 opskrifter, der er med i appen, og kan læses uden forbindelse. « Favoritter » gemmer de opskrifter, du elsker. « Mine opskrifter » holder de opskrifter, du skriver, kopierer eller importerer fra en video. « Indkøb » er din indkøbsliste."
+      },
+      {
+        "q": "Hvordan finder jeg en opskrift?",
+        "a": "I fanen « Opskrifter » skriver du et navn eller en ingrediens i feltet « Opskrift eller ingrediens ». Du kan også bladre gennem « Kategorier » (førretter, hovedretter, desserter, drikke…) og trykke på « Filter » for at f.eks. kun vise opskrifter, der er klar på 30 minutter eller har en foto."
+      },
+      {
+        "q": "Hvordan justerer jeg mængderne?",
+        "a": "På en opskrift ændrer du « Antal portioner »: alle ingrediensmængder omregnes automatisk. Når opskriften ikke angiver, hvor mange personer den er beregnet til, bruger du « Gennemgå mængder ». Teksten i trinnene ændres ikke."
+      },
+      {
+        "q": "Hvad er kogemodus?",
+        "a": "Tryk på « Start kogning » på en opskrift: trinene vises én ad gangen, i stor skrift, med « Næste » og « Tilbage ». Skærmen forbliver tændt, mens kogemodus er åben, så du ikke behøver at røre den med mælkeklamme hænder."
+      },
+      {
+        "q": "Hvordan fungerer indkøbslisten?",
+        "a": "På en opskrift trykker du på « Flere » (cirklen med tre punkter), derefter « Tilføj til indkøb »: dens ingredienser føjes til fanen « Indkøb ». Afmærk artiklerne efterhånden, og tryk derefter på « Fjern valgte artikler ». Du kan også tilføje en artikel manuelt, eller sende listen som besked med « Del listen »."
+      },
+      {
+        "q": "Hvordan tilføjer jeg mine egne opskrifter?",
+        "a": "I fanen « Mine opskrifter » trykker du på « Skriv en opskrift »: navn, foto, ingredienser, trin, tider og noter. Hvis du vil starte med en opskrift fra katalogen, åbn den, tryk på « Flere », derefter « Kopiér til mine opskrifter »: kopien er din og kan ændres frit."
+      },
+      {
+        "q": "Hvordan importerer jeg en opskrift fra en TikTok- eller Instagram-video?",
+        "a": "Det nemmeste: i TikTok, Instagram eller Safari trykker du på « Del », derefter « Fait-tout ». Hvis Fait-tout ikke vises, scrolle app-rækken til « Flere »; i TikTok vælger du først den funktion, der åbner iPhone's delingsmenu (ofte « Flere » eller « Andre »). Åbn derefter Fait-tout: opskriften læses og åbnes som kladde. Du kan også kopiere videoens link, gå til « Mine opskrifter », trykke på « Importér fra en video », indsætte linket og trykke på « Importér indlægget ». Gennemgå altid kladdeforlaget, før du gemmer det: det er udfyldt automatisk og kan indeholde fejl. Importerede opskrifter gemmes under « Importeret fra videoer », med link til den oprindelige video."
+      },
+      {
+        "q": "Importen fandt intet eller var ufuldstændig. Hvorfor?",
+        "a": "Fait-tout læser, hvad indlægget viser offentligt: beskrivelsen og, på TikTok, de automatiske undertekster. Hvis opskriften kun gives muntligt uden undertekster eller kun vises i en billede, er der intet at læse. Et privat indlæg kan ikke læses. I så fald kopier beskrivelsen og indsæt den i feltet « Tekst » på importskærmen, og tryk på « Omdan til opskrift ». TikTok og Instagram ændrer deres sider nogle gange: hvis importen stopper helt, skriv til mig."
+      },
+      {
+        "q": "Kan jeg importere en video, der er gemt på min iPhone?",
+        "a": "Ja: på importskærmen trykker du på « Vælg en video ». Fait-tout læser den tekst, der vises på skærmen, og lytter til det, der sige, direkte på enheden. Ved første brug beder iOS om tilladelse til talegenkendelse; uden den læses kun teksten på skærmen. Hvis din enhed ikke kan genkende talen offline på videoens sprog, bliver talen ikke transskriberet."
+      },
+      {
+        "q": "Hvor kommer opskrifterne i katalogen fra?",
+        "a": "Fra « Livre de cuisine » på Wikilivres, skrevet af frivillige og udgivet under licensen CC BY-SA 4.0. Billeder kommer fra Wikimedia Commons, kun når deres licens tillader det. Hver opskrift angiver sin kilde og billedets forfatter; « Vis den originale side » åbner Wikilivres-siden. Opskrifterne er skrevet på fransk; i andre sprog er de automatisk oversatte: ved tvivl gælder den originale side."
+      },
+      {
+        "q": "Hvor gemmes mine data, og hvad sker der, hvis jeg skifter iPhone?",
+        "a": "Dine opskrifter, favoritter og indkøbsliste gemmes kun på din enhed; der er ingen konto eller server. De er en del af din iCloud- eller computerbackup: ved at gendanne backup'en på en ny iPhone finder du dem igen. Sletning af appen sletter dem."
+      }
+    ],
+    "privacy_summary": "Fait-tout indsamler ingen data. Det, du gemmer i appen, forbliver på din iPhone eller iPad."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Kort sagt",
+        "blocks": [
+          {
+            "p": "Fait-tout indsamler ingen data. Det, du gemmer i appen, forbliver på din iPhone eller iPad."
+          },
+          {
+            "ul": [
+              "Ingen konto, ingen reklamer, ingen sporing: appen indeholder ingen analysetools eller reklamer, og identificerer dig ikke på nogen måde.",
+              "Opskrifterne i biblioteket leveres med appen: de kan læses uden forbindelse."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Dine opskrifter, favoritter og indkøb",
+        "blocks": [
+          {
+            "p": "Dine opskrifter, deres billeder, dine favoritter og din indkøbsliste gemmes i appens private lagring på din enhed. De sendes ikke til nogen, ikke engang til udvikleren."
+          },
+          {
+            "p": "At fjerne appen sletter disse data. De kan være med i dine iCloud- eller computerbackup, som du selv styrer i Apple-indstillingerne."
+          }
+        ]
+      },
+      {
+        "h": "Importér fra TikTok eller Instagram",
+        "blocks": [
+          {
+            "p": "Når du deler eller indsætter linket til et TikTok- eller Instagram-indlæg, downloader appen den offentlige side og billedet direkte fra TikTok eller Instagram, som en webbrowser ville gøre, for at læse opslaget og underteksterne. TikTok eller Instagram modtager derfor denne anmodning med din forbindelses-IP-adresse i overensstemmelse med deres egne privatlivsregler. Ingen anden information sendes, og intet passerer gennem udvikleren. Videoen itself downloades aldrig."
+          },
+          {
+            "p": "Et link delt til Fait-tout gemmes på enheden, indtil appen åbnes, og slettes derefter."
+          }
+        ]
+      },
+      {
+        "h": "Videoer fra fotoarkivet og talegenkendelse",
+        "blocks": [
+          {
+            "p": "Når du vælger en video, har appen adgang kun til denne video. Tekst på skærmen læses og tale genkendes kun på enheden: videoen, dens billede og lyd sendes aldrig noget sted hen. Hvis din enhed tilbyder Apple Intelligence, kan den hjælpe med at formidle opskriften, også på enheden."
+          }
+        ]
+      },
+      {
+        "h": "Hjælp-links",
+        "blocks": [
+          {
+            "p": "Linksene « Hjælp og kontakt » og « Privatliv » på skærmen « Om », ligesom « Vis den originale side » og « Vis oprindelig video », åbnes i din browser. Appen sender ingen information til dem."
+          }
+        ]
+      },
+      {
+        "h": "Børn",
+        "blocks": [
+          {
+            "p": "Fait-tout indsamler ingen data, også ikke fra børn. Kataloget indeholder opskrifter på alkoholholdige cocktails."
+          }
+        ]
+      },
+      {
+        "h": "Ændringer",
+        "blocks": [
+          {
+            "p": "Hvis denne politik ændres, vil den nye version blive offentliggjort på denne side med dens opdateringsdato."
+          }
+        ]
+      },
+      {
+        "h": "Kontakt",
+        "blocks": [
+          {
+            "p": "Hvis du har spørgsmål om denne politik: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

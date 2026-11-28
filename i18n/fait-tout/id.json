@@ -1,0 +1,133 @@
+{
+  "support": {
+    "subtitle": "Resep offline, buku resep Anda, dan impor dari video masakan",
+    "contact": "Pertanyaan, ide, atau masalah dengan aplikasi? Tulis kepada saya:<br>{email}",
+    "faq": [
+      {
+        "q": "Mulai dari mana?",
+        "a": "Fait-tout memiliki empat tab. « Resep » berisi 1.233 resep yang disertakan dalam aplikasi, bisa dibaca tanpa koneksi internet. « Favorit » menyimpan resep yang Anda sukai. « Resep saya » menyimpan resep yang Anda tulis, salin, atau impor dari video. « Belanja » adalah daftar belanjaan Anda."
+      },
+      {
+        "q": "Bagaimana cara mencari resep?",
+        "a": "Di tab Resep, ketik nama atau bahan makanan di kolom « Resep atau bahan makanan ». Anda juga bisa menelusuri « Kategori » (makanan pembuka, hidangan utama, makanan penutup, minuman…) dan sentuh « Filter » untuk menyaring, misalnya, hanya resep yang siap dalam 30 menit atau yang memiliki foto."
+      },
+      {
+        "q": "Bagaimana cara menyesuaikan jumlah bahan?",
+        "a": "Pada resep, ubah « Jumlah porsi »: semua jumlah bahan akan dihitung ulang. Ketika resep tidak menyebutkan untuk berapa orang disajikan, gunakan « Kalikan jumlah bahan ». Teks langkah-langkah tetap tidak berubah."
+      },
+      {
+        "q": "Apa itu mode masak?",
+        "a": "Sentuh tombol \"Mulai masak\" pada resep: langkah-langkah akan muncul satu per satu, dalam ukuran besar, dengan tombol \"Berikutnya\" dan \"Sebelumnya\". Layar tetap menyala selama mode masak aktif, agar Anda tidak perlu menyentuhnya dengan tangan yang penuh tepung."
+      },
+      {
+        "q": "Bagaimana cara kerja daftar belanjaan?",
+        "a": "Pada resep, sentuh tombol \"Lainnya\" (lingkaran dengan tiga titik), lalu pilih \"Tambah ke daftar belanjaan\": bahan-bahannya akan masuk ke tab Belanja. Centang item saat Anda mengambilnya, lalu sentuh \"Hapus item yang dicentang\". Anda juga bisa menambahkan item secara manual, atau mengirim daftar melalui pesan dengan tombol \"Bagikan daftar\"."
+      },
+      {
+        "q": "Bagaimana cara menambahkan resep pribadi saya?",
+        "a": "Di tab \"Resep saya\", sentuh tombol \"Tulis resep\": nama, foto, bahan, langkah-langkah, durasi, dan catatan. Untuk memulai dari resep di katalog, buka resep tersebut, sentuh \"Lainnya\", lalu pilih \"Salin ke resep saya\": salinan ini milik Anda dan bisa dimodifikasi sesuai keinginan."
+      },
+      {
+        "q": "Bagaimana cara mengimpor resep dari video TikTok atau Instagram?",
+        "a": "Cara termudah: di TikTok, Instagram, atau Safari, sentuh tombol \"Bagikan\", lalu pilih Fait-tout. Jika Fait-tout tidak muncul, geser baris aplikasi hingga menemukan \"Lainnya\"; di TikTok, pertama pilih opsi yang membuka menu bagikan iPhone (sering kali \"Lainnya\" atau \"Pilihan lain\"). Lalu buka Fait-tout: resep akan dibaca dan terbuka sebagai draf. Anda juga bisa menyalin tautan video, lalu di tab \"Resep saya\", sentuh \"Impor dari video\", tempelkan tautan tersebut, lalu sentuh \"Impor unggahan\". Selalu periksa draf sebelum menyimpan: isi otomatis dan bisa mengandung kesalahan. Resep yang diimpor disimpan di bawah \"Diimpor dari video\", lengkap dengan tautan ke video aslinya."
+      },
+      {
+        "q": "Impor tidak menemukan apa pun atau resepnya tidak lengkap, mengapa?",
+        "a": "Fait-tout membaca apa yang ditampilkan secara publik dalam unggahan: keterangan dan, di TikTok, teks terjemahan otomatis. Jika resep hanya disampaikan secara lisan tanpa teks terjemahan, atau hanya muncul dalam gambar, tidak ada yang bisa dibaca. Unggahan pribadi tidak dapat dibaca. Dalam hal ini, salin keterangan dan tempelkan ke bagian « Teks » pada layar impor, lalu sentuh « Ubah menjadi resep». TikTok dan Instagram kadang mengubah tampilan halaman mereka: jika impor tidak berfungsi sama sekali, silakan hubungi saya."
+      },
+      {
+        "q": "Apakah saya bisa mengimpor video yang disimpan di iPhone saya?",
+        "a": "Ya: pada layar impor, sentuh « Pilih video». Fait-tout membaca teks yang ditampilkan di layar dan mendengarkan apa yang dikatakan, langsung di perangkat. Pada penggunaan pertama, iOS akan meminta izin untuk pengenalan suara; tanpa izin ini, hanya teks di layar yang dibaca. Jika perangkat Anda tidak dapat mengenali ucapan tanpa koneksi internet dalam bahasa video, ucapan tersebut tidak akan ditranskripsi."
+      },
+      {
+        "q": "Dari mana asal resep-resep dalam katalog?",
+        "a": "Dari « Buku Masakan » Wikilivres, ditulis oleh relawan dan diterbitkan di bawah lisensi CC BY-SA 4.0. Foto-foto berasal dari Wikimedia Commons, hanya jika lisensinya mengizinkan. Setiap resep mencantumkan sumbernya dan penulis foto; « Lihat halaman asli » akan membuka halaman Wikilivres. Resep ditulis dalam bahasa Prancis; dalam bahasa lain, ini adalah terjemahan otomatis: jika ragu, halaman asli yang berlaku."
+      },
+      {
+        "q": "Di mana data saya disimpan, dan apa yang terjadi jika saya ganti iPhone?",
+        "a": "Resep, favorit, dan daftar belanja Anda hanya disimpan di perangkat Anda; tidak ada akun atau server. Mereka termasuk dalam cadangan iCloud atau komputer perangkat Anda: mengembalikan cadangan tersebut ke iPhone baru akan mengembalikan data Anda. Menghapus aplikasi akan menghapus semua data tersebut."
+      }
+    ],
+    "privacy_summary": "Fait-tout tidak mengumpulkan data apa pun. Apa yang Anda simpan dalam aplikasi tetap berada di iPhone atau iPad Anda."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Singkatnya",
+        "blocks": [
+          {
+            "p": "Fait-tout tidak mengumpulkan data apa pun. Apa yang Anda simpan dalam aplikasi tetap berada di iPhone atau iPad Anda."
+          },
+          {
+            "ul": [
+              "Tidak perlu akun, tidak ada iklan, tidak ada pelacakan: aplikasi ini tidak memiliki alat analitik atau iklan, dan tidak mengidentifikasi Anda dengan cara apa pun.",
+              "Resep dalam katalog disertakan bersama aplikasi: membacanya tidak memerlukan koneksi internet."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Resep Anda, favorit, dan belanjaan",
+        "blocks": [
+          {
+            "p": "Resep Anda, foto-fotonya, favorit Anda, dan daftar belanjaan Anda disimpan di penyimpanan pribadi aplikasi, di perangkat Anda. Data tersebut tidak dikirim ke siapa pun, bahkan tidak ke pengembang."
+          },
+          {
+            "p": "Menghapus aplikasi akan menghapus data ini. Data tersebut dapat termasuk dalam cadangan iCloud atau komputer perangkat Anda, yang Anda kelola sendiri di pengaturan Apple."
+          }
+        ]
+      },
+      {
+        "h": "Impor dari TikTok atau Instagram",
+        "blocks": [
+          {
+            "p": "Ketika Anda membagikan atau menempel tautan unggahan TikTok atau Instagram, aplikasi mengunduh halaman publik unggahan tersebut dan gambarnya langsung dari TikTok atau Instagram, seperti yang dilakukan peramban web, untuk membaca keterangan dan teks terjemahan. Dengan demikian, TikTok atau Instagram menerima permintaan ini, termasuk alamat IP koneksi Anda, sesuai aturan privasi mereka sendiri. Tidak ada informasi lain yang dikirim, dan tidak ada yang melewati pengembang. Video itu sendiri tidak pernah diunduh."
+          },
+          {
+            "p": "Tautan yang dibagikan ke Fait-tout disimpan di perangkat hingga aplikasi dibuka, lalu dihapus."
+          }
+        ]
+      },
+      {
+        "h": "Video dari foto perpustakaan dan pengenalan suara",
+        "blocks": [
+          {
+            "p": "Ketika Anda memilih video, aplikasi hanya dapat mengakses video tersebut. Teks pada layar dibaca dan suara dikenali hanya di perangkat: video, gambarnya, dan suaranya tidak dikirim ke mana pun. Jika perangkat Anda mendukung Apple Intelligence, fitur ini dapat membantu menyusun resep, juga di perangkat."
+          }
+        ]
+      },
+      {
+        "h": "Tautan bantuan",
+        "blocks": [
+          {
+            "p": "Tautan « Bantuan dan Kontak » dan « Privasi » pada layar Tentang, seperti « Lihat halaman asli » dan « Lihat video asli », akan terbuka di peramban Anda. Aplikasi tidak mengirimkan informasi apa pun ke sana."
+          }
+        ]
+      },
+      {
+        "h": "Anak-anak",
+        "blocks": [
+          {
+            "p": "Fait-tout tidak mengumpulkan data apapun, termasuk dari anak-anak. Koleksi ini berisi resep minuman beralkohol."
+          }
+        ]
+      },
+      {
+        "h": "Perubahan",
+        "blocks": [
+          {
+            "p": "Jika kebijakan ini berubah, versi terbaru akan diterbitkan di halaman ini bersama tanggal pembaruan."
+          }
+        ]
+      },
+      {
+        "h": "Kontak",
+        "blocks": [
+          {
+            "p": "Untuk pertanyaan apa pun mengenai kebijakan ini: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

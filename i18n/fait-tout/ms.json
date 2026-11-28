@@ -1,0 +1,133 @@
+{
+  "support": {
+    "subtitle": "Resipi tanpa sambungan, buku resipi anda sendiri, dan resipi yang diimport daripada video memasak",
+    "contact": "Ada soalan, idea atau masalah dengan aplikasi ini? Tulis kepada saya:<br>{email}",
+    "faq": [
+      {
+        "q": "Mulakan dari mana?",
+        "a": "Fait-tout mempunyai empat tab. « Resipi » mengandungi 1,233 resipi yang disertakan bersama aplikasi, boleh dibaca tanpa sambungan internet. « Kegemaran » menyimpan resipi yang anda sukai. « Resipi saya » menyimpan resipi yang anda tulis, salin atau import daripada video. « Belian » ialah senarai belian anda."
+      },
+      {
+        "q": "Bagaimana mencari resipi?",
+        "a": "Di tab Resipi, taip nama atau bahan dalam medan « Resipi atau bahan ». Anda juga boleh melayari « Kategori » (makanan pembuka, hidangan utama, pencuci mulut, minuman…) dan sentuh « Tapis » untuk menyimpan, contohnya, hanya resipi yang siap dalam 30 minit atau yang mempunyai gambar."
+      },
+      {
+        "q": "Bagaimana menyesuaikan kuantiti?",
+        "a": "Di atas resipi, ubah « Bilangan hidangan »: semua kuantiti bahan akan dikira semula. Apabila resipi tidak menyatakan untuk berapa orang ia dibuat, gunakan « Darabkan kuantiti ». Teks langkah-langkah tidak diubah."
+      },
+      {
+        "q": "Apakah fungsi mod memasak?",
+        "a": "Sentuh ‘Mulakan memasak’ pada resipi: langkah-langkah akan muncul satu per satu, dalam saiz besar, dengan ‘Seterusnya’ dan ‘Sebelumnya’. Skrin akan kekal menyala selagi mod memasak dibuka, supaya anda tidak perlu menyentuhnya dengan tangan yang penuh tepung."
+      },
+      {
+        "q": "Bagaimana cara senarai belian berfungsi?",
+        "a": "Pada resipi, sentuh ‘Lagi’ (bulatan dengan tiga titik), kemudian ‘Tambah ke senarai belian’: bahan-bahannya akan masuk ke tab Belian. Tandakan item seiring perjalanan, kemudian sentuh ‘Buang item yang dipilih’. Anda juga boleh menambah item secara manual, atau menghantar senarai melalui mesej dengan ‘Kongsi senarai’."
+      },
+      {
+        "q": "Bagaimana saya boleh menambah resipi sendiri?",
+        "a": "Di tab Resipi saya, sentuh ‘Tulis resipi’: nama, gambar, bahan, langkah-langkah, masa dan nota. Untuk memulakan daripada resipi dalam katalog, buka resipi tersebut, sentuh ‘Lagi’, kemudian ‘Salin ke resepi saya’: salinan ini adalah milik anda dan boleh diubah suai secara bebas."
+      },
+      {
+        "q": "Bagaimana saya boleh import resipi daripada video TikTok atau Instagram?",
+        "a": "Cara paling mudah: dalam TikTok, Instagram atau Safari, sentuh ‘Kongsi’, kemudian ‘Fait-tout’. Jika ‘Fait-tout’ tidak muncul, gelongsor bar aplikasi ke arah ‘Lagi’; dalam TikTok, pilih dahulu pilihan yang membuka menu kongsi iPhone (biasanya ‘Lagi’ atau ‘Lain-lain’). Kemudian buka ‘Fait-tout’: resipi akan dibaca dan terbuka sebagai draf. Anda juga boleh menyalin pautan video, kemudian di tab Resipi saya, sentuh ‘Import daripada video’, tampal dan sentuh ‘Import kandungan’. Semestinya semak semula draf sebelum menyimpan: ia akan diisi secara automatik dan mungkin mengandungi ralat. Resipi yang diimport disimpan dalam ‘Diimport daripada video’, bersama pautan video asal."
+      },
+      {
+        "q": "Import tidak menemui apa-apa atau resipi tidak lengkap, mengapa?",
+        "a": "Fait-tout membaca apa yang dipaparkan secara awam dalam kandungan: teks legenda dan, di TikTok, teks sampingan automatik. Jika resipi hanya diberikan secara lisan tanpa teks sampingan, atau hanya ditunjukkan dalam imej, tiada apa-apa untuk dibaca. Kandungan peribadi tidak boleh dibaca. Dalam kes ini, salin legenda dan tampal ke bahagian « Teks » skrin import, kemudian sentuh « Jadikan resipi». TikTok dan Instagram kadang-kadang mengubah halaman mereka: jika import berhenti sepenuhnya, sila beritahu saya."
+      },
+      {
+        "q": "Bolehkah saya import video yang disimpan di iPhone saya?",
+        "a": "Ya: pada skrin import, sentuh « Pilih video». Fait-tout membaca teks yang dipaparkan pada skrin dan mendengar apa yang dikatakan, terus pada peranti. Pada penggunaan pertama, iOS meminta kebenaran untuk pengenalan suara; tanpa kebenaran ini, hanya teks pada skrin yang dibaca. Jika peranti anda tidak boleh mengenal suara tanpa sambungan internet dalam bahasa video, kata-kata tersebut tidak akan direkodkan."
+      },
+      {
+        "q": "Darimana asal resipi-resipi dalam katalog?",
+        "a": "Dari « Buku Masakan » Wikilivres, ditulis oleh sukarelawan dan diterbitkan di bawah lesen CC BY-SA 4.0. Gambar-gambar datang dari Wikimedia Commons, hanya apabila lesen mereka membenarkannya. Setiap resipi menyatakan sumbernya dan pengarang gambar; « Lihat halaman asal» akan membuka halaman Wikilivres. Resipi ditulis dalam bahasa Perancis; dalam bahasa lain, ia adalah terjemahan automatik: jika timbul keraguan, halaman asal menjadi rujukan utama."
+      },
+      {
+        "q": "Di manakah data saya disimpan, dan apakah yang berlaku jika saya menukar iPhone?",
+        "a": "Resipi anda, kegemaran dan senarai belian hanya disimpan pada peranti anda; tiada akaun atau pelayan. Ia termasuk dalam sandaran iCloud atau komputer peranti: memulihkan sandaran ini pada iPhone baharu akan mengembalikan data tersebut. Menghapus aplikasi akan menghapus semua data."
+      }
+    ],
+    "privacy_summary": "Fait-tout tidak mengumpul sebarang data. Apa yang anda simpan dalam aplikasi tetap di iPhone atau iPad anda."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Ringkasan",
+        "blocks": [
+          {
+            "p": "Fait-tout tidak mengumpul sebarang data. Apa yang anda simpan dalam aplikasi tetap di iPhone atau iPad anda."
+          },
+          {
+            "ul": [
+              "Tiada akaun, tiada iklan, tiada penjejakan: aplikasi ini tidak mengandungi alat analitik atau iklan, dan tidak mengenal pasti anda sama sekali.",
+              "Resipi dalam katalog disertakan bersama aplikasi: membacanya tidak memerlukan sambungan internet."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Resipi anda, kegemaran dan belian",
+        "blocks": [
+          {
+            "p": "Resipi anda, gambar mereka, kegemaran dan senarai belian disimpan dalam storan peribadi aplikasi, di peranti anda. Ia tidak dikongsikan dengan sesiapa pun, bahkan dengan pembangun."
+          },
+          {
+            "p": "Menghapuskan aplikasi akan memadam data ini. Ia mungkin termasuk dalam sandaran iCloud atau komputer peranti anda, yang anda kawal sendiri dalam tetapan Apple."
+          }
+        ]
+      },
+      {
+        "h": "Import daripada TikTok atau Instagram",
+        "blocks": [
+          {
+            "p": "Apabila anda berkongsi atau tampal pautan kandungan TikTok atau Instagram, aplikasi akan muat turun halaman awam kandungan tersebut dan imejnya terus dari TikTok atau Instagram, seperti yang dilakukan oleh pelayar web, untuk membaca keterangan dan teks sampingan. Oleh itu, TikTok atau Instagram menerima permintaan ini, bersama alamat IP sambungan anda, mengikut peraturan privasi mereka sendiri. Tiada maklumat lain dikirim, dan tiada apa-apa melalui pembangun aplikasi. Video tersebut sendiri tidak pernah dimuat turun."
+          },
+          {
+            "p": "Pautan yang dikongsi ke Fait-tout disimpan pada peranti sehingga aplikasi dibuka, kemudian dipadam."
+          }
+        ]
+      },
+      {
+        "h": "Video daripada pustaka imej dan pengenalan suara",
+        "blocks": [
+          {
+            "p": "Apabila anda memilih video, aplikasi hanya boleh mengakses video tersebut. Teks pada skrin dibaca dan suara dikenal pasti hanya pada peranti: video, imej dan bunyi tidak dikirim ke mana-mana. Jika peranti anda menyokong Apple Intelligence, ia boleh membantu menyusun resipi, juga pada peranti."
+          }
+        ]
+      },
+      {
+        "h": "Pautan bantuan",
+        "blocks": [
+          {
+            "p": "Pautan “Bantuan dan Hubungi” dan “Privasi” pada skrin Mengenai, seperti “Lihat halaman asal” dan “Tonton video asal”, dibuka dalam pelayar anda. Aplikasi tidak menghantar sebarang maklumat ke sana."
+          }
+        ]
+      },
+      {
+        "h": "Kanak-kanak",
+        "blocks": [
+          {
+            "p": "Fait-tout tidak mengumpul mana-mana data, termasuk daripada kanak-kanak. Koleksi ini mengandungi resipi minuman beralkohol."
+          }
+        ]
+      },
+      {
+        "h": "Pemodihan",
+        "blocks": [
+          {
+            "p": "Jika dasar ini berubah, versi baharu akan diterbitkan di halaman ini bersama tarikh kemaskini."
+          }
+        ]
+      },
+      {
+        "h": "Hubungi",
+        "blocks": [
+          {
+            "p": "Untuk sebarang pertanyaan mengenai dasar ini: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

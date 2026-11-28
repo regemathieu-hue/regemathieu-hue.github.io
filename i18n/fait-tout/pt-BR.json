@@ -1,0 +1,133 @@
+{
+  "support": {
+    "subtitle": "Receitas offline, seu caderno de receitas e importação a partir de vídeos de culinária",
+    "contact": "Alguma dúvida, ideia ou problema com o aplicativo? Me escreva:<br>{email}",
+    "faq": [
+      {
+        "q": "Por onde começar?",
+        "a": "Fait-tout tem quatro guias. « Receitas » contém as 1.233 receitas incluídas no aplicativo, acessíveis sem conexão. « Favoritos » guarda as que você gosta. « Minhas receitas » organiza as receitas que você escreve, copia ou importa de um vídeo. « Compras » é sua lista de compras."
+      },
+      {
+        "q": "Como encontrar uma receita?",
+        "a": "No guia Receitas, digite um nome ou um ingrediente no campo « Receita ou ingrediente ». Você também pode navegar pelas « Categorias » (entradas, pratos principais, sobremesas, bebidas…) e toque em « Filtrar » para manter, por exemplo, apenas receitas prontas em 30 minutos ou aquelas que têm foto."
+      },
+      {
+        "q": "Como ajustar as quantidades?",
+        "a": "Em uma receita, altere o « Número de porções »: todas as quantidades dos ingredientes são recalculadas. Quando a receita não informa para quantas pessoas é feita, use « Multiplicar as quantidades ». O texto das etapas não é modificado."
+      },
+      {
+        "q": "O que é o modo cozimento?",
+        "a": "Toque em « Começar a cozinhar » em uma receita: as etapas aparecem uma por vez, em tamanho grande, com « Próximo » e « Anterior ». A tela permanece ligada enquanto o modo cozimento está aberto, para não precisar tocar com as mãos cheias de farinha."
+      },
+      {
+        "q": "Como funciona a lista de compras?",
+        "a": "Em uma receita, toque em « Mais » (o círculo com três pontos) e depois em « Adicionar à lista de compras »: seus ingredientes vão para o separador Compras. Marque os itens conforme for precisando, depois toque em « Remover itens marcados ». Você também pode adicionar um item manualmente ou enviar a lista por mensagem usando « Compartilhar a lista »."
+      },
+      {
+        "q": "Como adicionar minhas próprias receitas?",
+        "a": "No separador Minhas receitas, toque em « Escrever uma receita »: nome, foto, ingredientes, etapas, tempos e observações. Para começar com uma receita da coleção, abra-a, toque em « Mais » e depois em « Copiar para minhas receitas »: a cópia é sua e pode ser alterada livremente."
+      },
+      {
+        "q": "Como importar uma receita de um vídeo do TikTok ou Instagram?",
+        "a": "A forma mais simples: no TikTok, Instagram ou Safari, toque em « Compartilhar » e depois em Fait-tout. Se o Fait-tout não aparecer, role a linha de aplicativos até « Mais »; no TikTok, primeiro escolha a opção que abre o menu de compartilhamento do iPhone (geralmente « Mais » ou « Outros »). Em seguida, abra o Fait-tout: a receita é lida e abre como rascunho. Você também pode copiar o link do vídeo, depois, em Minhas receitas, toque em « Importar de um vídeo », cole-o e toque em « Importar a publicação ». Sempre revise o rascunho antes de salvar: ele é preenchido automaticamente e pode conter erros. As receitas importadas são organizadas em « Importados de vídeos », com o link do vídeo original."
+      },
+      {
+        "q": "A importação não encontrou nada ou a receita está incompleta. Por quê?",
+        "a": "O Fait-tout lê o que a publicação mostra publicamente: a legenda e, no TikTok, os legendas automáticas. Se a receita for dita apenas oralmente, sem legendas, ou mostrada apenas em uma imagem, não há nada para ler. Uma publicação privada não pode ser lida. Nesse caso, copie a legenda e cole-a na parte « Texto » da tela de importação, depois toque em « Transformar em receita ». O TikTok e o Instagram às vezes mudam suas páginas: se a importação parar de funcionar por completo, me escreva."
+      },
+      {
+        "q": "Posso importar um vídeo salvo no meu iPhone?",
+        "a": "Sim: na tela de importação, toque em « Escolher um vídeo ». O Fait-tout lê o texto exibido na tela e escuta o que é dito, diretamente no dispositivo. Na primeira utilização, o iOS pede permissão para reconhecimento de voz; sem ela, apenas o texto na tela será lido. Se seu dispositivo não conseguir reconhecer a fala offline na língua do vídeo, as falas não serão transcritas."
+      },
+      {
+        "q": "De onde vêm as receitas do catálogo?",
+        "a": "Do « Livro de Receitas » do Wikilivres, escrito por voluntários e publicado sob a licença CC BY-SA 4.0. As fotos vêm do Wikimedia Commons, apenas quando sua licença permitir. Cada receita cita sua fonte e o autor da foto; « Ver a página original » abre a página do Wikilivres. As receitas foram escritas em francês; em outras línguas, são traduções automáticas: em caso de dúvida, prevalece a página original."
+      },
+      {
+        "q": "Onde minhas dados estão armazenados e o que acontece se eu trocar de iPhone?",
+        "a": "Suas receitas, favoritos e lista de compras são armazenados apenas no seu dispositivo; não há conta nem servidor. Eles fazem parte do backup iCloud ou local do aparelho: restaurar esse backup em um novo iPhone os recupera. Excluir o aplicativo os apaga."
+      }
+    ],
+    "privacy_summary": "Fait-tout não coleta nenhum dado. O que você salva no aplicativo permanece no seu iPhone ou iPad."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Em resumo",
+        "blocks": [
+          {
+            "p": "Fait-tout não coleta nenhum dado. O que você salva no aplicativo permanece no seu iPhone ou iPad."
+          },
+          {
+            "ul": [
+              "Sem conta, sem anúncios, sem rastreamento: o aplicativo não contém ferramentas de análise nem publicidade alguma, e não o identifica de nenhuma forma.",
+              "As receitas do catálogo são fornecidas com o aplicativo: lê-las não exige conexão."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Suas receitas, favoritos e compras",
+        "blocks": [
+          {
+            "p": "Suas receitas, suas fotos, seus favoritos e sua lista de compras são armazenados no armazenamento privado do aplicativo, no seu dispositivo. Elas não são enviadas a ninguém, nem mesmo ao desenvolvedor."
+          },
+          {
+            "p": "Excluir o aplicativo apaga esses dados. Eles podem estar incluídos em backups locais ou do iCloud do seu dispositivo, que você gerencia sozinho nas configurações do Apple."
+          }
+        ]
+      },
+      {
+        "h": "Importar de TikTok ou Instagram",
+        "blocks": [
+          {
+            "p": "Quando você compartilha ou cola o link de uma publicação do TikTok ou Instagram, o aplicativo baixa a página pública dessa publicação e sua imagem diretamente do TikTok ou Instagram, como faria um navegador da web, para ler a legenda e os subtítulos. O TikTok ou Instagram recebem, portanto, esse pedido, com o endereço IP da sua conexão, de acordo com as próprias regras de privacidade deles. Nenhuma outra informação é enviada, e nada passa pelo desenvolvedor. O vídeo em si nunca é baixado."
+          },
+          {
+            "p": "O link compartilhado com o Fait-tout é mantido no dispositivo até a abertura do aplicativo, depois é apagado."
+          }
+        ]
+      },
+      {
+        "h": "Vídeos da biblioteca e reconhecimento de voz",
+        "blocks": [
+          {
+            "p": "Quando você escolhe um vídeo, o aplicativo só tem acesso a esse vídeo. O texto na tela é lido e o áudio reconhecido apenas no dispositivo: o vídeo, sua imagem e seu som não são enviados para nenhum lugar. Se o seu dispositivo oferecer Apple Intelligence, ela pode ajudar a organizar a receita, também no dispositivo."
+          }
+        ]
+      },
+      {
+        "h": "Links de ajuda",
+        "blocks": [
+          {
+            "p": "Os links « Ajuda e Contato » e « Privacidade » na tela Sobre, assim como « Ver a página original » e « Ver vídeo original », são abertos no seu navegador. O aplicativo não envia nenhuma informação para eles."
+          }
+        ]
+      },
+      {
+        "h": "Crianças",
+        "blocks": [
+          {
+            "p": "O Fait-tout não coleta nenhum dado, inclusive de crianças. O catálogo contém receitas de coquetéis alcoólicos."
+          }
+        ]
+      },
+      {
+        "h": "Modificações",
+        "blocks": [
+          {
+            "p": "Se esta política for alterada, a nova versão será publicada nesta página com sua data de atualização."
+          }
+        ]
+      },
+      {
+        "h": "Contato",
+        "blocks": [
+          {
+            "p": "Para qualquer dúvida sobre esta política: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

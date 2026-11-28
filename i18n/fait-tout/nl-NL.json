@@ -1,0 +1,133 @@
+{
+  "support": {
+    "subtitle": "Recepten zonder internet, uw eigen kookboek en recepten geïmporteerd uit kookvideo’s",
+    "contact": "Hebt u een vraag, een idee of een probleem met de app? Stuur me een e-mail:<br>{email}",
+    "faq": [
+      {
+        "q": "Waar begin ik?",
+        "a": "Fait-tout heeft vier tabbladen. « Recepten » bevat de 1.233 recepten die bij de app horen, leesbaar zonder verbinding. « Favorieten » bewaart de recepten die u leuk vindt. « Mijn recepten » bevat de recepten die u schrijft, kopieert of importeert uit een video. « Boodschappen » is uw boodschappenlijst."
+      },
+      {
+        "q": "Hoe vind ik een recept?",
+        "a": "In het tabblad Recepten typt u een naam of ingrediënt in het veld « Recept of ingrediënt ». U kunt ook bladeren door de « Categorieën » (voorgerechten, hoofdgerechten, desserten, dranken…) en op « Filter » tikken om bijvoorbeeld alleen recepten te behouden die klaar zijn in 30 minuten of die een foto hebben."
+      },
+      {
+        "q": "Hoe pas ik de hoeveelheden aan?",
+        "a": "Op een recept wijzigt u het « Aantal porties »: alle hoeveelheden van de ingrediënten worden opnieuw berekend. Wanneer het recept niet aangeeft voor hoeveel mensen het is bedoeld, gebruikt u « Hoeveelheden vermenigvuldigen ». De tekst van de stappen blijft ongewijzigd."
+      },
+      {
+        "q": "Wat is de kookmodus?",
+        "a": "Tik op ‘Begin met koken’ bij een recept: de stappen verschijnen één voor één, groot en duidelijk, met ‘Volgende’ en ‘Vorige’. Het scherm blijft aan terwijl de kookmodus geopend is, zodat je het niet hoeft aan te raken met je vette handen."
+      },
+      {
+        "q": "Hoe werkt de boodschappenlijst?",
+        "a": "Bij een recept tik je op ‘Meer’ (het cirkeltje met drie puntjes), daarna op ‘Toevoegen aan boodschappenlijst’: de ingrediënten komen in het tabblad Boodschappen. Vink items af terwijl je ze koopt, en tik dan op ‘Geselecteerde items verwijderen’. Je kunt ook handmatig een item toevoegen of de lijst delen via ‘De lijst delen’."
+      },
+      {
+        "q": "Hoe voeg ik mijn eigen recepten toe?",
+        "a": "In het tabblad Mijn recepten tik je op ‘Een recept schrijven’: naam, foto, ingrediënten, stappen, tijden en notities. Om te beginnen met een recept uit de collectie, open dat recept, tik op ‘Meer’ en daarna op ‘Kopiëren naar mijn recepten’: de kopie is van jou en kan volledig worden aangepast."
+      },
+      {
+        "q": "Hoe importeer ik een recept uit een TikTok- of Instagram-video?",
+        "a": "Het eenvoudigste: in TikTok, Instagram of Safari tik je op ‘Delen’, daarna op Fait-tout. Als Fait-tout niet zichtbaar is, scroll dan naar ‘Meer’ in de rij apps; in TikTok kies je eerst de optie die het deelmenu van de iPhone opent (vaak ‘Meer’ of ‘Andere’). Open daarna Fait-tout: het recept wordt gelezen en geopend als concept. Je kunt ook de link van de video kopiëren, dan in Mijn recepten tikken op ‘Importeer uit een video’, plakken en op ‘Post importeren’ tikken. Controleer altijd het concept voordat je het opslaat: het is automatisch ingevuld en kan fouten bevatten. Geïmporteerde recepten staan onder ‘Geïmporteerd uit video’s’, met de link naar de originele video."
+      },
+      {
+        "q": "De import heeft niets gevonden of het recept is incompleet. Waarom?",
+        "a": "Fait-tout leest wat de post openbaar toont: de legende en, op TikTok, de automatische ondertitels. Als het recept alleen mondeling wordt gegeven zonder ondertitels of alleen in een afbeelding wordt getoond, is er niets te lezen. Een privé-post kan niet worden gelezen. In dat geval kopieer de legende en plak hem in het gedeelte ‘Tekst’ van het importscherm, en tik op ‘Omzetten naar recept’. TikTok en Instagram veranderen soms hun pagina’s: als de import helemaal niet meer werkt, schrijf dan een bericht."
+      },
+      {
+        "q": "Kan ik een video die op mijn iPhone is opgeslagen importeren?",
+        "a": "Ja: op het importscherm tik je op ‘Kies een video’. Fait-tout leest de tekst die op het scherm wordt weergegeven en luistert naar wat er wordt gezegd, rechtstreeks op het apparaat. Bij de eerste keer vraagt iOS om toestemming voor spraakherkenning; zonder toestemming wordt alleen de tekst op het scherm gelezen. Als uw apparaat geen spraakherkenning kan uitvoeren zonder verbinding in de taal van de video, worden de woorden niet omgezet."
+      },
+      {
+        "q": "Waar komen de recepten uit de catalogus vandaan?",
+        "a": "Uit het ‘Kookboek’ van Wikilivres, geschreven door vrijwilligers en gepubliceerd onder de CC BY-SA 4.0-licentie. De foto’s komen van Wikimedia Commons, alleen wanneer hun licentie dat toestaat. Elk recept vermeldt zijn bron en de auteur van de foto; ‘Originele pagina bekijken’ opent de Wikilivres-pagina. De recepten zijn geschreven in het Frans; in andere talen zijn het automatische vertalingen: bij twijfel is de originele pagina beslissend."
+      },
+      {
+        "q": "Waar worden mijn gegevens opgeslagen, en wat gebeurt er als ik een nieuwe iPhone kies?",
+        "a": "Uw recepten, favorieten en boodschappenlijst zijn alleen op uw apparaat opgeslagen; er is geen account en geen server. Ze zijn onderdeel van de iCloud- of computerback-up van het apparaat: als u die back-up op een nieuwe iPhone herstelt, worden ze teruggevonden. Als u de app verwijdert, worden ze gewist."
+      }
+    ],
+    "privacy_summary": "Fait-tout verzamelt geen gegevens. Wat u in de app opslaat blijft op uw iPhone of iPad."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Kort samengevat",
+        "blocks": [
+          {
+            "p": "Fait-tout verzamelt geen gegevens. Wat u in de app opslaat blijft op uw iPhone of iPad."
+          },
+          {
+            "ul": [
+              "Geen account, geen advertenties, geen tracking: de app bevat geen analysetools of reclame, en identificeert u op geen enkele manier.",
+              "De recepten uit de catalogus zijn met de app meegeleverd: lezen vereist geen verbinding."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Uw recepten, favorieten en boodschappen",
+        "blocks": [
+          {
+            "p": "Uw recepten, hun foto’s, uw favorieten en uw boodschappenlijst worden opgeslagen in de privé-opslag van de app, op uw apparaat. Ze worden nergens naartoe gestuurd, zelfs niet naar de ontwikkelaar."
+          },
+          {
+            "p": "Als u de app verwijdert, worden deze gegevens gewist. Ze kunnen wel zijn opgenomen in de iCloud- of computerback-ups van uw apparaat, die u zelf beheert in de instellingen van Apple."
+          }
+        ]
+      },
+      {
+        "h": "Importeren uit TikTok of Instagram",
+        "blocks": [
+          {
+            "p": "Wanneer u een link naar een TikTok- of Instagram-post deelt of plakt, downloadt de app de openbare pagina van die post en de afbeelding rechtstreeks van TikTok of Instagram, zoals een webbrowser zou doen, om de ondertitel en ondertitels te lezen. TikTok of Instagram ontvangt daarom deze aanvraag, met het IP-adres van uw verbinding, volgens hun eigen privacyregels. Geen andere informatie wordt verzonden, en niets gaat via de ontwikkelaar. De video zelf wordt nooit gedownload."
+          },
+          {
+            "p": "Een gedeelde link naar Fait-tout blijft op het apparaat staan tot de app wordt geopend, daarna wordt deze verwijderd."
+          }
+        ]
+      },
+      {
+        "h": "Video’s uit de fototheek en spraakherkenning",
+        "blocks": [
+          {
+            "p": "Wanneer u een video kiest, heeft de app alleen toegang tot die video. De tekst op het scherm wordt gelezen en spraak wordt herkend alleen op het apparaat: de video, haar afbeelding en geluid worden nergens naartoe gestuurd. Als uw apparaat Apple Intelligence biedt, kan deze helpen bij het opstellen van het recept, ook volledig op het apparaat."
+          }
+        ]
+      },
+      {
+        "h": "Hulpkoppelingen",
+        "blocks": [
+          {
+            "p": "De koppelingen « Hulp en contact » en « Privacy » op het scherm Over, net als « Originele pagina bekijken » en « Originele video bekijken », worden geopend in uw webbrowser. De app verzendt daar geen informatie naar."
+          }
+        ]
+      },
+      {
+        "h": "Kinderen",
+        "blocks": [
+          {
+            "p": "Fait-tout verzamelt geen gegevens, ook niet van kinderen. Het catalogus bevat recepten voor alcoholische cocktails."
+          }
+        ]
+      },
+      {
+        "h": "Wijzigingen",
+        "blocks": [
+          {
+            "p": "Als deze beleid verandert, wordt de nieuwe versie op deze pagina gepubliceerd met de datum van de update."
+          }
+        ]
+      },
+      {
+        "h": "Contact",
+        "blocks": [
+          {
+            "p": "Voor vragen over dit beleid: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

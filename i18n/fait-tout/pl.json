@@ -1,0 +1,133 @@
+{
+  "support": {
+    "subtitle": "Przepisy offline, Twój katalog przepisów i import z filmów kulinarnych",
+    "contact": "Masz pytanie, pomysł lub problem z aplikacją? Napisz mi:<br>{email}",
+    "faq": [
+      {
+        "q": "Od czego zacząć?",
+        "a": "Fait-tout ma cztery karty. „Przepisy” zawiera 1 233 przepisy dostarczone razem z aplikacją, dostępne bez połączenia internetowego. „Ulubione” przechowuje te, które lubisz. „Moje przepisy” przechowuje przepisy, które piszesz, kopiujesz lub importujesz z filmu. „Zakupy” to Twoja lista zakupów."
+      },
+      {
+        "q": "Jak znaleźć przepis?",
+        "a": "W karcie Przepisy wpisz nazwę lub składnik w polu „Przepis lub składnik”. Możesz też przeglądać „Kategorie” (przystawki, dania główne, desery, napoje…) i dotknąć „Filtr”, aby np. wyświetlić tylko przepisy gotowe w ciągu 30 minut lub te z zdjęciem."
+      },
+      {
+        "q": "Jak dostosować ilości?",
+        "a": "Na przepisie zmień „Liczba porcji”: wszystkie ilości składników są ponownie obliczone. Gdy przepis nie wskazuje, na ile osób jest przeznaczony, użyj opcji „Pomnóż ilości”. Tekst kroków pozostaje bez zmian."
+      },
+      {
+        "q": "Co to jest tryb gotowania?",
+        "a": "Dotknij „Gotuj teraz” w przepisie: kroki pojawiają się jeden po drugim, dużymi literami, z opcjami „Dalej” i „Poprzednie”. Ekran pozostaje włączony, dopóki tryb gotowania jest otwarty, aby nie musiałś go dotykać mokrymi lub zapachnymi rękami."
+      },
+      {
+        "q": "Jak działa lista zakupów?",
+        "a": "W przepisie dotknij „Więcej” (okrąg z trzema kropkami), a następnie „Dodaj do listy zakupów”: jego składniki przenoszą się na kartę „Zakupy”. Oznacz pozycje, gdy je kupisz, a następnie dotknij „Usuń zaznaczone pozycje”. Możesz również dodać pozycję ręcznie lub wysłać listę przez wiadomość za pomocą opcji „Udostępnij listę”."
+      },
+      {
+        "q": "Jak dodać własne przepisy?",
+        "a": "Na karcie „Moje przepisy” dotknij „Napisz przepis”: nazwa, zdjęcie, składniki, kroki, czas przygotowania i notatki. Aby rozpocząć od przepisu z katalogu, otwórz go, dotknij „Więcej”, a następnie „Skopiuj do moich przepisów”: kopia należy do Ciebie i możesz ją dowolnie zmieniać."
+      },
+      {
+        "q": "Jak zaimportować przepis z filmu TikTok lub Instagram?",
+        "a": "Najprościej: w aplikacji TikTok, Instagram lub Safari dotknij „Udostępnij”, a następnie „Fait-tout”. Jeśli „Fait-tout” nie pojawia się na liście, przesuń w lewo, aż zobaczysz opcję „Więcej”; w TikTok najpierw wybierz opcję otwierającą menu udostępniania iPhone’a (często „Więcej” lub „Inne”). Następnie otwórz „Fait-tout”: przepis zostanie przeczytany i otwarty jako szkic. Możesz też skopiować link do filmu, a następnie na karcie „Moje przepisy” dotknąć „Zaimportuj z filmu”, wkleić link i dotknąć „Importuj post”. Zawsze sprawdź szkic przed zapisaniem: jest wypełniany automatycznie i może zawierać błędy. Zaimportowane przepisy są przechowywane w sekcji „Zaimportowane z filmów”, razem z linkiem do oryginalnego filmu."
+      },
+      {
+        "q": "Importowanie nic nie znalazło lub przepis jest niepełny. Dlaczego?",
+        "a": "Fait-tout czyta to, co post pokazuje publicznie: opis i, na TikToku, automatyczne napisy. Jeśli przepis podawany jest tylko ustnie bez napisów lub tylko na obrazie, nie ma nic do przeczytania. Post prywatny nie może zostać przeczytany. W takim przypadku skopiuj opis, wklej go do pola „Tekst” na ekranie importu i dotknij „Przekształć w przepis”. TikTok i Instagram czasem zmieniają swoje strony: jeśli import całkowicie przestanie działać, napisz mi."
+      },
+      {
+        "q": "Czy mogę zaimportować wideo zapisane na moim iPhone?",
+        "a": "Tak: na ekranie importu dotknij „Wybierz wideo”. Fait-tout czyta tekst wyświetlany na ekranie i słucha tego, co mówi się bezpośrednio na urządzeniu. Po raz pierwszy iOS poprosi o zgodę na rozpoznawanie mowy; bez niej czytane będzie tylko tekst na ekranie. Jeśli Twój telefon nie potrafi rozpoznać mowy offline w języku wideo, słowa nie zostaną przekształcone na tekst."
+      },
+      {
+        "q": "Skąd pochodzą przepisy z katalogu?",
+        "a": "Z „Kuchni” Wikilivres, napisanej przez wolontariuszy i opublikowanej na licencji CC BY-SA 4.0. Obrazy pochodzą z Wikimedia Commons, tylko gdy ich licencja to umożliwia. Każdy przepis podaje źródło oraz autora zdjęcia; „Zobacz oryginalną stronę” otwiera stronę Wikilivres. Przepisy zostały napisane po francusku; w innych językach są to tłumaczenia automatyczne: w przypadku wątpliwości oryginał ma pierwszeństwo."
+      },
+      {
+        "q": "Gdzie są przechowywane moje dane, a co się stanie, jeśli zmienię iPhone?",
+        "a": "Twoje przepisy, ulubione i lista zakupów są przechowywane wyłącznie na Twoim urządzeniu; nie ma konta ani serwera. Są częścią kopii zapasowej iCloud lub komputera: przywrócenie tej kopii na nowym iPhone zwróci je. Usunięcie aplikacji spowoduje ich usunięcie."
+      }
+    ],
+    "privacy_summary": "Fait-tout nie zbiera żadnych danych. To, co zapisujesz w aplikacji, pozostaje na Twoim iPhone'ie lub iPadzie."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "W skrócie",
+        "blocks": [
+          {
+            "p": "Fait-tout nie zbiera żadnych danych. To, co zapisujesz w aplikacji, pozostaje na Twoim iPhone'ie lub iPadzie."
+          },
+          {
+            "ul": [
+              "Brak konta, brak reklam, brak śledzenia: aplikacja nie zawiera narzędzi analitycznych ani reklamowych i nie identyfikuje Cię w żaden sposób.",
+              "Przepisy z katalogu są dostarczane razem z aplikacją: ich odczyt nie wymaga połączenia internetowego."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Twoje przepisy, ulubione i zakupy",
+        "blocks": [
+          {
+            "p": "Twoje przepisy, ich zdjęcia, ulubione oraz lista zakupów są przechowywane w prywatnym magazynie aplikacji na Twoim urządzeniu. Nie są one przekazywane nikomu, nawet deweloperowi."
+          },
+          {
+            "p": "Usunięcie aplikacji kasuje te dane. Mogą one zostać uwzględnione w kopii zapasowej iCloud lub lokalnej Twojego urządzenia, które zarządzasz samodzielnie w ustawieniach Apple."
+          }
+        ]
+      },
+      {
+        "h": "Import z TikTok lub Instagram",
+        "blocks": [
+          {
+            "p": "Gdy udostępniasz lub wklejasz link do posta na TikTok lub Instagramie, aplikacja pobiera publiczną stronę tego posta i jego obraz bezpośrednio z TikToka lub Instagrama, tak jak robiłby to przeglądarka internetowa, aby odczytać legende i napisy. TikTok lub Instagram otrzymują więc ten żądanie, wraz z adresem IP Twojego połączenia, zgodnie ze swoimi własnymi zasadami prywatności. Nie wysyłana jest żadna inna informacja, a nic nie przechodzi przez dewelopera. Wideo nigdy nie jest pobierane."
+          },
+          {
+            "p": "Link udostępniony do Fait-tout jest przechowywany na urządzeniu do momentu otwarcia aplikacji, a następnie usunięty."
+          }
+        ]
+      },
+      {
+        "h": "Wideo z biblioteki i rozpoznawanie mowy",
+        "blocks": [
+          {
+            "p": "Gdy wybierasz wideo, aplikacja ma dostęp tylko do tego wideo. Tekst na ekranie jest odczytywany, a mowa rozpoznawana wyłącznie na urządzeniu: wideo, jego obraz i dźwięk nie są wysyłane nigdzie. Jeśli Twoje urządzenie oferuje Apple Intelligence, może pomóc w przygotowaniu przepisu – również na urządzeniu."
+          }
+        ]
+      },
+      {
+        "h": "Linki do pomocy",
+        "blocks": [
+          {
+            "p": "Linki „Pomoc i kontakt” oraz „Prywatność” ze strony O aplikacji, podobnie jak „Zobacz oryginalną stronę” i „Zobacz oryginalne wideo”, otwierają się w Twojej przeglądarce. Aplikacja nie przekazuje żadnych informacji do tych stron."
+          }
+        ]
+      },
+      {
+        "h": "Dzieci",
+        "blocks": [
+          {
+            "p": "Fait-tout nie zbiera żadnych danych, nawet od dzieci. Katalog zawiera przepisy na alkoholowe koktajle."
+          }
+        ]
+      },
+      {
+        "h": "Zmiany",
+        "blocks": [
+          {
+            "p": "Jeśli ta polityka zostanie zmieniona, nowa wersja zostanie opublikowana na tej stronie z datą aktualizacji."
+          }
+        ]
+      },
+      {
+        "h": "Kontakt",
+        "blocks": [
+          {
+            "p": "W przypadku jakichkolwiek pytań dotyczących tej polityki: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

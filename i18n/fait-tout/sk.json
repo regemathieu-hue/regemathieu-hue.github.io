@@ -1,0 +1,133 @@
+{
+  "support": {
+    "subtitle": "Recepty bez pripojenia, váš kuchynský záznamník a import z videí s kuchynskými receptami",
+    "contact": "Máte otázku, nápad alebo problém s aplikáciou? Napíšte mi: <br>{email}",
+    "faq": [
+      {
+        "q": "Kde začať?",
+        "a": "Fait-tout má štyri karty. „Recepty“ obsahuje 1 233 receptov dodaných s aplikáciou, čitateľných bez pripojenia. „Obľúbené“ si uchováva tie, ktoré máte rád. „Moje recepty“ ukladá recepty, ktoré napíšete, skopírujete alebo importujete z videa. „Nákupný zoznam“ je váš nákupný zoznam."
+      },
+      {
+        "q": "Ako nájsť recept?",
+        "a": "V karte Recepty zadajte názov alebo ingredienciu do poľa „Recept alebo ingrediencia“. Môžete tiež prechádzať cez „Kategórie“ (polievky, hlavné jedlá, dezerty, nápoje…) a dotknúť sa „Filter“ pre zobrazenie napríklad iba receptov pripravených za 30 minút alebo tých s obrázkom."
+      },
+      {
+        "q": "Ako upraviť množstvá?",
+        "a": "Na recepte zmeňte „Počet porcií“: všetky množstvá ingrediencií sa automaticky prepočítajú. Ak recept neuvádza, na koľko ľudí je určený, použite „Násobiť množstvá“. Text krokov sa pritom nemení."
+      },
+      {
+        "q": "Čo je režim vařenia?",
+        "a": "Stlačte „Začať vařiť“ na recepte: kroky sa zobrazia postupne, veľkými písmami, s tlačidlami „Ďalšie“ a „Späť“. Obrazovka zostane zapnutá, kým je režim vařenia otvorený, aby ste nemuseli dotýkať obrazovky plnými rukami od múky."
+      },
+      {
+        "q": "Ako funguje nákupný zoznam?",
+        "a": "Na recepte stlačte „Viac“ (kruh s tromi bodkami), potom „Pridať do nákupného zoznamu“: jeho ingrediencie sa pridajú na karte Nákup. Označujte položky počas nákupu, potom stlačte „Odstrániť označené položky“. Môžete tiež pridať položku ručne alebo zdieľať zoznam cez správu pomocou tlačidla „Zdieľať zoznam“."
+      },
+      {
+        "q": "Ako pridať svoje vlastné recepty?",
+        "a": "Na karte Moje recepty stlačte „Napíš recept“: názov, obrázok, ingrediencie, kroky, časy a poznámky. Ak chcete začať od receptu zo zoznamu, otvorte ho, stlačte „Viac“, potom „Kopírovať do mojich receptov“: kópiu si môžete upravovať podľa vlastných požiadaviek."
+      },
+      {
+        "q": "Ako importovať recept z videa na TikTok alebo Instagram?",
+        "a": "Najjednoduchšie: v aplikáciách TikTok, Instagram alebo Safari stlačte „Zdieľať“, potom „Fait-tout“. Ak sa Fait-tout nezobrazí, posuňte riadok aplikácií až k „Viac“; v TikToku najprv vyberte možnosť, ktorá otvorí menu zdieľania iPhone (často „Viac“ alebo „Iné“). Potom otvorte Fait-tout: recept sa prečíta a otvorí sa ako návrh. Môžete tiež skopírovať odkaz videa, potom na karte Moje recepty stlačte „Importovať z videa“, vložiť ho a stlačiť „Importovať príspevok“. Pred uložením vždy prečítajte návrh: vyplní sa automaticky a môže obsahovať chyby. Importované recepty sú uložené v kategórii „Importované z videí“ spolu s odkazom na pôvodné video."
+      },
+      {
+        "q": "Import neprišiel k žiadnemu výsledku alebo je recept neúplný, prečo?",
+        "a": "Fait-tout číta to, čo príspevok zobrazuje verejne: popis a na TikToku aj automatické titulky. Ak je recept uvádzaný len ústne bez titulkov alebo iba na obrázku, niečo sa nedá prečítať. Súkromný príspevok sa nedá prečítať. V takom prípade skopírujte popis a vložte ho do časti „Text“ obrazovky importu, potom stlačte „Premeniť na recept“. TikTok a Instagram niekedy menia svoje stránky: ak sa import úplne prestane podarovať, napíšte mi."
+      },
+      {
+        "q": "Môžem importovať video uložené na mojom iPhone?",
+        "a": "Áno: na obrazovke importu stlačte „Vybrať video“. Fait-tout číta text zobrazený na obrazovke a poslúcha, čo sa hovorí, priamo na zariadení. Pri prvom použití požaduje iOS povolenie pre rozpoznávanie reči; bez neho sa číta len text na obrazovke. Ak váš zariadenie nedokáže rozpoznať reč offline v jazyku videa, reč sa neprevedie."
+      },
+      {
+        "q": "Od kde pochádzajú recepty zo katalógu?",
+        "a": "Z „Kuchynského knihy“ Wikilivres, napísanej dobrovoľníkmi a zverejnené pod licenciou CC BY-SA 4.0. Fotografie pochádzajú z Wikimedia Commons, len keď ich licencia to umožňuje. Každý recept uvádza svoju zdrojovú stránku a autora fotky; „Zobraziť pôvodnú stránku“ otvorí stránku Wikilivres. Recepty sú napísané po francúzsky; v iných jazykoch sú preložené automaticky: pri pochybnostiach má prednosť pôvodná stránka."
+      },
+      {
+        "q": "Kde sú uložené moje dáta a čo sa stane, ak si vymeníte iPhone?",
+        "a": "Vaše recepty, obľúbené položky a nákupný zoznam sú uložené len na vašom zariadení; žiadny účet ani server. Sú súčasťou zálohy iCloud alebo počítača: obnovíte-li túto zálohu na novom iPhone, vrátia sa späť. Odstránením aplikácie sa všetko zmazú."
+      }
+    ],
+    "privacy_summary": "Fait-tout nezbiera žiadne údaje. To, čo si uložíte v aplikácii, zostane na vašom iPhone alebo iPad."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Krátko povedané",
+        "blocks": [
+          {
+            "p": "Fait-tout nezbiera žiadne údaje. To, čo si uložíte v aplikácii, zostane na vašom iPhone alebo iPad."
+          },
+          {
+            "ul": [
+              "Žiadny účet, žiadne reklamy, žiadne sledovanie: aplikácia neobsahuje žiadne nástroje na analýzu ani reklamy a nepozná vás žiadnym spôsobom.",
+              "Recepty zo zoznamu sú dodané s aplikáciou: prečítanie ich nevyžaduje žiadne pripojenie."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Vaše recepty, obľúbené a nákupný zoznam",
+        "blocks": [
+          {
+            "p": "Vaše recepty, ich obrázky, obľúbené položky a nákupný zoznam sú uložené v súkromnom úložisku aplikácie na vašom zariadení. Neposielajú sa nikomu, ani vývojárovi."
+          },
+          {
+            "p": "Odstránenie aplikácie zmazanie týchto údajov. Môžu byť súčasťou záloh iCloud alebo počítačových záloh vášho zariadenia, ktoré spravujete sami v nastaveniach Apple."
+          }
+        ]
+      },
+      {
+        "h": "Import z TikTok alebo Instagram",
+        "blocks": [
+          {
+            "p": "Keď zdieľate alebo vložíte odkaz na príspevok TikTok alebo Instagram, aplikácia priamo zo služieb TikTok alebo Instagram stiahne verejnú stránku tohto príspevku a jeho obrázok, ako by to urobil prehliadač, aby sa mohla prečítať legenda a titulky. TikTok alebo Instagram teda dostanú túto požiadavku spolu s IP adresou vášho pripojenia podľa svojich vlastných pravidiel ochrany súkromia. Žiadna ďalšia informácia sa neposielala a nič neprechádza cez vývojára. Video sa nikdy nenačítalo."
+          },
+          {
+            "p": "Odkaz zdieľaný na Fait-tout je uložený na zariadení, kým sa aplikácia neotvorí, potom sa zmazá."
+          }
+        ]
+      },
+      {
+        "h": "Videá zo fototéky a rozpoznávanie hlasu",
+        "blocks": [
+          {
+            "p": "Keď si vyberiete video, aplikácia má prístup iba k tomuto videu. Text na obrazovke sa číta a hlas sa rozpoznáva len na zariadení: video, jeho obrázok a zvuk sa nikam neposielajú. Ak váš zariadenie ponúka Apple Intelligence, môže pomôcť pri zostavení receptu aj tu, na zariadení."
+          }
+        ]
+      },
+      {
+        "h": "Odkazy na pomoc",
+        "blocks": [
+          {
+            "p": "Odkazy „Pomoc a kontakt“ a „Súkromie“ na obrazovke O aplikácii, ako aj „Zobraziť pôvodnú stránku“ alebo „Zobraziť pôvodné video“, sa otvoria v prehliadači. Aplikácia nim neposielala žiadne informácie."
+          }
+        ]
+      },
+      {
+        "h": "Deti",
+        "blocks": [
+          {
+            "p": "Fait-tout nezbiera žiadne dáta, vrátane od detí. Katalóg obsahuje recepty na alkoholické nápoje."
+          }
+        ]
+      },
+      {
+        "h": "Zmeny",
+        "blocks": [
+          {
+            "p": "Ak sa táto politika zmení, nová verzia bude zverejnená na tejto stránke spolu s dátumom aktualizácie."
+          }
+        ]
+      },
+      {
+        "h": "Kontakt",
+        "blocks": [
+          {
+            "p": "Ak máte akúkoľvek otázku k tejto politike: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "support": {
+    "subtitle": "Recepti bez povezivanja, vaš knjižnjak s receptima i uvoz iz videozapisa o kuvanju",
+    "contact": "Imate pitanje, ideju ili problem s aplikacijom? Pišite mi:<br>{email}",
+    "faq": [
+      {
+        "q": "Odakle početi?",
+        "a": "Fait-tout ima četiri kartice. „Recepti“ sadrži 1 233 recepta ugrađenih u aplikaciju, dostupnih bez povezivanja. „Omiljene“ čuvaju one koje vam se sviđaju. „Moji recepti“ pohranjuju recepte koje pišete, kopirate ili uvezete s videa. „Popis kupovine“ je vaš popis kupovine."
+      },
+      {
+        "q": "Kako pronaći recept?",
+        "a": "U kartici Recepti upišite ime ili sastojak u polje „Recept ili sastojak“. Možete također pretraživati po „Kategorijama“ (predjeli, glavna jela, deserti, pića…) i dodirnuti „Filtriraj“ kako biste, primjerice, održali samo recepte koji se pripremaju za 30 minuta ili one s fotografijom."
+      },
+      {
+        "q": "Kako prilagoditi količine?",
+        "a": "Na receptu promijenite „Broj porcija“: sve količine sastojaka bit će ponovo izračunate. Kada recept ne navodi za koliko osoba je namijenjen, koristite „Povećaj količine“. Tekst koraka pri tome se ne mijenja."
+      },
+      {
+        "q": "Što je način kuvanja?",
+        "a": "Dodirnite „Počni kuvati“ na receptu: koraci se prikazuju jedan po jedan, velikim slovima, s opcijama „Sljedeće“ i „Prethodno“. Zaslon ostaje uključen dok je način kuvanja otvoren, kako biste ga ne morali dodirnuti prljavim rukama."
+      },
+      {
+        "q": "Kako funkcionira popis kupovine?",
+        "a": "Na receptu dodirnite „Više“ (krug s tri točke), zatim „Dodaj na popis kupovine“: njegovi sastojci se pojavljuju na kartici Popis. Označavajte stavke dok ih nabavljate, a zatim dodirnite „Ukloni označene stavke“. Možete također ručno dodati stavku ili poslati popis putem poruke pomoću opcije „Podijeli popis“."
+      },
+      {
+        "q": "Kako dodati svoje vlastite recepte?",
+        "a": "Na kartici Moji recepti dodirnite „Napiši recept“: ime, slika, sastojci, koraci, trajanje i napomene. Da biste započeli s receptom iz kataloga, otvorite ga, dodirnite „Više“, zatim „Kopiraj u moje recepte“: kopija je vaša i slobodno ju možete mijenjati."
+      },
+      {
+        "q": "Kako uvesti recept s TikToka ili Instagrama?",
+        "a": "Najlakše: u TikToku, Instagramu ili Safariu dodirnite „Podijeli“, zatim „Fait-tout“. Ako se „Fait-tout“ ne prikazuje, pomičite red aplikacija do „Više“; u TikToku prvo odaberite opciju koja otvara iPhone-ov izbornik dijeljenja (često „Više“ ili „Ostalo“). Zatim otvorite Fait-tout: recept se pročita i otvori kao nacrt. Možete također kopirati poveznicu videa, zatim na kartici Moji recepti dodirnuti „Uvezi s videa“, zalijepiti je i dodirnuti „Uvezi objavu“. Uvijek provjerite nacrt prije spremanja: automatski se popunjava i može sadržavati pogreške. Uvezeni recepti se pohranjuju u „Uvezeno s videozapisa“, uz poveznicu na izvorni video."
+      },
+      {
+        "q": "Uvezi nije pronašao ništa ili je recept nepotpun, zašto?",
+        "a": "Fait-tout čita ono što objava prikazuje javno: legenda i, na TikToku, automatski titlovi. Ako recept nije napisan, već samo izgovoren bez titlova ili prikazan samo na slici, nema što pročitati. Privatna objava ne može se pročitati. U tom slučaju kopirajte legendu i zalijepite je u dio „Tekst“ ekrana za uvoz, a zatim dodirnite „Pretvori u recept“. TikTok i Instagram ponekad mijenjaju svoje stranice: ako uvoz više ne radi, pišite mi."
+      },
+      {
+        "q": "Mogu li uvesti video snimljen na mom iPhone-u?",
+        "a": "Da: na ekranu za uvoz dodirnite „Odaberi video“. Fait-tout čita tekst koji se prikazuje na zaslonu i sluša što se govori, direktno na uređaju. Prvi put kada koristite, iOS traži dopuštenje za prepoznavanje glasa; bez njega čita se samo tekst na zaslonu. Ako vaš uređaj ne može prepoznati govor bez povezanosti u jeziku videa, govor se ne pretvara u tekst."
+      },
+      {
+        "q": "Odakle dolaze recepti iz kataloga?",
+        "a": "Iz „Kuhinjskog književnog sveska“ Wikilivres, napisanog od strane dobrovoljaca i objavljenog pod licencom CC BY-SA 4.0. Slike dolaze s Wikimedia Commons, samo kada njihova dozvola to dopušta. Svaki recept navodi izvor i autora slike; „Pogledaj izvornu stranicu“ otvara Wikilivres stranicu. Recepti su napisani francuski; na drugim jezicima riječ je o automatskim prijevodima: u slučaju sumnje, izvorna stranica ima prednost."
+      },
+      {
+        "q": "Gdje su pohranjene moje podatke, i što se događa ako promijenim iPhone?",
+        "a": "Vaši recepti, omiljene stavke i popis kupovine pohranjuju se samo na vašem uređaju; nema naloga ni poslužitelja. Oni su dio iCloud ili lokalne sigurnosne kopije uređaja: vraćanje te sigurnosne kopije na novi iPhone ih vraća. Brisanje aplikacije briše ih."
+      }
+    ],
+    "privacy_summary": "Fait-tout ne prikuplja nikakve podatke. Ono što spremaš u aplikaciji ostaje na tvom iPhoneu ili iPadu."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Ukratko",
+        "blocks": [
+          {
+            "p": "Fait-tout ne prikuplja nikakve podatke. Ono što spremaš u aplikaciji ostaje na tvom iPhoneu ili iPadu."
+          },
+          {
+            "ul": [
+              "Nema računa, nema reklama, nema praćenja: aplikacija nema alate za analitiku ni reklame i ne identificira te na nikakav način.",
+              "Recepti iz kataloga dostupni su s aplikacijom: čitanje ih ne zahtijeva povezivanje."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Tvoji recepti, omiljene i popis kupovine",
+        "blocks": [
+          {
+            "p": "Tvoji recepti, njihove slike, omiljene i popis kupovine pohranjuju se u privatni prostor aplikacije na tvom uređaju. Ne šalju se nikome, čak ni razvijatelju."
+          },
+          {
+            "p": "Brisanje aplikacije briše ove podatke. Mogu biti uključeni u iCloud ili lokalne sigurnosne kopije tvog uređaja, koje upravljaš sam u postavkama Applea."
+          }
+        ]
+      },
+      {
+        "h": "Uvoz s TikToka ili Instagrama",
+        "blocks": [
+          {
+            "p": "Kada dijelite ili zalijepite poveznicu na objavu TikToka ili Instagrama, aplikacija preuzima javnu stranicu te objave i njezinu sliku neposredno s TikToka ili Instagrama, kao što bi to učinio preglednik, kako biste pročitali legende i potpise. TikTok ili Instagram tako primaju ovaj zahtjev, uz IP adresu vaše veze, prema svojim pravilima o privatnosti. Nijedna druga informacija se ne šalje, ništa ne prolazi kroz razvojnika. Video se nikad ne preuzima."
+          },
+          {
+            "p": "Poveznica podijeljena s Fait-tout čuva se na uređaju dok se aplikacija ne otvori, a zatim se briše."
+          }
+        ]
+      },
+      {
+        "h": "Videi iz galerije i prepoznavanje glasa",
+        "blocks": [
+          {
+            "p": "Kada odaberete video, aplikacija može pristupiti samo tom videu. Tekst na ekranu čita se i govor prepoznaje isključivo na uređaju: video, njegova slika i zvuk se nigdje ne šalju. Ako vaš uređaj nudi Apple Intelligence, ona može pomoći u sastavljanju recepta, također na uređaju."
+          }
+        ]
+      },
+      {
+        "h": "Poveznice za pomoć",
+        "blocks": [
+          {
+            "p": "Poveznice „Pomoć i kontakt“ i „Privatnost“ na zaslonu O aplikaciji, kao i „Pogledaj izvornu stranicu“ i „Pogledaj izvorni video“, otvaraju se u vašem pregledniku. Aplikacija nimom informacijom ne šalje njima."
+          }
+        ]
+      },
+      {
+        "h": "Djeca",
+        "blocks": [
+          {
+            "p": "Fait-tout ne prikuplja nikakve podatke, uključujući i od djece. Katalog sadrži recepte za alkoholna koktela."
+          }
+        ]
+      },
+      {
+        "h": "Promjene",
+        "blocks": [
+          {
+            "p": "Ako se ova politika promijeni, nova verzija bit će objavljena na ovoj stranici s datumom ažuriranja."
+          }
+        ]
+      },
+      {
+        "h": "Kontakt",
+        "blocks": [
+          {
+            "p": "Za bilo koje pitanje vezano uz ovu politiku: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

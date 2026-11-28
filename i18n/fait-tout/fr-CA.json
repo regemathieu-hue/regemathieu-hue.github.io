@@ -1,0 +1,133 @@
+{
+  "support": {
+    "subtitle": "Des recettes hors ligne, votre carnet de recettes et l'import depuis les vidéos de cuisine",
+    "contact": "Une question, une idée ou un souci avec l'application ? Écrivez-moi :<br>{email}",
+    "faq": [
+      {
+        "q": "Par où commencer ?",
+        "a": "Fait-tout a quatre onglets. « Recettes » contient les 1 233 recettes livrées avec l'application, lisibles sans connexion. « Favoris » garde celles que vous aimez. « Mes recettes » range les recettes que vous écrivez, copiez ou importez d'une vidéo. « Courses » est votre liste de courses."
+      },
+      {
+        "q": "Comment trouver une recette ?",
+        "a": "Dans l'onglet Recettes, tapez un nom ou un ingrédient dans le champ « Recette ou ingrédient ». Vous pouvez aussi parcourir les « Rayons » (entrées, plats, desserts, boissons…) et toucher « Filtrer » pour ne garder, par exemple, que les recettes prêtes en 30 minutes ou celles qui ont une photo."
+      },
+      {
+        "q": "Comment adapter les quantités ?",
+        "a": "Sur une recette, changez le « Nombre de parts » : toutes les quantités des ingrédients sont recalculées. Quand la recette n'indique pas pour combien de personnes elle est prévue, utilisez « Multiplier les quantités ». Le texte des étapes, lui, n'est pas modifié."
+      },
+      {
+        "q": "Qu'est-ce que le mode cuisine ?",
+        "a": "Touchez « Cuisiner » sur une recette : les étapes s'affichent une à une, en grand, avec « Suivante » et « Précédente ». L'écran reste allumé tant que le mode cuisine est ouvert, pour ne pas avoir à le toucher avec les mains pleines de farine."
+      },
+      {
+        "q": "Comment fonctionne la liste de courses ?",
+        "a": "Sur une recette, touchez « Plus » (le rond aux trois points) puis « Ajouter aux courses » : ses ingrédients rejoignent l'onglet Courses. Cochez les articles au fur et à mesure, puis touchez « Retirer les articles cochés ». Vous pouvez aussi ajouter un article à la main, ou envoyer la liste par message avec « Partager la liste »."
+      },
+      {
+        "q": "Comment ajouter mes propres recettes ?",
+        "a": "Dans l'onglet Mes recettes, touchez « Écrire une recette » : nom, photo, ingrédients, étapes, durées et notes. Pour partir d'une recette du catalogue, ouvrez-la, touchez « Plus » puis « Copier dans mes recettes » : la copie est à vous et se modifie librement."
+      },
+      {
+        "q": "Comment importer une recette d'une vidéo TikTok ou Instagram ?",
+        "a": "Le plus simple : dans TikTok, Instagram ou Safari, touchez Partager puis Fait-tout. Si Fait-tout n'apparaît pas, faites défiler la ligne des applications jusqu'à « Plus » ; dans TikTok, passez d'abord par l'option qui ouvre le menu de partage de l'iPhone (souvent « Plus » ou « Autres »). Ouvrez ensuite Fait-tout : la recette est lue et s'ouvre en brouillon. Vous pouvez aussi copier le lien de la vidéo, puis, dans Mes recettes, toucher « Importer d'une vidéo », le coller et toucher « Importer la publication ». Relisez toujours le brouillon avant de l'enregistrer : il est rempli automatiquement et peut contenir des erreurs. Les recettes importées sont rangées dans « Importées de vidéos », avec le lien de la vidéo d'origine."
+      },
+      {
+        "q": "L'import n'a rien trouvé ou la recette est incomplète, pourquoi ?",
+        "a": "Fait-tout lit ce que la publication montre publiquement : la légende et, sur TikTok, les sous-titres automatiques. Si la recette n'est donnée qu'à l'oral sans sous-titres, ou seulement dans une image, il n'y a rien à lire. Une publication privée ne peut pas être lue. Dans ce cas, copiez la légende et collez-la dans la partie « Texte » de l'écran d'import, puis touchez « Mettre en forme ». TikTok et Instagram changent parfois leurs pages : si l'import ne marche plus du tout, écrivez-moi."
+      },
+      {
+        "q": "Puis-je importer une vidéo enregistrée sur mon iPhone ?",
+        "a": "Oui : dans l'écran d'import, touchez « Choisir une vidéo ». Fait-tout lit le texte affiché à l'écran et écoute ce qui est dit, directement sur l'appareil. À la première utilisation, iOS demande l'autorisation pour la reconnaissance vocale ; sans elle, seul le texte à l'écran est lu. Si votre appareil ne sait pas reconnaître la parole sans connexion dans la langue de la vidéo, les paroles ne sont pas transcrites."
+      },
+      {
+        "q": "D'où viennent les recettes du catalogue ?",
+        "a": "Du « Livre de cuisine » de Wikilivres, écrit par des bénévoles et publié sous licence CC BY-SA 4.0. Les photos viennent de Wikimedia Commons, seulement quand leur licence le permet. Chaque recette cite sa source et l'auteur de sa photo ; « Voir la page d'origine » ouvre la page de Wikilivres. Les recettes sont écrites en français ; dans d'autres langues, ce sont des traductions automatiques : en cas de doute, la page d'origine fait foi."
+      },
+      {
+        "q": "Où sont enregistrées mes données, et que se passe-t-il si je change d'iPhone ?",
+        "a": "Vos recettes, vos favoris et votre liste de courses sont enregistrés seulement sur votre appareil ; il n'y a ni compte ni serveur. Ils font partie de la sauvegarde iCloud ou locale de l'appareil : restaurer cette sauvegarde sur un nouvel iPhone les retrouve. Supprimer l'application les efface."
+      }
+    ],
+    "privacy_summary": "Fait-tout ne collecte aucune donnée. Ce que vous enregistrez dans l'application reste sur votre iPhone ou votre iPad."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "En résumé",
+        "blocks": [
+          {
+            "p": "Fait-tout ne collecte aucune donnée. Ce que vous enregistrez dans l'application reste sur votre iPhone ou votre iPad."
+          },
+          {
+            "ul": [
+              "Pas de compte, pas de publicité, pas de suivi : l'application ne contient aucun outil d'analyse ni de publicité, et ne vous identifie d'aucune manière.",
+              "Les recettes du catalogue sont livrées avec l'application : les lire ne demande aucune connexion."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Vos recettes, vos favoris et vos courses",
+        "blocks": [
+          {
+            "p": "Vos recettes, leurs photos, vos favoris et votre liste de courses sont enregistrés dans le stockage privé de l'application, sur votre appareil. Ils ne sont transmis à personne, pas même au développeur."
+          },
+          {
+            "p": "Supprimer l'application efface ces données. Elles peuvent être incluses dans les sauvegardes iCloud ou locales de votre appareil, que vous gérez vous-même dans les réglages d'Apple."
+          }
+        ]
+      },
+      {
+        "h": "Import depuis TikTok ou Instagram",
+        "blocks": [
+          {
+            "p": "Quand vous partagez ou collez le lien d'une publication TikTok ou Instagram, l'application télécharge la page publique de cette publication et son image directement depuis TikTok ou Instagram, comme le ferait un navigateur, pour y lire la légende et les sous-titres. TikTok ou Instagram reçoivent donc cette demande, avec l'adresse IP de votre connexion, selon leurs propres règles de confidentialité. Aucune autre information n'est envoyée, et rien ne passe par le développeur. La vidéo elle-même n'est jamais téléchargée."
+          },
+          {
+            "p": "Le lien partagé vers Fait-tout est gardé sur l'appareil jusqu'à l'ouverture de l'application, puis effacé."
+          }
+        ]
+      },
+      {
+        "h": "Vidéos de la photothèque et reconnaissance vocale",
+        "blocks": [
+          {
+            "p": "Quand vous choisissez une vidéo, l'application n'a accès qu'à cette vidéo. Le texte à l'écran est lu et la parole reconnue sur l'appareil uniquement : la vidéo, son image et son son ne sont envoyés nulle part. Si votre appareil propose Apple Intelligence, elle peut aider à mettre la recette en forme, là aussi sur l'appareil."
+          }
+        ]
+      },
+      {
+        "h": "Liens vers l'aide",
+        "blocks": [
+          {
+            "p": "Les liens « Aide et contact » et « Confidentialité » de l'écran À propos, comme « Voir la page d'origine » et « Voir la vidéo d'origine », s'ouvrent dans votre navigateur. L'application n'y transmet aucune information."
+          }
+        ]
+      },
+      {
+        "h": "Enfants",
+        "blocks": [
+          {
+            "p": "Fait-tout ne collecte aucune donnée, y compris auprès des enfants. Le catalogue contient des recettes de cocktails alcoolisés."
+          }
+        ]
+      },
+      {
+        "h": "Modifications",
+        "blocks": [
+          {
+            "p": "Si cette politique change, la nouvelle version sera publiée sur cette page avec sa date de mise à jour."
+          }
+        ]
+      },
+      {
+        "h": "Contact",
+        "blocks": [
+          {
+            "p": "Pour toute question concernant cette politique : {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

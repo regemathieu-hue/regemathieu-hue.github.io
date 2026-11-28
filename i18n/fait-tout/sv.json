@@ -1,0 +1,133 @@
+{
+  "support": {
+    "subtitle": "Recept utan nätverksanslutning, ditt eget receptregister och import från kockvideor",
+    "contact": "Har du en fråga, ett förslag eller ett problem med appen? Skriv till mig:<br>{email}",
+    "faq": [
+      {
+        "q": "Var börjar jag?",
+        "a": "Fait-tout har fyra flikar. « Recept » innehåller de 1 233 recept som levereras med appen, läsbara utan anslutning. « Favoriter » sparar de du gillar. « Mina recept » lagrar de recept du skriver, kopierar eller importerar från en video. « Inköpslista » är din inköpslista."
+      },
+      {
+        "q": "Hur hittar jag ett recept?",
+        "a": "I fliken Recept skriv in ett namn eller en ingrediens i fältet « Recept eller ingrediens ». Du kan också bläddra bland « Kategorier » (förrätter, huvudrätter, efterrätter, drycker…) och trycka på « Filter » för att till exempel visa endast recept som är klara på 30 minuter eller har en bild."
+      },
+      {
+        "q": "Hur justerar jag mängderna?",
+        "a": "På ett recept ändrar du « Antal portioner »: alla ingrediensmängder omräknas automatiskt. Om receptet inte anger hur många personer det är för, använd « Multiplicera mängder ». Steptexten påverkas inte."
+      },
+      {
+        "q": "Vad är kockläge?",
+        "a": "Tryck på \"Börja koka\" på ett recept: stegen visas en i taget, i stor text, med \"Nästa\" och \"Föregående\". Skärmen förblir tänd så länge kockläget är öppet, så att du inte behöver röra den med mjölkiga händer."
+      },
+      {
+        "q": "Hur fungerar inköpslistan?",
+        "a": "På ett recept trycker du på \"Mer\" (cirkeln med tre punkter), sedan \"Lägg till i inköpslistan\": dess ingredienser läggs till fliken Inköpslista. Markera artiklarna när du går igenom dem, och tryck sedan på \"Ta bort markerade objekt\". Du kan också lägga till en artikel manuellt eller skicka listan som meddelande med \"Dela listan\"."
+      },
+      {
+        "q": "Hur lägger jag till mina egna recept?",
+        "a": "I fliken Mina recept trycker du på \"Skriv ett recept\": namn, foto, ingredienser, steg, tider och anteckningar. Om du vill börja med ett recept från katalogen öppnar du det, trycker på \"Mer\" och sedan på \"Kopiera till mina recept\": kopieringen är din och kan ändras fritt."
+      },
+      {
+        "q": "Hur importerar jag ett recept från en TikTok- eller Instagram-video?",
+        "a": "Enklaste sättet: i TikTok, Instagram eller Safari trycker du på \"Dela\", sedan \"Fait-tout\". Om Fait-tout inte visas, rulla till \"Mer\" i applistan; i TikTok väljer du först alternativet som öppnar delningsmenyn på iPhone (ofta \"Mer\" eller \"Andra\"). Öppna sedan Fait-tout: receptet läses in och öppnas som ett utkast. Du kan också kopiera videolänken, sedan i Mina recept trycka på \"Importera från en video\", klistra in den och trycka på \"Importera inlägget\". Granska alltid utkastet innan du sparar det: det fylls i automatiskt och kan innehålla fel. Importerade recept finns under \"Importerat från videor\", med länk till originalvideon."
+      },
+      {
+        "q": "Importen hittade inget eller så är receptet ofullständigt. Varför?",
+        "a": "Fait-tout läser det som inlägget visar offentligt: texten och, på TikTok, de automatiska undertexterna. Om receptet endast nämns muntligt utan undertexter, eller bara visas i en bild, finns det inget att läsa. Ett privat inlägg kan inte läsas. I så fall kopierar du texten och klistrar in den i fältet « Text » på importskärmen, och trycker sedan på « Gör till recept». TikTok och Instagram ändrar ibland sina sidor: om importen slutar fungera helt, skriv till mig."
+      },
+      {
+        "q": "Kan jag importera en video som sparats på min iPhone?",
+        "a": "Ja: på importskärmen trycker du på « Välj en video ». Fait-tout läser texten som visas på skärmen och lyssnar på vad som sägs, direkt på enheten. Vid första användningen ber iOS om tillstånd för taligenkänning; utan det läses endast texten på skärmen. Om din enhet inte kan känna igen tal offline i videons språk, transkriberas inte talen."
+      },
+      {
+        "q": "Var kommer recepten i katalogen ifrån?",
+        "a": "Från « Livre de cuisine » på Wikilivres, skrivet av frivilliga och publicerat under licensen CC BY-SA 4.0. Bilderna kommer från Wikimedia Commons, endast när deras licens tillåter det. Varje recept anger sin källa och fotograferarens namn; « Visa ursprungssidan » öppnar Wikilivres-sidan. Recepten är skrivna på franska; i andra språk är de automatiska översättningar: vid tvivel gäller ursprungssidan."
+      },
+      {
+        "q": "Var lagras mina data, och vad händer om jag byter iPhone?",
+        "a": "Dina recept, favoriter och inköpslista sparas endast på din enhet; det finns ingen konto eller server. De ingår i din iCloud- eller datorns säkerhetskopiering: återställer du säkerhetskopieringen på en ny iPhone hittas de igen. Att ta bort appen raderar dem."
+      }
+    ],
+    "privacy_summary": "Fait-tout samlar ingen data. Det du sparar i appen finns kvar på din iPhone eller iPad."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Kort sagt",
+        "blocks": [
+          {
+            "p": "Fait-tout samlar ingen data. Det du sparar i appen finns kvar på din iPhone eller iPad."
+          },
+          {
+            "ul": [
+              "Inget konto, inga annonser, inget spårning: appen innehåller inga analys- eller reklamverktyg och identifierar dig inte på något sätt.",
+              "Recepten i katalogen levereras med appen: att läsa dem kräver ingen anslutning."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Dina recept, favoriter och inköpslista",
+        "blocks": [
+          {
+            "p": "Dina recept, deras bilder, dina favoriter och din inköpslista lagras i appens privata lagring på din enhet. De skickas inte till någon, inte ens till utvecklaren."
+          },
+          {
+            "p": "Att ta bort appen raderar dessa data. De kan ingå i dina iCloud- eller datorbackupar, som du själv hanterar i Apple:s inställningar."
+          }
+        ]
+      },
+      {
+        "h": "Importera från TikTok eller Instagram",
+        "blocks": [
+          {
+            "p": "När du delar eller klistrar in länken till ett TikTok- eller Instagram-inlägg laddar appen den offentliga sidan för inlägget och dess bild direkt från TikTok eller Instagram, som en webbläsare skulle göra, för att läsa texten under videon och undertexter. TikTok eller Instagram får därför denna begäran, med din anslutningens IP-adress, enligt deras egna integritetsregler. Inget annat information skickas, och inget går genom utvecklaren. Videon själv laddas aldrig ner."
+          },
+          {
+            "p": "En länk delad till Fait-tout sparas på enheten tills appen öppnas, sedan raderas den."
+          }
+        ]
+      },
+      {
+        "h": "Videor från fotoarkivet och taligenkänning",
+        "blocks": [
+          {
+            "p": "När du väljer en video har appen endast tillgång till just den videon. Text på skärmen läses och taligenkänning sker endast på enheten: videon, dess bild och ljud skickas inte någonstans. Om din enhet erbjuder Apple Intelligence kan den hjälpa till att forma receptet, även det på enheten."
+          }
+        ]
+      },
+      {
+        "h": "Hjälp-länkar",
+        "blocks": [
+          {
+            "p": "Länkarna « Hjälp och kontakt » och « Integritet » på skärmen Om, liksom « Visa ursprungssidan » och « Visa originalvideon », öppnas i din webbläsare. Appen skickar ingen information till dem."
+          }
+        ]
+      },
+      {
+        "h": "Barn",
+        "blocks": [
+          {
+            "p": "Fait-tout samlar inte in några data, även inte från barn. Katalogen innehåller recept på alkoholhaltiga drycker."
+          }
+        ]
+      },
+      {
+        "h": "Ändringar",
+        "blocks": [
+          {
+            "p": "Om denna policy ändras kommer den nya versionen att publiceras på denna sida med dess uppdateringsdatum."
+          }
+        ]
+      },
+      {
+        "h": "Kontakt",
+        "blocks": [
+          {
+            "p": "För alla frågor om denna policy: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

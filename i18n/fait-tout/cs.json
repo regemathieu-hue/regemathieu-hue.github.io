@@ -1,0 +1,133 @@
+{
+  "support": {
+    "subtitle": "Recepty bez připojení, váš kuchyňský deník a import z videí s vařením",
+    "contact": "Máte dotaz, nápad nebo problém s aplikací? Napište mi: <br>{email}",
+    "faq": [
+      {
+        "q": "Kde začít?",
+        "a": "Fait-tout má čtyři karty. „Recepty“ obsahuje 1 233 receptů dodaných s aplikací, které můžete číst bez připojení. „Oblíbené“ si ukládá ty, které máte rádi. „Moje recepty“ uchovává recepty, které píšete, kopírujete nebo importujete z videa. „Nákup“ je váš seznam nákupu."
+      },
+      {
+        "q": "Jak najít recept?",
+        "a": "V kartě Recepty napište název nebo ingredience do pole „Recept nebo ingredience“. Můžete také procházet kategorie (předkrm, hlavní jídlo, dezerty, nápoje…) a dotknout se tlačítka „Filtr“, abyste si například zobrazili pouze recepty připravitelné za 30 minut nebo ty s obrázkem."
+      },
+      {
+        "q": "Jak upravit množství?",
+        "a": "Na receptu změňte „Počet porcí“: všechna množství ingrediencí se automaticky přepočítají. Pokud recept neuvádí, pro kolik lidí je určen, použijte „Vynásobit množství“. Text kroků zůstane nezměněn."
+      },
+      {
+        "q": "Co je režim vaření?",
+        "a": "Dotkněte se tlačítka „Začít vařit“ u receptu: kroky se zobrazí postupně, velkými písmeny, s tlačítky „Další“ a „Předchozí“. Obrazovka zůstane rozsvícená, dokud je režim vaření otevřený, aby jste nemuseli dotýkat displeje plnými rukama."
+      },
+      {
+        "q": "Jak funguje seznam nákupu?",
+        "a": "U receptu dotkněte se tlačítka „Více“ (kruh s třemi tečkami) a pak „Přidat do seznamu nákupu“: jeho ingredience se přesunou na kategorii Nákup. Označujte položky, jak je zakoupíte, a poté dotkněte se „Odstranit zaškrtnuté položky“. Můžete také položku přidat ručně nebo seznam odeslat zprávou pomocí tlačítka „Sdílet seznam“."
+      },
+      {
+        "q": "Jak přidat vlastní recepty?",
+        "a": "Na kartě Moje recepty dotkněte se tlačítka „Napište recept“: název, obrázek, ingredience, kroky, doby a poznámky. Chcete-li začít od receptu z knihovny, otevřete jej, dotkněte se tlačítka „Více“ a poté „Kopírovat do mých receptů“: kopie je vaše a můžete ji libovolně upravovat."
+      },
+      {
+        "q": "Jak importovat recept z videa na TikTok nebo Instagram?",
+        "a": "Nejjednodušší způsob: v aplikacích TikTok, Instagram nebo Safari dotkněte se tlačítka „Sdílet“ a poté „Fait-tout“. Pokud se Fait-tout nezobrazí, posuňte řádek aplikací až k tlačítku „Více“; v TikToku nejprve vyberte možnost otevření sdílení z iPhone (často „Více“ nebo „Další“). Poté otevřete Fait-tout: recept je přečten a otevřen jako koncept. Můžete také zkopírovat odkaz na video, poté v Moje recepty dotknout se tlačítka „Importovat z videa“, vložit odkaz a poté „Importovat příspěvek“. Před uložením vždy seznam konceptu znovu zkontrolujte: je vyplněn automaticky a může obsahovat chyby. Importované recepty jsou uloženy ve složce „Importováno z videí“ spolu s odkazem na původní video."
+      },
+      {
+        "q": "Import nezjistil nic nebo je recept nesplněný, proč?",
+        "a": "Fait-tout čte to, co příspěvek zobrazuje veřejně: popis a na TikToku také automatické titulky. Pokud je recept sdělen pouze ústně bez titulků nebo zobrazen pouze na obrázku, není nic ke čtení. Soukromý příspěvek nelze přečíst. V tomto případě zkopírujte popis a vložte jej do části „Text“ obrazovky pro import, poté dotkněte se tlačítka „Převést na recept“. TikTok a Instagram někdy mění své stránky: pokud import přestane fungovat úplně, napište mi."
+      },
+      {
+        "q": "Můžu importovat video uložené na mém iPhone?",
+        "a": "Ano: na obrazovce pro import dotkněte se tlačítka „Vybrat video“. Fait-tout čte text zobrazený na obrazovce a poslouchá, co je řečeno, přímo na zařízení. Při prvním použití požaduje iOS oprávnění k rozpoznání řeči; bez něj se čte pouze text na obrazovce. Pokud váš zařízení nedokáže rozpoznat řeč offline v jazyce videa, nebude řeč přepsána."
+      },
+      {
+        "q": "Odkud pocházejí recepty v katalogu?",
+        "a": "Z „Kuchařky“ na Wikilivres, napsané dobrovolníky a zveřejněné pod licencí CC BY-SA 4.0. Fotografie pocházejí z Wikimedia Commons, pouze když jejich licence to umožňuje. Každý recept uvádí svůj původ a autora fotografie; „Zobrazit původní stránku“ otevírá stránku na Wikilivres. Recepty jsou psány francouzsky; v ostatních jazycích jde o automatické překlady: v případě pochybností má přednost původní stránka."
+      },
+      {
+        "q": "Kde jsou uloženy mé data a co se stane, když si koupím nový iPhone?",
+        "a": "Vaše recepty, oblíbené položky a seznam nákupu jsou uloženy pouze na vašem zařízení; žádný účet ani server. Jsou součástí zálohy iCloud nebo počítače: obnovením této zálohy na novém iPhone je znovu najdete. Odstranění aplikace je odstraní."
+      }
+    ],
+    "privacy_summary": "Fait-tout nesebírá žádná data. To, co si v aplikaci uložíte, zůstane na vašem iPhone nebo iPadu."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Zkrátka",
+        "blocks": [
+          {
+            "p": "Fait-tout nesebírá žádná data. To, co si v aplikaci uložíte, zůstane na vašem iPhone nebo iPadu."
+          },
+          {
+            "ul": [
+              "Žádný účet, žádná reklama, žádné sledování: aplikace nepoužívá žádné nástroje pro analýzu ani reklamy a vůbec vás neidentifikuje.",
+              "Recepty z katalogu jsou součástí aplikace: jejich čtení nepotřebuje připojení."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Vaše recepty, oblíbené a nákup",
+        "blocks": [
+          {
+            "p": "Vaše recepty, jejich obrázky, vaše oblíbené a seznam nákupu jsou uloženy v soukromém úložišti aplikace na vašem zařízení. Nejsou předávány nikomu, ani vývojáři."
+          },
+          {
+            "p": "Odstranění aplikace tato data smaže. Můžou být součástí záloh iCloud nebo počítače, které spravujete sami v nastavení Apple."
+          }
+        ]
+      },
+      {
+        "h": "Import z TikTok nebo Instagram",
+        "blocks": [
+          {
+            "p": "Když sdílíte nebo vložíte odkaz na příspěvek TikTok nebo Instagram, aplikace stáhne veřejnou stránku tohoto příspěvku a jeho obrázek přímo z TikTok nebo Instagramu, jako by to dělal webový prohlížeč, aby mohl přečíst popisek a titulky. TikTok nebo Instagram tedy obdrží tuto žádost spolu s IP adresou vašeho připojení podle svých vlastních pravidel ochrany soukromí. Žádná další informace se neposílá a nic neprochází vývojářem. Video samotné nikdy není staženo."
+          },
+          {
+            "p": "Odkaz sdílený s Fait-tout je uložen na zařízení, dokud aplikace neotevřete, poté je smazán."
+          }
+        ]
+      },
+      {
+        "h": "Videa z fotogalerie a rozpoznávání řeči",
+        "blocks": [
+          {
+            "p": "Když vyberete video, má aplikace přístup pouze k tomuto videu. Text na obrazovce je čten a řeč rozpoznána pouze na zařízení: video, jeho obrázek a zvuk se nikam neposílají. Pokud váš zařízení nabízí Apple Intelligence, může pomoci při sestavení receptu – opět pouze na zařízení."
+          }
+        ]
+      },
+      {
+        "h": "Odkazy na pomoc",
+        "blocks": [
+          {
+            "p": "Odkazy „Pomoc a kontakt“ a „Soukromí“ na obrazovce O aplikaci, stejně jako „Zobrazit původní stránku“ a „Zobrazit původní video“, se otevřou ve vašem webovém prohlížeči. Aplikace k nim žádné informace neposílá."
+          }
+        ]
+      },
+      {
+        "h": "Děti",
+        "blocks": [
+          {
+            "p": "Fait-tout nezískává žádná data, včetně od dětí. Kolekce obsahuje recepty na alkoholické koktejly."
+          }
+        ]
+      },
+      {
+        "h": "Změny",
+        "blocks": [
+          {
+            "p": "Pokud se tato politika změní, nová verze bude zveřejněna na této stránce spolu s datem aktualizace."
+          }
+        ]
+      },
+      {
+        "h": "Kontakt",
+        "blocks": [
+          {
+            "p": "Pro jakoukoli otázku týkající se této politiky: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

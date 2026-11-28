@@ -1,0 +1,133 @@
+{
+  "support": {
+    "subtitle": "Ilman verkkoyhteyttä toimivat reseptit, oma reseptikirjasto ja reseptit keittovideoista",
+    "contact": "Kysymys, idea tai ongelma sovelluksen kanssa? Kirjoita minulle:<br>{email}",
+    "faq": [
+      {
+        "q": "Mistä aloittaa?",
+        "a": "Fait-toutissa on neljä välilehteä. \"Reseptit\" sisältää 1 233 reseptiä, jotka sovellus sisältää, ja ne voidaan lukea ilman yhteyttä. \"Suosikit\" säilyttää niitä, joita pidät. \"Omat reseptit\" sisältää reseptit, jotka kirjoitat, kopioit tai tuot videosta. \"Ostoslista\" on ostoslistasi."
+      },
+      {
+        "q": "Miten löydän reseptin?",
+        "a": "Välilehdessä Reseptit syötä nimi tai ainesosa kenttään \"Resepti tai ainesosa\". Voit myös selata \"Kategoriat\" (alkuplakat, pääruuat, jälkiruuat, juomat…) ja kosketa \"Suodatin\", jotta voit esimerkiksi näyttää vain 30 minuutin aikana valmiita reseptejä tai niitä, joissa on kuva."
+      },
+      {
+        "q": "Miten säädän määriä?",
+        "a": "Reseptissä muuta \"Annosten määrä\": kaikki ainesosien määrät lasketaan uudelleen. Kun resepti ei osoita, kuinka monta henkilöä se on tarkoitettu, käytä \"Kerro määrät\". Askareiden tekstiä ei muuteta."
+      },
+      {
+        "q": "Mitä ruokailutila on?",
+        "a": "Kosketa \"Aloita keittäminen\" reseptissä: vaiheet näytetään yksi kerrallaan suurina, \"Seuraava\" ja \"Edellinen\" -painikkeilla. Näyttö pysyy päällä niin kauan kuin ruokailutila on avoinna, jotta et tarvitse koskea sitä jauhun käsissä."
+      },
+      {
+        "q": "Miten ostoslista toimii?",
+        "a": "Reseptissä kosketa \"Lisää\" (kolme pistettä sisältävä ympyrä) ja sen jälkeen \"Lisää ostoslistaan\": ainesosat siirtyvät Ostoslistan välilehteen. Merkitse tuotteet valmiiksi kulkemalla, ja kosketa sitten \"Poista valitut tuotteet\". Voit myös lisätä tuotteen manuaalisesti tai lähettää listan viestillä painamalla \"Jaa lista\"."
+      },
+      {
+        "q": "Miten lisään omat reseptini?",
+        "a": "Välilehdellä \"Omat reseptit\" kosketa \"Kirjoita resepti\": nimi, kuva, ainesosat, vaiheet, kesto ja muistiinpanot. Aloittaaksesi kokoelmasta löytyvän reseptin, avaa se, kosketa \"Lisää\" ja valitse sitten \"Kopioi omaan reseptikirjastoon\": kopio on sinun oma ja sitä voi muokata vapaasti."
+      },
+      {
+        "q": "Miten tuon reseptin TikTok- tai Instagram-videoista?",
+        "a": "Yksinkertaisin tapa: TikTokissa, Instagramissa tai Safari:ssa kosketa \"Jaa\" ja valitse sitten Fait-tout. Jos Fait-tout ei näy, vieritä sovellusten rivillä kohti \"Lisää\"; TikTokissa avaa ensin iPhone:n jakamisvalikko (yleensä \"Lisää\" tai \"Muut\"). Avaa sitten Fait-tout: resepti luetaan ja avautuu luonnokseksi. Voit myös kopioida videon linkin ja avata sen jälkeen \"Omat reseptit\"-välilehdellä painamalla \"Tuo videosta\", liittää linkin ja koskettaa \"Tuo julistus\". Tarkista aina luonnos ennen tallennusta: se täytetään automaattisesti ja voi sisältää virheitä. Tuodut reseptit sijoitetaan kansion \"Tuotu videoista\" ja sisältävät alkuperäisen videon linkin."
+      },
+      {
+        "q": "Tuo ei löytänyt mitään tai resepti on epätäydellinen. Miksi?",
+        "a": "Fait-tout lukee, mitä julistus näyttää julkisesti: kuvaus ja TikTokissa myös automaattiset alatekstit. Jos resepti annetaan ainoastaan suullisesti ilman alateksteja tai vain kuvassa, ei ole mitään lukea. Yksityinen julistus ei voi lukea. Tällöin kopioi kuvaus ja liitä se tuonti-ruudun \"Teksti\"-kenttään, ja kosketa painiketta \"Muuta reseptiksi\". TikTok ja Instagram voivat joskus muuttaa sivujaan: jos tuonti ei enää toimi, ota yhteyttä minuun."
+      },
+      {
+        "q": "Voinko tuoda videon, joka on tallennettu iPhone:niin?",
+        "a": "Kyllä: tuonti-ruudulla kosketa \"Valitse video\". Fait-tout lukee näytöllä näkyvän tekstin ja kuuntelee puhuttua suoraan laitteessa. Ensimmäisellä käyttökerralla iOS pyytää puheentunnistuksen lupaa; ilman sitä luetaan vain näytöllä oleva teksti. Jos laitteesi ei tunnista puheen kieltä ilman yhteyttä videon kielellä, puhe ei muutu tekstiksi."
+      },
+      {
+        "q": "Mistä katalogin reseptit tulevat?",
+        "a": "Wikilivren \"Kokkiopas\"-kirjasta, joka on kirjoittanut vapaaehtoiset ja julkaistu CC BY-SA 4.0 -lisenssillä. Kuvat ovat Wikimedia Commonsista, vain jos niiden lisenssi sallii käytön. Jokainen resepti mainitsee alkuperän ja kuvan tekijän; \"Näytä alkuperäinen sivu\" avaa Wikilivren sivun. Reseptit on kirjoitettu ranskaksi; muilla kielillä ne ovat automaattikäännöksiä: epäilyksissä alkuperäinen sivu on voimassa."
+      },
+      {
+        "q": "Missä tietojani tallennetaan, ja mitä tapahtuu, jos vaihdan iPhone:n?",
+        "a": "Reseptit, suosikit ja ostoslista tallennetaan vain laitteellesi; ei ole tiliä eikä palvelinta. Ne kuuluvat laitteen iCloud- tai tietokoneen varmuuskopioon: palauta varmuuskopio uudelle iPhone:lle, niin ne palautuvat. Poista sovellus – kaikki poistuu."
+      }
+    ],
+    "privacy_summary": "Fait-tullä ei kerätä mitään tietoja. Mitä tallennat sovellukseen, se pysyy iPhone:ssasi tai iPadissasi."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Yhteenveto",
+        "blocks": [
+          {
+            "p": "Fait-tullä ei kerätä mitään tietoja. Mitä tallennat sovellukseen, se pysyy iPhone:ssasi tai iPadissasi."
+          },
+          {
+            "ul": [
+              "Ei tiliä, ilman mainoksia, ilman seurantaa: sovelluksessa ei ole analytiikka- tai mainosvälineitä, eikä sitä tunnisteta millään tavalla.",
+              "Kokoonpanon reseptit toimitetaan sovellukseen mukaan: niiden lukemiseen ei tarvita yhteyttä."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Reseptit, suosikit ja ostoslista",
+        "blocks": [
+          {
+            "p": "Reseptisi, niiden kuvat, suosikkit ja ostoslistasi tallennetaan sovelluksen yksityiseen tallennustilaan laitteellesi. Ne eivät lähetetä kenellekään, ei edes kehittäjälle."
+          },
+          {
+            "p": "Sovelluksen poistaminen tyhjentää nämä tiedot. Ne voivat sisältää varmuuskopioitavissa olevia tietoja iCloud- tai tietokonevarmuuskopioidesi, jotka hallinnoit itse Apple-asetuksissa."
+          }
+        ]
+      },
+      {
+        "h": "Tuo videosta TikTokista tai Instagramista",
+        "blocks": [
+          {
+            "p": "Kun jaat tai liität TikTok- tai Instagram-julistuksen linkin, sovellus lataa julistuksen julkisen sivun ja kuvan suoraan TikTokista tai Instagramista, kuten selain tekisi, lukemaan kuvatekstin ja alatekstien. TikTok tai Instagram saa siis pyynnön yhteydessä yhteyden IP-osoitteesi omien tietosuojasääntöjensä mukaisesti. Muita tietoja ei lähetetä, eikä mitään kulje kehittäjän kautta. Video itse ei koskaan ladata."
+          },
+          {
+            "p": "Fait-tulliin jaettu linkki säilytetään laitteella, kunnes sovellus avataan, ja poistetaan sitten."
+          }
+        ]
+      },
+      {
+        "h": "Videot kuvakirjastosta ja puheentunnistus",
+        "blocks": [
+          {
+            "p": "Kun valitset videon, sovellus voi käyttää vain sitä videoa. Näytöllä oleva teksti luetaan ja puhe tunnistetaan ainoastaan laitteella: video, sen kuva ja ääni eivät lähetetä missään muodossa. Jos laitteesi tarjoaa Apple Intelligence -toiminnon, se voi auttaa reseptin muodostamisessa myös laitteella."
+          }
+        ]
+      },
+      {
+        "h": "Ohjeiden linkit",
+        "blocks": [
+          {
+            "p": "Tietoa -ruudun \"Ohjeet ja yhteystiedot\"- ja \"Tietosuojakäytännöt\"-linkit sekä \"Näytä alkuperäinen sivu\"- ja \"Näytä alkuperäinen video\" -toiminnot avautuvat selaimessasi. Sovellus ei lähetä tähän mitään tietoa."
+          }
+        ]
+      },
+      {
+        "h": "Lapset",
+        "blocks": [
+          {
+            "p": "Fait-tulli ei kerää mitään tietoja, myöskään lapsilta. Kokoelma sisältää alkoholijuomia koskevia reseptejä."
+          }
+        ]
+      },
+      {
+        "h": "Muutokset",
+        "blocks": [
+          {
+            "p": "Jos tätä käytäntöä muutetaan, uusi versio julkaistaan tässä sivussa päivämäärän kanssa."
+          }
+        ]
+      },
+      {
+        "h": "Yhteystiedot",
+        "blocks": [
+          {
+            "p": "Kysymyksesi tästä käytännöstä: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}
