@@ -16,7 +16,7 @@
         "a": "Na recepte zmeňte „Počet porcií“: všetky množstvá ingrediencií sa automaticky prepočítajú. Ak recept neuvádza, na koľko ľudí je určený, použite „Násobiť množstvá“. Text krokov sa pritom nemení."
       },
       {
-        "q": "Čo je režim vařenia?",
+        "q": "Čo je režim varenia?",
         "a": "Ťuknite pri recepte na „Začať variť“: kroky sa zobrazujú jeden po druhom, veľkým písmom, s tlačidlami „Ďalšie“ a „Späť“. Displej zostáva rozsvietený, kým je režim varenia otvorený, takže sa ho nemusíte dotýkať rukami od múky. Keď krok uvádza čas („piecť 35 min“), tlačidlo „Časovač“ ho spustí."
       },
       {
