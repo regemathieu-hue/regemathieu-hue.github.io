@@ -1,11 +1,11 @@
 {
   "support": {
-    "subtitle": "Recetes sense connexió, el vostre llibre de receptes i la importació des de vídeos de cuina",
+    "subtitle": "Receptes sense connexió, el seu receptari, els seus menús i la importació des de vídeos, llocs web, fotos i PDF",
     "contact": "Una pregunta, una idea o un problema amb l'aplicació? Escriviu-me:<br>{email}",
     "faq": [
       {
         "q": "Per on començar?",
-        "a": "Fait-tout té quatre pestanyes. « Recetes » conté les 1.233 recetes que venen amb l'aplicació, llegibles sense connexió. « Favorits » guarda les que us agraden. « Les meves receptes » organitza les recetes que escriviu, copieu o importeu d'un vídeo. « Compras » és la vostra llista de compres."
+        "a": "Fait-tout té cinc pestanyes. «Recetes» conté les 1.233 receptes que venen amb l'aplicació, que es poden llegir sense connexió. «Favorits» guarda les que li agraden. «Menús» planifica els àpats de la setmana (amb Fait-tout Pro). «Les meves receptes» reuneix les receptes que vostè escriu, copia o importa. «Compras» és la seva llista de la compra."
       },
       {
         "q": "Com trobar una recepta?",
@@ -17,7 +17,7 @@
       },
       {
         "q": "Què és el mode cuinar?",
-        "a": "Toca « Comença a cuinar » en una recepta: les passes es mostren una a una, en gran, amb « Següent » i « Anterior ». La pantalla roman encesa mentre el mode cuinar està obert, perquè no cal tocar-la amb les mans plenes de farina."
+        "a": "Toqui «Comença a cuinar» en una recepta: els passos apareixen un a un, en gran, amb «Següent» i «Anterior». La pantalla es manté encesa mentre el mode cuina és obert, per no haver de tocar-la amb les mans plenes de farina. Quan un pas indica una durada («coure 35 min»), un botó «Temporitzador» la posa en marxa."
       },
       {
         "q": "Com funciona la llista de compres?",
@@ -29,7 +29,7 @@
       },
       {
         "q": "Com importar una recepta d'un vídeo de TikTok o Instagram?",
-        "a": "El més senzill: a TikTok, Instagram o Safari, toca « Compartir » i després « Fait-tout ». Si « Fait-tout » no apareix, desplaça la fila d'aplicacions fins a « Més »; a TikTok, primer tria l'opció que obri el menú de compartició de l'iPhone (sovent « Més » o « Altres »). Després obre « Fait-tout »: la recepta es llegeix i s'obre com a borrador. També pots copiar el link del vídeo, llavors, a Les meves receptes, toca « Importar d'un vídeo », enganxa-ho i toca « Importa la publicació ». Sempre revisa el borrador abans de desar-lo: s'omple automàticament i pot contenir errors. Les receptes importades es guarden a « Importades de vídeos », amb el link del vídeo original."
+        "a": "El més senzill: a TikTok, Instagram o Safari, toqui Comparteix i després Fait-tout. Si Fait-tout no apareix, desplaci la fila d'aplicacions fins a «Més»; a TikTok, passi primer per l'opció que obre el menú de compartir de l'iPhone (sovint «Més» o «Altres»). Obri després Fait-tout: la recepta es llegeix i s'obre com a esborrany. També pot copiar l'enllaç del vídeo i, a Les meves receptes, tocar «Importa una recepta», enganxar-lo i tocar «Importa la recepta». Revisi sempre l'esborrany abans de desar-lo: s'omple automàticament i pot contenir errors. Les receptes importades es desen a «Importades de vídeos», amb l'enllaç del vídeo original."
       },
       {
         "q": "L'import no ha trobat res o la recepta està incompleta. Per què?",
@@ -40,15 +40,43 @@
         "a": "Sí: a la pantalla d'importació, toqueu « Tria un vídeo ». Fait-tot llegeix el text que apareix a la pantalla i escolta el que es diu, directament al dispositiu. La primera vegada, iOS demana permís per a la reconeixença de veu; sense aquest permís, només es llegeix el text de la pantalla. Si el vostre dispositiu no sap reconèixer la veu sense connexió en la llengua del vídeo, les paraules no s'escriviran."
       },
       {
+        "q": "Puc importar una recepta d'un lloc web de cuina?",
+        "a": "Sí. A Safari o a l'aplicació del lloc, toqui Comparteix i després Fait-tout, o copiï l'enllaç de la pàgina i enganxi'l a «Importa una recepta». La majoria dels llocs de receptes descriuen la recepta a la pàgina per als cercadors: Fait-tout en llegeix el títol, les racions, els temps, els ingredients, els passos i la foto. Si la pàgina no ofereix aquesta descripció, copiï'n el text i enganxi'l a la secció «Text»."
+      },
+      {
+        "q": "Com s'importa una recepta des d'una foto o un PDF?",
+        "a": "A «Importa una recepta», toqui «Escaneja una pàgina» per fotografiar una pàgina de llibre o una fitxa escrita a mà (la pàgina es retalla sola), «Tria fotos» per a fotos o captures de pantalla, o «Tria un PDF». Des de Fitxers o Mail, també pot compartir un PDF amb Fait-tout. El text es llegeix al dispositiu, fins i tot en un PDF escanejat; una pàgina a dues columnes es llegeix columna per columna. Revisi l'esborrany: una lletra difícil es pot llegir malament."
+      },
+      {
+        "q": "Com funcionen els temporitzadors?",
+        "a": "En el mode cuina, cada durada escrita al pas es converteix en un botó «Temporitzador». El temps restant es mostra a la part superior de la pantalla, amb «Pausa» i «Atura». Es manté visible a la pantalla de bloqueig i a la Dynamic Island, i sona una notificació en acabar, encara que l'aplicació sigui tancada. La primera vegada, l'iOS demana permís per enviar notificacions."
+      },
+      {
+        "q": "Hi ha un widget i dreceres de Siri?",
+        "a": "Sí. El widget «Idea del dia» mostra cada dia una recepta del catàleg; el toqui per obrir-la. Les seves receptes i les del catàleg també apareixen a la cerca de l'iPhone (Spotlight). Amb Siri o l'app Dreceres, pot demanar la idea del dia, obrir una recepta o afegir-ne els ingredients a la llista de la compra, per exemple «Idea de recepta amb Fait-tout»."
+      },
+      {
+        "q": "Què és Fait-tout Pro?",
+        "a": "Una compra única, sense subscripció, que afegeix els menús de la setmana i la sincronització d'iCloud. El catàleg, les importacions, el mode cuina, els temporitzadors i la llista de la compra continuen sent gratuïts. La compra es comparteix amb la seva família si Compartir en família és activat. En un dispositiu nou, toqui «Restaura les compres» a la pàgina de Fait-tout Pro, accessible des de la pestanya Menús o la pantalla Sobre."
+      },
+      {
+        "q": "Com funcionen els menús de la setmana?",
+        "a": "A la pestanya Menús, toqui «Afegeix al dinar» o «Afegeix al sopar» sota un dia i triï una recepta; també pot tocar «Més» i després «Afegeix als menús» en una recepta. Ajusti el nombre de racions de cada àpat. El botó de la cistella envia tots els ingredients de la setmana mostrada a la llista de la compra, amb les quantitats adaptades a les racions."
+      },
+      {
+        "q": "Com sincronitzo el meu iPhone i el meu iPad?",
+        "a": "Amb Fait-tout Pro, la sincronització d'iCloud està activada de manera predeterminada: les seves receptes i les seves fotos, els seus favorits, els seus menús i la seva llista de la compra passen d'un dispositiu a l'altre, amb el mateix compte d'iCloud. Cal que iCloud Drive estigui activat als ajustos del dispositiu. Pot desactivar-la a la pantalla Sobre. Quan una mateixa recepta es modifica en dos dispositius, preval la modificació més recent."
+      },
+      {
         "q": "D'on venen les receptes del catàleg?",
         "a": "Del « Llibre de cuina » de Wikilivres, escrit per voluntaris i publicat amb llicència CC BY-SA 4.0. Les fotos provenen de Wikimedia Commons, només quan la seva llicència ho permet. Cada recepta cita la seva font i l'autor de la foto; « Mostra la pàgina original » obre la pàgina de Wikilivres. Les receptes estan escrites en francès; en altres idiomes, són traduccions automàtiques: en cas de dubte, la pàgina original té preferència."
       },
       {
         "q": "On es guarden les meves dades i què passa si canvio d'iPhone?",
-        "a": "Les vostres receptes, favorits i llista de compres només es guarden al vostre dispositiu; no hi ha cap compte ni servidor. Formen part de la còpia de seguretat d'iCloud o local del dispositiu: restaurar aquesta còpia de seguretat en un nou iPhone les torna a recuperar. Esborrar l'aplicació les esborra."
+        "a": "Les seves receptes, favorits, menús i llista de la compra es desen al seu dispositiu; no hi ha compte ni servidor. Formen part de la còpia de seguretat d'iCloud o local del dispositiu: restaurar aquesta còpia en un iPhone nou els recupera. Amb Fait-tout Pro i la sincronització d'iCloud, també apareixen als seus altres dispositius. Suprimir l'aplicació els esborra del dispositiu."
       }
     ],
-    "privacy_summary": "Fait-tot no recull cap dada. El que emmagatzemeu a l'aplicació roman al vostre iPhone o iPad."
+    "privacy_summary": "Fait-tout no recull cap dada. El que vostè desa a l'aplicació es queda al seu iPhone o iPad, i al seu iCloud si activa la sincronització."
   },
   "privacy": {
     "sections": [
@@ -56,21 +84,25 @@
         "h": "En resum",
         "blocks": [
           {
-            "p": "Fait-tot no recull cap dada. El que emmagatzemeu a l'aplicació roman al vostre iPhone o iPad."
+            "p": "Fait-tout no recull cap dada. El que vostè desa a l'aplicació es queda al seu iPhone o iPad, i al seu iCloud si activa la sincronització."
           },
           {
             "ul": [
               "Cap compte, cap publicitat, cap seguiment: l'aplicació no conté cap eina d'anàlisi ni de publicitat, i no us identifica de cap manera.",
-              "Les recetes del catàleg venen amb l'aplicació: llegir-les no requereix cap connexió."
+              "Les recetes del catàleg venen amb l'aplicació: llegir-les no requereix cap connexió.",
+              "La compra de Fait-tout Pro la tramita Apple: l'aplicació només sap si és activa, mai les seves dades de pagament."
             ]
           }
         ]
       },
       {
-        "h": "Les vostres recetes, els vostres favorits i les vostres compres",
+        "h": "Les seves receptes, favorits, menús i compres",
         "blocks": [
           {
-            "p": "Les vostres recetes, les seves fotos, els vostres favorits i la vostra llista de compres es guarden al magatzem privat de l'aplicació, al vostre dispositiu. No s'envien a ningú, ni tan sols al desenvolupador."
+            "p": "Les seves receptes, les fotos, els seus favorits, els seus menús i la seva llista de la compra es desen a l'emmagatzematge privat de l'aplicació, al seu dispositiu. No es transmeten a ningú, ni tan sols al desenvolupador."
+          },
+          {
+            "p": "Amb Fait-tout Pro, si la sincronització d'iCloud està activada, es diposita una còpia d'aquestes dades a l'espai d'iCloud Drive de l'aplicació, al seu propi compte d'iCloud, per passar d'un dispositiu a l'altre. Es regeix per la política de privacitat d'Apple; el desenvolupador no hi té accés. Pot desactivar la sincronització a la pantalla Sobre."
           },
           {
             "p": "Eliminar l'aplicació esborra aquestes dades. Poden incloure's en les còpies de seguretat d'iCloud o locals del vostre dispositiu, que gestioneu vosaltres mateixos als ajustaments d'Apple."
@@ -78,21 +110,35 @@
         ]
       },
       {
-        "h": "Importar des de TikTok o Instagram",
+        "h": "Importació des de TikTok, Instagram o un lloc web de cuina",
         "blocks": [
           {
             "p": "Quan compartiu o enganxeu el link d'una publicació de TikTok o Instagram, l'aplicació baixa la pàgina pública d'aquesta publicació i la seva imatge directament des de TikTok o Instagram, com ho faria un navegador, per llegir la llegenda i els subtítols. TikTok o Instagram reben aquesta sol·licitud, amb l'adreça IP de la vostra connexió, segons les seves pròpies normes de privacitat. No s'envia cap altra informació, i res no passa pel desenvolupador. La pròpia vídeo mai no es baixa."
           },
           {
-            "p": "El link compartit cap a Fait-tout es manté a l'apparell fins a l'obertura de l'aplicació, després s'esborra."
+            "p": "De la mateixa manera, quan importa l'enllaç d'un lloc web de cuina, l'aplicació descarrega aquesta pàgina i la foto de la recepta directament del lloc, que rep la sol·licitud i l'adreça IP de la seva connexió segons les seves pròpies normes."
+          },
+          {
+            "p": "L'enllaç o el PDF compartit amb Fait-tout es guarda al dispositiu fins que s'obre l'aplicació i després s'esborra."
           }
         ]
       },
       {
-        "h": "Vídeos de la biblioteca i reconeixement vocal",
+        "h": "Vídeos, fotos, PDF i càmera",
         "blocks": [
           {
             "p": "Quan trieu una vídeo, l'aplicació només pot accedir a aquesta vídeo. El text a pantalla es llegeix i la veu es reconeix únicament a l'apparell: la vídeo, la seva imatge i el seu so no s'envien cap on. Si el vostre apparell ofereix Apple Intelligence, pot ajudar a estructurar la recepta, també a l'apparell."
+          },
+          {
+            "p": "De la mateixa manera, l'aplicació només accedeix a les fotos o al PDF que vostè tria. La càmera només s'utilitza quan toca «Escaneja una pàgina». El text es llegeix al dispositiu i les imatges no s'envien enlloc."
+          }
+        ]
+      },
+      {
+        "h": "Temporitzadors, widget i cerca",
+        "blocks": [
+          {
+            "p": "Els temporitzadors són notificacions programades al dispositiu. El widget i la cerca de l'iPhone utilitzen dades preparades al dispositiu (títols i fotos de receptes); no s'envia res."
           }
         ]
       },

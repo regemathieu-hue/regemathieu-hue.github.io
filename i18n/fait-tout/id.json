@@ -1,11 +1,11 @@
 {
   "support": {
-    "subtitle": "Resep offline, buku resep Anda, dan impor dari video masakan",
+    "subtitle": "Resep offline, buku resep Anda, menu Anda, dan impor dari video, situs web, foto, dan PDF",
     "contact": "Pertanyaan, ide, atau masalah dengan aplikasi? Tulis kepada saya:<br>{email}",
     "faq": [
       {
         "q": "Mulai dari mana?",
-        "a": "Fait-tout memiliki empat tab. « Resep » berisi 1.233 resep yang disertakan dalam aplikasi, bisa dibaca tanpa koneksi internet. « Favorit » menyimpan resep yang Anda sukai. « Resep saya » menyimpan resep yang Anda tulis, salin, atau impor dari video. « Belanja » adalah daftar belanjaan Anda."
+        "a": "Fait-tout memiliki lima tab. “Resep” berisi 1.233 resep bawaan aplikasi, yang bisa dibaca tanpa koneksi. “Favorit” menyimpan resep yang Anda sukai. “Menu” merencanakan hidangan sepanjang minggu (dengan Fait-tout Pro). “Resep saya” menyimpan resep yang Anda tulis, salin, atau impor. “Belanja” adalah daftar belanja Anda."
       },
       {
         "q": "Bagaimana cara mencari resep?",
@@ -17,7 +17,7 @@
       },
       {
         "q": "Apa itu mode masak?",
-        "a": "Sentuh tombol \"Mulai masak\" pada resep: langkah-langkah akan muncul satu per satu, dalam ukuran besar, dengan tombol \"Berikutnya\" dan \"Sebelumnya\". Layar tetap menyala selama mode masak aktif, agar Anda tidak perlu menyentuhnya dengan tangan yang penuh tepung."
+        "a": "Ketuk “Mulai masak” pada sebuah resep: langkah-langkah tampil satu per satu dengan ukuran besar, dengan “Berikutnya” dan “Sebelumnya”. Layar tetap menyala selama mode memasak terbuka, sehingga Anda tidak perlu menyentuhnya dengan tangan yang penuh tepung. Jika sebuah langkah menyebutkan durasi (“masak 35 menit”), tombol “Pengatur waktu” akan menjalankannya."
       },
       {
         "q": "Bagaimana cara kerja daftar belanjaan?",
@@ -29,7 +29,7 @@
       },
       {
         "q": "Bagaimana cara mengimpor resep dari video TikTok atau Instagram?",
-        "a": "Cara termudah: di TikTok, Instagram, atau Safari, sentuh tombol \"Bagikan\", lalu pilih Fait-tout. Jika Fait-tout tidak muncul, geser baris aplikasi hingga menemukan \"Lainnya\"; di TikTok, pertama pilih opsi yang membuka menu bagikan iPhone (sering kali \"Lainnya\" atau \"Pilihan lain\"). Lalu buka Fait-tout: resep akan dibaca dan terbuka sebagai draf. Anda juga bisa menyalin tautan video, lalu di tab \"Resep saya\", sentuh \"Impor dari video\", tempelkan tautan tersebut, lalu sentuh \"Impor unggahan\". Selalu periksa draf sebelum menyimpan: isi otomatis dan bisa mengandung kesalahan. Resep yang diimpor disimpan di bawah \"Diimpor dari video\", lengkap dengan tautan ke video aslinya."
+        "a": "Cara termudah: di TikTok, Instagram, atau Safari, ketuk Bagikan lalu Fait-tout. Jika Fait-tout tidak muncul, geser baris aplikasi hingga “Lainnya”; di TikTok, pilih dulu opsi yang membuka menu bagikan iPhone (biasanya “Lainnya”). Lalu buka Fait-tout: resep dibaca dan terbuka sebagai draf. Anda juga bisa menyalin tautan video, lalu di Resep saya, ketuk “Impor resep”, tempel tautannya, dan ketuk “Impor resep”. Selalu periksa draf sebelum menyimpan: draf terisi otomatis dan bisa mengandung kesalahan. Resep yang diimpor disimpan di “Diimpor dari video”, beserta tautan video aslinya."
       },
       {
         "q": "Impor tidak menemukan apa pun atau resepnya tidak lengkap, mengapa?",
@@ -40,15 +40,43 @@
         "a": "Ya: pada layar impor, sentuh « Pilih video». Fait-tout membaca teks yang ditampilkan di layar dan mendengarkan apa yang dikatakan, langsung di perangkat. Pada penggunaan pertama, iOS akan meminta izin untuk pengenalan suara; tanpa izin ini, hanya teks di layar yang dibaca. Jika perangkat Anda tidak dapat mengenali ucapan tanpa koneksi internet dalam bahasa video, ucapan tersebut tidak akan ditranskripsi."
       },
       {
+        "q": "Bisakah saya mengimpor resep dari situs masak?",
+        "a": "Bisa. Di Safari atau di aplikasi situs tersebut, ketuk Bagikan lalu Fait-tout, atau salin tautan halaman dan tempel di “Impor resep”. Sebagian besar situs resep mendeskripsikan resep di dalam halaman untuk mesin pencari: Fait-tout membaca judul, jumlah porsi, durasi, bahan, langkah, dan foto dari sana. Jika halaman tidak menyediakan deskripsi itu, salin teksnya dan tempel di bagian “Teks”."
+      },
+      {
+        "q": "Bagaimana cara mengimpor resep dari foto atau PDF?",
+        "a": "Di “Impor resep”, ketuk “Pindai halaman” untuk memotret halaman buku atau kartu tulisan tangan (halaman dipangkas otomatis), “Pilih foto” untuk foto atau tangkapan layar, atau “Pilih PDF”. Dari aplikasi File atau Mail, Anda juga bisa membagikan PDF ke Fait-tout. Teks dibaca di perangkat, bahkan pada PDF hasil pindai; halaman dua kolom dibaca kolom demi kolom. Periksa drafnya: tulisan tangan yang sulit dibaca bisa salah terbaca."
+      },
+      {
+        "q": "Bagaimana cara kerja pengatur waktu?",
+        "a": "Dalam mode memasak, setiap durasi yang tertulis di sebuah langkah menjadi tombol “Pengatur waktu”. Sisa waktu tampil di bagian atas layar, dengan “Jeda” dan “Berhenti”. Waktu tetap terlihat di Layar Terkunci dan di Dynamic Island, dan notifikasi berbunyi saat selesai, meskipun aplikasi ditutup. Saat pertama kali digunakan, iOS meminta izin untuk mengirim notifikasi."
+      },
+      {
+        "q": "Apakah ada widget dan pintasan Siri?",
+        "a": "Ada. Widget “Ide hari ini” menampilkan satu resep dari katalog setiap hari; ketuk untuk membukanya. Resep Anda dan resep katalog juga muncul di pencarian iPhone. Dengan Siri atau app Pintasan, Anda dapat meminta ide hari ini, membuka resep, atau menambahkan bahannya ke daftar belanja, misalnya “Ide resep dengan Fait-tout”."
+      },
+      {
+        "q": "Apa itu Fait-tout Pro?",
+        "a": "Pembelian satu kali, tanpa langganan, yang menambahkan menu mingguan dan sinkronisasi iCloud. Katalog, impor, mode memasak, pengatur waktu, dan daftar belanja tetap gratis. Pembelian dibagikan dengan keluarga Anda jika Keluarga Berbagi diaktifkan. Di perangkat baru, ketuk “Pulihkan Pembelian” di halaman Fait-tout Pro, yang bisa dibuka dari tab Menu atau layar Tentang."
+      },
+      {
+        "q": "Bagaimana cara kerja menu mingguan?",
+        "a": "Di tab Menu, ketuk “Tambahkan ke makan siang” atau “Tambahkan ke makan malam” di bawah suatu hari, lalu pilih resep; Anda juga bisa mengetuk “Lainnya” lalu “Tambahkan ke menu” pada sebuah resep. Atur jumlah porsi setiap hidangan. Tombol keranjang mengirim semua bahan untuk minggu yang ditampilkan ke daftar belanja, dengan jumlah yang disesuaikan dengan porsi."
+      },
+      {
+        "q": "Bagaimana cara menyinkronkan iPhone dan iPad saya?",
+        "a": "Dengan Fait-tout Pro, sinkronisasi iCloud aktif secara otomatis: resep beserta fotonya, favorit, menu, dan daftar belanja Anda berpindah antarperangkat, pada akun iCloud yang sama. iCloud Drive harus diaktifkan di pengaturan perangkat. Anda dapat mematikannya di layar Tentang. Jika resep yang sama diubah di dua perangkat, perubahan terbaru yang berlaku."
+      },
+      {
         "q": "Dari mana asal resep-resep dalam katalog?",
         "a": "Dari « Buku Masakan » Wikilivres, ditulis oleh relawan dan diterbitkan di bawah lisensi CC BY-SA 4.0. Foto-foto berasal dari Wikimedia Commons, hanya jika lisensinya mengizinkan. Setiap resep mencantumkan sumbernya dan penulis foto; « Lihat halaman asli » akan membuka halaman Wikilivres. Resep ditulis dalam bahasa Prancis; dalam bahasa lain, ini adalah terjemahan otomatis: jika ragu, halaman asli yang berlaku."
       },
       {
         "q": "Di mana data saya disimpan, dan apa yang terjadi jika saya ganti iPhone?",
-        "a": "Resep, favorit, dan daftar belanja Anda hanya disimpan di perangkat Anda; tidak ada akun atau server. Mereka termasuk dalam cadangan iCloud atau komputer perangkat Anda: mengembalikan cadangan tersebut ke iPhone baru akan mengembalikan data Anda. Menghapus aplikasi akan menghapus semua data tersebut."
+        "a": "Resep, favorit, menu, dan daftar belanja Anda disimpan di perangkat Anda; tidak ada akun dan tidak ada server. Semuanya termasuk dalam cadangan iCloud atau cadangan lokal perangkat: memulihkan cadangan itu di iPhone baru akan mengembalikannya. Dengan Fait-tout Pro dan sinkronisasi iCloud, semuanya juga muncul di perangkat Anda yang lain. Menghapus aplikasi akan menghapusnya dari perangkat."
       }
     ],
-    "privacy_summary": "Fait-tout tidak mengumpulkan data apa pun. Apa yang Anda simpan dalam aplikasi tetap berada di iPhone atau iPad Anda."
+    "privacy_summary": "Fait-tout tidak mengumpulkan data apa pun. Apa yang Anda simpan di aplikasi tetap berada di iPhone atau iPad Anda, dan di iCloud Anda jika Anda mengaktifkan sinkronisasi."
   },
   "privacy": {
     "sections": [
@@ -56,21 +84,25 @@
         "h": "Singkatnya",
         "blocks": [
           {
-            "p": "Fait-tout tidak mengumpulkan data apa pun. Apa yang Anda simpan dalam aplikasi tetap berada di iPhone atau iPad Anda."
+            "p": "Fait-tout tidak mengumpulkan data apa pun. Apa yang Anda simpan di aplikasi tetap berada di iPhone atau iPad Anda, dan di iCloud Anda jika Anda mengaktifkan sinkronisasi."
           },
           {
             "ul": [
               "Tidak perlu akun, tidak ada iklan, tidak ada pelacakan: aplikasi ini tidak memiliki alat analitik atau iklan, dan tidak mengidentifikasi Anda dengan cara apa pun.",
-              "Resep dalam katalog disertakan bersama aplikasi: membacanya tidak memerlukan koneksi internet."
+              "Resep dalam katalog disertakan bersama aplikasi: membacanya tidak memerlukan koneksi internet.",
+              "Pembelian Fait-tout Pro diproses oleh Apple: aplikasi hanya mengetahui apakah pembelian itu aktif, tidak pernah informasi pembayaran Anda."
             ]
           }
         ]
       },
       {
-        "h": "Resep Anda, favorit, dan belanjaan",
+        "h": "Resep, favorit, menu, dan belanja Anda",
         "blocks": [
           {
-            "p": "Resep Anda, foto-fotonya, favorit Anda, dan daftar belanjaan Anda disimpan di penyimpanan pribadi aplikasi, di perangkat Anda. Data tersebut tidak dikirim ke siapa pun, bahkan tidak ke pengembang."
+            "p": "Resep, foto resep, favorit, menu, dan daftar belanja Anda disimpan di penyimpanan pribadi aplikasi, di perangkat Anda. Semuanya tidak dikirim ke siapa pun, bahkan tidak ke pengembang."
+          },
+          {
+            "p": "Dengan Fait-tout Pro, jika sinkronisasi iCloud diaktifkan, salinan data ini diletakkan di ruang iCloud Drive aplikasi, pada akun iCloud Anda sendiri, agar bisa berpindah antarperangkat. Salinan ini diatur oleh kebijakan privasi Apple; pengembang tidak memiliki akses. Anda dapat mematikan sinkronisasi di layar Tentang."
           },
           {
             "p": "Menghapus aplikasi akan menghapus data ini. Data tersebut dapat termasuk dalam cadangan iCloud atau komputer perangkat Anda, yang Anda kelola sendiri di pengaturan Apple."
@@ -78,21 +110,35 @@
         ]
       },
       {
-        "h": "Impor dari TikTok atau Instagram",
+        "h": "Impor dari TikTok, Instagram, atau situs masak",
         "blocks": [
           {
             "p": "Ketika Anda membagikan atau menempel tautan unggahan TikTok atau Instagram, aplikasi mengunduh halaman publik unggahan tersebut dan gambarnya langsung dari TikTok atau Instagram, seperti yang dilakukan peramban web, untuk membaca keterangan dan teks terjemahan. Dengan demikian, TikTok atau Instagram menerima permintaan ini, termasuk alamat IP koneksi Anda, sesuai aturan privasi mereka sendiri. Tidak ada informasi lain yang dikirim, dan tidak ada yang melewati pengembang. Video itu sendiri tidak pernah diunduh."
           },
           {
-            "p": "Tautan yang dibagikan ke Fait-tout disimpan di perangkat hingga aplikasi dibuka, lalu dihapus."
+            "p": "Demikian pula, saat Anda mengimpor tautan situs masak, aplikasi mengunduh halaman itu dan foto resep langsung dari situs, yang menerima permintaan dan alamat IP koneksi Anda sesuai aturannya sendiri."
+          },
+          {
+            "p": "Tautan atau PDF yang dibagikan ke Fait-tout disimpan di perangkat sampai aplikasi dibuka, lalu dihapus."
           }
         ]
       },
       {
-        "h": "Video dari foto perpustakaan dan pengenalan suara",
+        "h": "Video, foto, PDF, dan kamera",
         "blocks": [
           {
             "p": "Ketika Anda memilih video, aplikasi hanya dapat mengakses video tersebut. Teks pada layar dibaca dan suara dikenali hanya di perangkat: video, gambarnya, dan suaranya tidak dikirim ke mana pun. Jika perangkat Anda mendukung Apple Intelligence, fitur ini dapat membantu menyusun resep, juga di perangkat."
+          },
+          {
+            "p": "Demikian pula, aplikasi hanya mengakses foto atau PDF yang Anda pilih. Kamera hanya digunakan saat Anda mengetuk “Pindai halaman”. Teks dibaca di perangkat, dan gambar tidak dikirim ke mana pun."
+          }
+        ]
+      },
+      {
+        "h": "Pengatur waktu, widget, dan pencarian",
+        "blocks": [
+          {
+            "p": "Pengatur waktu adalah notifikasi terjadwal di perangkat. Widget dan pencarian iPhone menggunakan data yang disiapkan di perangkat (judul dan foto resep); tidak ada yang dikirim."
           }
         ]
       },

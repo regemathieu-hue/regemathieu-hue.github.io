@@ -1,11 +1,11 @@
 {
   "support": {
-    "subtitle": "Des recettes hors ligne, votre carnet de recettes et l'import depuis les vidéos de cuisine",
+    "subtitle": "Des recettes hors ligne, votre carnet de recettes, vos menus et l'import depuis les vidéos, les sites, les photos et les PDF",
     "contact": "Une question, une idée ou un souci avec l'application ? Écrivez-moi :<br>{email}",
     "faq": [
       {
         "q": "Par où commencer ?",
-        "a": "Fait-tout a quatre onglets. « Recettes » contient les 1 233 recettes livrées avec l'application, lisibles sans connexion. « Favoris » garde celles que vous aimez. « Mes recettes » range les recettes que vous écrivez, copiez ou importez d'une vidéo. « Courses » est votre liste de courses."
+        "a": "Fait-tout a cinq onglets. « Recettes » contient les 1 233 recettes livrées avec l'application, lisibles sans connexion. « Favoris » garde celles que vous aimez. « Menus » prévoit les repas de la semaine (avec Fait-tout Pro). « Mes recettes » range les recettes que vous écrivez, copiez ou importez. « Courses » est votre liste de courses."
       },
       {
         "q": "Comment trouver une recette ?",
@@ -17,7 +17,7 @@
       },
       {
         "q": "Qu'est-ce que le mode cuisine ?",
-        "a": "Touchez « Cuisiner » sur une recette : les étapes s'affichent une à une, en grand, avec « Suivante » et « Précédente ». L'écran reste allumé tant que le mode cuisine est ouvert, pour ne pas avoir à le toucher avec les mains pleines de farine."
+        "a": "Touchez « Cuisiner » sur une recette : les étapes s'affichent une à une, en grand, avec « Suivante » et « Précédente ». L'écran reste allumé tant que le mode cuisine est ouvert, pour ne pas avoir à le toucher avec les mains pleines de farine. Quand une étape donne une durée (« cuire 35 min »), un bouton « Minuteur » la lance."
       },
       {
         "q": "Comment fonctionne la liste de courses ?",
@@ -29,7 +29,7 @@
       },
       {
         "q": "Comment importer une recette d'une vidéo TikTok ou Instagram ?",
-        "a": "Le plus simple : dans TikTok, Instagram ou Safari, touchez Partager puis Fait-tout. Si Fait-tout n'apparaît pas, faites défiler la ligne des applications jusqu'à « Plus » ; dans TikTok, passez d'abord par l'option qui ouvre le menu de partage de l'iPhone (souvent « Plus » ou « Autres »). Ouvrez ensuite Fait-tout : la recette est lue et s'ouvre en brouillon. Vous pouvez aussi copier le lien de la vidéo, puis, dans Mes recettes, toucher « Importer d'une vidéo », le coller et toucher « Importer la publication ». Relisez toujours le brouillon avant de l'enregistrer : il est rempli automatiquement et peut contenir des erreurs. Les recettes importées sont rangées dans « Importées de vidéos », avec le lien de la vidéo d'origine."
+        "a": "Le plus simple : dans TikTok, Instagram ou Safari, touchez Partager puis Fait-tout. Si Fait-tout n'apparaît pas, faites défiler la ligne des applications jusqu'à « Plus » ; dans TikTok, passez d'abord par l'option qui ouvre le menu de partage de l'iPhone (souvent « Plus » ou « Autres »). Ouvrez ensuite Fait-tout : la recette est lue et s'ouvre en brouillon. Vous pouvez aussi copier le lien de la vidéo, puis, dans Mes recettes, toucher « Importer une recette », le coller et toucher « Importer la recette ». Relisez toujours le brouillon avant de l'enregistrer : il est rempli automatiquement et peut contenir des erreurs. Les recettes importées sont rangées dans « Importées de vidéos », avec le lien de la vidéo d'origine."
       },
       {
         "q": "L'import n'a rien trouvé ou la recette est incomplète, pourquoi ?",
@@ -40,15 +40,43 @@
         "a": "Oui : dans l'écran d'import, touchez « Choisir une vidéo ». Fait-tout lit le texte affiché à l'écran et écoute ce qui est dit, directement sur l'appareil. À la première utilisation, iOS demande l'autorisation pour la reconnaissance vocale ; sans elle, seul le texte à l'écran est lu. Si votre appareil ne sait pas reconnaître la parole sans connexion dans la langue de la vidéo, les paroles ne sont pas transcrites."
       },
       {
+        "q": "Puis-je importer une recette d'un site de cuisine ?",
+        "a": "Oui. Dans Safari ou dans l'application du site, touchez Partager puis Fait-tout, ou copiez le lien de la page et collez-le dans « Importer une recette ». La plupart des sites de recettes décrivent la recette dans la page pour les moteurs de recherche : Fait-tout y lit le titre, les parts, les durées, les ingrédients, les étapes et la photo. Si la page ne donne pas cette description, copiez son texte et collez-le dans la partie « Texte »."
+      },
+      {
+        "q": "Comment importer une recette en photo ou en PDF ?",
+        "a": "Dans « Importer une recette », touchez « Scanner une page » pour photographier une page de livre ou une fiche écrite à la main (la page est recadrée toute seule), « Choisir des photos » pour des photos ou des captures d'écran, ou « Choisir un PDF ». Depuis Fichiers ou Mail, vous pouvez aussi partager un PDF vers Fait-tout. Le texte est lu sur l'appareil, même sur un PDF scanné ; une page en deux colonnes est lue colonne par colonne. Relisez le brouillon : une écriture difficile peut être mal lue."
+      },
+      {
+        "q": "Comment fonctionnent les minuteurs ?",
+        "a": "En mode cuisine, chaque durée écrite dans l'étape devient un bouton « Minuteur ». Le temps restant s'affiche en haut de l'écran, avec « Pause » et « Arrêter ». Il reste visible sur l'écran verrouillé et dans la Dynamic Island, et une notification sonne à la fin, même si l'application est fermée. À la première utilisation, iOS demande l'autorisation d'envoyer des notifications."
+      },
+      {
+        "q": "Y a-t-il un widget et des raccourcis Siri ?",
+        "a": "Oui. Le widget « Idée du jour » montre chaque jour une recette du catalogue ; touchez-le pour l'ouvrir. Vos recettes et celles du catalogue apparaissent aussi dans la recherche de l'iPhone. Avec Siri ou l'app Raccourcis, vous pouvez demander l'idée du jour, ouvrir une recette ou ajouter ses ingrédients aux courses, par exemple « Idée de recette avec Fait-tout »."
+      },
+      {
+        "q": "Qu'est-ce que Fait-tout Pro ?",
+        "a": "Un achat unique, sans abonnement, qui ajoute les menus de la semaine et la synchronisation iCloud. Le catalogue, les imports, le mode cuisine, les minuteurs et la liste de courses restent gratuits. L'achat est partagé avec votre famille si le partage familial est activé. Sur un nouvel appareil, touchez « Restaurer mes achats » sur la page Fait-tout Pro, accessible depuis l'onglet Menus ou l'écran À propos."
+      },
+      {
+        "q": "Comment fonctionnent les menus de la semaine ?",
+        "a": "Dans l'onglet Menus, touchez « Ajouter au midi » ou « Ajouter au soir » sous un jour, puis choisissez une recette ; vous pouvez aussi toucher « Plus » puis « Ajouter aux menus » sur une recette. Réglez le nombre de parts de chaque repas. Le bouton du panier envoie tous les ingrédients de la semaine affichée à la liste de courses, avec les quantités adaptées aux parts."
+      },
+      {
+        "q": "Comment synchroniser mon iPhone et mon iPad ?",
+        "a": "Avec Fait-tout Pro, la synchronisation iCloud est activée d'office : vos recettes et leurs photos, vos favoris, vos menus et votre liste de courses passent d'un appareil à l'autre, sur le même compte iCloud. Il faut que iCloud Drive soit activé dans les réglages de l'appareil. Vous pouvez la couper dans l'écran À propos. Quand une même recette est modifiée sur deux appareils, la modification la plus récente l'emporte."
+      },
+      {
         "q": "D'où viennent les recettes du catalogue ?",
         "a": "Du « Livre de cuisine » de Wikilivres, écrit par des bénévoles et publié sous licence CC BY-SA 4.0. Les photos viennent de Wikimedia Commons, seulement quand leur licence le permet. Chaque recette cite sa source et l'auteur de sa photo ; « Voir la page d'origine » ouvre la page de Wikilivres. Les recettes sont écrites en français ; dans d'autres langues, ce sont des traductions automatiques : en cas de doute, la page d'origine fait foi."
       },
       {
         "q": "Où sont enregistrées mes données, et que se passe-t-il si je change d'iPhone ?",
-        "a": "Vos recettes, vos favoris et votre liste de courses sont enregistrés seulement sur votre appareil ; il n'y a ni compte ni serveur. Ils font partie de la sauvegarde iCloud ou locale de l'appareil : restaurer cette sauvegarde sur un nouvel iPhone les retrouve. Supprimer l'application les efface."
+        "a": "Vos recettes, vos favoris, vos menus et votre liste de courses sont enregistrés sur votre appareil ; il n'y a ni compte ni serveur. Ils font partie de la sauvegarde iCloud ou locale de l'appareil : restaurer cette sauvegarde sur un nouvel iPhone les retrouve. Avec Fait-tout Pro et la synchronisation iCloud, ils se retrouvent aussi sur vos autres appareils. Supprimer l'application les efface de l'appareil."
       }
     ],
-    "privacy_summary": "Fait-tout ne collecte aucune donnée. Ce que vous enregistrez dans l'application reste sur votre iPhone ou votre iPad."
+    "privacy_summary": "Fait-tout ne collecte aucune donnée. Ce que vous enregistrez dans l'application reste sur votre iPhone ou votre iPad, et dans votre iCloud si vous activez la synchronisation."
   },
   "privacy": {
     "sections": [
@@ -56,21 +84,25 @@
         "h": "En résumé",
         "blocks": [
           {
-            "p": "Fait-tout ne collecte aucune donnée. Ce que vous enregistrez dans l'application reste sur votre iPhone ou votre iPad."
+            "p": "Fait-tout ne collecte aucune donnée. Ce que vous enregistrez dans l'application reste sur votre iPhone ou votre iPad, et dans votre iCloud si vous activez la synchronisation."
           },
           {
             "ul": [
               "Pas de compte, pas de publicité, pas de suivi : l'application ne contient aucun outil d'analyse ni de publicité, et ne vous identifie d'aucune manière.",
-              "Les recettes du catalogue sont livrées avec l'application : les lire ne demande aucune connexion."
+              "Les recettes du catalogue sont livrées avec l'application : les lire ne demande aucune connexion.",
+              "L'achat de Fait-tout Pro est traité par Apple : l'application apprend seulement s'il est actif, jamais vos informations de paiement."
             ]
           }
         ]
       },
       {
-        "h": "Vos recettes, vos favoris et vos courses",
+        "h": "Vos recettes, vos favoris, vos menus et vos courses",
         "blocks": [
           {
-            "p": "Vos recettes, leurs photos, vos favoris et votre liste de courses sont enregistrés dans le stockage privé de l'application, sur votre appareil. Ils ne sont transmis à personne, pas même au développeur."
+            "p": "Vos recettes, leurs photos, vos favoris, vos menus et votre liste de courses sont enregistrés dans le stockage privé de l'application, sur votre appareil. Ils ne sont transmis à personne, pas même au développeur."
+          },
+          {
+            "p": "Avec Fait-tout Pro, si la synchronisation iCloud est activée, une copie de ces données est déposée dans l'espace iCloud Drive de l'application, sur votre propre compte iCloud, pour passer d'un appareil à l'autre. Elle est régie par la politique de confidentialité d'Apple ; le développeur n'y a pas accès. Vous pouvez couper la synchronisation dans l'écran À propos."
           },
           {
             "p": "Supprimer l'application efface ces données. Elles peuvent être incluses dans les sauvegardes iCloud ou locales de votre appareil, que vous gérez vous-même dans les réglages d'Apple."
@@ -78,21 +110,35 @@
         ]
       },
       {
-        "h": "Import depuis TikTok ou Instagram",
+        "h": "Import depuis TikTok, Instagram ou un site de cuisine",
         "blocks": [
           {
             "p": "Quand vous partagez ou collez le lien d'une publication TikTok ou Instagram, l'application télécharge la page publique de cette publication et son image directement depuis TikTok ou Instagram, comme le ferait un navigateur, pour y lire la légende et les sous-titres. TikTok ou Instagram reçoivent donc cette demande, avec l'adresse IP de votre connexion, selon leurs propres règles de confidentialité. Aucune autre information n'est envoyée, et rien ne passe par le développeur. La vidéo elle-même n'est jamais téléchargée."
           },
           {
-            "p": "Le lien partagé vers Fait-tout est gardé sur l'appareil jusqu'à l'ouverture de l'application, puis effacé."
+            "p": "De même, quand vous importez le lien d'un site de cuisine, l'application télécharge cette page et la photo de la recette directement depuis le site, qui reçoit la demande et l'adresse IP de votre connexion selon ses propres règles."
+          },
+          {
+            "p": "Le lien ou le PDF partagé vers Fait-tout est gardé sur l'appareil jusqu'à l'ouverture de l'application, puis effacé."
           }
         ]
       },
       {
-        "h": "Vidéos de la photothèque et reconnaissance vocale",
+        "h": "Vidéos, photos, PDF et appareil photo",
         "blocks": [
           {
             "p": "Quand vous choisissez une vidéo, l'application n'a accès qu'à cette vidéo. Le texte à l'écran est lu et la parole reconnue sur l'appareil uniquement : la vidéo, son image et son son ne sont envoyés nulle part. Si votre appareil propose Apple Intelligence, elle peut aider à mettre la recette en forme, là aussi sur l'appareil."
+          },
+          {
+            "p": "De même, l'application n'a accès qu'aux photos ou au PDF que vous choisissez. L'appareil photo n'est utilisé que quand vous touchez « Scanner une page ». Le texte est lu sur l'appareil, et les images ne sont envoyées nulle part."
+          }
+        ]
+      },
+      {
+        "h": "Minuteurs, widget et recherche",
+        "blocks": [
+          {
+            "p": "Les minuteurs sont des notifications programmées sur l'appareil. Le widget et la recherche de l'iPhone utilisent des données préparées sur l'appareil (titres et photos de recettes) ; rien n'est envoyé."
           }
         ]
       },

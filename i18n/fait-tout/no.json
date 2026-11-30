@@ -1,11 +1,11 @@
 {
   "support": {
-    "subtitle": "Oppskrifter uten nettverk, din egen oppskriftbok og import fra kokevideoer",
+    "subtitle": "Oppskrifter uten nett, din egen oppskriftsbok, menyene dine og import fra videoer, nettsteder, bilder og PDF-er",
     "contact": "Har du en spørsmål, en idé eller et problem med appen? Skriv til meg:<br>{email}",
     "faq": [
       {
         "q": "Hvor starter jeg?",
-        "a": "Fait-tout har fire faner. « Oppskrifter » inneholder de 1 233 oppskriftene som kommer med appen, lesbare uten tilkobling. « Favoritter » lagrer de du liker. « Mine oppskrifter » holder oppskriftene du skriver, kopierer eller importerer fra en video. « Handleliste » er din handleliste."
+        "a": "Fait-tout har fem faner. «Oppskrifter» inneholder de 1233 oppskriftene som følger med appen, og som kan leses uten nett. «Favoritter» samler de du liker best. «Menyer» planlegger ukens måltider (med Fait-tout Pro). «Mine oppskrifter» samler oppskriftene du selv skriver, kopierer eller importerer. «Handleliste» er handlelisten din."
       },
       {
         "q": "Hvordan finner jeg en oppskrift?",
@@ -17,7 +17,7 @@
       },
       {
         "q": "Hva er koke-tilstand?",
-        "a": "Trykk på «Start å koke» på en oppskrift: trinnene vises én etter én, i stor tekst med «Neste» og «Tilbake». Skjermbelysningen forblir på mens koke-tilstanden er aktiv, slik at du ikke må røre den med melete hender."
+        "a": "Trykk på «Start å koke» på en oppskrift: trinnene vises ett om gangen, store, med «Neste» og «Tilbake». Skjermen forblir på så lenge kokemodus er åpen, slik at du slipper å ta på den med melete hender. Når et trinn oppgir en varighet («stek i 35 min»), starter knappen «Tidtaker» den."
       },
       {
         "q": "Hvordan fungerer handlelisten?",
@@ -29,7 +29,7 @@
       },
       {
         "q": "Hvordan importerer jeg en oppskrift fra en TikTok- eller Instagram-video?",
-        "a": "Enklest: i TikTok, Instagram eller Safari trykker du på «Del», deretter «Fait-tout». Hvis Fait-tout ikke vises, scroller du gjennom app-listen til «Mer»; i TikTok må du først velge alternativet som åpner delingsmenyen på iPhone (ofte «Mer» eller «Andre»). Deretter åpner du Fait-tout: oppskriften leses og åpnes som utkast. Du kan også kopiere videoens lenke, deretter i «Mine oppskrifter» trykke på «Importer fra en video», lime inn den og trykke på «Importer innlegget». Les alltid gjennom utkastet før du lagrer det: det er fylt automatisk og kan inneholde feil. Importerte oppskrifter lagres under «Importert fra videoer» sammen med lenken til originalvideoen."
+        "a": "Det enkleste: trykk på Del i TikTok, Instagram eller Safari, og deretter på Fait-tout. Hvis Fait-tout ikke vises, blar du gjennom rekken med apper til «Mer»; i TikTok velger du først alternativet som åpner delingsmenyen på iPhone (ofte «Mer» eller «Andre»). Åpne deretter Fait-tout: oppskriften leses og åpnes som et utkast. Du kan også kopiere lenken til videoen og så, under Mine oppskrifter, trykke på «Importer oppskrift», lime den inn og trykke på «Importer oppskriften». Les alltid gjennom utkastet før du lagrer det: det fylles ut automatisk og kan inneholde feil. Importerte oppskrifter legges i «Importert fra videoer», med lenken til den opprinnelige videoen."
       },
       {
         "q": "Importen fant ingenting eller er oppskriften ufullstendig. Hvorfor?",
@@ -40,15 +40,43 @@
         "a": "Ja: på importskjermen trykker du « Velg en video ». Fait-tout leser teksten som vises på skjermen og hører hva som sies, direkte på enheten. Ved første bruk ber iOS om tillatelse til talegjenkjenning; uten denne blir bare teksten på skjermen lest. Hvis enheten ikke kan gjenkjenne tale uten nettverk i språket til videoen, blir talen ikke transkribert."
       },
       {
+        "q": "Kan jeg importere en oppskrift fra et matnettsted?",
+        "a": "Ja. I Safari eller i nettstedets app trykker du på Del og deretter på Fait-tout, eller du kopierer lenken til siden og limer den inn i «Importer oppskrift». De fleste oppskriftsnettsteder beskriver oppskriften i siden for søkemotorene: Fait-tout leser tittel, porsjoner, tider, ingredienser, trinn og bilde derfra. Hvis siden ikke gir denne beskrivelsen, kopierer du teksten og limer den inn i delen «Tekst»."
+      },
+      {
+        "q": "Hvordan importerer jeg en oppskrift fra et bilde eller en PDF?",
+        "a": "I «Importer oppskrift» trykker du på «Skann en side» for å fotografere en bokside eller et håndskrevet kort (siden beskjæres automatisk), på «Velg bilder» for bilder eller skjermbilder, eller på «Velg en PDF». Fra Filer eller Mail kan du også dele en PDF med Fait-tout. Teksten leses på enheten, også fra en skannet PDF; en side med to spalter leses spalte for spalte. Les gjennom utkastet: vanskelig håndskrift kan leses feil."
+      },
+      {
+        "q": "Hvordan fungerer tidtakerne?",
+        "a": "I kokemodus blir hver varighet som står i trinnet, til en knapp «Tidtaker». Gjenstående tid vises øverst på skjermen, med «Pause» og «Stopp». Den forblir synlig på låseskjermen og i Dynamic Island, og et varsel ringer når tiden er ute, selv om appen er lukket. Første gang ber iOS om tillatelse til å sende varsler."
+      },
+      {
+        "q": "Finnes det en widget og Siri-snarveier?",
+        "a": "Ja. Widgeten «Dagens idé» viser en oppskrift fra katalogen hver dag; trykk på den for å åpne den. Oppskriftene dine og de i katalogen vises også i søket på iPhone (Spotlight). Med Siri eller Snarveier-appen kan du be om dagens idé, åpne en oppskrift eller legge ingrediensene til handlelisten, for eksempel «Oppskriftsidé med Fait-tout»."
+      },
+      {
+        "q": "Hva er Fait-tout Pro?",
+        "a": "Et engangskjøp, uten abonnement, som legger til ukens menyer og iCloud-synkronisering. Katalogen, importene, kokemodus, tidtakerne og handlelisten forblir gratis. Kjøpet deles med familien din hvis Familiedeling er slått på. På en ny enhet trykker du på «Gjenopprett kjøp» på siden til Fait-tout Pro, som du når fra fanen Menyer eller skjermen Om."
+      },
+      {
+        "q": "Hvordan fungerer ukens menyer?",
+        "a": "I fanen Menyer trykker du på «Legg til i lunsj» eller «Legg til i middag» under en dag og velger en oppskrift; du kan også trykke på «Mer» og deretter på «Legg til i menyer» på en oppskrift. Angi antall porsjoner for hvert måltid. Knappen med kurven sender alle ingrediensene for uken som vises, til handlelisten, med mengder tilpasset porsjonene."
+      },
+      {
+        "q": "Hvordan synkroniserer jeg iPhone og iPad?",
+        "a": "Med Fait-tout Pro er iCloud-synkronisering slått på som standard: oppskriftene dine og bildene deres, favorittene, menyene og handlelisten flyttes fra én enhet til en annen, med samme iCloud-konto. iCloud Drive må være slått på i enhetens innstillinger. Du kan slå av synkroniseringen på skjermen Om. Når den samme oppskriften endres på to enheter, vinner den siste endringen."
+      },
+      {
         "q": "Hvor kommer oppskriftene i katalogen fra?",
         "a": "Fra « Livre de cuisine » på Wikilivres, skrevet av frivillige og publisert under lisensen CC BY-SA 4.0. Bildene kommer fra Wikimedia Commons, bare når lisensen tillater det. Hver oppskrift oppgir kilde og fotograferingsforfatter; « Vis originalside » åpner Wikilivres-siden. Oppskriftene er skrevet på fransk; i andre språk er de maskinoversettelser: ved tvil har den originale siden autoritet."
       },
       {
         "q": "Hvor lagres mine data, og hva skjer hvis jeg bytter iPhone?",
-        "a": "Dine oppskrifter, favoritter og handleliste lagres kun på din enhet; det er ingen konto eller server. De er en del av sikkerhetskopien til iCloud eller datamaskinen: å gjenopprette sikkerhetskopien på en ny iPhone gjenskaper dem. Slettelse av appen sletter dem."
+        "a": "Oppskriftene, favorittene, menyene og handlelisten din lagres på enheten din; det finnes ingen konto og ingen server. De er en del av enhetens iCloud-sikkerhetskopi eller lokale sikkerhetskopi: gjenoppretter du den på en ny iPhone, er de tilbake. Med Fait-tout Pro og iCloud-synkronisering finnes de også på de andre enhetene dine. Hvis du sletter appen, slettes de fra enheten."
       }
     ],
-    "privacy_summary": "Fait-tout samler ingen data. Det du lagrer i appen, forblir på din iPhone eller iPad."
+    "privacy_summary": "Fait-tout samler ikke inn noen data. Det du lagrer i appen, blir på iPhone eller iPad, og i iCloud hvis du slår på synkronisering."
   },
   "privacy": {
     "sections": [
@@ -56,21 +84,25 @@
         "h": "Kort sagt",
         "blocks": [
           {
-            "p": "Fait-tout samler ingen data. Det du lagrer i appen, forblir på din iPhone eller iPad."
+            "p": "Fait-tout samler ikke inn noen data. Det du lagrer i appen, blir på iPhone eller iPad, og i iCloud hvis du slår på synkronisering."
           },
           {
             "ul": [
               "Ingen konto, ingen reklame, ingen sporing: appen inneholder ingen analyse- eller reklameteknologi, og identifiserer deg ikke på noen måte.",
-              "Oppskrifter fra katalogen leveres med appen: lesing krever ingen tilkobling."
+              "Oppskrifter fra katalogen leveres med appen: lesing krever ingen tilkobling.",
+              "Kjøpet av Fait-tout Pro behandles av Apple: appen får bare vite om det er aktivt, aldri betalingsopplysningene dine."
             ]
           }
         ]
       },
       {
-        "h": "Dine oppskrifter, favoritter og handleliste",
+        "h": "Oppskriftene, favorittene, menyene og handlelisten din",
         "blocks": [
           {
-            "p": "Dine oppskrifter, deres bilder, dine favoritter og din handleliste lagres i appens private lagring, på enheten din. De sendes ikke til noen, ikke engang til utvikleren."
+            "p": "Oppskriftene dine, bildene deres, favorittene, menyene og handlelisten din lagres i appens private lagring, på enheten din. De sendes ikke til noen, ikke engang til utvikleren."
+          },
+          {
+            "p": "Med Fait-tout Pro, hvis iCloud-synkronisering er slått på, legges en kopi av disse dataene i appens iCloud Drive-område, på din egen iCloud-konto, slik at de kan flyttes mellom enheter. Den er underlagt Apples personvernregler; utvikleren har ikke tilgang til den. Du kan slå av synkroniseringen på skjermen Om."
           },
           {
             "p": "Sletting av appen sletter disse dataene. De kan være med i sikkerhetskopier fra iCloud eller lokale kopier av enheten din, som du selv styrer i Apple-instillingene."
@@ -78,21 +110,35 @@
         ]
       },
       {
-        "h": "Importer fra TikTok eller Instagram",
+        "h": "Import fra TikTok, Instagram eller et matnettsted",
         "blocks": [
           {
             "p": "Når du deler eller limmer inn lenken til et innlegg på TikTok eller Instagram, laster applikasjonen den offentlige siden og bildet direkte fra TikTok eller Instagram, som en nettleser ville gjort, for å lese teksten under videoen og undertekstene. TikTok eller Instagram mottar derfor denne forespørselen, med IP-adressen til din tilkobling, i henhold til deres egne personvernregler. Ingen annen informasjon sendes, og ingenting går gjennom utvikleren. Videoen selv lastes aldri ned."
           },
           {
-            "p": "En lenke delt til Fait-tout beholdes på enheten inntil applikasjonen åpnes, deretter slettes."
+            "p": "På samme måte laster appen, når du importerer lenken til et matnettsted, ned den siden og oppskriftens bilde direkte fra nettstedet, som mottar forespørselen og IP-adressen til tilkoblingen din i henhold til sine egne regler."
+          },
+          {
+            "p": "Lenken eller PDF-en som deles med Fait-tout, oppbevares på enheten til appen åpnes, og slettes deretter."
           }
         ]
       },
       {
-        "h": "Videoklipp fra fotoarkivet og talegjenkjenning",
+        "h": "Videoer, bilder, PDF-er og kamera",
         "blocks": [
           {
             "p": "Når du velger et videoklipp, har applikasjonen tilgang bare til dette klippet. Tekst på skjermen leses og tale gjenkjennes kun på enheten: videoen, bildet og lyden sendes ikke noe sted. Hvis enheten din støtter Apple Intelligence, kan den hjelpe til med å sette opp oppskriften, også på enheten."
+          },
+          {
+            "p": "På samme måte har appen bare tilgang til bildene eller PDF-en du velger. Kameraet brukes bare når du trykker på «Skann en side». Teksten leses på enheten, og bildene sendes ingen steder."
+          }
+        ]
+      },
+      {
+        "h": "Tidtakere, widget og søk",
+        "blocks": [
+          {
+            "p": "Tidtakere er varsler som er planlagt på enheten. Widgeten og søket på iPhone bruker data som er klargjort på enheten (titler og bilder av oppskrifter); ingenting sendes."
           }
         ]
       },

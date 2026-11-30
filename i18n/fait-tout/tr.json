@@ -1,11 +1,11 @@
 {
   "support": {
-    "subtitle": "Çevrimdışı tarifler, kendi tarif defteriniz ve mutlaka pişirme videolarından içeri aktarılan tarifler",
+    "subtitle": "Çevrimdışı tarifler, tarif defteriniz, menüleriniz ve videolardan, sitelerden, fotoğraflardan ve PDF'lerden içe aktarma",
     "contact": "Uygulama ile ilgili bir sorun, fikir veya problem var mı? Bana yazın:<br>{email}",
     "faq": [
       {
         "q": "Nereden başlamalıyım?",
-        "a": "Fait-tout dört sekmeden oluşur. « Tarifler » uygulamaya dahil edilen 1.233 tarifi içerir ve bağlantı olmadan okunabilir. « Favoriler » beğendiğiniz tarifleri saklar. « Tariflerim » yazdığınız, kopyaladığınız veya bir videodan içeri aktardığınız tarifleri tutar. « Alışveriş » alışveriş listenizdir."
+        "a": "Fait-tout'un beş sekmesi var. “Tarifler”, uygulamayla gelen ve bağlantısız okunabilen 1 233 tarifi içerir. “Favoriler” sevdiklerinizi saklar. “Menüler” haftanın öğünlerini planlar (Fait-tout Pro ile). “Tariflerim” yazdığınız, kopyaladığınız veya içe aktardığınız tarifleri toplar. “Alışveriş” alışveriş listenizdir."
       },
       {
         "q": "Bir tarif nasıl bulunur?",
@@ -17,7 +17,7 @@
       },
       {
         "q": "Pişirme modu nedir?",
-        "a": "Bir tarifte « Pişirmeye başla » düğmesine dokunun: adımlar birer birer büyük yazıyla, « İleri » ve « Önceki » ile gösterilir. Pişirme modu açıkken ekran kapalı kalmaz, böylece unlu ellerinizle dokunmak zorunda kalmazsınız."
+        "a": "Bir tarifte “Pişirmeye başla”ya dokunun: adımlar tek tek, büyük harflerle, “İleri” ve “Önceki” ile görüntülenir. Pişirme modu açık olduğu sürece ekran açık kalır, böylece una bulanmış ellerle ona dokunmanız gerekmez. Bir adım süre verdiğinde (“35 dk pişirin”), “Zamanlayıcı” düğmesi onu başlatır."
       },
       {
         "q": "Alışveriş listesi nasıl çalışır?",
@@ -29,7 +29,7 @@
       },
       {
         "q": "TikTok ya da Instagram videosundan bir tarif nasıl içeri aktarırım?",
-        "a": "En kolay yolu: TikTok, Instagram veya Safari'de « Paylaş » düğmesine dokunun, ardından « Fait-tout » seçin. Eğer « Fait-tout » görünmüyorsa, uygulama satırını « Daha fazla »'ya kadar kaydırın; TikTok'ta önce iPhone paylaşım menüsünü açan seçeneğe (genellikle « Daha fazla » ya da « Diğer ») dokunun. Ardından « Fait-tout » uygulamasını açın: tarif okunur ve taslak olarak açılır. Ayrıca video bağlantısını kopyalayabilir, sonra Tariflerim sekmesinde « Bir videodan içeri aktar» düğmesine dokunup bağlantıyı yapıştırıp « Gönderiyi içe aktar» düğmesine dokunabilirsiniz. Her zaman kaydetmeden önce taslağı kontrol edin: otomatik doldurulmuş olup hatalar içerebilir. İçeri aktarılan tarifler, orijinal video bağlantısıyla birlikte « Videolardan içeri aktarıldı » klasörüne kaydedilir."
+        "a": "En kolayı: TikTok, Instagram veya Safari'de Paylaş'a, ardından Fait-tout'a dokunun. Fait-tout görünmüyorsa uygulama satırını “Daha fazla”ya kadar kaydırın; TikTok'ta önce iPhone'un paylaşma menüsünü açan seçenekten geçin (genellikle “Daha fazla” veya “Diğerleri”). Ardından Fait-tout'u açın: tarif okunur ve taslak olarak açılır. Videonun bağlantısını kopyalayıp Tariflerim'de “Tarif içe aktar”a dokunabilir, yapıştırabilir ve “Tarifi içe aktar”a dokunabilirsiniz. Taslağı kaydetmeden önce her zaman yeniden okuyun: otomatik doldurulur ve hata içerebilir. İçe aktarılan tarifler, orijinal videonun bağlantısıyla birlikte “Videolardan içeri aktarıldı” içinde saklanır."
       },
       {
         "q": "İçe aktarma hiçbir şey bulamadı veya tarif eksik neden olabilir?",
@@ -40,15 +40,43 @@
         "a": "Evet: içe aktarma ekranında «Bir video seçin» tuşuna dokunun. Fait-tout, ekran üzerinde görünen metni okur ve cihazda doğrudan konuşulanları dinler. İlk kullanımınızda iOS, ses tanıma izni isteyecektir; bu izne sahip olmazsanız yalnızca ekrandaki metin okunur. Cihazınız video dilinde bağlantısız olarak konuşma tanımayı bilmiyorsa, konuşmalar metne dönüştürülmeyebilir."
       },
       {
+        "q": "Bir yemek sitesinden tarif içe aktarabilir miyim?",
+        "a": "Evet. Safari'de veya sitenin uygulamasında Paylaş'a, ardından Fait-tout'a dokunun ya da sayfanın bağlantısını kopyalayıp “Tarif içe aktar”a yapıştırın. Tarif siteleri çoğunlukla tarifi arama motorları için sayfanın içinde tanımlar: Fait-tout oradan başlığı, porsiyonları, süreleri, malzemeleri, adımları ve fotoğrafı okur. Sayfa bu tanımı vermiyorsa metnini kopyalayıp “Metin” bölümüne yapıştırın."
+      },
+      {
+        "q": "Bir tarifi fotoğraftan veya PDF'den nasıl içe aktarırım?",
+        "a": "“Tarif içe aktar” içinde, bir kitap sayfasını veya el yazısı bir fişi fotoğraflamak için “Sayfa tara”ya (sayfa otomatik kırpılır), fotoğraflar veya ekran görüntüleri için “Fotoğraf seç”e ya da “PDF seç”e dokunun. Dosyalar veya Mail'den de bir PDF'yi Fait-tout'a paylaşabilirsiniz. Metin cihazda okunur, taranmış bir PDF'de bile; iki sütunlu bir sayfa sütun sütun okunur. Taslağı yeniden okuyun: okunması zor bir el yazısı yanlış okunabilir."
+      },
+      {
+        "q": "Zamanlayıcılar nasıl çalışır?",
+        "a": "Pişirme modunda, adımda yazılı her süre bir “Zamanlayıcı” düğmesine dönüşür. Kalan süre ekranın üstünde “Duraklat” ve “Durdur” ile görüntülenir. Kilit Ekranı'nda ve Dynamic Island'da görünür kalır, uygulama kapalı olsa bile sonunda bir bildirim çalar. İlk kullanımda iOS bildirim gönderme izni ister."
+      },
+      {
+        "q": "Widget ve Siri kısayolları var mı?",
+        "a": "Evet. “Günün fikri” widget'ı her gün katalogdan bir tarif gösterir; açmak için ona dokunun. Tarifleriniz ve katalogdaki tarifler iPhone aramasında da görünür. Siri veya Kısayollar uygulamasıyla günün fikrini isteyebilir, bir tarifi açabilir veya malzemelerini alışverişe ekleyebilirsiniz, örneğin “Fait-tout ile tarif fikri”."
+      },
+      {
+        "q": "Fait-tout Pro nedir?",
+        "a": "Abonelik olmadan tek seferlik bir satın alma; haftalık menüleri ve iCloud eşzamanlamasını ekler. Katalog, içe aktarmalar, pişirme modu, zamanlayıcılar ve alışveriş listesi ücretsiz kalır. Aile Paylaşımı açıksa satın alma ailenizle paylaşılır. Yeni bir cihazda Fait-tout Pro sayfasında “Satın Alımlarımı Geri Yükle”ye dokunun; bu sayfaya Menüler sekmesinden veya Hakkında ekranından ulaşılır."
+      },
+      {
+        "q": "Haftalık menüler nasıl çalışır?",
+        "a": "Menüler sekmesinde bir günün altında “Öğle yemeğine ekle” veya “Akşam yemeğine ekle”ye dokunun, ardından bir tarif seçin; bir tarifte “Daha fazla”ya, sonra “Menülere ekle”ye de dokunabilirsiniz. Her öğünün porsiyon sayısını ayarlayın. Sepet düğmesi, görüntülenen haftanın tüm malzemelerini porsiyonlara uyarlanmış miktarlarla alışveriş listesine gönderir."
+      },
+      {
+        "q": "iPhone'umu ve iPad'imi nasıl eşzamanlarım?",
+        "a": "Fait-tout Pro ile iCloud eşzamanlaması kendiliğinden açıktır: tarifleriniz ve fotoğrafları, favorileriniz, menüleriniz ve alışveriş listeniz aynı iCloud hesabında bir cihazdan diğerine geçer. Cihazın ayarlarında iCloud Drive'ın açık olması gerekir. Hakkında ekranından kapatabilirsiniz. Aynı tarif iki cihazda değiştirildiğinde en son değişiklik geçerli olur."
+      },
+      {
         "q": "Kataloğun tarifleri nereden geliyor?",
         "a": "Fransız Wikibooks (Wikilivres) 'in «Yemek kitabı»ndan, gönüllüler tarafından yazılmış ve CC BY-SA 4.0 lisansı altında yayınlanmıştır. Fotoğraflar, yalnızca lisansları bunu izin verdiğinde Wikimedia Commons'tan gelir. Her tarif, kaynağını ve fotoğrafının yazarını belirtir; «Orijinal sayfayı görüntüle» tuşu Wikilivres sayfasını açar. Tarifler Fransızca yazılmıştır; diğer dillerdeki versiyonlar otomatik çevrilmiştir: şüphe duyduğunuzda, orijinal sayfa geçerlidir."
       },
       {
         "q": "Verilerim nerede kaydedilir ve yeni bir iPhone’a geçiş yaparsam ne olur?",
-        "a": "Tarifleriniz, favorileriniz ve alışveriş listeleriniz yalnızca cihazınızda saklanır; hiçbir hesap veya sunucu yoktur. Cihazınızın iCloud veya bilgisayar yedeklemesinin bir parçasıdır: bu yedeklemeyi yeni bir iPhone’a geri yüklerseniz, tüm verileriniz yeniden bulunur. Uygulamayı silmek, verilerinizi siler."
+        "a": "Tarifleriniz, favorileriniz, menüleriniz ve alışveriş listeniz cihazınıza kaydedilir; hesap veya sunucu yoktur. Cihazın iCloud veya yerel yedeğinin bir parçasıdır: bu yedeği yeni bir iPhone'a geri yüklemek onları geri getirir. Fait-tout Pro ve iCloud eşzamanlamasıyla diğer cihazlarınızda da bulunurlar. Uygulamayı silmek onları cihazdan siler."
       }
     ],
-    "privacy_summary": "Fait-tout hiçbir veri toplamaz. Uygulamada kaydettiğiniz şeyler, cihazınızda kalır."
+    "privacy_summary": "Fait-tout hiçbir veri toplamaz. Uygulamaya kaydettikleriniz iPhone'unuzda veya iPad'inizde, eşzamanlamayı açarsanız iCloud'unuzda kalır."
   },
   "privacy": {
     "sections": [
@@ -56,21 +84,25 @@
         "h": "Özetle",
         "blocks": [
           {
-            "p": "Fait-tout hiçbir veri toplamaz. Uygulamada kaydettiğiniz şeyler, cihazınızda kalır."
+            "p": "Fait-tout hiçbir veri toplamaz. Uygulamaya kaydettikleriniz iPhone'unuzda veya iPad'inizde, eşzamanlamayı açarsanız iCloud'unuzda kalır."
           },
           {
             "ul": [
               "Hesap yok, reklam yok, izleme yok: uygulama herhangi bir analitik veya reklam aracı içermiyor ve sizinle hiçbir şekilde ilişkili olmuyor.",
-              "Kataloğun tarifleri uygulamayla birlikte gelir: okumak için herhangi bir bağlantı gerekmez."
+              "Kataloğun tarifleri uygulamayla birlikte gelir: okumak için herhangi bir bağlantı gerekmez.",
+              "Fait-tout Pro satın alımı Apple tarafından işlenir: uygulama yalnızca etkin olup olmadığını öğrenir, ödeme bilgilerinizi asla."
             ]
           }
         ]
       },
       {
-        "h": "Tarifleriniz, favorileriniz ve alışveriş listeleriniz",
+        "h": "Tarifleriniz, favorileriniz, menüleriniz ve alışverişleriniz",
         "blocks": [
           {
-            "p": "Tarifleriniz, fotoğrafları, favorileriniz ve alışveriş listeniz, uygulamanın özel depolama alanına, cihazınızda kaydedilir. Hiçbirine aktarılmaz, hatta geliştiriciye bile."
+            "p": "Tarifleriniz, fotoğrafları, favorileriniz, menüleriniz ve alışveriş listeniz, uygulamanın özel depolama alanında cihazınıza kaydedilir. Hiç kimseye, geliştiriciye bile iletilmez."
+          },
+          {
+            "p": "Fait-tout Pro ile iCloud eşzamanlaması açıksa bu verilerin bir kopyası, cihazlar arasında geçebilmesi için uygulamanın iCloud Drive alanına, kendi iCloud hesabınıza bırakılır. Apple'ın gizlilik politikasına tabidir; geliştiricinin buna erişimi yoktur. Eşzamanlamayı Hakkında ekranından kapatabilirsiniz."
           },
           {
             "p": "Uygulamayı silmek bu verileri siler. Bu veriler, Apple ayarlarında kendiniz yönettiğiniz iCloud veya bilgisayar yedeklemelerine dahil edilebilir."
@@ -78,21 +110,35 @@
         ]
       },
       {
-        "h": "TikTok veya Instagram'dan içeri aktarma",
+        "h": "TikTok, Instagram veya bir yemek sitesinden içe aktarma",
         "blocks": [
           {
             "p": "Bir TikTok veya Instagram gönderisine bağlantı paylaştığınızda veya yapıştırdığınızda, uygulama bu gönderinin kamuya açık sayfasını ve resmini doğrudan TikTok veya Instagram'dan bir tarayıcı gibi indirir; böylece açıklamayı ve altyazıyı okuyabilir. Bu nedenle TikTok veya Instagram, bağlantıya erişim isteğini, bağlanmanızın IP adresiyle birlikte kendi gizlilik kurallarına göre alır. Başka herhangi bir bilgi gönderilmez ve hiçbir şey geliştirici üzerinden geçmez. Video kendisi asla indirilmez."
           },
           {
-            "p": "Fait-tout'a paylaşılan bağlantı, uygulama açılıncaya kadar cihazda saklanır ve ardından silinir."
+            "p": "Aynı şekilde, bir yemek sitesinin bağlantısını içe aktardığınızda uygulama o sayfayı ve tarifin fotoğrafını doğrudan siteden indirir; site isteği ve bağlantınızın IP adresini kendi kurallarına göre alır."
+          },
+          {
+            "p": "Fait-tout'a paylaşılan bağlantı veya PDF, uygulama açılana kadar cihazda tutulur, ardından silinir."
           }
         ]
       },
       {
-        "h": "Fotoğraf kütüphanesinden videolar ve ses tanıma",
+        "h": "Videolar, fotoğraflar, PDF'ler ve kamera",
         "blocks": [
           {
             "p": "Bir video seçtiğinizde, uygulama yalnızca bu videoya erişebilir. Ekran metni sadece cihazda okunur ve konuşma sadece cihazda tanımlanır; video, resmi ve sesi hiçbir yere gönderilmez. Cihazınız Apple Intelligence destekliyorsa, tarifi düzenlemeye de bu cihazda yardımcı olabilir."
+          },
+          {
+            "p": "Aynı şekilde, uygulama yalnızca seçtiğiniz fotoğraflara veya PDF'ye erişir. Kamera yalnızca “Sayfa tara”ya dokunduğunuzda kullanılır. Metin cihazda okunur ve görüntüler hiçbir yere gönderilmez."
+          }
+        ]
+      },
+      {
+        "h": "Zamanlayıcılar, widget ve arama",
+        "blocks": [
+          {
+            "p": "Zamanlayıcılar cihazda planlanmış bildirimlerdir. Widget ve iPhone araması cihazda hazırlanan verileri (tarif başlıkları ve fotoğrafları) kullanır; hiçbir şey gönderilmez."
           }
         ]
       },

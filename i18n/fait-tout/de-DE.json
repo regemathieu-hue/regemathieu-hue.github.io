@@ -1,11 +1,11 @@
 {
   "support": {
-    "subtitle": "Rezepte ohne Internetverbindung, Ihr eigenes Rezeptbuch und Rezepte aus Kochvideos importieren",
+    "subtitle": "Rezepte offline, Ihr Rezeptbuch, Ihre Menüpläne und der Import aus Videos, Websites, Fotos und PDFs",
     "contact": "Eine Frage, eine Idee oder ein Problem mit der App? Schreiben Sie mir: <br>{email}",
     "faq": [
       {
         "q": "Wo fange ich an?",
-        "a": "Fait-tout hat vier Registerkarten. „Rezepte“ enthält die 1.233 Rezepte, die mit der App geliefert werden und ohne Internetverbindung lesbar sind. „Favoriten“ speichert diejenigen, die Ihnen gefallen. „Meine Rezepte“ verwaltet die Rezepte, die Sie schreiben, kopieren oder aus einem Video importieren. „Einkäufe“ ist Ihre Einkaufsliste."
+        "a": "Fait-tout hat fünf Tabs. Unter „Rezepte“ finden Sie die 1.233 Rezepte, die mit der App geliefert werden und ohne Verbindung lesbar sind. „Favoriten“ bewahrt die Rezepte auf, die Sie mögen. „Menüpläne“ plant die Mahlzeiten der Woche (mit Fait-tout Pro). Unter „Meine Rezepte“ liegen die Rezepte, die Sie schreiben, kopieren oder importieren. „Einkäufe“ ist Ihre Einkaufsliste."
       },
       {
         "q": "Wie finde ich ein Rezept?",
@@ -17,7 +17,7 @@
       },
       {
         "q": "Was ist der Kochmodus?",
-        "a": "Berühren Sie „Kochen beginnen“ bei einem Rezept: Die Schritte werden nacheinander groß angezeigt, mit „Weiter“ und „Zurück“. Der Bildschirm bleibt während des Kochmodus eingeschaltet, damit Sie ihn nicht mit mehligen Händen berühren müssen."
+        "a": "Tippen Sie bei einem Rezept auf „Kochen beginnen“: Die Schritte erscheinen einzeln und groß, mit „Weiter“ und „Zurück“. Der Bildschirm bleibt an, solange der Kochmodus geöffnet ist, damit Sie ihn nicht mit mehligen Händen berühren müssen. Nennt ein Schritt eine Dauer („35 Min. garen“), startet die Taste „Timer“ sie."
       },
       {
         "q": "Wie funktioniert die Einkaufsliste?",
@@ -29,7 +29,7 @@
       },
       {
         "q": "Wie importiere ich ein Rezept aus einem TikTok- oder Instagram-Video?",
-        "a": "Am einfachsten: Berühren Sie in TikTok, Instagram oder Safari „Teilen“, dann „Fait-tout“. Wenn Fait-tout nicht angezeigt wird, scrollen Sie die App-Leiste bis zu „Mehr“; in TikTok wählen Sie zunächst die Option, die das iPhone-Teilen-Menü öffnet (häufig „Mehr“ oder „Andere“). Öffnen Sie dann Fait-tout: Das Rezept wird gelesen und als Entwurf geöffnet. Sie können auch den Video-Link kopieren und im Tab „Meine Rezepte“ „Aus einem Video importieren“ berühren, den Link einfügen und „Beitrag importieren“ auswählen. Prüfen Sie den Entwurf immer vor dem Speichern: Er wird automatisch ausgefüllt und kann Fehler enthalten. Importierte Rezepte werden im Ordner „Aus Videos importiert“ gespeichert, zusammen mit dem Link zum ursprünglichen Video."
+        "a": "Am einfachsten: Tippen Sie in TikTok, Instagram oder Safari auf Teilen und dann auf Fait-tout. Erscheint Fait-tout nicht, scrollen Sie die App-Reihe bis zu „Mehr“; in TikTok wählen Sie zuerst die Option, die das Teilen-Menü des iPhone öffnet (oft „Mehr“ oder „Andere“). Öffnen Sie danach Fait-tout: Das Rezept wird gelesen und als Entwurf geöffnet. Sie können auch den Link des Videos kopieren, dann unter „Meine Rezepte“ auf „Rezept importieren“ tippen, den Link einfügen und auf „Rezept importieren“ tippen. Prüfen Sie den Entwurf immer, bevor Sie ihn sichern: Er wird automatisch ausgefüllt und kann Fehler enthalten. Importierte Rezepte werden unter „Aus Videos importiert“ abgelegt, mit dem Link zum Originalvideo."
       },
       {
         "q": "Der Import hat nichts gefunden oder das Rezept ist unvollständig. Warum?",
@@ -40,15 +40,43 @@
         "a": "Ja: Tippen Sie im Importbildschirm auf „Video auswählen“. Fait-tout liest den auf dem Bildschirm angezeigten Text und hört, was gesagt wird, direkt auf dem Gerät. Beim ersten Gebrauch fragt iOS um Erlaubnis für die Spracherkennung; ohne diese wird nur der Bildschirmtextr gelesen. Wenn Ihr Gerät die Sprache in der Video-Sprache offline nicht erkennen kann, werden die Worte nicht transkribiert."
       },
       {
+        "q": "Kann ich ein Rezept von einer Kochwebsite importieren?",
+        "a": "Ja. Tippen Sie in Safari oder in der App der Website auf Teilen und dann auf Fait-tout, oder kopieren Sie den Link der Seite und fügen Sie ihn in „Rezept importieren“ ein. Die meisten Rezept-Websites beschreiben das Rezept für Suchmaschinen direkt in der Seite: Fait-tout liest daraus Titel, Portionen, Zeiten, Zutaten, Schritte und Foto. Liefert die Seite diese Beschreibung nicht, kopieren Sie ihren Text und fügen Sie ihn im Bereich „Text“ ein."
+      },
+      {
+        "q": "Wie importiere ich ein Rezept per Foto oder PDF?",
+        "a": "Tippen Sie unter „Rezept importieren“ auf „Seite scannen“, um eine Kochbuchseite oder eine handgeschriebene Karte zu fotografieren (die Seite wird automatisch zugeschnitten), auf „Fotos auswählen“ für Fotos oder Screenshots oder auf „PDF auswählen“. Aus Dateien oder Mail können Sie ein PDF auch an Fait-tout teilen. Der Text wird auf dem Gerät gelesen, auch bei einem gescannten PDF; eine zweispaltige Seite wird Spalte für Spalte gelesen. Prüfen Sie den Entwurf: Schwer lesbare Handschrift kann falsch erkannt werden."
+      },
+      {
+        "q": "Wie funktionieren die Timer?",
+        "a": "Im Kochmodus wird jede im Schritt genannte Dauer zu einer Taste „Timer“. Die verbleibende Zeit wird oben auf dem Bildschirm angezeigt, mit „Pause“ und „Stopp“. Sie bleibt auf dem Sperrbildschirm und in der Dynamic Island sichtbar, und am Ende ertönt eine Mitteilung, auch wenn die App geschlossen ist. Bei der ersten Verwendung fragt iOS nach der Erlaubnis, Mitteilungen zu senden."
+      },
+      {
+        "q": "Gibt es ein Widget und Siri-Kurzbefehle?",
+        "a": "Ja. Das Widget „Idee des Tages“ zeigt jeden Tag ein Rezept aus dem Katalog; tippen Sie darauf, um es zu öffnen. Ihre Rezepte und die des Katalogs erscheinen auch in der Spotlight-Suche des iPhone. Mit Siri oder der App „Kurzbefehle“ können Sie nach der Idee des Tages fragen, ein Rezept öffnen oder seine Zutaten zur Einkaufsliste hinzufügen, zum Beispiel „Rezeptidee mit Fait-tout“."
+      },
+      {
+        "q": "Was ist Fait-tout Pro?",
+        "a": "Ein einmaliger Kauf ohne Abo, der die Menüpläne der Woche und die iCloud-Synchronisierung hinzufügt. Der Katalog, die Importe, der Kochmodus, die Timer und die Einkaufsliste bleiben kostenlos. Der Kauf wird mit Ihrer Familie geteilt, wenn die Familienfreigabe aktiviert ist. Tippen Sie auf einem neuen Gerät auf der Seite von Fait-tout Pro, die über den Tab Menüpläne oder den Bildschirm „Über“ erreichbar ist, auf „Käufe wiederherstellen“."
+      },
+      {
+        "q": "Wie funktionieren die Menüpläne der Woche?",
+        "a": "Tippen Sie im Tab Menüpläne unter einem Tag auf „Zum Mittagessen hinzufügen“ oder „Zum Abendessen hinzufügen“ und wählen Sie ein Rezept; Sie können bei einem Rezept auch auf „Mehr“ und dann auf „Zum Menüplan hinzufügen“ tippen. Stellen Sie die Portionszahl jeder Mahlzeit ein. Die Warenkorb-Taste sendet alle Zutaten der angezeigten Woche mit den an die Portionen angepassten Mengen an die Einkaufsliste."
+      },
+      {
+        "q": "Wie synchronisiere ich mein iPhone und mein iPad?",
+        "a": "Mit Fait-tout Pro ist die iCloud-Synchronisierung standardmäßig aktiviert: Ihre Rezepte und deren Fotos, Ihre Favoriten, Ihre Menüpläne und Ihre Einkaufsliste wechseln mit demselben iCloud-Account von einem Gerät zum anderen. In den Geräteeinstellungen muss iCloud Drive aktiviert sein. Sie können die Synchronisierung im Bildschirm „Über“ ausschalten. Wird dasselbe Rezept auf zwei Geräten geändert, gilt die neueste Änderung."
+      },
+      {
         "q": "Woher stammen die Rezepte im Katalog?",
         "a": "Aus dem „Kochbuch“ von Wikilivres, geschrieben von ehrenamtlichen Autoren und unter der Lizenz CC BY-SA 4.0 veröffentlicht. Die Fotos stammen aus Wikimedia Commons, nur wenn ihre Lizenz dies erlaubt. Jedes Rezept nennt seine Quelle und den Fotografen; „Originalseite anzeigen“ öffnet die Wikilivres-Seite. Die Rezepte sind auf Französisch verfasst; in anderen Sprachen handelt es sich um automatische Übersetzungen: Bei Zweifeln hat die Originalseite Vorrang."
       },
       {
         "q": "Wo werden meine Daten gespeichert, und was passiert, wenn ich mein iPhone wechsle?",
-        "a": "Ihre Rezepte, Favoriten und Ihre Einkaufsliste sind ausschließlich auf Ihrem Gerät gespeichert; es gibt kein Konto und keinen Server. Sie sind Teil der iCloud- oder Computer-Sicherung Ihres Geräts: Wenn Sie diese Sicherung auf einem neuen iPhone wiederherstellen, werden sie wiederhergestellt. Das Löschen der App löscht sie."
+        "a": "Ihre Rezepte, Favoriten, Menüpläne und Ihre Einkaufsliste werden auf Ihrem Gerät gespeichert; es gibt weder Account noch Server. Sie sind Teil des iCloud-Backups oder des lokalen Backups des Geräts: Wird dieses Backup auf einem neuen iPhone wiederhergestellt, sind sie wieder da. Mit Fait-tout Pro und der iCloud-Synchronisierung finden Sie sie auch auf Ihren anderen Geräten. Beim Löschen der App werden sie vom Gerät entfernt."
       }
     ],
-    "privacy_summary": "Fait-tout sammelt keine Daten. Was Sie in der App speichern, bleibt auf Ihrem iPhone oder iPad."
+    "privacy_summary": "Fait-tout erhebt keinerlei Daten. Was Sie in der App speichern, bleibt auf Ihrem iPhone oder iPad und in Ihrer iCloud, wenn Sie die Synchronisierung aktivieren."
   },
   "privacy": {
     "sections": [
@@ -56,21 +84,25 @@
         "h": "Kurz gesagt",
         "blocks": [
           {
-            "p": "Fait-tout sammelt keine Daten. Was Sie in der App speichern, bleibt auf Ihrem iPhone oder iPad."
+            "p": "Fait-tout erhebt keinerlei Daten. Was Sie in der App speichern, bleibt auf Ihrem iPhone oder iPad und in Ihrer iCloud, wenn Sie die Synchronisierung aktivieren."
           },
           {
             "ul": [
               "Kein Konto, keine Werbung, kein Tracking: Die App enthält weder Analyse- noch Werbeinstrumente und identifiziert Sie auf keine Weise.",
-              "Die Rezepte im Katalog sind in der App enthalten: zum Lesen ist keine Verbindung erforderlich."
+              "Die Rezepte im Katalog sind in der App enthalten: zum Lesen ist keine Verbindung erforderlich.",
+              "Der Kauf von Fait-tout Pro wird von Apple abgewickelt: Die App erfährt nur, ob er aktiv ist, niemals Ihre Zahlungsinformationen."
             ]
           }
         ]
       },
       {
-        "h": "Ihre Rezepte, Favoriten und Einkäufe",
+        "h": "Ihre Rezepte, Favoriten, Menüpläne und Einkäufe",
         "blocks": [
           {
-            "p": "Ihre Rezepte, ihre Fotos, Ihre Favoriten und Ihre Einkaufsliste werden im privaten Speicher der App auf Ihrem Gerät gespeichert. Sie werden an niemanden weitergegeben, nicht einmal an den Entwickler."
+            "p": "Ihre Rezepte, deren Fotos, Ihre Favoriten, Ihre Menüpläne und Ihre Einkaufsliste werden im privaten Speicher der App auf Ihrem Gerät gespeichert. Sie werden an niemanden übermittelt, nicht einmal an den Entwickler."
+          },
+          {
+            "p": "Ist mit Fait-tout Pro die iCloud-Synchronisierung aktiviert, wird eine Kopie dieser Daten im iCloud-Drive-Bereich der App auf Ihrem eigenen iCloud-Account abgelegt, damit sie von einem Gerät zum anderen wechseln. Es gelten die Datenschutzbestimmungen von Apple; der Entwickler hat keinen Zugriff darauf. Sie können die Synchronisierung im Bildschirm „Über“ ausschalten."
           },
           {
             "p": "Das Löschen der App löscht diese Daten. Sie können in den iCloud- oder Computer-Sicherungen Ihres Geräts enthalten sein, die Sie selbst in den Einstellungen von Apple verwalten."
@@ -78,21 +110,35 @@
         ]
       },
       {
-        "h": "Aus TikTok oder Instagram importieren",
+        "h": "Import aus TikTok, Instagram oder von einer Kochwebsite",
         "blocks": [
           {
             "p": "Wenn Sie einen Link zu einem TikTok- oder Instagram-Beitrag teilen oder einfügen, lädt die App die öffentliche Seite dieses Beitrags und das zugehörige Bild direkt von TikTok oder Instagram herunter, wie es ein Webbrowser tun würde, um die Legende und Untertitel zu lesen. TikTok oder Instagram erhalten daher diese Anfrage mit Ihrer IP-Adresse gemäß ihren eigenen Datenschutzrichtlinien. Es wird keine weitere Information gesendet, und nichts geht über den Entwickler. Die Video-Datei selbst wird niemals heruntergeladen."
           },
           {
-            "p": "Ein von Fait-tout geteilter Link wird auf dem Gerät bis zur Öffnung der App gespeichert und danach gelöscht."
+            "p": "Ebenso lädt die App beim Import des Links einer Kochwebsite diese Seite und das Rezeptfoto direkt von der Website herunter, die die Anfrage und die IP-Adresse Ihrer Verbindung gemäß ihren eigenen Richtlinien erhält."
+          },
+          {
+            "p": "Der an Fait-tout geteilte Link oder das geteilte PDF wird auf dem Gerät aufbewahrt, bis die App geöffnet wird, und dann gelöscht."
           }
         ]
       },
       {
-        "h": "Videos aus der Fotobibliothek und Spracherkennung",
+        "h": "Videos, Fotos, PDFs und Kamera",
         "blocks": [
           {
             "p": "Wenn Sie ein Video auswählen, hat die App Zugriff nur auf dieses Video. Der auf dem Bildschirm angezeigte Text wird und die Sprache wird ausschließlich auf dem Gerät erkannt: das Video, sein Bild und sein Ton werden nirgendwohin gesendet. Wenn Ihr Gerät Apple Intelligence unterstützt, kann diese ebenfalls auf dem Gerät helfen, das Rezept zu erstellen."
+          },
+          {
+            "p": "Ebenso hat die App nur Zugriff auf die Fotos oder das PDF, die Sie auswählen. Die Kamera wird nur verwendet, wenn Sie auf „Seite scannen“ tippen. Der Text wird auf dem Gerät gelesen, und die Bilder werden nirgendwohin gesendet."
+          }
+        ]
+      },
+      {
+        "h": "Timer, Widget und Suche",
+        "blocks": [
+          {
+            "p": "Timer sind auf dem Gerät geplante Mitteilungen. Das Widget und die iPhone-Suche verwenden auf dem Gerät vorbereitete Daten (Rezepttitel und Fotos); es wird nichts gesendet."
           }
         ]
       },

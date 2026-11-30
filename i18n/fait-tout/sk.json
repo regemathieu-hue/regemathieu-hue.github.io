@@ -1,11 +1,11 @@
 {
   "support": {
-    "subtitle": "Recepty bez pripojenia, váš kuchynský záznamník a import z videí s kuchynskými receptami",
+    "subtitle": "Recepty offline, vaša kuchárka, jedálničky a import z videí, webov, fotiek a súborov PDF",
     "contact": "Máte otázku, nápad alebo problém s aplikáciou? Napíšte mi: <br>{email}",
     "faq": [
       {
         "q": "Kde začať?",
-        "a": "Fait-tout má štyri karty. „Recepty“ obsahuje 1 233 receptov dodaných s aplikáciou, čitateľných bez pripojenia. „Obľúbené“ si uchováva tie, ktoré máte rád. „Moje recepty“ ukladá recepty, ktoré napíšete, skopírujete alebo importujete z videa. „Nákupný zoznam“ je váš nákupný zoznam."
+        "a": "Fait-tout má päť kariet. „Recepty“ obsahujú 1 233 receptov dodávaných s aplikáciou, ktoré možno čítať bez pripojenia. „Obľúbené“ uchovávajú tie, ktoré sa vám páčia. „Jedálničky“ plánujú jedlá na týždeň (s Fait-tout Pro). „Moje recepty“ zhromažďujú recepty, ktoré píšete, kopírujete alebo importujete. „Nákupný zoznam“ je váš zoznam nákupov."
       },
       {
         "q": "Ako nájsť recept?",
@@ -17,7 +17,7 @@
       },
       {
         "q": "Čo je režim vařenia?",
-        "a": "Stlačte „Začať vařiť“ na recepte: kroky sa zobrazia postupne, veľkými písmami, s tlačidlami „Ďalšie“ a „Späť“. Obrazovka zostane zapnutá, kým je režim vařenia otvorený, aby ste nemuseli dotýkať obrazovky plnými rukami od múky."
+        "a": "Ťuknite pri recepte na „Začať vařiť“: kroky sa zobrazujú jeden po druhom, veľkým písmom, s tlačidlami „Ďalšie“ a „Späť“. Displej zostáva rozsvietený, kým je režim varenia otvorený, takže sa ho nemusíte dotýkať rukami od múky. Keď krok uvádza čas („piecť 35 min“), tlačidlo „Časovač“ ho spustí."
       },
       {
         "q": "Ako funguje nákupný zoznam?",
@@ -29,7 +29,7 @@
       },
       {
         "q": "Ako importovať recept z videa na TikTok alebo Instagram?",
-        "a": "Najjednoduchšie: v aplikáciách TikTok, Instagram alebo Safari stlačte „Zdieľať“, potom „Fait-tout“. Ak sa Fait-tout nezobrazí, posuňte riadok aplikácií až k „Viac“; v TikToku najprv vyberte možnosť, ktorá otvorí menu zdieľania iPhone (často „Viac“ alebo „Iné“). Potom otvorte Fait-tout: recept sa prečíta a otvorí sa ako návrh. Môžete tiež skopírovať odkaz videa, potom na karte Moje recepty stlačte „Importovať z videa“, vložiť ho a stlačiť „Importovať príspevok“. Pred uložením vždy prečítajte návrh: vyplní sa automaticky a môže obsahovať chyby. Importované recepty sú uložené v kategórii „Importované z videí“ spolu s odkazom na pôvodné video."
+        "a": "Najjednoduchšie je v TikToku, Instagrame alebo Safari ťuknúť na Zdieľať a potom na Fait-tout. Ak sa Fait-tout nezobrazuje, prejdite v riadku aplikácií na „Viac“; v TikToku najprv zvoľte možnosť, ktorá otvorí ponuku zdieľania iPhonu (často „Viac“ alebo „Iné“). Potom otvorte Fait-tout: recept sa načíta a otvorí sa ako koncept. Môžete tiež skopírovať odkaz na video, v Moje recepty ťuknúť na „Importovať recept“, odkaz vložiť a ťuknúť na „Importovať recept“. Koncept si vždy prečítajte pred uložením: vypĺňa sa automaticky a môže obsahovať chyby. Importované recepty sa ukladajú do „Importované z videí“ s odkazom na pôvodné video."
       },
       {
         "q": "Import neprišiel k žiadnemu výsledku alebo je recept neúplný, prečo?",
@@ -40,15 +40,43 @@
         "a": "Áno: na obrazovke importu stlačte „Vybrať video“. Fait-tout číta text zobrazený na obrazovke a poslúcha, čo sa hovorí, priamo na zariadení. Pri prvom použití požaduje iOS povolenie pre rozpoznávanie reči; bez neho sa číta len text na obrazovke. Ak váš zariadenie nedokáže rozpoznať reč offline v jazyku videa, reč sa neprevedie."
       },
       {
+        "q": "Môžem importovať recept z kuchárskeho webu?",
+        "a": "Áno. V Safari alebo v aplikácii webu ťuknite na Zdieľať a potom na Fait-tout, alebo skopírujte odkaz na stránku a vložte ho do „Importovať recept“. Väčšina webov s receptami opisuje recept v stránke pre vyhľadávače: Fait-tout z nej načíta názov, počet porcií, časy, suroviny, kroky a fotku. Ak stránka tento opis neposkytuje, skopírujte jej text a vložte ho do časti „Text“."
+      },
+      {
+        "q": "Ako importovať recept z fotky alebo z PDF?",
+        "a": "V „Importovať recept“ ťuknite na „Skenovať stránku“ na odfotenie stránky knihy alebo ručne písaného lístka (stránka sa orezáva sama), na „Vybrať fotky“ pre fotky alebo snímky obrazovky, alebo na „Vybrať PDF“. Zo Súborov alebo z Mailu môžete tiež zdieľať PDF do Fait-tout. Text sa číta v zariadení, aj z naskenovaného PDF; stránka v dvoch stĺpcoch sa číta stĺpec po stĺpci. Koncept si prečítajte: ťažko čitateľné písmo môže byť prečítané chybne."
+      },
+      {
+        "q": "Ako fungujú časovače?",
+        "a": "V režime varenia sa každý čas napísaný v kroku zmení na tlačidlo „Časovač“. Zostávajúci čas sa zobrazuje v hornej časti displeja s tlačidlami „Pozastaviť“ a „Zastaviť“. Zostáva viditeľný na uzamknutej obrazovke a v Dynamic Island a na konci zazvoní oznámenie, aj keď je aplikácia zatvorená. Pri prvom použití iOS požiada o povolenie posielať oznámenia."
+      },
+      {
+        "q": "Je k dispozícii widget a skratky Siri?",
+        "a": "Áno. Widget „Tip dňa“ každý deň ukáže jeden recept z katalógu; ťuknutím ho otvoríte. Vaše recepty aj recepty z katalógu sa zobrazujú aj vo vyhľadávaní na iPhone. So Siri alebo aplikáciou Skratky môžete požiadať o tip dňa, otvoriť recept alebo pridať jeho suroviny do nákupov, napríklad „Tip na recept s Fait-tout“."
+      },
+      {
+        "q": "Čo je Fait-tout Pro?",
+        "a": "Jednorazový nákup bez predplatného, ktorý pridáva týždenné jedálničky a synchronizáciu cez iCloud. Katalóg, importy, režim varenia, časovače a nákupný zoznam zostávajú zadarmo. Nákup sa zdieľa s vašou rodinou, ak je zapnuté Zdieľanie s rodinou. Na novom zariadení ťuknite na stránke Fait-tout Pro na „Obnoviť nákupy“; stránka je dostupná z karty Jedálničky alebo z obrazovky O aplikácii."
+      },
+      {
+        "q": "Ako fungujú týždenné jedálničky?",
+        "a": "Na karte Jedálničky ťuknite pod dňom na „Pridať k obedu“ alebo „Pridať k večeri“ a vyberte recept; môžete tiež pri recepte ťuknúť na „Viac“ a potom na „Pridať do jedálničkov“. Nastavte počet porcií každého jedla. Tlačidlo košíka pošle všetky suroviny zobrazeného týždňa do nákupného zoznamu s množstvami upravenými podľa porcií."
+      },
+      {
+        "q": "Ako synchronizovať iPhone a iPad?",
+        "a": "S Fait-tout Pro je synchronizácia cez iCloud zapnutá automaticky: vaše recepty a ich fotky, obľúbené, jedálničky a nákupný zoznam sa prenášajú medzi zariadeniami na rovnakom účte iCloud. V nastaveniach zariadenia musí byť zapnutý iCloud Drive. Synchronizáciu môžete vypnúť na obrazovke O aplikácii. Keď sa rovnaký recept zmení na dvoch zariadeniach, platí najnovšia zmena."
+      },
+      {
         "q": "Od kde pochádzajú recepty zo katalógu?",
         "a": "Z „Kuchynského knihy“ Wikilivres, napísanej dobrovoľníkmi a zverejnené pod licenciou CC BY-SA 4.0. Fotografie pochádzajú z Wikimedia Commons, len keď ich licencia to umožňuje. Každý recept uvádza svoju zdrojovú stránku a autora fotky; „Zobraziť pôvodnú stránku“ otvorí stránku Wikilivres. Recepty sú napísané po francúzsky; v iných jazykoch sú preložené automaticky: pri pochybnostiach má prednosť pôvodná stránka."
       },
       {
         "q": "Kde sú uložené moje dáta a čo sa stane, ak si vymeníte iPhone?",
-        "a": "Vaše recepty, obľúbené položky a nákupný zoznam sú uložené len na vašom zariadení; žiadny účet ani server. Sú súčasťou zálohy iCloud alebo počítača: obnovíte-li túto zálohu na novom iPhone, vrátia sa späť. Odstránením aplikácie sa všetko zmazú."
+        "a": "Vaše recepty, obľúbené, jedálničky a nákupný zoznam sú uložené vo vašom zariadení; nie je tu žiadny účet ani server. Sú súčasťou zálohy iCloud alebo miestnej zálohy zariadenia: obnovenie tejto zálohy na novom iPhone ich vráti. S Fait-tout Pro a synchronizáciou cez iCloud ich nájdete aj na ďalších zariadeniach. Zmazanie aplikácie ich zo zariadenia odstráni."
       }
     ],
-    "privacy_summary": "Fait-tout nezbiera žiadne údaje. To, čo si uložíte v aplikácii, zostane na vašom iPhone alebo iPad."
+    "privacy_summary": "Fait-tout nezhromažďuje žiadne údaje. To, čo v aplikácii uložíte, zostáva na vašom iPhone alebo iPade a vo vašom iCloude, ak synchronizáciu zapnete."
   },
   "privacy": {
     "sections": [
@@ -56,21 +84,25 @@
         "h": "Krátko povedané",
         "blocks": [
           {
-            "p": "Fait-tout nezbiera žiadne údaje. To, čo si uložíte v aplikácii, zostane na vašom iPhone alebo iPad."
+            "p": "Fait-tout nezhromažďuje žiadne údaje. To, čo v aplikácii uložíte, zostáva na vašom iPhone alebo iPade a vo vašom iCloude, ak synchronizáciu zapnete."
           },
           {
             "ul": [
               "Žiadny účet, žiadne reklamy, žiadne sledovanie: aplikácia neobsahuje žiadne nástroje na analýzu ani reklamy a nepozná vás žiadnym spôsobom.",
-              "Recepty zo zoznamu sú dodané s aplikáciou: prečítanie ich nevyžaduje žiadne pripojenie."
+              "Recepty zo zoznamu sú dodané s aplikáciou: prečítanie ich nevyžaduje žiadne pripojenie.",
+              "Nákup Fait-tout Pro spracúva Apple: aplikácia sa dozvie iba to, či je aktívny, nikdy nie vaše platobné údaje."
             ]
           }
         ]
       },
       {
-        "h": "Vaše recepty, obľúbené a nákupný zoznam",
+        "h": "Vaše recepty, obľúbené, jedálničky a nákupy",
         "blocks": [
           {
-            "p": "Vaše recepty, ich obrázky, obľúbené položky a nákupný zoznam sú uložené v súkromnom úložisku aplikácie na vašom zariadení. Neposielajú sa nikomu, ani vývojárovi."
+            "p": "Vaše recepty, ich fotky, obľúbené, jedálničky a nákupný zoznam sú uložené v súkromnom úložisku aplikácie vo vašom zariadení. Nikomu sa neposielajú, ani vývojárovi."
+          },
+          {
+            "p": "S Fait-tout Pro, ak je zapnutá synchronizácia cez iCloud, sa kópia týchto údajov ukladá do priestoru iCloud Drive aplikácie na vašom vlastnom účte iCloud, aby sa prenášali medzi zariadeniami. Riadi sa zásadami ochrany osobných údajov spoločnosti Apple; vývojár k nej nemá prístup. Synchronizáciu môžete vypnúť na obrazovke O aplikácii."
           },
           {
             "p": "Odstránenie aplikácie zmazanie týchto údajov. Môžu byť súčasťou záloh iCloud alebo počítačových záloh vášho zariadenia, ktoré spravujete sami v nastaveniach Apple."
@@ -78,21 +110,35 @@
         ]
       },
       {
-        "h": "Import z TikTok alebo Instagram",
+        "h": "Import z TikToku, Instagramu alebo kuchárskeho webu",
         "blocks": [
           {
             "p": "Keď zdieľate alebo vložíte odkaz na príspevok TikTok alebo Instagram, aplikácia priamo zo služieb TikTok alebo Instagram stiahne verejnú stránku tohto príspevku a jeho obrázok, ako by to urobil prehliadač, aby sa mohla prečítať legenda a titulky. TikTok alebo Instagram teda dostanú túto požiadavku spolu s IP adresou vášho pripojenia podľa svojich vlastných pravidiel ochrany súkromia. Žiadna ďalšia informácia sa neposielala a nič neprechádza cez vývojára. Video sa nikdy nenačítalo."
           },
           {
-            "p": "Odkaz zdieľaný na Fait-tout je uložený na zariadení, kým sa aplikácia neotvorí, potom sa zmazá."
+            "p": "Rovnako keď importujete odkaz na kuchársky web, aplikácia stiahne túto stránku a fotku receptu priamo z webu, ktorý prijme požiadavku a IP adresu vášho pripojenia podľa svojich vlastných pravidiel."
+          },
+          {
+            "p": "Odkaz alebo PDF zdieľané do Fait-tout sa uchováva v zariadení do otvorenia aplikácie a potom sa zmaže."
           }
         ]
       },
       {
-        "h": "Videá zo fototéky a rozpoznávanie hlasu",
+        "h": "Videá, fotky, PDF a fotoaparát",
         "blocks": [
           {
             "p": "Keď si vyberiete video, aplikácia má prístup iba k tomuto videu. Text na obrazovke sa číta a hlas sa rozpoznáva len na zariadení: video, jeho obrázok a zvuk sa nikam neposielajú. Ak váš zariadenie ponúka Apple Intelligence, môže pomôcť pri zostavení receptu aj tu, na zariadení."
+          },
+          {
+            "p": "Rovnako má aplikácia prístup iba k fotkám alebo PDF, ktoré vyberiete. Fotoaparát sa používa iba vtedy, keď ťuknete na „Skenovať stránku“. Text sa číta v zariadení a obrázky sa nikam neodosielajú."
+          }
+        ]
+      },
+      {
+        "h": "Časovače, widget a vyhľadávanie",
+        "blocks": [
+          {
+            "p": "Časovače sú oznámenia naplánované v zariadení. Widget a vyhľadávanie na iPhone používajú údaje pripravené v zariadení (názvy a fotky receptov); nič sa neodosiela."
           }
         ]
       },

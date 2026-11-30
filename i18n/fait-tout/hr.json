@@ -1,11 +1,11 @@
 {
   "support": {
-    "subtitle": "Recepti bez povezivanja, vaš knjižnjak s receptima i uvoz iz videozapisa o kuvanju",
+    "subtitle": "Recepti izvan mreže, vaša kuharica, jelovnici i uvoz iz videozapisa, web-stranica, fotografija i PDF-ova",
     "contact": "Imate pitanje, ideju ili problem s aplikacijom? Pišite mi:<br>{email}",
     "faq": [
       {
         "q": "Odakle početi?",
-        "a": "Fait-tout ima četiri kartice. „Recepti“ sadrži 1 233 recepta ugrađenih u aplikaciju, dostupnih bez povezivanja. „Omiljene“ čuvaju one koje vam se sviđaju. „Moji recepti“ pohranjuju recepte koje pišete, kopirate ili uvezete s videa. „Popis kupovine“ je vaš popis kupovine."
+        "a": "Fait-tout ima pet kartica. „Recepti” sadrže 1 233 recepta isporučena s aplikacijom, koja se mogu čitati bez veze. „Omiljene” čuvaju one koje volite. „Jelovnici” planiraju obroke za tjedan (uz Fait-tout Pro). „Moji recepti” okupljaju recepte koje pišete, kopirate ili uvozite. „Popis kupovine” je vaš popis za kupnju."
       },
       {
         "q": "Kako pronaći recept?",
@@ -17,7 +17,7 @@
       },
       {
         "q": "Što je način kuvanja?",
-        "a": "Dodirnite „Počni kuvati“ na receptu: koraci se prikazuju jedan po jedan, velikim slovima, s opcijama „Sljedeće“ i „Prethodno“. Zaslon ostaje uključen dok je način kuvanja otvoren, kako biste ga ne morali dodirnuti prljavim rukama."
+        "a": "Dodirnite „Počni kuvati” na receptu: koraci se prikazuju jedan po jedan, velikim slovima, uz „Sljedeće” i „Prethodno”. Zaslon ostaje upaljen dok je način kuhanja otvoren, tako da ga ne morate dodirivati rukama punima brašna. Kad korak navodi trajanje („peći 35 min”), gumb „Mjerač vremena” ga pokreće."
       },
       {
         "q": "Kako funkcionira popis kupovine?",
@@ -29,7 +29,7 @@
       },
       {
         "q": "Kako uvesti recept s TikToka ili Instagrama?",
-        "a": "Najlakše: u TikToku, Instagramu ili Safariu dodirnite „Podijeli“, zatim „Fait-tout“. Ako se „Fait-tout“ ne prikazuje, pomičite red aplikacija do „Više“; u TikToku prvo odaberite opciju koja otvara iPhone-ov izbornik dijeljenja (često „Više“ ili „Ostalo“). Zatim otvorite Fait-tout: recept se pročita i otvori kao nacrt. Možete također kopirati poveznicu videa, zatim na kartici Moji recepti dodirnuti „Uvezi s videa“, zalijepiti je i dodirnuti „Uvezi objavu“. Uvijek provjerite nacrt prije spremanja: automatski se popunjava i može sadržavati pogreške. Uvezeni recepti se pohranjuju u „Uvezeno s videozapisa“, uz poveznicu na izvorni video."
+        "a": "Najjednostavnije: u TikToku, Instagramu ili Safariju dodirnite Podijeli, a zatim Fait-tout. Ako se Fait-tout ne prikazuje, listajte redak s aplikacijama do „Više”; u TikToku prvo odaberite opciju koja otvara iPhoneov izbornik za dijeljenje (često „Više” ili „Ostalo”). Zatim otvorite Fait-tout: recept se pročita i otvara se kao skica. Možete i kopirati poveznicu videozapisa, pa u Moji recepti dodirnuti „Uvezi recept”, zalijepiti je i dodirnuti „Uvezi recept”. Uvijek pročitajte skicu prije spremanja: popunjava se automatski i može sadržavati pogreške. Uvezeni recepti spremaju se u „Uvezeno s videozapisa”, s poveznicom na izvorni videozapis."
       },
       {
         "q": "Uvezi nije pronašao ništa ili je recept nepotpun, zašto?",
@@ -40,15 +40,43 @@
         "a": "Da: na ekranu za uvoz dodirnite „Odaberi video“. Fait-tout čita tekst koji se prikazuje na zaslonu i sluša što se govori, direktno na uređaju. Prvi put kada koristite, iOS traži dopuštenje za prepoznavanje glasa; bez njega čita se samo tekst na zaslonu. Ako vaš uređaj ne može prepoznati govor bez povezanosti u jeziku videa, govor se ne pretvara u tekst."
       },
       {
+        "q": "Mogu li uvesti recept s web-stranice o kuhanju?",
+        "a": "Da. U Safariju ili u aplikaciji stranice dodirnite Podijeli, a zatim Fait-tout, ili kopirajte poveznicu stranice i zalijepite je u „Uvezi recept”. Većina stranica s receptima opisuje recept u samoj stranici za tražilice: Fait-tout iz nje čita naslov, broj porcija, trajanja, sastojke, korake i fotografiju. Ako stranica ne daje taj opis, kopirajte njezin tekst i zalijepite ga u dio „Tekst”."
+      },
+      {
+        "q": "Kako uvesti recept s fotografije ili iz PDF-a?",
+        "a": "U „Uvezi recept” dodirnite „Skeniraj stranicu” za fotografiranje stranice knjige ili rukom pisane kartice (stranica se sama obrezuje), „Odaberite fotografije” za fotografije ili snimke zaslona, ili „Odaberi PDF”. Iz Datoteka ili Maila možete i podijeliti PDF s aplikacijom Fait-tout. Tekst se čita na uređaju, čak i iz skeniranog PDF-a; stranica u dva stupca čita se stupac po stupac. Pročitajte skicu: nečitak rukopis može biti pogrešno pročitan."
+      },
+      {
+        "q": "Kako rade mjerači vremena?",
+        "a": "U načinu kuhanja svako trajanje napisano u koraku postaje gumb „Mjerač vremena”. Preostalo vrijeme prikazuje se na vrhu zaslona, uz „Pauziraj” i „Zaustavi”. Ostaje vidljivo na zaključanom zaslonu i u Dynamic Islandu, a na kraju zvoni obavijest, čak i ako je aplikacija zatvorena. Pri prvom korištenju iOS traži dopuštenje za slanje obavijesti."
+      },
+      {
+        "q": "Postoji li widget i Sirini prečaci?",
+        "a": "Da. Widget „Ideja dana” svaki dan prikazuje jedan recept iz kataloga; dodirnite ga da ga otvorite. Vaši recepti i recepti iz kataloga pojavljuju se i u pretraživanju iPhonea. Uz Siri ili aplikaciju Prečaci možete tražiti ideju dana, otvoriti recept ili dodati njegove sastojke na popis kupovine, na primjer „Ideja za recept s Fait-tout”."
+      },
+      {
+        "q": "Što je Fait-tout Pro?",
+        "a": "Jednokratna kupnja, bez pretplate, koja dodaje tjedne jelovnike i iCloud sinkronizaciju. Katalog, uvozi, način kuhanja, mjerači vremena i popis kupovine ostaju besplatni. Kupnja se dijeli s vašom obitelji ako je uključeno Obiteljsko dijeljenje. Na novom uređaju dodirnite „Vrati kupnje” na stranici Fait-tout Pro, dostupnoj s kartice Jelovnici ili sa zaslona O aplikaciji."
+      },
+      {
+        "q": "Kako rade tjedni jelovnici?",
+        "a": "Na kartici Jelovnici dodirnite „Dodaj na ručak” ili „Dodaj na večeru” ispod dana, a zatim odaberite recept; možete i dodirnuti „Više”, a zatim „Dodaj u jelovnike” na receptu. Postavite broj porcija za svaki obrok. Gumb košarice šalje sve sastojke prikazanog tjedna na popis kupovine, s količinama prilagođenima porcijama."
+      },
+      {
+        "q": "Kako sinkronizirati iPhone i iPad?",
+        "a": "Uz Fait-tout Pro iCloud sinkronizacija je uključena automatski: vaši recepti i njihove fotografije, omiljene, jelovnici i popis kupovine prelaze s jednog uređaja na drugi, na istom iCloud računu. iCloud Drive mora biti uključen u postavkama uređaja. Možete je isključiti na zaslonu O aplikaciji. Kad se isti recept izmijeni na dva uređaja, prevladava najnovija izmjena."
+      },
+      {
         "q": "Odakle dolaze recepti iz kataloga?",
         "a": "Iz „Kuhinjskog književnog sveska“ Wikilivres, napisanog od strane dobrovoljaca i objavljenog pod licencom CC BY-SA 4.0. Slike dolaze s Wikimedia Commons, samo kada njihova dozvola to dopušta. Svaki recept navodi izvor i autora slike; „Pogledaj izvornu stranicu“ otvara Wikilivres stranicu. Recepti su napisani francuski; na drugim jezicima riječ je o automatskim prijevodima: u slučaju sumnje, izvorna stranica ima prednost."
       },
       {
         "q": "Gdje su pohranjene moje podatke, i što se događa ako promijenim iPhone?",
-        "a": "Vaši recepti, omiljene stavke i popis kupovine pohranjuju se samo na vašem uređaju; nema naloga ni poslužitelja. Oni su dio iCloud ili lokalne sigurnosne kopije uređaja: vraćanje te sigurnosne kopije na novi iPhone ih vraća. Brisanje aplikacije briše ih."
+        "a": "Vaši recepti, omiljene, jelovnici i popis kupovine spremljeni su na vašem uređaju; nema računa ni poslužitelja. Dio su iCloud ili lokalne sigurnosne kopije uređaja: vraćanjem te kopije na novi iPhone ponovno ih dobivate. Uz Fait-tout Pro i iCloud sinkronizaciju nalaze se i na vašim drugim uređajima. Brisanje aplikacije briše ih s uređaja."
       }
     ],
-    "privacy_summary": "Fait-tout ne prikuplja nikakve podatke. Ono što spremaš u aplikaciji ostaje na tvom iPhoneu ili iPadu."
+    "privacy_summary": "Fait-tout ne prikuplja nikakve podatke. Ono što spremite u aplikaciju ostaje na vašem iPhoneu ili iPadu i u vašem iCloudu ako uključite sinkronizaciju."
   },
   "privacy": {
     "sections": [
@@ -56,21 +84,25 @@
         "h": "Ukratko",
         "blocks": [
           {
-            "p": "Fait-tout ne prikuplja nikakve podatke. Ono što spremaš u aplikaciji ostaje na tvom iPhoneu ili iPadu."
+            "p": "Fait-tout ne prikuplja nikakve podatke. Ono što spremite u aplikaciju ostaje na vašem iPhoneu ili iPadu i u vašem iCloudu ako uključite sinkronizaciju."
           },
           {
             "ul": [
               "Nema računa, nema reklama, nema praćenja: aplikacija nema alate za analitiku ni reklame i ne identificira te na nikakav način.",
-              "Recepti iz kataloga dostupni su s aplikacijom: čitanje ih ne zahtijeva povezivanje."
+              "Recepti iz kataloga dostupni su s aplikacijom: čitanje ih ne zahtijeva povezivanje.",
+              "Kupnju Fait-tout Pro obrađuje Apple: aplikacija saznaje samo je li aktivna, nikada vaše podatke o plaćanju."
             ]
           }
         ]
       },
       {
-        "h": "Tvoji recepti, omiljene i popis kupovine",
+        "h": "Vaši recepti, omiljene, jelovnici i kupovine",
         "blocks": [
           {
-            "p": "Tvoji recepti, njihove slike, omiljene i popis kupovine pohranjuju se u privatni prostor aplikacije na tvom uređaju. Ne šalju se nikome, čak ni razvijatelju."
+            "p": "Vaši recepti, njihove fotografije, omiljene, jelovnici i popis kupovine spremljeni su u privatnu pohranu aplikacije na vašem uređaju. Ne prosljeđuju se nikome, pa ni razvojniku."
+          },
+          {
+            "p": "Uz Fait-tout Pro, ako je iCloud sinkronizacija uključena, kopija tih podataka sprema se u prostor iCloud Drivea aplikacije, na vašem vlastitom iCloud računu, kako bi prelazili s uređaja na uređaj. Na nju se primjenjuje Appleova politika privatnosti; razvojnik nema pristup. Sinkronizaciju možete isključiti na zaslonu O aplikaciji."
           },
           {
             "p": "Brisanje aplikacije briše ove podatke. Mogu biti uključeni u iCloud ili lokalne sigurnosne kopije tvog uređaja, koje upravljaš sam u postavkama Applea."
@@ -78,21 +110,35 @@
         ]
       },
       {
-        "h": "Uvoz s TikToka ili Instagrama",
+        "h": "Uvoz s TikToka, Instagrama ili web-stranice o kuhanju",
         "blocks": [
           {
             "p": "Kada dijelite ili zalijepite poveznicu na objavu TikToka ili Instagrama, aplikacija preuzima javnu stranicu te objave i njezinu sliku neposredno s TikToka ili Instagrama, kao što bi to učinio preglednik, kako biste pročitali legende i potpise. TikTok ili Instagram tako primaju ovaj zahtjev, uz IP adresu vaše veze, prema svojim pravilima o privatnosti. Nijedna druga informacija se ne šalje, ništa ne prolazi kroz razvojnika. Video se nikad ne preuzima."
           },
           {
-            "p": "Poveznica podijeljena s Fait-tout čuva se na uređaju dok se aplikacija ne otvori, a zatim se briše."
+            "p": "Isto tako, kad uvozite poveznicu web-stranice o kuhanju, aplikacija preuzima tu stranicu i fotografiju recepta izravno sa stranice, koja prima zahtjev i IP adresu vaše veze prema vlastitim pravilima."
+          },
+          {
+            "p": "Poveznica ili PDF podijeljen s aplikacijom Fait-tout čuva se na uređaju do otvaranja aplikacije, a zatim se briše."
           }
         ]
       },
       {
-        "h": "Videi iz galerije i prepoznavanje glasa",
+        "h": "Videozapisi, fotografije, PDF-ovi i kamera",
         "blocks": [
           {
             "p": "Kada odaberete video, aplikacija može pristupiti samo tom videu. Tekst na ekranu čita se i govor prepoznaje isključivo na uređaju: video, njegova slika i zvuk se nigdje ne šalju. Ako vaš uređaj nudi Apple Intelligence, ona može pomoći u sastavljanju recepta, također na uređaju."
+          },
+          {
+            "p": "Isto tako, aplikacija ima pristup samo fotografijama ili PDF-u koje odaberete. Kamera se koristi samo kad dodirnete „Skeniraj stranicu”. Tekst se čita na uređaju, a slike se nigdje ne šalju."
+          }
+        ]
+      },
+      {
+        "h": "Mjerači vremena, widget i pretraživanje",
+        "blocks": [
+          {
+            "p": "Mjerači vremena su obavijesti zakazane na uređaju. Widget i pretraživanje iPhonea koriste podatke pripremljene na uređaju (naslove i fotografije recepata); ništa se ne šalje."
           }
         ]
       },

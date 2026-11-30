@@ -1,11 +1,11 @@
 {
   "support": {
-    "subtitle": "Przepisy offline, Twój katalog przepisów i import z filmów kulinarnych",
+    "subtitle": "Przepisy offline, Twoja książka kucharska, jadłospisy i import z filmów, stron internetowych, zdjęć i plików PDF",
     "contact": "Masz pytanie, pomysł lub problem z aplikacją? Napisz mi:<br>{email}",
     "faq": [
       {
         "q": "Od czego zacząć?",
-        "a": "Fait-tout ma cztery karty. „Przepisy” zawiera 1 233 przepisy dostarczone razem z aplikacją, dostępne bez połączenia internetowego. „Ulubione” przechowuje te, które lubisz. „Moje przepisy” przechowuje przepisy, które piszesz, kopiujesz lub importujesz z filmu. „Zakupy” to Twoja lista zakupów."
+        "a": "Fait-tout ma pięć zakładek. „Przepisy” zawiera 1 233 przepisy dołączone do aplikacji, dostępne bez połączenia. „Ulubione” przechowuje te, które Ci się podobają. „Jadłospisy” planują posiłki na cały tydzień (z Fait-tout Pro). „Moje przepisy” gromadzą przepisy, które piszesz, kopiujesz lub importujesz. „Zakupy” to Twoja lista zakupów."
       },
       {
         "q": "Jak znaleźć przepis?",
@@ -17,7 +17,7 @@
       },
       {
         "q": "Co to jest tryb gotowania?",
-        "a": "Dotknij „Gotuj teraz” w przepisie: kroki pojawiają się jeden po drugim, dużymi literami, z opcjami „Dalej” i „Poprzednie”. Ekran pozostaje włączony, dopóki tryb gotowania jest otwarty, aby nie musiałś go dotykać mokrymi lub zapachnymi rękami."
+        "a": "Dotknij „Gotuj teraz” w przepisie: kroki wyświetlają się jeden po drugim, dużą czcionką, z przyciskami „Dalej” i „Poprzednie”. Ekran pozostaje włączony, dopóki tryb gotowania jest otwarty, więc nie musisz go dotykać rękami całymi w mące. Gdy krok podaje czas („piec 35 min”), przycisk „Minutnik” go uruchamia."
       },
       {
         "q": "Jak działa lista zakupów?",
@@ -29,7 +29,7 @@
       },
       {
         "q": "Jak zaimportować przepis z filmu TikTok lub Instagram?",
-        "a": "Najprościej: w aplikacji TikTok, Instagram lub Safari dotknij „Udostępnij”, a następnie „Fait-tout”. Jeśli „Fait-tout” nie pojawia się na liście, przesuń w lewo, aż zobaczysz opcję „Więcej”; w TikTok najpierw wybierz opcję otwierającą menu udostępniania iPhone’a (często „Więcej” lub „Inne”). Następnie otwórz „Fait-tout”: przepis zostanie przeczytany i otwarty jako szkic. Możesz też skopiować link do filmu, a następnie na karcie „Moje przepisy” dotknąć „Zaimportuj z filmu”, wkleić link i dotknąć „Importuj post”. Zawsze sprawdź szkic przed zapisaniem: jest wypełniany automatycznie i może zawierać błędy. Zaimportowane przepisy są przechowywane w sekcji „Zaimportowane z filmów”, razem z linkiem do oryginalnego filmu."
+        "a": "Najprościej: w TikToku, Instagramie lub Safari dotknij Udostępnij, a potem Fait-tout. Jeśli Fait-tout się nie pojawia, przewiń wiersz z aplikacjami do „Więcej”; w TikToku najpierw wybierz opcję otwierającą menu udostępniania iPhone'a (często „Więcej” lub „Inne”). Następnie otwórz Fait-tout: przepis zostanie odczytany i otworzy się jako szkic. Możesz też skopiować link do filmu, a potem w sekcji Moje przepisy dotknąć „Importuj przepis”, wkleić go i dotknąć „Importuj przepis”. Zawsze przeczytaj szkic przed zapisaniem: jest wypełniany automatycznie i może zawierać błędy. Zaimportowane przepisy trafiają do „Zaimportowane z filmów”, z linkiem do oryginalnego filmu."
       },
       {
         "q": "Importowanie nic nie znalazło lub przepis jest niepełny. Dlaczego?",
@@ -40,15 +40,43 @@
         "a": "Tak: na ekranie importu dotknij „Wybierz wideo”. Fait-tout czyta tekst wyświetlany na ekranie i słucha tego, co mówi się bezpośrednio na urządzeniu. Po raz pierwszy iOS poprosi o zgodę na rozpoznawanie mowy; bez niej czytane będzie tylko tekst na ekranie. Jeśli Twój telefon nie potrafi rozpoznać mowy offline w języku wideo, słowa nie zostaną przekształcone na tekst."
       },
       {
+        "q": "Czy mogę zaimportować przepis ze strony kulinarnej?",
+        "a": "Tak. W Safari lub w aplikacji danej strony dotknij Udostępnij, a potem Fait-tout, albo skopiuj link do strony i wklej go w „Importuj przepis”. Większość stron z przepisami opisuje przepis w kodzie strony dla wyszukiwarek: Fait-tout odczytuje z niego tytuł, liczbę porcji, czasy, składniki, kroki i zdjęcie. Jeśli strona nie podaje takiego opisu, skopiuj jej tekst i wklej go w części „Tekst”."
+      },
+      {
+        "q": "Jak zaimportować przepis ze zdjęcia lub z pliku PDF?",
+        "a": "W „Importuj przepis” dotknij „Skanuj stronę”, aby sfotografować stronę książki lub odręcznie napisaną kartkę (strona jest przycinana automatycznie), „Wybierz zdjęcia” dla zdjęć lub zrzutów ekranu albo „Wybierz PDF”. Z aplikacji Pliki lub Mail możesz też udostępnić plik PDF do Fait-tout. Tekst jest odczytywany na urządzeniu, także w zeskanowanym pliku PDF; strona w dwóch kolumnach jest czytana kolumna po kolumnie. Przeczytaj szkic: trudne do odczytania pismo może zostać źle rozpoznane."
+      },
+      {
+        "q": "Jak działają minutniki?",
+        "a": "W trybie gotowania każdy czas zapisany w kroku staje się przyciskiem „Minutnik”. Pozostały czas wyświetla się u góry ekranu, z przyciskami „Wstrzymaj” i „Zatrzymaj”. Pozostaje widoczny na ekranie blokady i w Dynamic Island, a po zakończeniu rozlega się powiadomienie, nawet jeśli aplikacja jest zamknięta. Przy pierwszym użyciu iOS prosi o zgodę na wysyłanie powiadomień."
+      },
+      {
+        "q": "Czy jest widżet i skróty Siri?",
+        "a": "Tak. Widżet „Pomysł dnia” pokazuje codziennie jeden przepis z katalogu; dotknij go, aby go otworzyć. Twoje przepisy i przepisy z katalogu pojawiają się też w wyszukiwarce iPhone'a. Z Siri lub aplikacją Skróty możesz poprosić o pomysł dnia, otworzyć przepis lub dodać jego składniki do zakupów, na przykład „Pomysł na przepis z Fait-tout”."
+      },
+      {
+        "q": "Czym jest Fait-tout Pro?",
+        "a": "To jednorazowy zakup, bez subskrypcji, który dodaje jadłospisy tygodniowe i synchronizację iCloud. Katalog, importy, tryb gotowania, minutniki i lista zakupów pozostają bezpłatne. Zakup jest udostępniany rodzinie, jeśli włączone jest Udostępnianie rodzinne. Na nowym urządzeniu dotknij „Przywróć zakupy” na stronie Fait-tout Pro, dostępnej z zakładki Jadłospisy lub z ekranu O aplikacji."
+      },
+      {
+        "q": "Jak działają jadłospisy tygodniowe?",
+        "a": "W zakładce Jadłospisy dotknij „Dodaj do obiadu” lub „Dodaj do kolacji” pod danym dniem, a potem wybierz przepis; możesz też dotknąć „Więcej”, a następnie „Dodaj do jadłospisów” w przepisie. Ustaw liczbę porcji każdego posiłku. Przycisk koszyka wysyła wszystkie składniki wyświetlanego tygodnia na listę zakupów, z ilościami dopasowanymi do porcji."
+      },
+      {
+        "q": "Jak zsynchronizować iPhone'a i iPada?",
+        "a": "Z Fait-tout Pro synchronizacja iCloud jest domyślnie włączona: Twoje przepisy i ich zdjęcia, ulubione, jadłospisy i lista zakupów przechodzą z jednego urządzenia na drugie, na tym samym koncie iCloud. iCloud Drive musi być włączony w ustawieniach urządzenia. Możesz ją wyłączyć na ekranie O aplikacji. Gdy ten sam przepis zostanie zmieniony na dwóch urządzeniach, obowiązuje najnowsza zmiana."
+      },
+      {
         "q": "Skąd pochodzą przepisy z katalogu?",
         "a": "Z „Kuchni” Wikilivres, napisanej przez wolontariuszy i opublikowanej na licencji CC BY-SA 4.0. Obrazy pochodzą z Wikimedia Commons, tylko gdy ich licencja to umożliwia. Każdy przepis podaje źródło oraz autora zdjęcia; „Zobacz oryginalną stronę” otwiera stronę Wikilivres. Przepisy zostały napisane po francusku; w innych językach są to tłumaczenia automatyczne: w przypadku wątpliwości oryginał ma pierwszeństwo."
       },
       {
         "q": "Gdzie są przechowywane moje dane, a co się stanie, jeśli zmienię iPhone?",
-        "a": "Twoje przepisy, ulubione i lista zakupów są przechowywane wyłącznie na Twoim urządzeniu; nie ma konta ani serwera. Są częścią kopii zapasowej iCloud lub komputera: przywrócenie tej kopii na nowym iPhone zwróci je. Usunięcie aplikacji spowoduje ich usunięcie."
+        "a": "Twoje przepisy, ulubione, jadłospisy i lista zakupów są zapisane na Twoim urządzeniu; nie ma konta ani serwera. Wchodzą w skład kopii zapasowej iCloud lub lokalnej kopii urządzenia: przywrócenie tej kopii na nowym iPhonie je odzyskuje. Z Fait-tout Pro i synchronizacją iCloud znajdziesz je także na innych urządzeniach. Usunięcie aplikacji kasuje je z urządzenia."
       }
     ],
-    "privacy_summary": "Fait-tout nie zbiera żadnych danych. To, co zapisujesz w aplikacji, pozostaje na Twoim iPhone'ie lub iPadzie."
+    "privacy_summary": "Fait-tout nie zbiera żadnych danych. To, co zapisujesz w aplikacji, pozostaje na Twoim iPhonie lub iPadzie oraz w iCloud, jeśli włączysz synchronizację."
   },
   "privacy": {
     "sections": [
@@ -56,21 +84,25 @@
         "h": "W skrócie",
         "blocks": [
           {
-            "p": "Fait-tout nie zbiera żadnych danych. To, co zapisujesz w aplikacji, pozostaje na Twoim iPhone'ie lub iPadzie."
+            "p": "Fait-tout nie zbiera żadnych danych. To, co zapisujesz w aplikacji, pozostaje na Twoim iPhonie lub iPadzie oraz w iCloud, jeśli włączysz synchronizację."
           },
           {
             "ul": [
               "Brak konta, brak reklam, brak śledzenia: aplikacja nie zawiera narzędzi analitycznych ani reklamowych i nie identyfikuje Cię w żaden sposób.",
-              "Przepisy z katalogu są dostarczane razem z aplikacją: ich odczyt nie wymaga połączenia internetowego."
+              "Przepisy z katalogu są dostarczane razem z aplikacją: ich odczyt nie wymaga połączenia internetowego.",
+              "Zakup Fait-tout Pro jest obsługiwany przez Apple: aplikacja dowiaduje się tylko, czy jest aktywny, nigdy nie poznaje Twoich danych płatniczych."
             ]
           }
         ]
       },
       {
-        "h": "Twoje przepisy, ulubione i zakupy",
+        "h": "Twoje przepisy, ulubione, jadłospisy i zakupy",
         "blocks": [
           {
-            "p": "Twoje przepisy, ich zdjęcia, ulubione oraz lista zakupów są przechowywane w prywatnym magazynie aplikacji na Twoim urządzeniu. Nie są one przekazywane nikomu, nawet deweloperowi."
+            "p": "Twoje przepisy, ich zdjęcia, ulubione, jadłospisy i lista zakupów są zapisane w prywatnej pamięci aplikacji na Twoim urządzeniu. Nie są przekazywane nikomu, nawet twórcy aplikacji."
+          },
+          {
+            "p": "Z Fait-tout Pro, jeśli synchronizacja iCloud jest włączona, kopia tych danych jest umieszczana w przestrzeni iCloud Drive aplikacji, na Twoim własnym koncie iCloud, aby przechodziły między urządzeniami. Podlega ona polityce prywatności Apple; twórca aplikacji nie ma do niej dostępu. Możesz wyłączyć synchronizację na ekranie O aplikacji."
           },
           {
             "p": "Usunięcie aplikacji kasuje te dane. Mogą one zostać uwzględnione w kopii zapasowej iCloud lub lokalnej Twojego urządzenia, które zarządzasz samodzielnie w ustawieniach Apple."
@@ -78,21 +110,35 @@
         ]
       },
       {
-        "h": "Import z TikTok lub Instagram",
+        "h": "Import z TikToka, Instagrama lub strony kulinarnej",
         "blocks": [
           {
             "p": "Gdy udostępniasz lub wklejasz link do posta na TikTok lub Instagramie, aplikacja pobiera publiczną stronę tego posta i jego obraz bezpośrednio z TikToka lub Instagrama, tak jak robiłby to przeglądarka internetowa, aby odczytać legende i napisy. TikTok lub Instagram otrzymują więc ten żądanie, wraz z adresem IP Twojego połączenia, zgodnie ze swoimi własnymi zasadami prywatności. Nie wysyłana jest żadna inna informacja, a nic nie przechodzi przez dewelopera. Wideo nigdy nie jest pobierane."
           },
           {
-            "p": "Link udostępniony do Fait-tout jest przechowywany na urządzeniu do momentu otwarcia aplikacji, a następnie usunięty."
+            "p": "Podobnie, gdy importujesz link do strony kulinarnej, aplikacja pobiera tę stronę i zdjęcie przepisu bezpośrednio z witryny, która otrzymuje żądanie i adres IP Twojego połączenia zgodnie z własnymi zasadami."
+          },
+          {
+            "p": "Link lub plik PDF udostępniony do Fait-tout jest przechowywany na urządzeniu do czasu otwarcia aplikacji, a następnie usuwany."
           }
         ]
       },
       {
-        "h": "Wideo z biblioteki i rozpoznawanie mowy",
+        "h": "Filmy, zdjęcia, pliki PDF i aparat",
         "blocks": [
           {
             "p": "Gdy wybierasz wideo, aplikacja ma dostęp tylko do tego wideo. Tekst na ekranie jest odczytywany, a mowa rozpoznawana wyłącznie na urządzeniu: wideo, jego obraz i dźwięk nie są wysyłane nigdzie. Jeśli Twoje urządzenie oferuje Apple Intelligence, może pomóc w przygotowaniu przepisu – również na urządzeniu."
+          },
+          {
+            "p": "Podobnie aplikacja ma dostęp tylko do zdjęć lub pliku PDF, które wybierzesz. Aparat jest używany tylko wtedy, gdy dotkniesz „Skanuj stronę”. Tekst jest odczytywany na urządzeniu, a obrazy nie są nigdzie wysyłane."
+          }
+        ]
+      },
+      {
+        "h": "Minutniki, widżet i wyszukiwanie",
+        "blocks": [
+          {
+            "p": "Minutniki to powiadomienia zaplanowane na urządzeniu. Widżet i wyszukiwarka iPhone'a korzystają z danych przygotowanych na urządzeniu (tytuły i zdjęcia przepisów); nic nie jest wysyłane."
           }
         ]
       },

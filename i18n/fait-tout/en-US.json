@@ -1,11 +1,11 @@
 {
   "support": {
-    "subtitle": "Offline recipes, your own recipe book, and recipes imported from cooking videos",
+    "subtitle": "Offline recipes, your recipe notebook, your meal plans and import from videos, websites, photos and PDFs",
     "contact": "A question, an idea or a problem with the app? Write to me:<br>{email}",
     "faq": [
       {
         "q": "Where do I start?",
-        "a": "Fait-tout has four tabs. “Recipes” holds the 1,233 recipes that come with the app, readable without a connection. “Favorites” keeps the ones you like. “My recipes” holds the recipes you write, copy or import from a video. “Shopping” is your shopping list."
+        "a": "Fait-tout has five tabs. “Recipes” contains the 1,233 recipes that come with the app, readable without a connection. “Favorites” keeps the ones you love. “Meal Plans” plans the week's meals (with Fait-tout Pro). “My recipes” stores the recipes you write, copy or import. “Shopping” is your shopping list."
       },
       {
         "q": "How do I find a recipe?",
@@ -17,7 +17,7 @@
       },
       {
         "q": "What is cooking mode?",
-        "a": "Tap “Start cooking” on a recipe: the steps appear one at a time, in large type, with “Next” and “Previous”. The screen stays on while cooking mode is open, so you don't have to touch it with floury hands."
+        "a": "Tap “Start cooking” on a recipe: the steps appear one at a time, in large type, with “Next” and “Previous”. The screen stays on as long as cooking mode is open, so you don't have to touch it with floury hands. When a step gives a duration (“cook for 35 min”), a “Timer” button starts it."
       },
       {
         "q": "How does the shopping list work?",
@@ -29,7 +29,7 @@
       },
       {
         "q": "How do I import a recipe from a TikTok or Instagram video?",
-        "a": "The easiest way: in TikTok, Instagram or Safari, tap Share, then Fait-tout. If Fait-tout is not shown, scroll the row of apps to “More”; in TikTok, first choose the option that opens the iPhone share menu (often “More” or “Other”). Then open Fait-tout: the recipe is read and opens as a draft. You can also copy the video's link, then, in My recipes, tap “Import from a video”, paste it and tap “Import the post”. Always check the draft before saving it: it is filled in automatically and may contain mistakes. Imported recipes are kept under “Imported from videos”, with the link to the original video."
+        "a": "The easiest way: in TikTok, Instagram or Safari, tap Share, then Fait-tout. If Fait-tout doesn't appear, scroll the row of apps to “More”; in TikTok, first use the option that opens the iPhone share sheet (often “More” or “Other”). Then open Fait-tout: the recipe is read and opens as a draft. You can also copy the video link, then, in My recipes, tap “Import a recipe”, paste it and tap “Import recipe”. Always review the draft before saving it: it is filled in automatically and may contain mistakes. Imported recipes are filed under “Imported from videos”, with the link to the original video."
       },
       {
         "q": "The import found nothing, or the recipe is incomplete. Why?",
@@ -40,15 +40,43 @@
         "a": "Yes: on the import screen, tap “Choose a video”. Fait-tout reads the text shown on screen and listens to what is said, right on the device. The first time, iOS asks for permission for speech recognition; without it, only the on-screen text is read. If your device cannot recognize speech offline in the language of the video, the speech is not transcribed."
       },
       {
+        "q": "Can I import a recipe from a cooking website?",
+        "a": "Yes. In Safari or in the website's app, tap Share then Fait-tout, or copy the page link and paste it into “Import a recipe”. Most recipe websites describe the recipe in the page for search engines: Fait-tout reads the title, servings, times, ingredients, steps and photo from it. If the page doesn't provide this description, copy its text and paste it into the “Text” section."
+      },
+      {
+        "q": "How do I import a recipe from a photo or a PDF?",
+        "a": "In “Import a recipe”, tap “Scan a page” to photograph a cookbook page or a handwritten card (the page is cropped automatically), “Choose photos” for photos or screenshots, or “Choose a PDF”. From Files or Mail, you can also share a PDF to Fait-tout. The text is read on your device, even from a scanned PDF; a two-column page is read column by column. Review the draft: hard-to-read handwriting may be misread."
+      },
+      {
+        "q": "How do the timers work?",
+        "a": "In cooking mode, each duration written in the step becomes a “Timer” button. The remaining time is shown at the top of the screen, with “Pause” and “Stop”. It stays visible on the Lock Screen and in the Dynamic Island, and a notification sounds when it ends, even if the app is closed. The first time you use it, iOS asks for permission to send notifications."
+      },
+      {
+        "q": "Is there a widget and are there Siri shortcuts?",
+        "a": "Yes. The “Idea of the day” widget shows a recipe from the catalog each day; tap it to open it. Your recipes and those from the catalog also appear in iPhone search. With Siri or the Shortcuts app, you can ask for the idea of the day, open a recipe or add its ingredients to your shopping list, for example “Recipe idea with Fait-tout”."
+      },
+      {
+        "q": "What is Fait-tout Pro?",
+        "a": "A one-time purchase, with no subscription, that adds weekly meal plans and iCloud sync. The catalog, imports, cooking mode, timers and shopping list stay free. The purchase is shared with your family if Family Sharing is turned on. On a new device, tap “Restore Purchases” on the Fait-tout Pro page, accessible from the Meal Plans tab or the About screen."
+      },
+      {
+        "q": "How do the weekly meal plans work?",
+        "a": "In the Meal Plans tab, tap “Add to lunch” or “Add to dinner” under a day, then choose a recipe; you can also tap “More” then “Add to meal plan” on a recipe. Set the number of servings for each meal. The basket button sends all the ingredients for the week shown to the shopping list, with quantities adjusted to the servings."
+      },
+      {
+        "q": "How do I sync my iPhone and my iPad?",
+        "a": "With Fait-tout Pro, iCloud sync is turned on by default: your recipes and their photos, your favorites, your meal plans and your shopping list move from one device to another, on the same iCloud account. iCloud Drive must be turned on in the device settings. You can turn sync off in the About screen. When the same recipe is edited on two devices, the most recent change wins."
+      },
+      {
         "q": "Where do the recipes come from?",
         "a": "From the Cookbook of the French Wikibooks (Wikilivres), written by volunteers and published under the CC BY-SA 4.0 license. The photos come from Wikimedia Commons, only when their license allows it. Each recipe credits its source and the author of its photo; “View the original page” opens the Wikibooks page. The recipes were written in French; in other languages they are machine translations: when in doubt, the original page prevails."
       },
       {
         "q": "Where is my data stored, and what happens if I change iPhones?",
-        "a": "Your recipes, favorites and shopping list are stored only on your device; there is no account and no server. They are part of your device's iCloud or computer backup: restoring that backup on a new iPhone brings them back. Deleting the app erases them."
+        "a": "Your recipes, favorites, meal plans and shopping list are saved on your device; there is no account and no server. They are part of the device's iCloud or local backup: restoring that backup on a new iPhone brings them back. With Fait-tout Pro and iCloud sync, they also appear on your other devices. Deleting the app erases them from the device."
       }
     ],
-    "privacy_summary": "Fait-tout collects no data. What you save in the app stays on your iPhone or iPad."
+    "privacy_summary": "Fait-tout does not collect any data. What you save in the app stays on your iPhone or iPad, and in your iCloud if you turn on sync."
   },
   "privacy": {
     "sections": [
@@ -56,21 +84,25 @@
         "h": "In short",
         "blocks": [
           {
-            "p": "Fait-tout collects no data. What you save in the app stays on your iPhone or iPad."
+            "p": "Fait-tout does not collect any data. What you save in the app stays on your iPhone or iPad, and in your iCloud if you turn on sync."
           },
           {
             "ul": [
               "No account, no ads, no tracking: the app contains no analytics or advertising tools, and does not identify you in any way.",
-              "The recipes in the collection come with the app: reading them needs no connection."
+              "The recipes in the collection come with the app: reading them needs no connection.",
+              "The Fait-tout Pro purchase is processed by Apple: the app only learns whether it is active, never your payment information."
             ]
           }
         ]
       },
       {
-        "h": "Your recipes, favorites and shopping list",
+        "h": "Your recipes, favorites, meal plans and shopping",
         "blocks": [
           {
-            "p": "Your recipes, their photos, your favorites and your shopping list are stored in the app's private storage, on your device. They are sent to no one, not even the developer."
+            "p": "Your recipes, their photos, your favorites, your meal plans and your shopping list are saved in the app's private storage, on your device. They are not sent to anyone, not even the developer."
+          },
+          {
+            "p": "With Fait-tout Pro, if iCloud sync is turned on, a copy of this data is placed in the app's iCloud Drive space, on your own iCloud account, to move between devices. It is governed by Apple's privacy policy; the developer has no access to it. You can turn sync off in the About screen."
           },
           {
             "p": "Deleting the app erases this data. It may be included in your device's iCloud or computer backups, which you manage yourself in Apple's settings."
@@ -78,21 +110,35 @@
         ]
       },
       {
-        "h": "Importing from TikTok or Instagram",
+        "h": "Import from TikTok, Instagram or a cooking website",
         "blocks": [
           {
             "p": "When you share or paste the link to a TikTok or Instagram post, the app downloads that post's public page and its image directly from TikTok or Instagram, as a web browser would, to read the caption and subtitles. TikTok or Instagram therefore receive this request, with your connection's IP address, under their own privacy rules. No other information is sent, and nothing goes through the developer. The video itself is never downloaded."
           },
           {
-            "p": "A link shared to Fait-tout is kept on the device until the app opens, then erased."
+            "p": "Likewise, when you import the link of a cooking website, the app downloads that page and the recipe photo directly from the website, which receives the request and your connection's IP address according to its own policies."
+          },
+          {
+            "p": "The link or PDF shared to Fait-tout is kept on the device until the app is opened, then erased."
           }
         ]
       },
       {
-        "h": "Videos from your library and speech recognition",
+        "h": "Videos, photos, PDFs and camera",
         "blocks": [
           {
             "p": "When you choose a video, the app can only access that video. On-screen text is read and speech is recognized on the device only: the video, its picture and its sound are sent nowhere. If your device offers Apple Intelligence, it may help put the recipe together, also on the device."
+          },
+          {
+            "p": "Likewise, the app only has access to the photos or the PDF you choose. The camera is only used when you tap “Scan a page”. The text is read on the device, and the images are not sent anywhere."
+          }
+        ]
+      },
+      {
+        "h": "Timers, widget and search",
+        "blocks": [
+          {
+            "p": "Timers are notifications scheduled on the device. The widget and iPhone search use data prepared on the device (recipe titles and photos); nothing is sent."
           }
         ]
       },

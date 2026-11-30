@@ -1,11 +1,11 @@
 {
   "support": {
-    "subtitle": "Resipi tanpa sambungan, buku resipi anda sendiri, dan resipi yang diimport daripada video memasak",
+    "subtitle": "Resipi luar talian, buku resipi anda, menu anda dan import daripada video, laman web, foto dan PDF",
     "contact": "Ada soalan, idea atau masalah dengan aplikasi ini? Tulis kepada saya:<br>{email}",
     "faq": [
       {
         "q": "Mulakan dari mana?",
-        "a": "Fait-tout mempunyai empat tab. « Resipi » mengandungi 1,233 resipi yang disertakan bersama aplikasi, boleh dibaca tanpa sambungan internet. « Kegemaran » menyimpan resipi yang anda sukai. « Resipi saya » menyimpan resipi yang anda tulis, salin atau import daripada video. « Belian » ialah senarai belian anda."
+        "a": "Fait-tout mempunyai lima tab. “Resipi” mengandungi 1,233 resipi yang disertakan bersama aplikasi, boleh dibaca tanpa sambungan. “Kegemaran” menyimpan resipi yang anda suka. “Menu” merancang hidangan sepanjang minggu (dengan Fait-tout Pro). “Resipi saya” menyimpan resipi yang anda tulis, salin atau import. “Belian” ialah senarai membeli-belah anda."
       },
       {
         "q": "Bagaimana mencari resipi?",
@@ -17,7 +17,7 @@
       },
       {
         "q": "Apakah fungsi mod memasak?",
-        "a": "Sentuh ‘Mulakan memasak’ pada resipi: langkah-langkah akan muncul satu per satu, dalam saiz besar, dengan ‘Seterusnya’ dan ‘Sebelumnya’. Skrin akan kekal menyala selagi mod memasak dibuka, supaya anda tidak perlu menyentuhnya dengan tangan yang penuh tepung."
+        "a": "Ketik “Mulakan memasak” pada sesuatu resipi: langkah dipaparkan satu demi satu dengan saiz besar, bersama “Seterusnya” dan “Sebelumnya”. Skrin kekal menyala selagi mod memasak dibuka, supaya anda tidak perlu menyentuhnya dengan tangan yang penuh tepung. Apabila sesuatu langkah menyatakan tempoh (“masak 35 min”), butang “Pemasa” akan memulakannya."
       },
       {
         "q": "Bagaimana cara senarai belian berfungsi?",
@@ -29,7 +29,7 @@
       },
       {
         "q": "Bagaimana saya boleh import resipi daripada video TikTok atau Instagram?",
-        "a": "Cara paling mudah: dalam TikTok, Instagram atau Safari, sentuh ‘Kongsi’, kemudian ‘Fait-tout’. Jika ‘Fait-tout’ tidak muncul, gelongsor bar aplikasi ke arah ‘Lagi’; dalam TikTok, pilih dahulu pilihan yang membuka menu kongsi iPhone (biasanya ‘Lagi’ atau ‘Lain-lain’). Kemudian buka ‘Fait-tout’: resipi akan dibaca dan terbuka sebagai draf. Anda juga boleh menyalin pautan video, kemudian di tab Resipi saya, sentuh ‘Import daripada video’, tampal dan sentuh ‘Import kandungan’. Semestinya semak semula draf sebelum menyimpan: ia akan diisi secara automatik dan mungkin mengandungi ralat. Resipi yang diimport disimpan dalam ‘Diimport daripada video’, bersama pautan video asal."
+        "a": "Cara paling mudah: dalam TikTok, Instagram atau Safari, ketik Kongsi kemudian Fait-tout. Jika Fait-tout tidak muncul, tatal baris aplikasi hingga “Lagi”; dalam TikTok, pilih dahulu pilihan yang membuka menu kongsi iPhone (selalunya “Lagi” atau “Lain-lain”). Kemudian buka Fait-tout: resipi dibaca dan dibuka sebagai draf. Anda juga boleh menyalin pautan video, kemudian dalam Resipi saya, ketik “Import resipi”, tampalkannya dan ketik “Import resipi”. Sentiasa semak draf sebelum menyimpannya: draf diisi secara automatik dan mungkin mengandungi kesilapan. Resipi yang diimport disimpan dalam “Diimport daripada video”, bersama pautan video asal."
       },
       {
         "q": "Import tidak menemui apa-apa atau resipi tidak lengkap, mengapa?",
@@ -40,15 +40,43 @@
         "a": "Ya: pada skrin import, sentuh « Pilih video». Fait-tout membaca teks yang dipaparkan pada skrin dan mendengar apa yang dikatakan, terus pada peranti. Pada penggunaan pertama, iOS meminta kebenaran untuk pengenalan suara; tanpa kebenaran ini, hanya teks pada skrin yang dibaca. Jika peranti anda tidak boleh mengenal suara tanpa sambungan internet dalam bahasa video, kata-kata tersebut tidak akan direkodkan."
       },
       {
+        "q": "Bolehkah saya mengimport resipi daripada laman web masakan?",
+        "a": "Boleh. Dalam Safari atau dalam aplikasi laman web itu, ketik Kongsi kemudian Fait-tout, atau salin pautan halaman dan tampalkan dalam “Import resipi”. Kebanyakan laman web resipi menerangkan resipi dalam halaman untuk enjin carian: Fait-tout membaca tajuk, bilangan hidangan, tempoh, bahan, langkah dan foto dari situ. Jika halaman tidak memberikan penerangan ini, salin teksnya dan tampalkan dalam bahagian “Teks”."
+      },
+      {
+        "q": "Bagaimanakah cara mengimport resipi daripada foto atau PDF?",
+        "a": "Dalam “Import resipi”, ketik “Imbas halaman” untuk memotret halaman buku atau kad tulisan tangan (halaman dipangkas secara automatik), “Pilih foto” untuk foto atau tangkapan skrin, atau “Pilih PDF”. Daripada aplikasi Fail atau Mel, anda juga boleh berkongsi PDF ke Fait-tout. Teks dibaca pada peranti, malah pada PDF yang diimbas; halaman dua lajur dibaca lajur demi lajur. Semak draf: tulisan tangan yang sukar dibaca mungkin tersalah baca."
+      },
+      {
+        "q": "Bagaimanakah pemasa berfungsi?",
+        "a": "Dalam mod memasak, setiap tempoh yang ditulis dalam langkah menjadi butang “Pemasa”. Baki masa dipaparkan di bahagian atas skrin, bersama “Jeda” dan “Henti”. Ia kekal kelihatan pada Skrin Kunci dan dalam Dynamic Island, dan pemberitahuan berbunyi pada penghujungnya, walaupun aplikasi ditutup. Pada penggunaan pertama, iOS meminta kebenaran untuk menghantar pemberitahuan."
+      },
+      {
+        "q": "Adakah terdapat widget dan pintasan Siri?",
+        "a": "Ada. Widget “Idea hari ini” memaparkan satu resipi daripada katalog setiap hari; ketik untuk membukanya. Resipi anda dan resipi katalog juga muncul dalam carian iPhone. Dengan Siri atau app Pintasan, anda boleh meminta idea hari ini, membuka resipi atau menambah bahannya ke senarai membeli-belah, contohnya “Idea resipi dengan Fait-tout”."
+      },
+      {
+        "q": "Apakah Fait-tout Pro?",
+        "a": "Pembelian sekali sahaja, tanpa langganan, yang menambah menu mingguan dan penyegerakan iCloud. Katalog, import, mod memasak, pemasa dan senarai membeli-belah kekal percuma. Pembelian dikongsi dengan keluarga anda jika Perkongsian Keluarga diaktifkan. Pada peranti baharu, ketik “Pulihkan Pembelian” pada halaman Fait-tout Pro, yang boleh dicapai daripada tab Menu atau skrin Mengenai."
+      },
+      {
+        "q": "Bagaimanakah menu mingguan berfungsi?",
+        "a": "Dalam tab Menu, ketik “Tambah ke makan tengah hari” atau “Tambah ke makan malam” di bawah sesuatu hari, kemudian pilih resipi; anda juga boleh mengetik “Lagi” kemudian “Tambah ke menu” pada sesuatu resipi. Tetapkan bilangan hidangan bagi setiap makanan. Butang bakul menghantar semua bahan untuk minggu yang dipaparkan ke senarai membeli-belah, dengan kuantiti yang disesuaikan mengikut hidangan."
+      },
+      {
+        "q": "Bagaimanakah cara menyegerakkan iPhone dan iPad saya?",
+        "a": "Dengan Fait-tout Pro, penyegerakan iCloud diaktifkan secara automatik: resipi dan fotonya, kegemaran, menu dan senarai membeli-belah anda berpindah antara peranti, pada akaun iCloud yang sama. iCloud Drive mesti diaktifkan dalam tetapan peranti. Anda boleh mematikannya pada skrin Mengenai. Apabila resipi yang sama diubah pada dua peranti, perubahan terkini diutamakan."
+      },
+      {
         "q": "Darimana asal resipi-resipi dalam katalog?",
         "a": "Dari « Buku Masakan » Wikilivres, ditulis oleh sukarelawan dan diterbitkan di bawah lesen CC BY-SA 4.0. Gambar-gambar datang dari Wikimedia Commons, hanya apabila lesen mereka membenarkannya. Setiap resipi menyatakan sumbernya dan pengarang gambar; « Lihat halaman asal» akan membuka halaman Wikilivres. Resipi ditulis dalam bahasa Perancis; dalam bahasa lain, ia adalah terjemahan automatik: jika timbul keraguan, halaman asal menjadi rujukan utama."
       },
       {
         "q": "Di manakah data saya disimpan, dan apakah yang berlaku jika saya menukar iPhone?",
-        "a": "Resipi anda, kegemaran dan senarai belian hanya disimpan pada peranti anda; tiada akaun atau pelayan. Ia termasuk dalam sandaran iCloud atau komputer peranti: memulihkan sandaran ini pada iPhone baharu akan mengembalikan data tersebut. Menghapus aplikasi akan menghapus semua data."
+        "a": "Resipi, kegemaran, menu dan senarai membeli-belah anda disimpan pada peranti anda; tiada akaun dan tiada pelayan. Semuanya termasuk dalam sandaran iCloud atau sandaran setempat peranti: memulihkan sandaran itu pada iPhone baharu akan memulihkannya. Dengan Fait-tout Pro dan penyegerakan iCloud, semuanya turut muncul pada peranti anda yang lain. Memadam aplikasi akan memadamkannya daripada peranti."
       }
     ],
-    "privacy_summary": "Fait-tout tidak mengumpul sebarang data. Apa yang anda simpan dalam aplikasi tetap di iPhone atau iPad anda."
+    "privacy_summary": "Fait-tout tidak mengumpul sebarang data. Apa yang anda simpan dalam aplikasi kekal pada iPhone atau iPad anda, dan dalam iCloud anda jika anda mengaktifkan penyegerakan."
   },
   "privacy": {
     "sections": [
@@ -56,21 +84,25 @@
         "h": "Ringkasan",
         "blocks": [
           {
-            "p": "Fait-tout tidak mengumpul sebarang data. Apa yang anda simpan dalam aplikasi tetap di iPhone atau iPad anda."
+            "p": "Fait-tout tidak mengumpul sebarang data. Apa yang anda simpan dalam aplikasi kekal pada iPhone atau iPad anda, dan dalam iCloud anda jika anda mengaktifkan penyegerakan."
           },
           {
             "ul": [
               "Tiada akaun, tiada iklan, tiada penjejakan: aplikasi ini tidak mengandungi alat analitik atau iklan, dan tidak mengenal pasti anda sama sekali.",
-              "Resipi dalam katalog disertakan bersama aplikasi: membacanya tidak memerlukan sambungan internet."
+              "Resipi dalam katalog disertakan bersama aplikasi: membacanya tidak memerlukan sambungan internet.",
+              "Pembelian Fait-tout Pro diproses oleh Apple: aplikasi hanya mengetahui sama ada ia aktif, tidak pernah maklumat pembayaran anda."
             ]
           }
         ]
       },
       {
-        "h": "Resipi anda, kegemaran dan belian",
+        "h": "Resipi, kegemaran, menu dan belian anda",
         "blocks": [
           {
-            "p": "Resipi anda, gambar mereka, kegemaran dan senarai belian disimpan dalam storan peribadi aplikasi, di peranti anda. Ia tidak dikongsikan dengan sesiapa pun, bahkan dengan pembangun."
+            "p": "Resipi, foto resipi, kegemaran, menu dan senarai membeli-belah anda disimpan dalam storan persendirian aplikasi, pada peranti anda. Semuanya tidak dihantar kepada sesiapa, malah tidak kepada pembangun."
+          },
+          {
+            "p": "Dengan Fait-tout Pro, jika penyegerakan iCloud diaktifkan, salinan data ini diletakkan dalam ruang iCloud Drive aplikasi, pada akaun iCloud anda sendiri, untuk berpindah antara peranti. Ia tertakluk kepada dasar privasi Apple; pembangun tidak mempunyai akses. Anda boleh mematikan penyegerakan pada skrin Mengenai."
           },
           {
             "p": "Menghapuskan aplikasi akan memadam data ini. Ia mungkin termasuk dalam sandaran iCloud atau komputer peranti anda, yang anda kawal sendiri dalam tetapan Apple."
@@ -78,21 +110,35 @@
         ]
       },
       {
-        "h": "Import daripada TikTok atau Instagram",
+        "h": "Import daripada TikTok, Instagram atau laman web masakan",
         "blocks": [
           {
             "p": "Apabila anda berkongsi atau tampal pautan kandungan TikTok atau Instagram, aplikasi akan muat turun halaman awam kandungan tersebut dan imejnya terus dari TikTok atau Instagram, seperti yang dilakukan oleh pelayar web, untuk membaca keterangan dan teks sampingan. Oleh itu, TikTok atau Instagram menerima permintaan ini, bersama alamat IP sambungan anda, mengikut peraturan privasi mereka sendiri. Tiada maklumat lain dikirim, dan tiada apa-apa melalui pembangun aplikasi. Video tersebut sendiri tidak pernah dimuat turun."
           },
           {
-            "p": "Pautan yang dikongsi ke Fait-tout disimpan pada peranti sehingga aplikasi dibuka, kemudian dipadam."
+            "p": "Begitu juga, apabila anda mengimport pautan laman web masakan, aplikasi memuat turun halaman itu dan foto resipi terus daripada laman web, yang menerima permintaan dan alamat IP sambungan anda mengikut peraturannya sendiri."
+          },
+          {
+            "p": "Pautan atau PDF yang dikongsi ke Fait-tout disimpan pada peranti sehingga aplikasi dibuka, kemudian dipadam."
           }
         ]
       },
       {
-        "h": "Video daripada pustaka imej dan pengenalan suara",
+        "h": "Video, foto, PDF dan kamera",
         "blocks": [
           {
             "p": "Apabila anda memilih video, aplikasi hanya boleh mengakses video tersebut. Teks pada skrin dibaca dan suara dikenal pasti hanya pada peranti: video, imej dan bunyi tidak dikirim ke mana-mana. Jika peranti anda menyokong Apple Intelligence, ia boleh membantu menyusun resipi, juga pada peranti."
+          },
+          {
+            "p": "Begitu juga, aplikasi hanya mengakses foto atau PDF yang anda pilih. Kamera hanya digunakan apabila anda mengetik “Imbas halaman”. Teks dibaca pada peranti, dan imej tidak dihantar ke mana-mana."
+          }
+        ]
+      },
+      {
+        "h": "Pemasa, widget dan carian",
+        "blocks": [
+          {
+            "p": "Pemasa ialah pemberitahuan yang dijadualkan pada peranti. Widget dan carian iPhone menggunakan data yang disediakan pada peranti (tajuk dan foto resipi); tiada apa-apa dihantar."
           }
         ]
       },

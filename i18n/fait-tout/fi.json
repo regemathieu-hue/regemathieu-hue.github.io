@@ -1,11 +1,11 @@
 {
   "support": {
-    "subtitle": "Ilman verkkoyhteyttä toimivat reseptit, oma reseptikirjasto ja reseptit keittovideoista",
+    "subtitle": "Reseptejä ilman nettiyhteyttä, oma reseptikirja, ruokalistat ja tuonti videoista, verkkosivuilta, kuvista ja PDF-tiedostoista",
     "contact": "Kysymys, idea tai ongelma sovelluksen kanssa? Kirjoita minulle:<br>{email}",
     "faq": [
       {
         "q": "Mistä aloittaa?",
-        "a": "Fait-toutissa on neljä välilehteä. \"Reseptit\" sisältää 1 233 reseptiä, jotka sovellus sisältää, ja ne voidaan lukea ilman yhteyttä. \"Suosikit\" säilyttää niitä, joita pidät. \"Omat reseptit\" sisältää reseptit, jotka kirjoitat, kopioit tai tuot videosta. \"Ostoslista\" on ostoslistasi."
+        "a": "Fait-toutissa on viisi välilehteä. ”Reseptit” sisältää sovelluksen mukana tulevat 1 233 reseptiä, jotka voi lukea ilman yhteyttä. ”Suosikit” säilyttää ne, joista pidät. ”Ruokalistat” suunnittelee viikon ateriat (Fait-tout Pron kanssa). ”Omat reseptit” kokoaa reseptit, jotka kirjoitat, kopioit tai tuot. ”Ostoslista” on ostoslistasi."
       },
       {
         "q": "Miten löydän reseptin?",
@@ -17,7 +17,7 @@
       },
       {
         "q": "Mitä ruokailutila on?",
-        "a": "Kosketa \"Aloita keittäminen\" reseptissä: vaiheet näytetään yksi kerrallaan suurina, \"Seuraava\" ja \"Edellinen\" -painikkeilla. Näyttö pysyy päällä niin kauan kuin ruokailutila on avoinna, jotta et tarvitse koskea sitä jauhun käsissä."
+        "a": "Napauta reseptissä ”Aloita keittäminen”: vaiheet näkyvät yksi kerrallaan isolla tekstillä, ja liikut niiden välillä painikkeilla ”Seuraava” ja ”Edellinen”. Näyttö pysyy päällä niin kauan kuin ruoanlaittotila on auki, joten sitä ei tarvitse koskea jauhoisin käsin. Kun vaiheessa mainitaan kesto (”kypsennä 35 min”), ”Ajastin”-painike käynnistää sen."
       },
       {
         "q": "Miten ostoslista toimii?",
@@ -29,7 +29,7 @@
       },
       {
         "q": "Miten tuon reseptin TikTok- tai Instagram-videoista?",
-        "a": "Yksinkertaisin tapa: TikTokissa, Instagramissa tai Safari:ssa kosketa \"Jaa\" ja valitse sitten Fait-tout. Jos Fait-tout ei näy, vieritä sovellusten rivillä kohti \"Lisää\"; TikTokissa avaa ensin iPhone:n jakamisvalikko (yleensä \"Lisää\" tai \"Muut\"). Avaa sitten Fait-tout: resepti luetaan ja avautuu luonnokseksi. Voit myös kopioida videon linkin ja avata sen jälkeen \"Omat reseptit\"-välilehdellä painamalla \"Tuo videosta\", liittää linkin ja koskettaa \"Tuo julistus\". Tarkista aina luonnos ennen tallennusta: se täytetään automaattisesti ja voi sisältää virheitä. Tuodut reseptit sijoitetaan kansion \"Tuotu videoista\" ja sisältävät alkuperäisen videon linkin."
+        "a": "Helpointa: napauta TikTokissa, Instagramissa tai Safarissa Jaa ja sitten Fait-tout. Jos Fait-tout ei näy, selaa sovellusriviä kohtaan ”Lisää”; TikTokissa valitse ensin vaihtoehto, joka avaa iPhonen jakovalikon (usein ”Lisää” tai ”Muut”). Avaa sitten Fait-tout: resepti luetaan ja avautuu luonnoksena. Voit myös kopioida videon linkin ja napauttaa kohdassa Omat reseptit ”Tuo resepti”, liittää linkin ja napauttaa ”Tuo resepti”. Tarkista luonnos aina ennen tallennusta: se täytetään automaattisesti ja voi sisältää virheitä. Tuodut reseptit tallentuvat kohtaan ”Tuotu videoista” alkuperäisen videon linkin kanssa."
       },
       {
         "q": "Tuo ei löytänyt mitään tai resepti on epätäydellinen. Miksi?",
@@ -40,15 +40,43 @@
         "a": "Kyllä: tuonti-ruudulla kosketa \"Valitse video\". Fait-tout lukee näytöllä näkyvän tekstin ja kuuntelee puhuttua suoraan laitteessa. Ensimmäisellä käyttökerralla iOS pyytää puheentunnistuksen lupaa; ilman sitä luetaan vain näytöllä oleva teksti. Jos laitteesi ei tunnista puheen kieltä ilman yhteyttä videon kielellä, puhe ei muutu tekstiksi."
       },
       {
+        "q": "Voinko tuoda reseptin ruokasivustolta?",
+        "a": "Kyllä. Napauta Safarissa tai sivuston sovelluksessa Jaa ja sitten Fait-tout, tai kopioi sivun linkki ja liitä se kohtaan ”Tuo resepti”. Useimmat reseptisivustot kuvaavat reseptin sivulla hakukoneita varten: Fait-tout lukee siitä otsikon, annosmäärän, kestot, ainekset, vaiheet ja kuvan. Jos sivu ei anna tätä kuvausta, kopioi sen teksti ja liitä se ”Teksti”-osioon."
+      },
+      {
+        "q": "Miten tuon reseptin kuvasta tai PDF-tiedostosta?",
+        "a": "Napauta kohdassa ”Tuo resepti” ”Skannaa sivu” kuvataksesi kirjan sivun tai käsin kirjoitetun kortin (sivu rajataan automaattisesti), ”Valitse kuvat” kuville tai kuvakaappauksille tai ”Valitse PDF”. Tiedostot- tai Mail-apista voit myös jakaa PDF-tiedoston Fait-toutiin. Teksti luetaan laitteella, myös skannatusta PDF-tiedostosta; kaksipalstainen sivu luetaan palsta kerrallaan. Tarkista luonnos: vaikeasti luettava käsiala voi tulkkiutua väärin."
+      },
+      {
+        "q": "Miten ajastimet toimivat?",
+        "a": "Ruoanlaittotilassa jokaisesta vaiheeseen kirjoitetusta kestosta tulee ”Ajastin”-painike. Jäljellä oleva aika näkyy näytön yläreunassa painikkeiden ”Tauko” ja ”Pysäytä” kanssa. Se pysyy näkyvissä Lukitusnäytössä ja Dynamic Islandissa, ja ilmoitus soi lopuksi, vaikka sovellus olisi suljettu. Ensimmäisellä käyttökerralla iOS pyytää luvan ilmoitusten lähettämiseen."
+      },
+      {
+        "q": "Onko widgetiä ja Siri-oikoteitä?",
+        "a": "Kyllä. ”Päivän ehdotus” -widget näyttää joka päivä yhden reseptin valikoimasta; avaa se napauttamalla. Omat reseptisi ja valikoiman reseptit näkyvät myös iPhonen haussa. Sirin tai Pikakomennot-apin avulla voit kysyä päivän ehdotusta, avata reseptin tai lisätä sen ainekset ostoslistaan, esimerkiksi ”Reseptiehdotus Fait-toutilla”."
+      },
+      {
+        "q": "Mikä on Fait-tout Pro?",
+        "a": "Kertaostos ilman tilausta, joka lisää viikon ruokalistat ja iCloud-synkronoinnin. Valikoima, tuonnit, ruoanlaittotila, ajastimet ja ostoslista pysyvät ilmaisina. Osto jaetaan perheesi kanssa, jos Perhejako on käytössä. Uudella laitteella napauta Fait-tout Pro -sivulla ”Palauta ostokseni”; sivulle pääsee Ruokalistat-välilehdeltä tai Tietoa-näytöstä."
+      },
+      {
+        "q": "Miten viikon ruokalistat toimivat?",
+        "a": "Napauta Ruokalistat-välilehdellä päivän alla ”Lisää lounaalle” tai ”Lisää illalliselle” ja valitse resepti; voit myös napauttaa reseptissä ”Lisää” ja sitten ”Lisää ruokalistoihin”. Säädä jokaisen aterian annosmäärä. Ostoskorin painike lähettää näytetyn viikon kaikki ainekset ostoslistaan annoksiin sovitetuin määrin."
+      },
+      {
+        "q": "Miten synkronoin iPhoneni ja iPadini?",
+        "a": "Fait-tout Pron mukana iCloud-synkronointi on oletuksena käytössä: reseptisi ja niiden kuvat, suosikit, ruokalistat ja ostoslista siirtyvät laitteelta toiselle samalla iCloud-tilillä. iCloud Driven täytyy olla käytössä laitteen asetuksissa. Voit sammuttaa synkronoinnin Tietoa-näytössä. Jos samaa reseptiä muokataan kahdella laitteella, uusin muutos jää voimaan."
+      },
+      {
         "q": "Mistä katalogin reseptit tulevat?",
         "a": "Wikilivren \"Kokkiopas\"-kirjasta, joka on kirjoittanut vapaaehtoiset ja julkaistu CC BY-SA 4.0 -lisenssillä. Kuvat ovat Wikimedia Commonsista, vain jos niiden lisenssi sallii käytön. Jokainen resepti mainitsee alkuperän ja kuvan tekijän; \"Näytä alkuperäinen sivu\" avaa Wikilivren sivun. Reseptit on kirjoitettu ranskaksi; muilla kielillä ne ovat automaattikäännöksiä: epäilyksissä alkuperäinen sivu on voimassa."
       },
       {
         "q": "Missä tietojani tallennetaan, ja mitä tapahtuu, jos vaihdan iPhone:n?",
-        "a": "Reseptit, suosikit ja ostoslista tallennetaan vain laitteellesi; ei ole tiliä eikä palvelinta. Ne kuuluvat laitteen iCloud- tai tietokoneen varmuuskopioon: palauta varmuuskopio uudelle iPhone:lle, niin ne palautuvat. Poista sovellus – kaikki poistuu."
+        "a": "Reseptisi, suosikkisi, ruokalistasi ja ostoslistasi tallennetaan laitteellesi; tiliä tai palvelinta ei ole. Ne ovat osa laitteen iCloud- tai paikallista varmuuskopiota: kun palautat varmuuskopion uuteen iPhoneen, ne palaavat. Fait-tout Pron ja iCloud-synkronoinnin kanssa ne ovat myös muilla laitteillasi. Sovelluksen poistaminen poistaa ne laitteelta."
       }
     ],
-    "privacy_summary": "Fait-tullä ei kerätä mitään tietoja. Mitä tallennat sovellukseen, se pysyy iPhone:ssasi tai iPadissasi."
+    "privacy_summary": "Fait-tout ei kerää mitään tietoja. Se, minkä tallennat sovellukseen, pysyy iPhonessasi tai iPadissasi ja iCloudissasi, jos otat synkronoinnin käyttöön."
   },
   "privacy": {
     "sections": [
@@ -56,21 +84,25 @@
         "h": "Yhteenveto",
         "blocks": [
           {
-            "p": "Fait-tullä ei kerätä mitään tietoja. Mitä tallennat sovellukseen, se pysyy iPhone:ssasi tai iPadissasi."
+            "p": "Fait-tout ei kerää mitään tietoja. Se, minkä tallennat sovellukseen, pysyy iPhonessasi tai iPadissasi ja iCloudissasi, jos otat synkronoinnin käyttöön."
           },
           {
             "ul": [
               "Ei tiliä, ilman mainoksia, ilman seurantaa: sovelluksessa ei ole analytiikka- tai mainosvälineitä, eikä sitä tunnisteta millään tavalla.",
-              "Kokoonpanon reseptit toimitetaan sovellukseen mukaan: niiden lukemiseen ei tarvita yhteyttä."
+              "Kokoonpanon reseptit toimitetaan sovellukseen mukaan: niiden lukemiseen ei tarvita yhteyttä.",
+              "Fait-tout Pron oston käsittelee Apple: sovellus saa tietää vain, onko osto voimassa, ei koskaan maksutietojasi."
             ]
           }
         ]
       },
       {
-        "h": "Reseptit, suosikit ja ostoslista",
+        "h": "Reseptisi, suosikkisi, ruokalistasi ja ostoksesi",
         "blocks": [
           {
-            "p": "Reseptisi, niiden kuvat, suosikkit ja ostoslistasi tallennetaan sovelluksen yksityiseen tallennustilaan laitteellesi. Ne eivät lähetetä kenellekään, ei edes kehittäjälle."
+            "p": "Reseptisi, niiden kuvat, suosikkisi, ruokalistasi ja ostoslistasi tallennetaan sovelluksen yksityiseen tallennustilaan laitteellesi. Niitä ei lähetetä kenellekään, ei edes kehittäjälle."
+          },
+          {
+            "p": "Jos iCloud-synkronointi on käytössä Fait-tout Pron kanssa, näistä tiedoista tallennetaan kopio sovelluksen iCloud Drive -tilaan omalle iCloud-tilillesi, jotta ne siirtyvät laitteelta toiselle. Siihen sovelletaan Applen tietosuojakäytäntöä; kehittäjällä ei ole siihen pääsyä. Voit sammuttaa synkronoinnin Tietoa-näytössä."
           },
           {
             "p": "Sovelluksen poistaminen tyhjentää nämä tiedot. Ne voivat sisältää varmuuskopioitavissa olevia tietoja iCloud- tai tietokonevarmuuskopioidesi, jotka hallinnoit itse Apple-asetuksissa."
@@ -78,21 +110,35 @@
         ]
       },
       {
-        "h": "Tuo videosta TikTokista tai Instagramista",
+        "h": "Tuonti TikTokista, Instagramista tai ruokasivustolta",
         "blocks": [
           {
             "p": "Kun jaat tai liität TikTok- tai Instagram-julistuksen linkin, sovellus lataa julistuksen julkisen sivun ja kuvan suoraan TikTokista tai Instagramista, kuten selain tekisi, lukemaan kuvatekstin ja alatekstien. TikTok tai Instagram saa siis pyynnön yhteydessä yhteyden IP-osoitteesi omien tietosuojasääntöjensä mukaisesti. Muita tietoja ei lähetetä, eikä mitään kulje kehittäjän kautta. Video itse ei koskaan ladata."
           },
           {
-            "p": "Fait-tulliin jaettu linkki säilytetään laitteella, kunnes sovellus avataan, ja poistetaan sitten."
+            "p": "Samoin kun tuot ruokasivuston linkin, sovellus lataa sivun ja reseptin kuvan suoraan sivustolta, joka saa pyynnön ja yhteytesi IP-osoitteen omien sääntöjensä mukaisesti."
+          },
+          {
+            "p": "Fait-toutiin jaettu linkki tai PDF säilytetään laitteella, kunnes sovellus avataan, ja poistetaan sitten."
           }
         ]
       },
       {
-        "h": "Videot kuvakirjastosta ja puheentunnistus",
+        "h": "Videot, kuvat, PDF-tiedostot ja kamera",
         "blocks": [
           {
             "p": "Kun valitset videon, sovellus voi käyttää vain sitä videoa. Näytöllä oleva teksti luetaan ja puhe tunnistetaan ainoastaan laitteella: video, sen kuva ja ääni eivät lähetetä missään muodossa. Jos laitteesi tarjoaa Apple Intelligence -toiminnon, se voi auttaa reseptin muodostamisessa myös laitteella."
+          },
+          {
+            "p": "Samoin sovellus pääsee käsiksi vain valitsemiisi kuviin tai PDF-tiedostoon. Kameraa käytetään vain, kun napautat ”Skannaa sivu”. Teksti luetaan laitteella, eikä kuvia lähetetä minnekään."
+          }
+        ]
+      },
+      {
+        "h": "Ajastimet, widget ja haku",
+        "blocks": [
+          {
+            "p": "Ajastimet ovat laitteelle ajastettuja ilmoituksia. Widget ja iPhonen haku käyttävät laitteella valmisteltuja tietoja (reseptien otsikot ja kuvat); mitään ei lähetetä."
           }
         ]
       },
