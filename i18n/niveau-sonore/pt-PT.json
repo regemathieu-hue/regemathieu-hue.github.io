@@ -25,7 +25,7 @@
       },
       {
         "q": "A medição continua quando o ecrã está bloqueado?",
-        "a": "Sim. A medição continua com o ecrã bloqueado ou numa outra aplicação; o ponto laranja do iOS indica que o microfone está a escutar. Uma chamada telefónica interrompe e guarda a medição. Por predefinição, o ecrã permanece ligado durante a medição: pode desativar esta opção nas Definições."
+        "a": "Sim. A medição continua com o ecrã bloqueado ou noutra aplicação; o ponto laranja do iOS indica que o microfone está a escutar. Se uma chamada, um alarme ou o Siri interromperem a medição, esta é retomada automaticamente depois. Por predefinição, o ecrã permanece ligado durante a medição: pode desativar esta opção nas Definições."
       },
       {
         "q": "Como registar o ruído de um vizinho?",
@@ -40,11 +40,19 @@
         "a": "No Histórico, deslize a medição para a esquerda, ou abra-a e escolha Eliminar gravação."
       },
       {
+        "q": "O que desbloqueia o Nível sonoro Pro?",
+        "a": "O Nível sonoro Pro é uma compra única, sem subscrição. Adiciona o relatório PDF de cada medição, a medição de vibrações com o acelerómetro e a estimativa da luz em lux com a câmara traseira. A medição do som, o Histórico, a partilha e a exportação CSV continuam gratuitos. Com a Partilha com a família, toda a família usufrui."
+      },
+      {
+        "q": "Como recupero o Nível sonoro Pro num iPhone novo?",
+        "a": "Inicie sessão com a mesma conta Apple e, depois, toque em Restaurar compras nas Definições da aplicação. O Pro volta sem ter de pagar novamente."
+      },
+      {
         "q": "A aplicação guarda o que ouve?",
         "a": "Não. O som do microfone é apenas utilizado para calcular o nível, no iPhone, e depois é descartado. Apenas os níveis (um por segundo) são guardados."
       }
     ],
-    "privacy_summary": "Sound Level não recolhe dados pessoais, não grava som, não se conecta a nenhum servidor e não contém publicidade, compras in-app nem rastreadores. As suas medições permanecem no seu dispositivo."
+    "privacy_summary": "Nível sonoro não recolhe quaisquer dados pessoais, não grava som nem imagens e não contém anúncios nem rastreadores. As suas medições permanecem no seu dispositivo. Apenas a compra do Nível sonoro Pro é feita através da App Store da Apple."
   },
   "privacy": {
     "sections": [
@@ -52,7 +60,7 @@
         "h": "Em resumo",
         "blocks": [
           {
-            "p": "O Nível Sonoro não recolhe quaisquer dados pessoais. A aplicação funciona offline, não se conecta a nenhum servidor e não exige conta. O microfone é utilizado apenas para calcular um nível sonoro: nenhum som é gravado nem transmitido."
+            "p": "Nível sonoro não recolhe quaisquer dados pessoais. A aplicação não exige conta alguma e não envia nada ao desenvolvedor. O microfone e a câmara são apenas utilizados para medir: nenhum som nem imagem é gravado ou transmitido. Apenas a compra do Nível sonoro Pro é feita através da App Store da Apple."
           }
         ]
       },
@@ -63,7 +71,21 @@
             "p": "A aplicação pede acesso ao microfone para medir o ruído. O som é analisado em tempo real no iPhone, e de imediato esquecido: nunca é gravado, armazenado ou enviado para qualquer local."
           },
           {
-            "p": "Pode remover esta autorização a qualquer momento em Definições › Privacidade e Segurança › Microfone. A aplicação já não poderá medir."
+            "p": "Pode remover esta autorização a qualquer momento em Definições › Privacidade e segurança › Microfone. A aplicação já não poderá medir."
+          }
+        ]
+      },
+      {
+        "h": "A câmara e o acelerómetro",
+        "blocks": [
+          {
+            "p": "Para estimar a luz (Nível sonoro Pro), a aplicação utiliza a câmara traseira. Lê apenas as definições de exposição escolhidas pela câmara para deduzir uma iluminância em lux: nenhuma imagem é lida, guardada ou enviada. O acesso à câmara só é solicitado na sua primeira medição de luz."
+          },
+          {
+            "p": "Para medir vibrações (Nível sonoro Pro), a aplicação lê o acelerómetro do iPhone durante a medição. Estes valores são apenas utilizados para calcular um nível de vibração, no dispositivo."
+          },
+          {
+            "p": "Pode remover o acesso à câmara a qualquer momento em Definições › Privacidade e segurança › Câmara. A medição da luz deixa então de ser possível; o resto da aplicação funciona normalmente."
           }
         ]
       },
@@ -71,7 +93,7 @@
         "h": "Os seus dados",
         "blocks": [
           {
-            "p": "A aplicação guarda as suas medições: a data, um nível sonoro por segundo, o nome e a nota que lhes atribui, bem como as suas definições (pesagem, limite, calibração)."
+            "p": "A aplicação guarda as suas medições: a data, o que é medido (som, vibrações ou luz), um valor por segundo, o nome e a nota que lhes atribui, o modelo de iPhone utilizado, bem como as suas definições (ponderação, limiar, calibração)."
           },
           {
             "p": "Estes dados são armazenados no seu dispositivo, e o desenvolvedor não tem acesso a eles. Tal como os dados de outras aplicações, podem estar incluídos nas cópias de segurança do seu dispositivo se as tiver ativado. Pode eliminar cada medição no histórico; a eliminação da aplicação elimina-as todas."
@@ -87,7 +109,8 @@
           {
             "ul": [
               "<strong>Partilhar resumo</strong>: o texto passa pelos serviços de partilha do iOS (AirDrop, Mensagens, Mail…) e contém a data, os níveis, os picos e a nota da medição.",
-              "<strong>Exportar leituras (CSV)</strong>: o ficheiro contém a hora e os níveis de cada segundo. Escolhe onde guardar ou para quem enviar; fica então sujeito aos termos do serviço escolhido."
+              "<strong>Relatório PDF</strong> (Nível sonoro Pro): o documento contém o nome, a data, os níveis, o gráfico, os picos, as definições, o modelo de iPhone e a nota da medição. Escolhe onde o guardar ou a quem o enviar.",
+              "<strong>Exportar leituras (CSV)</strong>: o ficheiro contém a hora e o valor de cada segundo. Escolhe onde o guardar ou a quem o enviar; fica então sujeito aos termos do serviço escolhido."
             ]
           }
         ]
@@ -96,7 +119,10 @@
         "h": "Publicidade, compras e rastreio",
         "blocks": [
           {
-            "p": "Sound Level é gratuita. Não contém publicidade, compras integradas, rastreadores nem ferramentas de análise ou estatísticas de utilização."
+            "p": "Nível sonoro não contém publicidade, rastreadores nem ferramentas de análise ou estatísticas de utilização. A medição de som é gratuita."
+          },
+          {
+            "p": "Nível sonoro Pro é vendido pela Apple na App Store, que processa o pagamento. A aplicação recebe apenas a confirmação da compra, nunca o seu nome, endereço de e-mail nem método de pagamento. Para verificar a compra, contacta a App Store da Apple; não se liga a nenhum outro servidor."
           }
         ]
       },
@@ -104,7 +130,7 @@
         "h": "Crianças",
         "blocks": [
           {
-            "p": "A aplicação não recolhe quaisquer dados e é adequada para todas as idades."
+            "p": "A aplicação não recolhe quaisquer dados e é adequada para todas as idades. A Partilha com a família da Apple permite pedir a autorização de um dos pais antes de uma compra."
           }
         ]
       },

@@ -15,7 +15,7 @@
     { "id": "fait-tout", "name": "Fait-tout", "updated": "2026-11-30" },
     { "id": "flashbooth", "name": "Flashbooth", "updated": "2026-10-22" },
     { "id": "lilune", "name": "Lilune", "updated": "2026-11-21" },
-    { "id": "niveau-sonore", "name": "Sound Level", "names": { "fr-FR": "Niveau sonore", "fr-CA": "Niveau sonore" }, "updated": "2026-11-12" },
+    { "id": "niveau-sonore", "name": "Sound Level", "names": { "fr-FR": "Niveau sonore", "fr-CA": "Niveau sonore" }, "updated": "2026-12-14" },
     { "id": "nimalo", "name": "Nimalo", "updated": "2026-12-05" },
     { "id": "nuitclaire", "name": "Nuit Claire", "updated": "2026-10-22" },
     { "id": "tablee", "name": "Tablée", "updated": "2026-11-02" },

@@ -25,7 +25,7 @@
       },
       {
         "q": "Mjerenje se nastavlja kad je ekran zaključan?",
-        "a": "Da. Mjerenje se nastavlja i kada je ekran zaključan ili u drugoj aplikaciji; narančasti točka u iOS-u pokazuje da mikrofon sluša. Poziv prekida i sprema mjerenje. Zadano, ekran ostaje uključen tijekom mjerenja: možete ga isključiti u Postavkama."
+        "a": "Da. Mjerenje se nastavlja i kad je zaslon zaključan ili kad ste u drugoj aplikaciji; narančasta točka u iOS-u pokazuje da mikrofon sluša. Ako ga prekine poziv, alarm ili Siri, mjerenje se poslije samo nastavlja. Prema zadanim postavkama zaslon ostaje uključen tijekom mjerenja: to možete isključiti u Postavkama."
       },
       {
         "q": "Kako zabilježiti buku susjeda?",
@@ -40,11 +40,19 @@
         "a": "U Povijesti, povucite mjerenje prema lijevoj strani ili ga otvorite i odaberite „Izbriši snimanje“."
       },
       {
+        "q": "Što otključava Razina zvuka Pro?",
+        "a": "Razina zvuka Pro je jednokratna kupnja bez pretplate. Dodaje PDF izvješće za svako mjerenje, mjerenje vibracija pomoću akcelerometra i procjenu osvjetljenja u jedinicama lux pomoću stražnje kamere. Mjerenje zvuka, povijest, dijeljenje i izvoz CSV-a ostaju besplatni. Uz Dijeljenje s obitelji koristi ga cijela obitelj."
+      },
+      {
+        "q": "Kako vratiti Razinu zvuka Pro na novom iPhone-u?",
+        "a": "Prijavite se istim Apple računom, a zatim dodirnite „Vrati kupnje“ u Postavkama aplikacije. Verzija Pro vraća se bez ponovnog plaćanja."
+      },
+      {
         "q": "Pretvara li aplikacija ono što čuje?",
         "a": "Ne. Zvuk mikrofona služi samo za izračun razina, na iPhoneu, a zatim se zaboravi. Spremaju se samo razine (jedna po sekundi)."
       }
     ],
-    "privacy_summary": "Sound Level ne prikuplja nikakve osobne podatke, ne snima zvuk, ne povezuje se s nikakvim poslužiteljem i nema reklame, kupovine ni praćenja. Vaša mjerenja ostaju na vašem uređaju."
+    "privacy_summary": "Razina zvuka ne prikuplja nikakve osobne podatke, ne snima nikakav zvuk ni sliku i ne sadrži reklame ni alate za praćenje. Vaša mjerenja ostaju na vašem uređaju. Samo kupnja Razine zvuka Pro ide preko Appleova App Storea."
   },
   "privacy": {
     "sections": [
@@ -52,7 +60,7 @@
         "h": "Ukratko",
         "blocks": [
           {
-            "p": "Sound Level ne prikuplja nikakve osobne podatke. Aplikacija radi van mreže, ne povezuje se s nikakvim poslužiteljem i ne zahtijeva račun. Mikrofon se koristi samo za izračun razina buke: nijedan zvuk se ne snima ni prenosi."
+            "p": "Razina zvuka ne prikuplja nikakve osobne podatke. Aplikacija ne zahtijeva račun i ništa ne šalje razvojnom programeru. Mikrofon i kamera služe samo za mjerenje: nikakav zvuk ni slika ne snima se niti prenosi. Samo kupnja Razine zvuka Pro ide preko Appleova App Storea."
           }
         ]
       },
@@ -68,10 +76,24 @@
         ]
       },
       {
+        "h": "Kamera i akcelerometar",
+        "blocks": [
+          {
+            "p": "Za procjenu osvjetljenja (Razina zvuka Pro) aplikacija koristi stražnju kameru. Čita samo postavke ekspozicije koje je odabrala kamera kako bi iz njih izračunala osvjetljenje u jedinicama lux: nijedna slika ne čita se, ne sprema niti šalje. Pristup kameri traži se tek pri vašem prvom mjerenju svjetlosti."
+          },
+          {
+            "p": "Za mjerenje vibracija (Razina zvuka Pro) aplikacija tijekom mjerenja čita akcelerometar iPhone-a. Te vrijednosti služe samo za izračun razine vibracija, na uređaju."
+          },
+          {
+            "p": "Pristup kameri možete u bilo kojem trenutku ukloniti u Postavke › Privatnost i sigurnost › Kamera. Tada mjerenje svjetlosti više nije moguće; ostatak aplikacije radi normalno."
+          }
+        ]
+      },
+      {
         "h": "Vaši podaci",
         "blocks": [
           {
-            "p": "Aplikacija pohranjuje vaša mjerenja: datum, razinu buke svake sekunde, naziv i bilješku koju im dodijelite te vaše postavke (težina, prag, kalibracija)."
+            "p": "Aplikacija sprema vaša mjerenja: datum, što se mjeri (zvuk, vibracije ili svjetlost), jednu vrijednost u sekundi, naziv i bilješku koje im date, model korištenog iPhone-a te vaše postavke (ponderiranje, prag, kalibracija)."
           },
           {
             "p": "Ovi podaci pohranjuju se na vašem uređaju, a razvojnik nema pristup njima. Kao i podaci drugih aplikacija, mogu biti uključeni u sigurnosne kopije vašeg uređaja ako ste ih omogućili. Možete izbrisati svako snimanje iz Povijesti; brisanje aplikacije briše sve."
@@ -87,7 +109,8 @@
           {
             "ul": [
               "<strong>Podijeli sažetak</strong>: tekst prolazi kroz alate iOS-a (AirDrop, Poruke, Pošta...) i sadrži datum, razinu, vrhove i bilješku mjerenja.",
-              "<strong>Izvezi mjerenja (CSV)</strong>: datoteka sadrži vrijeme i razine svake sekunde. Odabirate gdje spremiti ili kom poslati; onda je podložna uvjetima odabranog servisa."
+              "<strong>PDF izvješće</strong> (Razina zvuka Pro): dokument sadrži naziv, datum, razine, grafikon, vrhove, postavke, model iPhone-a i bilješku mjerenja. Vi birate gdje ćete ga spremiti ili kome ćete ga poslati.",
+              "<strong>Izvezite očitanja (CSV)</strong>: datoteka sadrži vrijeme i vrijednost svake sekunde. Vi birate gdje ćete je spremiti ili kome ćete je poslati; tada podliježe uvjetima odabrane usluge."
             ]
           }
         ]
@@ -96,7 +119,10 @@
         "h": "Reklame, kupovine i praćenje",
         "blocks": [
           {
-            "p": "Aplikacija Sound Level je besplatna. Ne sadrži reklame, ugrađene kupovine, tragače ni alate za analizu ili statistike korištenja."
+            "p": "Razina zvuka ne sadrži reklame, alate za praćenje ni alate za analitiku ili statistiku korištenja. Mjerenje zvuka je besplatno."
+          },
+          {
+            "p": "Razinu zvuka Pro prodaje Apple u App Storeu, koji naplaćuje kupnju. Aplikacija prima samo potvrdu kupnje, nikada vaše ime, adresu e-pošte ni način plaćanja. Za provjeru kupnje aplikacija se obraća Appleovu App Storeu; ne povezuje se ni s jednim drugim poslužiteljem."
           }
         ]
       },
@@ -104,7 +130,7 @@
         "h": "Djeca",
         "blocks": [
           {
-            "p": "Aplikacija ne prikuplja nikakve podatke i pogodna je za sve dobi."
+            "p": "Aplikacija ne prikuplja nikakve podatke i prikladna je za sve uzraste. Appleovo Dijeljenje s obitelji omogućuje da se prije kupnje zatraži odobrenje roditelja."
           }
         ]
       },

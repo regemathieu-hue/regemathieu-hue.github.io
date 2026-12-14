@@ -25,7 +25,7 @@
       },
       {
         "q": "Pokračuje meranie aj keď je displej zamknutý?",
-        "a": "Áno. Meranie pokračuje aj pri zamknutom displeji alebo v inej aplikácii; oranžový bod v iOS ukazuje, že mikrofón počúva. Hovor telefónu ho zastaví a uloží. Predvolene zostane displej zapnutý počas merania: môžete to vypnúť v Nastavenia."
+        "a": "Áno. Meranie pokračuje aj pri zamknutom displeji alebo v inej aplikácii; oranžová bodka v iOS ukazuje, že mikrofón počúva. Ak ho preruší hovor, budík alebo Siri, potom samo pokračuje. Predvolene zostáva displej počas merania zapnutý: túto možnosť môžete vypnúť v Nastaveniach."
       },
       {
         "q": "Ako si zaznačím hluk suseda?",
@@ -40,11 +40,19 @@
         "a": "V Histórii prešľuknite meranie doľava alebo ho otvoríte a vyberte „Zmazať nahrávku“."
       },
       {
+        "q": "Čo odomyká Hladina hluku Pro?",
+        "a": "Hladina hluku Pro je jednorazový nákup bez predplatného. Pridáva PDF správu z každého merania, meranie vibrácií pomocou akcelerometra a odhad osvetlenia v luxoch pomocou zadnej kamery. Meranie zvuku, história, zdieľanie a export CSV zostávajú zadarmo. S Rodinným zdieľaním ju môže využívať celá rodina."
+      },
+      {
+        "q": "Ako získam Hladinu hluku Pro späť na novom iPhone?",
+        "a": "Prihláste sa rovnakým účtom Apple a potom klepnite na Obnoviť nákupy v Nastaveniach aplikácie. Verzia Pro sa vráti bez opätovnej platby."
+      },
+      {
         "q": "Zaznamenáva aplikácia to, čo počuje?",
         "a": "Nie. Zvuk mikrofónu sa používa len na výpočet úrovne, na iPhone, a potom je zabudnutý. Uložené sú iba úrovne (jedna za sekundu)."
       }
     ],
-    "privacy_summary": "Aplikácia „Sound Level“ nezbiera žiadne osobné údaje, nezaznamenáva žiadny zvuk, nepripája sa k žiadnemu serveru a neobsahuje reklamy, nákupy ani sledovacie prostriedky. Vaše merania zostávajú na vašom zariadení."
+    "privacy_summary": "Hladina hluku nezbiera žiadne osobné údaje, nenahráva žiadny zvuk ani obraz a neobsahuje reklamy ani sledovacie nástroje. Vaše merania zostávajú na vašom zariadení. Cez App Store spoločnosti Apple prechádza iba nákup Hladiny hluku Pro."
   },
   "privacy": {
     "sections": [
@@ -52,7 +60,7 @@
         "h": "Výsledok",
         "blocks": [
           {
-            "p": "Sound Level nezbiera žiadne osobné údaje. Aplikácia pracuje offline, nepripája sa k žiadnemu serveru a nepožaduje žiadny účet. Mikrofón sa používa iba na výpočet hladiny hluku: žiadny zvuk sa nezaznamená ani neodovzdá."
+            "p": "Hladina hluku nezbiera žiadne osobné údaje. Aplikácia nepožaduje žiadny účet a nič neposiela vývojárovi. Mikrofón a kamera slúžia iba na meranie: žiadny zvuk ani obraz sa nenahráva ani neprenáša. Cez App Store spoločnosti Apple prechádza iba nákup Hladiny hluku Pro."
           }
         ]
       },
@@ -63,7 +71,21 @@
             "p": "Aplikácia požaduje prístup k mikrofónu na meranie hluku. Zvuk je analyzovaný v reálnom čase na iPhone, potom okamžite zabudnutý: nikdy sa nezaznamená, neuchováva ani neodosielá."
           },
           {
-            "p": "Túto oprávnenie môžete kedykoľvek odstrániť v Nastavenia › Súkromie a bezpečnosť › Mikrofón. Aplikácia potom už nemôže meranie vykonávať."
+            "p": "Toto oprávnenie môžete kedykoľvek odstrániť v Nastavenia › Súkromie a bezpečnosť › Mikrofón. Aplikácia potom už nemôže meranie vykonávať."
+          }
+        ]
+      },
+      {
+        "h": "Kamera a akcelerometer",
+        "blocks": [
+          {
+            "p": "Na odhad osvetlenia (Hladina hluku Pro) aplikácia používa zadnú kameru. Číta len nastavenia expozície zvolené kamerou a z nich odvodí osvetlenie v luxoch: žiadny obraz sa nečíta, neukladá ani neodosiela. O prístup ku kamere aplikácia požiada až pri vašom prvom meraní svetla."
+          },
+          {
+            "p": "Na meranie vibrácií (Hladina hluku Pro) aplikácia počas merania číta akcelerometer iPhonu. Tieto hodnoty slúžia iba na výpočet úrovne vibrácií, priamo v zariadení."
+          },
+          {
+            "p": "Prístup ku kamere môžete kedykoľvek odobrať v Nastavenia › Súkromie a bezpečnosť › Kamera. Meranie svetla potom nebude možné; zvyšok aplikácie funguje normálne."
           }
         ]
       },
@@ -71,7 +93,7 @@
         "h": "Vaše údaje",
         "blocks": [
           {
-            "p": "Aplikácia ukladá vaše merania: dátum, hladinu hluku každú sekundu, meno a poznámku, ktorú im pridáte, ako aj vaše nastavenia (váženie, prah upozornenia, kalibrácia)."
+            "p": "Aplikácia ukladá vaše merania: dátum, čo sa meria (zvuk, vibrácie alebo svetlo), jednu hodnotu za sekundu, názov a poznámku, ktoré im dáte, model použitého iPhonu a tiež vaše nastavenia (váhovanie, práh, kalibrácia)."
           },
           {
             "p": "Tieto údaje sú uložené na vašom zariadení a vývojár k nim nemá prístup. Ako údaje iných aplikácií môžu byť súčasťou zálohovania vášho zariadenia, ak ste ich zapnuté. Môžete zmazať každú nahrávku v Histórii; zmazanie aplikácie ich zmazané všetky."
@@ -87,7 +109,8 @@
           {
             "ul": [
               "<strong>Zdieľať súhrn</strong>: text prechádza nástrojmi iOS (AirDrop, Správy, Mail…) a obsahuje dátum, úrovne, vrcholy a poznámku merania.",
-              "<strong>Exportovať údaje (CSV)</strong>: súbor obsahuje čas a úrovne každej sekundy. Vyberiete si, kam ho uložiť alebo komu poslať; potom je podlieha podmienkam vybraného služby."
+              "<strong>PDF správa</strong> (Hladina hluku Pro): dokument obsahuje názov, dátum, úrovne, graf, vrcholy, nastavenia, model iPhonu a poznámku k meraniu. Sami si vyberiete, kam ho uložiť alebo komu ho poslať.",
+              "<strong>Exportovať údaje (CSV)</strong>: súbor obsahuje čas a hodnotu každej sekundy. Sami si vyberiete, kam ho uložiť alebo komu ho poslať; potom podlieha podmienkam zvolenej služby."
             ]
           }
         ]
@@ -96,7 +119,10 @@
         "h": "Reklamy, nákupy a sledovanie",
         "blocks": [
           {
-            "p": "Aplikácia Sound Level je bezplatná. Neobsahuje reklamy, žiadne in-app nákupy, žiadne sledovače ani nástroje na analýzu alebo štatistiky používania."
+            "p": "Hladina hluku neobsahuje žiadne reklamy, žiadne sledovacie nástroje ani nástroje na analýzu či štatistiky používania. Meranie zvuku je bezplatné."
+          },
+          {
+            "p": "Hladinu hluku Pro predáva spoločnosť Apple v App Store, ktorý inkasuje platbu. Aplikácia dostane iba potvrdenie o nákupe, nikdy vaše meno, e-mailovú adresu ani spôsob platby. Na overenie nákupu sa aplikácia obracia na App Store spoločnosti Apple; nepripája sa k žiadnemu inému serveru."
           }
         ]
       },
@@ -104,7 +130,7 @@
         "h": "Deti",
         "blocks": [
           {
-            "p": "Aplikácia nezbiera žiadne údaje a je vhodná pre všetky vekové skupiny."
+            "p": "Aplikácia nezbiera žiadne údaje a je vhodná pre všetky vekové kategórie. Rodinné zdieľanie od Apple umožňuje vyžiadať si pred nákupom súhlas rodiča."
           }
         ]
       },

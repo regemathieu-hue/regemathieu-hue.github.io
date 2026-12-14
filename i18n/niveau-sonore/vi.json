@@ -25,7 +25,7 @@
       },
       {
         "q": "Phép đo có tiếp tục khi màn hình bị khóa không?",
-        "a": "Có. Phép đo vẫn tiếp tục dù màn hình bị khóa hay đang sử dụng ứng dụng khác; điểm cam trên iOS cho biết microphone đang lắng nghe. Một cuộc gọi điện thoại sẽ tạm dừng và lưu lại phép đo. Mặc định, màn hình sẽ luôn bật trong khi đo: bạn có thể tắt tính năng này trong Cài đặt."
+        "a": "Có. Phép đo vẫn tiếp tục khi màn hình đã khóa hoặc khi bạn đang dùng ứng dụng khác; dấu chấm cam của iOS cho biết micrô đang nghe. Nếu cuộc gọi, báo thức hoặc Siri làm gián đoạn, phép đo sẽ tự tiếp tục sau đó. Theo mặc định, màn hình luôn bật trong khi đo: bạn có thể tắt tùy chọn này trong Cài đặt."
       },
       {
         "q": "Làm thế nào để ghi nhận tiếng ồn từ một người hàng xóm?",
@@ -40,11 +40,19 @@
         "a": "Trong Lịch sử, vuốt bản ghi sang trái, hoặc mở nó ra và chọn Xóa bản ghi."
       },
       {
+        "q": "Mức âm thanh Pro mở khóa những tính năng gì?",
+        "a": "Mức âm thanh Pro là giao dịch mua một lần, không có gói đăng ký. Bản Pro bổ sung báo cáo PDF cho mỗi lần đo, đo rung động bằng gia tốc kế và ước tính độ sáng theo lux bằng camera sau. Đo âm thanh, Lịch sử, chia sẻ và xuất CSV vẫn miễn phí. Với Chia sẻ trong gia đình, cả gia đình đều được dùng."
+      },
+      {
+        "q": "Làm thế nào để khôi phục Mức âm thanh Pro trên một chiếc iPhone mới?",
+        "a": "Đăng nhập bằng cùng một Tài khoản Apple, sau đó chạm vào Khôi phục giao dịch mua trong Cài đặt của ứng dụng. Phiên bản Pro sẽ được khôi phục mà không cần thanh toán thêm lần nào nữa."
+      },
+      {
         "q": "Ứng dụng có ghi lại âm thanh mà nó nghe thấy không?",
-        "a": "Không. Âm than từ micrô chỉ được dùng để tính mức độ, trên iPhone, rồi bị xóa ngay lập tức. Chỉ các mức độ (mỗi giây một lần) mới được lưu lại."
+        "a": "Không. Âm thanh từ micrô chỉ được dùng để tính mức độ, trên iPhone, rồi bị xóa ngay lập tức. Chỉ các mức độ (mỗi giây một lần) mới được lưu lại."
       }
     ],
-    "privacy_summary": "Sound Level không thu thập bất kỳ dữ liệu cá nhân nào, không ghi lại âm thanh, không kết nối với máy chủ nào và không có quảng cáo, mua hàng trong ứng dụng hay trình theo dõi. Các phép đo của bạn luôn nằm trên thiết bị của bạn."
+    "privacy_summary": "Mức âm thanh không thu thập bất kỳ dữ liệu cá nhân nào, không ghi lại âm thanh hay hình ảnh nào, và không có quảng cáo hay công cụ theo dõi. Các phép đo của bạn luôn nằm trên thiết bị của bạn. Chỉ việc mua Mức âm thanh Pro được thực hiện qua App Store của Apple."
   },
   "privacy": {
     "sections": [
@@ -52,7 +60,7 @@
         "h": "Tóm tắt",
         "blocks": [
           {
-            "p": "Sound Level không thu thập bất kỳ dữ liệu cá nhân nào. Ứng dụng hoạt động ngoại tuyến, không kết nối với máy chủ nào và không yêu cầu tài khoản. Micro chỉ được sử dụng để tính mức độ tiếng ồn: không có âm thanh nào được ghi lại hay truyền đi."
+            "p": "Mức âm thanh không thu thập dữ liệu cá nhân nào. Ứng dụng không yêu cầu tài khoản và không gửi bất kỳ thông tin nào đến nhà phát triển. Micrô và camera chỉ được dùng để đo: không có âm thanh hay hình ảnh nào được ghi lại hay truyền đi. Chỉ việc mua Mức âm thanh Pro được thực hiện qua App Store của Apple."
           }
         ]
       },
@@ -63,7 +71,21 @@
             "p": "Ứng dụng yêu cầu truy cập vào micro để đo tiếng ồn. Âm thanh được phân tích trực tiếp trên iPhone, sau đó ngay lập tức bị xóa: nó không bao giờ được ghi lại, lưu trữ hay gửi đi đâu cả."
           },
           {
-            "p": "Bạn có thể hủy quyền này bất kỳ lúc nào trong Cài đặt › Quyền riêng tư và bảo mật › Micro. Ứng dụng sẽ không thể đo lường được nữa."
+            "p": "Bạn có thể hủy quyền này bất kỳ lúc nào trong Cài đặt › Quyền riêng tư & Bảo mật › Micrô. Ứng dụng sẽ không thể đo lường được nữa."
+          }
+        ]
+      },
+      {
+        "h": "Camera và gia tốc kế",
+        "blocks": [
+          {
+            "p": "Để ước tính độ sáng (Mức âm thanh Pro), ứng dụng sử dụng camera sau. Ứng dụng chỉ đọc các thông số phơi sáng do camera chọn để suy ra độ rọi theo lux: không có hình ảnh nào được đọc, lưu hay gửi đi. Quyền truy cập camera chỉ được yêu cầu khi bạn đo độ sáng lần đầu tiên."
+          },
+          {
+            "p": "Để đo rung động (Mức âm thanh Pro), ứng dụng đọc gia tốc kế của iPhone trong khi đo. Các giá trị này chỉ dùng để tính mức rung động, ngay trên thiết bị."
+          },
+          {
+            "p": "Bạn có thể hủy quyền truy cập camera bất kỳ lúc nào trong Cài đặt › Quyền riêng tư & Bảo mật › Camera. Khi đó, bạn sẽ không thể đo độ sáng nữa; phần còn lại của ứng dụng vẫn hoạt động bình thường."
           }
         ]
       },
@@ -71,7 +93,7 @@
         "h": "Dữ liệu của bạn",
         "blocks": [
           {
-            "p": "Ứng dụng lưu trữ các phép đo của bạn: ngày, mức độ tiếng ồn mỗi giây, tên và ghi chú bạn đặt cho chúng, cùng với cài đặt của bạn (chỉnh trọng số, ngưỡng cảnh báo, hiệu chuẩn)."
+            "p": "Ứng dụng lưu các lần đo của bạn: ngày đo, loại được đo (âm thanh, rung động hay ánh sáng), một giá trị mỗi giây, tên và ghi chú bạn đặt cho chúng, mẫu iPhone đã dùng, cùng với cài đặt của bạn (trọng số, ngưỡng, hiệu chuẩn)."
           },
           {
             "p": "Dữ liệu này được lưu trên thiết bị của bạn, và nhà phát triển không thể truy cập vào. Giống như dữ liệu của các ứng dụng khác, nó có thể nằm trong bản sao lưu thiết bị của bạn nếu bạn đã bật tính năng này. Bạn có thể xóa từng phép đo trong Lịch sử; việc gỡ bỏ ứng dụng sẽ xóa toàn bộ dữ liệu."
@@ -87,7 +109,8 @@
           {
             "ul": [
               "<strong>Chia sẻ tóm tắt</strong>: văn bản được gửi qua các công cụ của iOS (AirDrop, Tin nhắn, Mail…) và bao gồm ngày, mức độ, đỉnh và ghi chú của phép đo.",
-              "<strong>Xuất dữ liệu (CSV)</strong>: tệp chứa thời gian và mức độ mỗi giây. Bạn chọn nơi lưu hoặc gửi cho ai; tệp sẽ tuân theo điều khoản của dịch vụ bạn chọn."
+              "<strong>Báo cáo PDF</strong> (Mức âm thanh Pro): tài liệu chứa tên, ngày, các mức, biểu đồ, đỉnh, cài đặt, kiểu máy iPhone và ghi chú của lần đo. Bạn chọn nơi lưu hoặc người nhận.",
+              "<strong>Xuất số liệu đo (CSV)</strong>: tệp chứa thời gian và giá trị của từng giây. Bạn chọn nơi lưu hoặc người nhận; khi đó tệp sẽ tuân theo điều khoản của dịch vụ bạn chọn."
             ]
           }
         ]
@@ -96,7 +119,10 @@
         "h": "Quảng cáo, mua sắm và theo dõi",
         "blocks": [
           {
-            "p": "Ứng dụng Sound Level là miễn phí. Nó không chứa quảng cáo, không có mua trong ứng dụng, không có công cụ theo dõi hay phân tích thống kê sử dụng."
+            "p": "Mức âm thanh không có quảng cáo, không có công cụ theo dõi và không có bất kỳ công cụ phân tích hay thống kê sử dụng nào. Việc đo âm thanh là miễn phí."
+          },
+          {
+            "p": "Mức âm thanh Pro được Apple bán trên App Store, nơi xử lý thanh toán. Ứng dụng chỉ nhận xác nhận mua hàng, không bao giờ nhận tên, địa chỉ email hay phương thức thanh toán của bạn. Để kiểm tra giao dịch mua, ứng dụng liên hệ với App Store của Apple; ứng dụng không kết nối với bất kỳ máy chủ nào khác."
           }
         ]
       },
@@ -104,7 +130,7 @@
         "h": "Trẻ em",
         "blocks": [
           {
-            "p": "Ứng dụng không thu thập bất kỳ dữ liệu nào và phù hợp với mọi độ tuổi."
+            "p": "Ứng dụng không thu thập bất kỳ dữ liệu nào và phù hợp với mọi độ tuổi. Tính năng Chia sẻ trong gia đình của Apple cho phép yêu cầu sự đồng ý của phụ huynh trước khi mua hàng."
           }
         ]
       },

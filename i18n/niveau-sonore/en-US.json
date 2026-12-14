@@ -25,7 +25,7 @@
       },
       {
         "q": "Does measuring continue when the screen is locked?",
-        "a": "Yes. Measuring continues with the screen locked or in another app; the orange dot in iOS shows that the microphone is listening. A phone call stops and saves it. By default the screen stays on while measuring: you can turn this off in Settings."
+        "a": "Yes. The recording continues with the screen locked or in another app; the orange dot in iOS shows that the microphone is listening. If a call, an alarm or Siri interrupts it, it resumes on its own afterwards. By default, the screen stays on during a recording: you can turn this off in Settings."
       },
       {
         "q": "How do I log a noisy neighbor?",
@@ -40,11 +40,19 @@
         "a": "In the history, swipe the recording to the left, or open it and choose “Delete recording”."
       },
       {
+        "q": "What does Sound Level Pro unlock?",
+        "a": "Sound Level Pro is a one-time purchase, with no subscription. It adds a PDF report for each recording, vibration measurement with the accelerometer and light estimation in lux with the rear camera. Sound measurement, the history, sharing and CSV export stay free. With Family Sharing, your whole family gets it."
+      },
+      {
+        "q": "How do I get Sound Level Pro back on a new iPhone?",
+        "a": "Sign in with the same Apple Account, then tap Restore Purchases in the app's Settings. Pro comes back without paying again."
+      },
+      {
         "q": "Does the app record what it hears?",
         "a": "No. The microphone sound is only used to calculate the level, on the iPhone, and is then discarded. Only the levels (one per second) are saved."
       }
     ],
-    "privacy_summary": "Sound Level collects no personal data, records no sound, connects to no server and contains no ads, purchases or trackers. Your recordings stay on your device."
+    "privacy_summary": "Sound Level collects no personal data, records no sound or image and contains no ads or trackers. Your recordings stay on your device. Only the purchase of Sound Level Pro goes through Apple's App Store."
   },
   "privacy": {
     "sections": [
@@ -52,7 +60,7 @@
         "h": "Summary",
         "blocks": [
           {
-            "p": "Sound Level collects no personal data. The app works offline, connects to no server and requires no account. The microphone is only used to calculate a sound level: no sound is recorded or transmitted."
+            "p": "Sound Level collects no personal data. The app requires no account and sends nothing to the developer. The microphone and the camera are only used to measure: no sound or image is recorded or transmitted. Only the purchase of Sound Level Pro goes through Apple's App Store."
           }
         ]
       },
@@ -68,10 +76,24 @@
         ]
       },
       {
+        "h": "The camera and the accelerometer",
+        "blocks": [
+          {
+            "p": "To estimate light (Sound Level Pro), the app uses the rear camera. It only reads the exposure settings chosen by the camera to work out an illuminance in lux: no image is read, saved or sent. Camera access is only requested at your first light measurement."
+          },
+          {
+            "p": "To measure vibrations (Sound Level Pro), the app reads the iPhone's accelerometer during the recording. These values are only used to calculate a vibration level, on the device."
+          },
+          {
+            "p": "You can remove camera access at any time in Settings › Privacy & Security › Camera. Light measurement is then no longer possible; the rest of the app works normally."
+          }
+        ]
+      },
+      {
         "h": "Your data",
         "blocks": [
           {
-            "p": "The app saves your recordings: the date, one sound level per second, the name and note you give them, and your settings (weighting, threshold, calibration)."
+            "p": "The app saves your recordings: the date, what is measured (sound, vibrations or light), one value per second, the name and note you give them, the iPhone model used, and your settings (weighting, threshold, calibration)."
           },
           {
             "p": "This data is stored on your device, and the developer has no access to it. Like other apps' data, it may be included in your device backups if you have turned them on. You can delete each recording in the history; deleting the app erases them all."
@@ -87,7 +109,8 @@
           {
             "ul": [
               "<strong>Sharing a summary</strong>: the text goes through iOS sharing tools (AirDrop, Messages, Mail…) and contains the date, levels, peaks and note of the recording.",
-              "<strong>CSV export</strong>: the file contains the time and levels of every second. You choose where to save it or whom to send it to; it is then subject to the terms of the service you choose."
+              "<strong>PDF report</strong> (Sound Level Pro): the document contains the name, date, levels, chart, peaks, settings, iPhone model and note of the recording. You choose where to save it or whom to send it to.",
+              "<strong>CSV export</strong>: the file contains the time and value of every second. You choose where to save it or whom to send it to; it is then subject to the terms of the service you choose."
             ]
           }
         ]
@@ -96,7 +119,10 @@
         "h": "Ads, purchases and tracking",
         "blocks": [
           {
-            "p": "Sound Level is free. It contains no ads, no in-app purchases, no trackers and no analytics or usage statistics tools."
+            "p": "Sound Level contains no ads, no trackers and no analytics or usage statistics tools. Sound measurement is free."
+          },
+          {
+            "p": "Sound Level Pro is sold by Apple on the App Store, which handles the payment. The app only receives confirmation of the purchase, never your name, email address or payment method. To check the purchase, it contacts Apple's App Store; it connects to no other server."
           }
         ]
       },
@@ -104,7 +130,7 @@
         "h": "Children",
         "blocks": [
           {
-            "p": "The app collects no data and is suitable for all ages."
+            "p": "The app collects no data and is suitable for all ages. Apple's Family Sharing lets a parent approve purchases first."
           }
         ]
       },

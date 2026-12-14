@@ -25,11 +25,11 @@
       },
       {
         "q": "Fortsetter målingen når skjermen er låst?",
-        "a": "Ja. Målingen fortsetter selv når skjermen er låst eller i en annen app; den orange prikken i iOS viser at mikrofonen lytter. Et telefonoppring har som følge at målingen stoppes og lagres. Som standard holder skjermen seg på under måling: du kan deaktivere dette i Innstillinger."
+        "a": "Ja. Målingen fortsetter når skjermen er låst eller du er i en annen app; den oransje prikken i iOS viser at mikrofonen lytter. Hvis et anrop, en alarm eller Siri avbryter den, fortsetter den av seg selv etterpå. Som standard forblir skjermen på under en måling: du kan slå av dette i Innstillinger."
       },
       {
         "q": "Hvordan registrerer jeg støy fra en nabo?",
-        "a": "Velg et trinn i Innstillinger (for eksempel 40 dB om natten), start en måling og la iPhone være i rommet. I Historikk viser målingen hver gang støyen overstiger trinnet, med tidspunkt, varighet og toppverdi. Du kan gi den et navn, legge til en notat, dele en oppsummering eller eksportere alle målingene som Eksporter målinger (CSV). Disse målingene hjelper til å starte en samtale, men erstatter ikke en offisiell rapport."
+        "a": "Velg en terskel i Innstillinger (for eksempel 40 dB om natten), start en måling og la iPhone være i rommet. I Historikk viser målingen hver gang støyen overstiger terskelen, med tidspunkt, varighet og toppverdi. Du kan gi den et navn, legge til et notat, dele en oppsummering eller eksportere alle målingene som CSV. Disse målingene hjelper til å starte en samtale, men erstatter ikke en offisiell rapport."
       },
       {
         "q": "Er mine målinger lagret?",
@@ -40,11 +40,19 @@
         "a": "I Historikk, sveip målingen til venstre, eller åpne den og velg «Slett opptak»."
       },
       {
+        "q": "Hva gir Lydnivå Pro tilgang til?",
+        "a": "Lydnivå Pro er et engangskjøp uten abonnement. Det gir en PDF-rapport for hver måling, måling av vibrasjoner med akselerometeret og anslag av lyset i lux med det bakre kameraet. Lydmåling, historikk, deling og CSV-eksport forblir gratis. Med Familiedeling får hele familien glede av det."
+      },
+      {
+        "q": "Hvordan får jeg Lydnivå Pro tilbake på en ny iPhone?",
+        "a": "Logg på med den samme Apple-kontoen, og trykk deretter på «Gjenopprett kjøp» i appens Innstillinger. Pro kommer tilbake uten at du må betale en gang til."
+      },
+      {
         "q": "Samler Sound Level inn data om hva den hører?",
         "a": "Nei. Lyden fra mikrofonen brukes kun til å beregne nivået, på iPhone, og blir deretter glemt. Kun nivåene (ett per sekund) lagres."
       }
     ],
-    "privacy_summary": "Sound Level samler ingen personlige data, lagrer ingen lyd, kobler seg ikke til noen server og inneholder ingen annonser, kjøp eller sporing. Målingene dine forblir på din enhet."
+    "privacy_summary": "Lydnivå samler ingen personopplysninger, tar ikke opp lyd eller bilder og inneholder verken annonser eller sporingsverktøy. Målingene dine forblir på enheten din. Kun kjøpet av Lydnivå Pro går gjennom Apples App Store."
   },
   "privacy": {
     "sections": [
@@ -52,7 +60,7 @@
         "h": "Oppsummering",
         "blocks": [
           {
-            "p": "Sound Level samler ingen personlige data. Applikasjonen fungerer uten tilkobling, kobler seg ikke til noen server og krever ingen konto. Mikrofonen brukes kun til å beregne lydnivå: ingen lyd blir opptatt eller sendt."
+            "p": "Lydnivå samler ingen personopplysninger. Appen krever ingen konto og sender ingenting til utvikleren. Mikrofonen og kameraet brukes kun til måling: verken lyd eller bilder tas opp eller sendes. Kun kjøpet av Lydnivå Pro går gjennom Apples App Store."
           }
         ]
       },
@@ -63,7 +71,21 @@
             "p": "Applikasjonen ber om tilgang til mikrofonen for å måle støy. Lyden analyseres direkte på iPhone, og slettes umiddelbart: den blir aldri opptatt, lagret eller sendt noe sted."
           },
           {
-            "p": "Du kan trenge denne tillatelsen når som helst i Innstillinger › Personvern og sikkerhet › Mikrofon. Applikasjonen kan da ikke lenger måle."
+            "p": "Du kan når som helst trekke tilbake denne tillatelsen i Innstillinger › Personvern og sikkerhet › Mikrofon. Appen kan da ikke lenger måle."
+          }
+        ]
+      },
+      {
+        "h": "Kameraet og akselerometeret",
+        "blocks": [
+          {
+            "p": "For å anslå lyset (Lydnivå Pro) bruker appen det bakre kameraet. Den leser bare eksponeringsinnstillingene som kameraet velger, og regner ut en belysningsstyrke i lux fra dem: ingen bilder leses, lagres eller sendes. Appen ber først om tilgang til kameraet ved din første lysmåling."
+          },
+          {
+            "p": "For å måle vibrasjoner (Lydnivå Pro) leser appen akselerometeret i iPhone under målingen. Disse verdiene brukes bare til å beregne et vibrasjonsnivå på enheten."
+          },
+          {
+            "p": "Du kan når som helst trekke tilbake tilgangen til kameraet i Innstillinger › Personvern og sikkerhet › Kamera. Lysmåling er da ikke lenger mulig; resten av appen fungerer som vanlig."
           }
         ]
       },
@@ -71,7 +93,7 @@
         "h": "Dine data",
         "blocks": [
           {
-            "p": "Applikasjonen lagrer dine målinger: dato, et lydnivå per sekund, navn og notat du gir dem, samt dine innstillinger (vektning, advarselstærskel, kalibrering)."
+            "p": "Appen lagrer målingene dine: dato, hva som måles (lyd, vibrasjoner eller lys), én verdi per sekund, navnet og notatet du gir dem, iPhone-modellen som brukes, samt innstillingene dine (vekting, terskel, kalibrering)."
           },
           {
             "p": "Disse dataene lagres på enheten din, og utvikleren har ingen tilgang til dem. Som andre appers data kan de være med i sikkerhetskopier av enheten hvis du har slått på dette. Du kan slette hver måling i historikken; sletting av applikasjonen sletter alle."
@@ -87,7 +109,8 @@
           {
             "ul": [
               "<strong>Del oppsummering</strong>: teksten går gjennom iOS-delingsverktøy (AirDrop, meldinger, e-post…) og inneholder dato, nivåer, toppverdier og notat fra målingen.",
-              "<strong>Eksporter målinger (CSV)</strong>: filen inneholder tidspunkt og nivåer for hver sekund. Du velger hvor du vil lagre den eller hvem du vil sende den til; den blir da underlagt betingelsene for den valgte tjenesten."
+              "<strong>PDF-rapport</strong> (Lydnivå Pro): dokumentet inneholder navn, dato, nivåer, graf, toppverdier, innstillinger, iPhone-modell og notat fra målingen. Du velger hvor du vil lagre det, eller hvem du vil sende det til.",
+              "<strong>Eksporter målinger (CSV)</strong>: filen inneholder klokkeslett og verdi for hvert sekund. Du velger hvor du vil lagre den, eller hvem du vil sende den til; den er da underlagt vilkårene for tjenesten du velger."
             ]
           }
         ]
@@ -96,7 +119,10 @@
         "h": "Annonser, kjøp og sporingsaktiviteter",
         "blocks": [
           {
-            "p": "Sound Level er gratis. Den inneholder ingen annonser, ingenting innkjøpt i appen, ingen sporingsteknologier og ingen analyse- eller brukstilleggsverktøy."
+            "p": "Lydnivå inneholder ingen annonser, ingen sporingsteknologier og ingen verktøy for analyse eller bruksstatistikk. Lydmåling er gratis."
+          },
+          {
+            "p": "Lydnivå Pro selges av Apple i App Store, som håndterer betalingen. Appen mottar bare bekreftelsen på kjøpet, aldri navnet ditt, e-postadressen din eller betalingsmetoden din. For å kontrollere kjøpet kontakter appen Apples App Store; den kobler seg ikke til noen andre servere."
           }
         ]
       },
@@ -104,7 +130,7 @@
         "h": "Barn",
         "blocks": [
           {
-            "p": "Appen samler ingen data og er egnet for alle aldersgrupper."
+            "p": "Appen samler ingen data og passer for alle aldersgrupper. Med Familiedeling fra Apple kan man kreve at en forelder godkjenner et kjøp først."
           }
         ]
       },

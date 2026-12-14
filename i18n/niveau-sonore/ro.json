@@ -25,7 +25,7 @@
       },
       {
         "q": "Măsurarea continuă când ecranul este blocat?",
-        "a": "Da. Măsurarea continuă chiar dacă ecranul este blocat sau într-o altă aplicație; punctul portocaliu din iOS indică că microfonul ascultă. Un apel telefonic o oprește și salvează înregistrarea. Implicit, ecranul rămâne pornit în timpul măsurării: puteți dezactiva această funcție în Setări."
+        "a": "Da. Măsurarea continuă chiar dacă ecranul este blocat sau dacă sunteți într-o altă aplicație; punctul portocaliu din iOS indică faptul că microfonul ascultă. Dacă un apel, o alarmă sau Siri o întrerupe, se reia automat după aceea. Implicit, ecranul rămâne aprins în timpul măsurării: puteți dezactiva această funcție în Setări."
       },
       {
         "q": "Cum notez zgomotul unui vecin?",
@@ -40,11 +40,19 @@
         "a": "În Istoric, glisați măsurarea spre stânga sau deschideți-o și alegeți „Șterge înregistrarea”."
       },
       {
+        "q": "Ce deblochează Nivel sunet Pro?",
+        "a": "Nivel sunet Pro este o achiziție unică, fără abonament. Adaugă raportul PDF al fiecărei măsurări, măsurarea vibrațiilor cu accelerometrul și estimarea luminii în lux cu camera din spate. Măsurarea sunetului, Istoricul, partajarea și exportul CSV rămân gratuite. Cu Partajare familială, toată familia beneficiază de această achiziție."
+      },
+      {
+        "q": "Cum recuperez Nivel sunet Pro pe un iPhone nou?",
+        "a": "Autentificați-vă cu același cont Apple, apoi apăsați Restaurați achizițiile în Setările aplicației. Pro revine fără să plătiți din nou."
+      },
+      {
         "q": "Aplicația înregistrează ce aude?",
         "a": "Nu. Sunetul de la microfon este folosit doar pentru a calcula nivelul, pe iPhone, apoi este uitat. Sunt salvate doar nivelurile (unul pe secundă)."
       }
     ],
-    "privacy_summary": "Sound Level nu colectează nicio dată personală, nu înregistrează sunet, nu se conectează la niciun server și nu conține reclame, cumpărături sau urmăritori. Măsurările dumneavoastră rămân pe dispozitivul dvs."
+    "privacy_summary": "Nivel sunet nu colectează niciun fel de date personale, nu înregistrează sunete sau imagini și nu conține reclame sau instrumente de urmărire. Măsurările dumneavoastră rămân pe dispozitivul dumneavoastră. Singurul lucru care trece prin App Store-ul Apple este achiziția Nivel sunet Pro."
   },
   "privacy": {
     "sections": [
@@ -52,7 +60,7 @@
         "h": "În rezumat",
         "blocks": [
           {
-            "p": "Sound Level nu colecte nicio dată personală. Aplicația funcționează offline, nu se conectează la niciun server și nu necesită cont. Microfonul este folosit doar pentru a calcula un nivel sonor: niciun sunet nu este înregistrat sau transmis."
+            "p": "Nivel sunet nu colectează niciun fel de date personale. Aplicația nu necesită cont și nu trimite nimic dezvoltatorului. Microfonul și camera sunt folosite doar pentru măsurare: niciun sunet și nicio imagine nu sunt înregistrate sau transmise. Singurul lucru care trece prin App Store-ul Apple este achiziția Nivel sunet Pro."
           }
         ]
       },
@@ -63,7 +71,21 @@
             "p": "Aplicația cere acces la microfon pentru a măsura zgomotul. Sunetul este analizat în timp real pe iPhone, apoi imediat uitat: nu este niciodată înregistrat, stocat sau trimis undeva."
           },
           {
-            "p": "Puteți revoca această permisiune oricând în Setări › Confidențialitate și securitate › Microfon. Aplicația nu va mai putea măsura după aceea."
+            "p": "Puteți revoca această permisiune oricând în Configurări › Intimitate și securitate › Microfon. Aplicația nu va mai putea măsura după aceea."
+          }
+        ]
+      },
+      {
+        "h": "Camera și accelerometrul",
+        "blocks": [
+          {
+            "p": "Pentru a estima iluminarea (Nivel sunet Pro), aplicația utilizează camera din spate. Aceasta citește doar setările de expunere alese de cameră pentru a deduce o iluminare în lux: nicio imagine nu este citită, salvată sau trimisă. Accesul la cameră este cerut doar la prima dumneavoastră măsurare a luminii."
+          },
+          {
+            "p": "Pentru a măsura vibrațiile (Nivel sunet Pro), aplicația citește accelerometrul iPhone-ului în timpul măsurării. Aceste valori sunt folosite doar pentru a calcula un nivel de vibrație, pe dispozitiv."
+          },
+          {
+            "p": "Puteți retrage oricând accesul la cameră din Configurări › Intimitate și securitate › Cameră. Măsurarea luminii nu mai este atunci posibilă; restul aplicației funcționează normal."
           }
         ]
       },
@@ -71,7 +93,7 @@
         "h": "Datele dvs.",
         "blocks": [
           {
-            "p": "Aplicația salvează măsurările dvs.: data, un nivel sonor pe secundă, numele și nota pe care le atribuiți, precum și setările dvs. (ponderare, prag, calibrare)."
+            "p": "Aplicația salvează măsurările dvs.: data, ce este măsurat (sunet, vibrații sau lumină), o valoare pe secundă, numele și nota pe care le atribuiți, modelul de iPhone utilizat, precum și setările dvs. (ponderare, prag, calibrare)."
           },
           {
             "p": "Aceste date sunt stocate pe dispozitivul dumneavoastră, iar dezvoltatorul nu are acces la ele. La fel ca datele altor aplicații, pot fi incluse în copiile de rezervă ale dispozitivului dacă le-ați activat. Puteți șterge fiecare înregistrare din Istoric; ștergerea aplicației le șterge pe toate."
@@ -87,7 +109,8 @@
           {
             "ul": [
               "<strong>Partajează rezumatul</strong>: textul trece prin instrumentele iOS (AirDrop, Mesagerii, Mail…) și conține data, nivelurile, vârfurile și nota măsurării.",
-              "<strong>Exportă citirile (CSV)</strong>: fișierul conține ora și nivelurile fiecărei secunde. Alegi unde să-l salvezi sau către cine să-l trimiți; este apoi supus termenilor serviciului ales."
+              "<strong>Raport PDF</strong> (Nivel sunet Pro): documentul conține numele, data, nivelurile, graficul, vârfurile, setările, modelul de iPhone și nota măsurării. Alegeți unde să-l salvați sau cui să-l trimiteți.",
+              "<strong>Exportați citirile (CSV)</strong>: fișierul conține ora și valoarea fiecărei secunde. Alegeți unde să-l salvați sau cui să-l trimiteți; din acel moment, este supus condițiilor serviciului ales."
             ]
           }
         ]
@@ -96,7 +119,10 @@
         "h": "Publicitate, achiziții și urmărire",
         "blocks": [
           {
-            "p": "Aplicația Sound Level este gratuită. Nu conține reclame, nicio cumpărare în aplicație, niciun urmăritor și niciun instrument de analiză sau statistică a utilizării."
+            "p": "Nivel sunet nu conține reclame, instrumente de urmărire și nici instrumente de analiză sau de statistici de utilizare. Măsurarea sunetului este gratuită."
+          },
+          {
+            "p": "Nivel sunet Pro este vândut de Apple pe App Store, care preia plata. Aplicația primește doar confirmarea achiziției, niciodată numele dumneavoastră, adresa de email sau metoda de plată. Pentru a verifica achiziția, ea contactează App Store-ul Apple; nu se conectează la niciun alt server."
           }
         ]
       },
@@ -104,7 +130,7 @@
         "h": "Copii",
         "blocks": [
           {
-            "p": "Aplicația nu colectează nicio dată și este potrivită pentru toate vârstele."
+            "p": "Aplicația nu colectează nicio dată și este potrivită pentru toate vârstele. Funcția Partajare familială de la Apple permite solicitarea acordului unui părinte înainte de o achiziție."
           }
         ]
       },

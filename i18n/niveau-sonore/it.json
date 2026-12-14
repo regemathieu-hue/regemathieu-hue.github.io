@@ -25,7 +25,7 @@
       },
       {
         "q": "La misurazione continua quando lo schermo è bloccato?",
-        "a": "Sì. La misurazione continua anche con lo schermo bloccato o in un'altra app; il punto arancione di iOS indica che il microfono è in ascolto. Una chiamata telefonica la interrompe e la salva. Per impostazione predefinita, lo schermo rimane acceso durante la misurazione: puoi disattivarlo nelle Impostazioni."
+        "a": "Sì. La misurazione continua con lo schermo bloccato o in un'altra app; il punto arancione su iOS indica che il microfono è in ascolto. Se una chiamata, una sveglia o Siri la interrompono, riprende automaticamente. Per impostazione predefinita, lo schermo rimane acceso durante la misurazione: puoi disattivarlo nelle Impostazioni."
       },
       {
         "q": "Come registrare il rumore di un vicino?",
@@ -40,11 +40,19 @@
         "a": "Nella cronologia, scorri la misura verso sinistra oppure aprila e seleziona « Elimina registrazione »."
       },
       {
+        "q": "Cosa sblocca Livello sonoro Pro?",
+        "a": "Livello sonoro Pro è un acquisto singolo, senza abbonamento. Aggiunge la relazione PDF di ogni misurazione, la misurazione delle vibrazioni tramite l'accelerometro e la stima della luminosità in lux tramite la fotocamera posteriore. La misurazione del suono, la cronologia, la condivisione e l'esportazione CSV rimangono gratuite. Con In famiglia, ne approfitta tutta la famiglia."
+      },
+      {
+        "q": "Come recupero Livello sonoro Pro su un nuovo iPhone?",
+        "a": "Accedi con lo stesso account Apple, quindi tocca Ripristina acquisti nelle Impostazioni dell'app. Pro torna disponibile senza dover pagare di nuovo."
+      },
+      {
         "q": "L'app registra ciò che sente?",
         "a": "No. Il suono del microfono viene utilizzato solo per calcolare il livello, sull'iPhone, e poi viene dimenticato. Vengono salvati solo i livelli (uno al secondo)."
       }
     ],
-    "privacy_summary": "Sound Level non raccoglie alcuna informazione personale, non registra alcun suono, non si collega a nessun server e non contiene pubblicità, acquisti in-app né tracciamento. Le tue misurazioni rimangono sul tuo dispositivo."
+    "privacy_summary": "Livello sonoro non raccoglie alcun dato personale, non registra suoni né immagini e non contiene pubblicità né tracciatori. Le tue misurazioni rimangono sul tuo dispositivo. Solo l'acquisto di Livello sonoro Pro passa per l'App Store di Apple."
   },
   "privacy": {
     "sections": [
@@ -52,7 +60,7 @@
         "h": "In sintesi",
         "blocks": [
           {
-            "p": "Sound Level non raccoglie alcuna informazione personale. L'app funziona in modalità offline, non si collega a nessun server e non richiede alcun account. Il microfono viene utilizzato esclusivamente per calcolare il livello sonoro: nessun suono viene registrato né trasmesso."
+            "p": "Livello sonoro non raccoglie alcuna informazione personale. L'applicazione non richiede alcun account e non invia nulla allo sviluppatore. Il microfono e la fotocamera vengono utilizzati solo per misurare: nessun suono né immagine viene registrato o trasmesso. Solo l'acquisto di Livello sonoro Pro avviene tramite l'App Store di Apple."
           }
         ]
       },
@@ -68,10 +76,24 @@
         ]
       },
       {
+        "h": "La fotocamera e l'accelerometro",
+        "blocks": [
+          {
+            "p": "Per stimare la luminosità (Livello sonoro Pro), l'app utilizza la fotocamera posteriore. Legge solo le impostazioni di esposizione selezionate dalla fotocamera per determinare un livello di illuminazione in lux: nessuna immagine viene letta, salvata o inviata. L'accesso alla fotocamera viene richiesto solo al primo utilizzo della misurazione della luminosità."
+          },
+          {
+            "p": "Per misurare le vibrazioni (Livello sonoro Pro), l'app legge l'accelerometro dell'iPhone durante la misurazione. Questi valori vengono utilizzati esclusivamente per calcolare un livello di vibrazione, sul dispositivo."
+          },
+          {
+            "p": "Puoi revocare l'accesso alla fotocamera in qualsiasi momento da Impostazioni › Privacy e sicurezza › Fotocamera. In tal caso la misurazione della luminosità non sarà più possibile; il resto dell'app funziona normalmente."
+          }
+        ]
+      },
+      {
         "h": "I tuoi dati",
         "blocks": [
           {
-            "p": "L'app salva le tue misurazioni: la data, un livello sonoro al secondo, il nome e la nota che gli assegni, nonché le impostazioni (ponderazione, soglia, calibrazione)."
+            "p": "L'app salva le tue misurazioni: la data, ciò che viene misurato (suono, vibrazioni o luce), un valore al secondo, il nome e la nota che assegni loro, il modello di iPhone utilizzato e le tue impostazioni (ponderazione, soglia, calibrazione)."
           },
           {
             "p": "Questi dati vengono salvati sul tuo dispositivo e lo sviluppatore non ne ha accesso. Come i dati di altre app, possono essere inclusi nei backup del tuo dispositivo se li hai abilitati. Puoi eliminare ogni registrazione nella Cronologia; la cancellazione dell'app li elimina tutti."
@@ -87,7 +109,8 @@
           {
             "ul": [
               "<strong>Condividi riassunto</strong>: il testo passa attraverso gli strumenti di condivisione di iOS (AirDrop, Messaggi, Mail…) e contiene la data, i livelli, i picchi e la nota della misura.",
-              "<strong>Esporta letture (CSV)</strong>: il file contiene l'ora e i livelli di ogni secondo. Scegli dove salvarlo o a chi inviarlo; successivamente è soggetto ai termini del servizio scelto."
+              "<strong>Relazione PDF</strong> (Livello sonoro Pro): il documento contiene il nome, la data, i livelli, il grafico, i picchi, le impostazioni, il modello di iPhone e la nota della misura. Scegli tu dove salvarlo o a chi inviarlo.",
+              "<strong>Esporta letture (CSV)</strong>: il file contiene l'ora e il valore di ogni secondo. Scegli tu dove salvarlo o a chi inviarlo; da quel momento è soggetto alle condizioni del servizio scelto."
             ]
           }
         ]
@@ -96,7 +119,10 @@
         "h": "Pubblicità, acquisti e tracciamento",
         "blocks": [
           {
-            "p": "Sound Level è gratuita. Non contiene pubblicità, acquisti in-app, tracciatori né strumenti di analisi o statistiche sull'uso."
+            "p": "Livello sonoro non contiene pubblicità, tracciatori né strumenti di analisi o di statistiche di utilizzo. La misurazione del suono è gratuita."
+          },
+          {
+            "p": "Livello sonoro Pro è venduto da Apple sull'App Store, che incassa il pagamento. L'app riceve solo la conferma dell'acquisto, mai il tuo nome, il tuo indirizzo email o il tuo metodo di pagamento. Per verificare l'acquisto, interroga l'App Store di Apple; non si collega a nessun altro server."
           }
         ]
       },
@@ -104,7 +130,7 @@
         "h": "Bambini",
         "blocks": [
           {
-            "p": "L'applicazione non raccoglie alcuna dato ed è adatta a tutte le età."
+            "p": "L'app non raccoglie alcun dato ed è adatta a tutte le età. La funzione In famiglia di Apple permette di chiedere l'autorizzazione di un genitore prima di un acquisto."
           }
         ]
       },

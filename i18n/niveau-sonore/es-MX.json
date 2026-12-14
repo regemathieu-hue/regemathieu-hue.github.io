@@ -25,7 +25,7 @@
       },
       {
         "q": "¿La medición continúa cuando la pantalla está bloqueada?",
-        "a": "Sí. La medición continúa con la pantalla bloqueada o en otra aplicación; el punto naranja de iOS indica que el micrófono está escuchando. Una llamada telefónica la detiene y la guarda. Por defecto, la pantalla permanece encendida durante la medición: puedes desactivarlo en Configuración."
+        "a": "Sí. La medición continúa con la pantalla bloqueada o en otra aplicación; el punto naranja de iOS indica que el micrófono está escuchando. Si una llamada, una alarma o Siri la interrumpe, se reanuda sola después. Por defecto, la pantalla permanece encendida durante la medición: puedes desactivarlo en Configuración."
       },
       {
         "q": "¿Cómo registro el ruido de un vecino?",
@@ -40,11 +40,19 @@
         "a": "En el Historial, desliza la medición hacia la izquierda, o ábrela y selecciona «Eliminar grabación»."
       },
       {
+        "q": "¿Qué desbloquea Sonómetro Pro?",
+        "a": "Sonómetro Pro es una compra única, sin suscripción. Añade el informe PDF de cada medición, la medición de vibraciones con el acelerómetro y la estimación de la luz en lux con la cámara trasera. La medición del sonido, el Historial, la opción de compartir y la exportación CSV siguen siendo gratuitos. Con Compartir en familia, toda tu familia lo aprovecha."
+      },
+      {
+        "q": "¿Cómo recupero Sonómetro Pro en un iPhone nuevo?",
+        "a": "Inicia sesión con la misma cuenta de Apple y luego toca «Restaurar compras» en Configuración, dentro de la aplicación. Pro vuelve sin tener que pagar de nuevo."
+      },
+      {
         "q": "¿La aplicación graba lo que escucha?",
         "a": "No. El sonido del micrófono solo se utiliza para calcular el nivel, en el iPhone, y luego se olvida. Solo se guardan los niveles (uno por segundo)."
       }
     ],
-    "privacy_summary": "El nivel de ruido no recopila datos personales, no graba ningún sonido, no se conecta a ningún servidor y no contiene publicidad, compras ni rastreadores. Tus mediciones permanecen en tu dispositivo."
+    "privacy_summary": "Sonómetro no recopila ningún dato personal, no graba ningún sonido ni imagen y no contiene publicidad ni rastreadores. Tus mediciones permanecen en tu dispositivo. Solo la compra de Sonómetro Pro pasa por la App Store de Apple."
   },
   "privacy": {
     "sections": [
@@ -52,7 +60,7 @@
         "h": "En resumen",
         "blocks": [
           {
-            "p": "Sound Level no recopila ningún dato personal. La aplicación funciona sin conexión, no se conecta a ningún servidor y no requiere cuenta. El micrófono solo se utiliza para calcular un nivel de sonido: ningún sonido se graba ni se transmite."
+            "p": "Sonómetro no recopila ningún dato personal. La aplicación no requiere ninguna cuenta y no envía nada al desarrollador. El micrófono y la cámara solo se usan para medir: ningún sonido ni imagen se graba ni transmite. Solo la compra de Sonómetro Pro pasa por la App Store de Apple."
           }
         ]
       },
@@ -68,10 +76,24 @@
         ]
       },
       {
+        "h": "La cámara y el acelerómetro",
+        "blocks": [
+          {
+            "p": "Para estimar la luz (Sonómetro Pro), la aplicación utiliza la cámara trasera. Solo lee los ajustes de exposición elegidos por la cámara para determinar una iluminancia en lux: ninguna imagen se lee, se guarda ni se envía. El acceso a la cámara solo se solicita en tu primera medición de luz."
+          },
+          {
+            "p": "Para medir las vibraciones (Sonómetro Pro), la aplicación lee el acelerómetro del iPhone durante la medición. Estos valores solo se usan para calcular un nivel de vibración, en el dispositivo."
+          },
+          {
+            "p": "Puedes retirar el acceso a la cámara en cualquier momento en Configuración › Privacidad y seguridad › Cámara. A partir de ese momento ya no se podrá medir la luz; el resto de la aplicación funciona con normalidad."
+          }
+        ]
+      },
+      {
         "h": "Tus datos",
         "blocks": [
           {
-            "p": "La aplicación guarda tus mediciones: la fecha, un nivel de sonido por segundo, el nombre y la nota que les asignas, así como tus ajustes (ponderación, umbral, calibración)."
+            "p": "La aplicación guarda tus mediciones: la fecha, lo que se mide (sonido, vibraciones o luz), un valor por segundo, el nombre y la nota que les das, el modelo de iPhone utilizado y tu configuración (ponderación, umbral, calibración)."
           },
           {
             "p": "Estos datos se almacenan en tu dispositivo y el desarrollador no tiene acceso a ellos. Al igual que los datos de otras aplicaciones, pueden incluirse en las copias de seguridad de tu dispositivo si las has activado. Puedes eliminar cada medición en el Historial; eliminar la aplicación las borrará todas."
@@ -87,7 +109,8 @@
           {
             "ul": [
               "<strong>Compartir resumen</strong>: el texto pasa por las herramientas de iOS (AirDrop, Mensajes, Correo…) y contiene la fecha, los niveles, los picos y la nota de la medición.",
-              "<strong>Exportar lecturas (CSV)</strong>: el archivo contiene la hora y los niveles de cada segundo. Eliges dónde guardarlo o a quién enviarlo; entonces queda sujeto a los términos del servicio que elijas."
+              "<strong>Informe PDF</strong> (Sonómetro Pro): el documento contiene el nombre, la fecha, los niveles, el gráfico, los picos, la configuración, el modelo de iPhone y la nota de la medición. Tú eliges dónde guardarlo o a quién enviarlo.",
+              "<strong>Exportar lecturas (CSV)</strong>: el archivo contiene la hora y el valor de cada segundo. Tú eliges dónde guardarlo o a quién enviarlo; a partir de ahí queda sujeto a las condiciones del servicio elegido."
             ]
           }
         ]
@@ -96,7 +119,10 @@
         "h": "Publicidad, compras y seguimiento",
         "blocks": [
           {
-            "p": "Sound Level es gratuita. No contiene publicidad, compras dentro de la app, rastreadores ni herramientas de análisis o estadísticas de uso."
+            "p": "Sonómetro no contiene publicidad, rastreadores ni herramientas de análisis o estadísticas de uso. La medición de sonido es gratuita."
+          },
+          {
+            "p": "Sonómetro Pro lo vende Apple en la App Store, que se encarga del pago. La aplicación solo recibe la confirmación de la compra, nunca tu nombre, tu dirección de correo electrónico ni tu método de pago. Para verificar la compra, consulta la App Store de Apple; no se conecta a ningún otro servidor."
           }
         ]
       },
@@ -104,7 +130,7 @@
         "h": "Niños",
         "blocks": [
           {
-            "p": "La aplicación no recopila ninguna información y es adecuada para todas las edades."
+            "p": "La aplicación no recopila ningún dato y es adecuada para todas las edades. Con Compartir en familia de Apple, se puede pedir la autorización de un padre o una madre antes de una compra."
           }
         ]
       },

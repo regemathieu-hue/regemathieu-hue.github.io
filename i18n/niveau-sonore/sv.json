@@ -25,7 +25,7 @@
       },
       {
         "q": "Fortsätter mätningen när skärmen är låst?",
-        "a": "Ja. Mätningen fortsätter även om skärmen är låst eller när du använder en annan app; den orange punkten i iOS visar att mikrofonen lyssnar. En telefonsamtal stoppar och sparar mätningen. Som standard hålls skärmen på under mätning: du kan stänga av detta i Inställningar."
+        "a": "Ja. Mätningen fortsätter när skärmen är låst eller när du är i en annan app; den orange pricken i iOS visar att mikrofonen lyssnar. Om ett samtal, ett larm eller Siri avbryter mätningen fortsätter den av sig själv efteråt. Som standard förblir skärmen tänd under en mätning: du kan stänga av det i Inställningar."
       },
       {
         "q": "Hur noterar jag ljud från en granne?",
@@ -40,11 +40,19 @@
         "a": "I Historik, sväv mätningen åt vänster, eller öppna den och välj Ta bort inspelning."
       },
       {
+        "q": "Vad låser Ljudnivå Pro upp?",
+        "a": "Ljudnivå Pro är ett engångsköp utan prenumeration. Det lägger till en PDF-rapport för varje mätning, mätning av vibrationer med accelerometern och uppskattning av ljuset i lux med den bakre kameran. Ljudmätning, Historik, delning och CSV-export förblir gratis. Med Familjedelning kan hela familjen använda det."
+      },
+      {
+        "q": "Hur återfår jag Ljudnivå Pro på en ny iPhone?",
+        "a": "Logga in med samma Apple-konto och tryck sedan på Återställ köp i appens Inställningar. Pro kommer tillbaka utan att du behöver betala en gång till."
+      },
+      {
         "q": "Sparar appen vad den hör?",
         "a": "Nej. Ljudet från mikrofonen används endast för att beräkna nivån, på iPhone, och glöms sedan bort. Endast nivåerna (en per sekund) sparas."
       }
     ],
-    "privacy_summary": "Sound Level samlar inga personuppgifter, sparar inget ljud, ansluter till ingen server och innehåller inga annonser, inköp eller spårare. Dina mätningar finns kvar på din enhet."
+    "privacy_summary": "Ljudnivå samlar inte in några personuppgifter, spelar inte in något ljud eller några bilder och innehåller varken reklam eller spårare. Dina mätningar stannar på din enhet. Endast köpet av Ljudnivå Pro går via Apples App Store."
   },
   "privacy": {
     "sections": [
@@ -52,7 +60,7 @@
         "h": "Sammanfattning",
         "blocks": [
           {
-            "p": "Sound Level samlar inte in någon personlig data. Appen fungerar utan nätverksanslutning, ansluter inte till någon server och kräver ingen konto. Mikrofonen används endast för att beräkna ljudnivå: inget ljud spelas in eller skickas iväg."
+            "p": "Ljudnivå samlar inte in några personuppgifter. Appen kräver inget konto och skickar inget till utvecklaren. Mikrofonen och kameran används endast för att mäta: inget ljud och ingen bild spelas in eller skickas. Endast köpet av Ljudnivå Pro går via Apples App Store."
           }
         ]
       },
@@ -63,7 +71,21 @@
             "p": "Appen begär tillgång till mikrofonen för att mäta ljud. Ljudet analyseras direkt på din iPhone och glöms omedelbart: det sparas aldrig, lagras inte eller skickas någonstans."
           },
           {
-            "p": "Du kan ta bort denna behörighet när som helst i Inställningar › Sekretess och säkerhet › Mikrofon. Appen kan då inte längre mäta."
+            "p": "Du kan ta bort denna behörighet när som helst i Inställningar › Integritet och säkerhet › Mikrofon. Appen kan då inte längre mäta."
+          }
+        ]
+      },
+      {
+        "h": "Kameran och accelerometern",
+        "blocks": [
+          {
+            "p": "För att uppskatta ljuset (Ljudnivå Pro) använder appen den bakre kameran. Den läser endast de exponeringsinställningar som kameran väljer och räknar fram en belysningsstyrka i lux ur dem: ingen bild läses, sparas eller skickas. Åtkomst till kameran begärs först vid din första ljusmätning."
+          },
+          {
+            "p": "För att mäta vibrationer (Ljudnivå Pro) läser appen av iPhonens accelerometer under mätningen. Dessa värden används endast för att beräkna en vibrationsnivå på enheten."
+          },
+          {
+            "p": "Du kan när som helst ta bort åtkomsten till kameran i Inställningar › Integritet och säkerhet › Kamera. Ljusmätning är då inte längre möjlig; resten av appen fungerar som vanligt."
           }
         ]
       },
@@ -71,7 +93,7 @@
         "h": "Dina data",
         "blocks": [
           {
-            "p": "Appen sparar dina mätningar: datum, en ljudnivå per sekund, namn och anteckningar du anger, samt dina inställningar (vågning, varningssnitt, kalibrering)."
+            "p": "Appen sparar dina mätningar: datum, vad som mäts (ljud, vibrationer eller ljus), ett värde per sekund, det namn och den anteckning du ger dem, vilken iPhone-modell som används samt dina inställningar (vägning, tröskelvärde, kalibrering)."
           },
           {
             "p": "Dessa data lagras på din enhet, och utvecklaren har ingen tillgång till dem. Som med andra appar är de möjliga att inkludera i säkerhetskopior av din enhet om du har aktiverat detta. Du kan ta bort varje inspelning i Historik; att ta bort appen raderar alla mätningar."
@@ -87,7 +109,8 @@
           {
             "ul": [
               "<strong>Dela sammanfattning</strong>: texten skickas via iOS-verktyg (AirDrop, Meddelanden, Mail…) och innehåller datum, nivåer, toppvärden och anteckning från mätningen.",
-              "<strong>Exportera mätvärden (CSV)</strong>: filen innehåller tid och nivåer för varje sekund. Du väljer var du sparar den eller till vem du skickar den; den följer sedan villkoren för det valda tjänstetillbudet."
+              "<strong>PDF-rapport</strong> (Ljudnivå Pro): dokumentet innehåller namn, datum, nivåer, diagram, toppvärden, inställningar, iPhone-modell och anteckning från mätningen. Du väljer var du sparar det eller till vem du skickar det.",
+              "<strong>Exportera mätvärden (CSV)</strong>: filen innehåller klockslag och värde för varje sekund. Du väljer var du sparar den eller till vem du skickar den; den omfattas då av villkoren för den tjänst du väljer."
             ]
           }
         ]
@@ -96,7 +119,10 @@
         "h": "Annonser, köp och spårning",
         "blocks": [
           {
-            "p": "Sound Level är gratis. Den innehåller inga annonser, inga in-app-köp, inga spårare och inga verktyg för analys eller användningsstatistik."
+            "p": "Ljudnivå innehåller inga annonser, ingen spårning och inga verktyg för analys eller användningsstatistik. Mätning av ljud är gratis."
+          },
+          {
+            "p": "Ljudnivå Pro säljs av Apple i App Store, som hanterar betalningen. Appen får endast en bekräftelse på köpet, aldrig ditt namn, din e-postadress eller din betalningsmetod. För att verifiera köpet kontaktar appen Apples App Store; den ansluter inte till någon annan server."
           }
         ]
       },
@@ -104,7 +130,7 @@
         "h": "Barn",
         "blocks": [
           {
-            "p": "Appen samlar inte in några data och är lämplig för alla åldrar."
+            "p": "Appen samlar inte in några data och är lämplig för alla åldrar. Med Apples Familjedelning kan en förälders godkännande krävas före ett köp."
           }
         ]
       },

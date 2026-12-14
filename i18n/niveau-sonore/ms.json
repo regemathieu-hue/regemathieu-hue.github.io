@@ -25,7 +25,7 @@
       },
       {
         "q": "Adakah ukuran terus berjalan apabila skrin dikunci?",
-        "a": "Ya. Ukuran terus berjalan walaupun skrin dikunci atau dalam aplikasi lain; titik oranye di iOS menunjukkan mikrofon sedang mendengar. Panggilan telefon akan menghentikan dan menyimpan rekod tersebut. Secara lalai, skrin kekal hidup semasa ukuran: anda boleh mematikannya dalam Tetapan."
+        "a": "Ya. Pengukuran terus berjalan walaupun skrin dikunci atau anda berada dalam aplikasi lain; titik oren iOS menunjukkan mikrofon sedang mendengar. Jika panggilan, penggera atau Siri mengganggunya, pengukuran akan bersambung semula secara automatik selepas itu. Secara lalai, skrin kekal menyala semasa pengukuran: anda boleh mematikannya dalam Tetapan."
       },
       {
         "q": "Bagaimana saya mencatat bunyi dari jiran?",
@@ -40,11 +40,19 @@
         "a": "Di dalam Sejarah, gelongsor ukuran ke kiri, atau buka ia dan pilih «Padam rekod»."
       },
       {
+        "q": "Apakah yang dibuka kunci oleh Pemantau Bunyi Pro?",
+        "a": "Pemantau Bunyi Pro ialah pembelian sekali sahaja, tanpa langganan. Ia menambah laporan PDF untuk setiap ukuran, pengukuran getaran menggunakan akselerometer dan anggaran cahaya dalam lux menggunakan kamera belakang. Pengukuran bunyi, Sejarah, perkongsian dan eksport CSV kekal percuma. Dengan Perkongsian Keluarga, seluruh keluarga boleh menikmatinya."
+      },
+      {
+        "q": "Bagaimana saya mendapat Pemantau Bunyi Pro semula di iPhone baharu?",
+        "a": "Daftar masuk dengan Akaun Apple yang sama, kemudian ketik «Pulihkan Pembelian» dalam Tetapan aplikasi. Pro akan kembali tanpa perlu membayar sekali lagi."
+      },
+      {
         "q": "Adakah aplikasi ini merekod apa yang didengarinya?",
         "a": "Tidak. Bunyi mikrofon hanya digunakan untuk mengira tahap, di iPhone, kemudian dibuang. Hanya tahap (satu setiap saat) yang disimpan."
       }
     ],
-    "privacy_summary": "Sound Level tidak mengumpul sebarang data peribadi, tidak merekod bunyi, tidak bersambung ke mana-mana pelayan dan tidak mengandungi iklan, pembelian atau penjejak. Ukuran anda kekal di peranti anda."
+    "privacy_summary": "Pemantau Bunyi tidak mengumpul sebarang data peribadi, tidak merekod bunyi atau imej apa pun, dan tiada iklan atau penjejak. Ukuran anda kekal di peranti anda. Hanya pembelian Pemantau Bunyi Pro yang melalui App Store Apple."
   },
   "privacy": {
     "sections": [
@@ -52,7 +60,7 @@
         "h": "Ringkasan",
         "blocks": [
           {
-            "p": "Sound Level tidak mengumpul sebarang data peribadi. Aplikasi ini berfungsi secara luar talian, tidak bersambung ke mana-mana pelayan dan tidak memerlukan akaun. Mikrofon digunakan hanya untuk mengira tahap bunyi: tiada bunyi direkod atau dipindahkan."
+            "p": "Pemantau Bunyi tidak mengumpul sebarang data peribadi. Aplikasi ini tidak memerlukan akaun dan tidak menghantar apa-apa kepada pembangun. Mikrofon dan kamera digunakan hanya untuk mengukur: tiada bunyi atau imej direkod atau dihantar. Hanya pembelian Pemantau Bunyi Pro yang melalui App Store Apple."
           }
         ]
       },
@@ -63,7 +71,21 @@
             "p": "Aplikasi ini meminta akses ke mikrofon untuk mengukur bunyi. Bunyi dianalisis secara langsung di iPhone, kemudian segera dilupakan: ia tidak pernah direkod, disimpan atau dihantar ke mana-mana."
           },
           {
-            "p": "Anda boleh mencabut kebenaran ini kapan saja dalam Tetapan › Privasi dan Keselamatan › Mikrofon. Aplikasi ini tidak dapat mengukur selepas itu."
+            "p": "Anda boleh mencabut kebenaran ini pada bila-bila masa dalam Seting › Privasi & Keselamatan › Mikrofon. Aplikasi ini tidak dapat mengukur selepas itu."
+          }
+        ]
+      },
+      {
+        "h": "Kamera dan akselerometer",
+        "blocks": [
+          {
+            "p": "Untuk menganggarkan cahaya (Pemantau Bunyi Pro), aplikasi menggunakan kamera belakang. Ia hanya membaca tetapan pendedahan yang dipilih oleh kamera untuk menentukan pencahayaan dalam lux: tiada imej dibaca, disimpan atau dihantar. Akses kepada kamera hanya diminta pada kali pertama anda mengukur cahaya."
+          },
+          {
+            "p": "Untuk mengukur getaran (Pemantau Bunyi Pro), aplikasi membaca akselerometer iPhone semasa pengukuran. Nilai-nilai ini hanya digunakan untuk mengira tahap getaran, pada peranti itu sendiri."
+          },
+          {
+            "p": "Anda boleh menarik balik akses kepada kamera pada bila-bila masa dalam Seting › Privasi & Keselamatan › Kamera. Pengukuran cahaya tidak lagi dapat dilakukan; bahagian lain aplikasi berfungsi seperti biasa."
           }
         ]
       },
@@ -71,7 +93,7 @@
         "h": "Data anda",
         "blocks": [
           {
-            "p": "Aplikasi ini menyimpan ukuran anda: tarikh, tahap bunyi setiap saat, nama dan nota yang anda berikan, serta tetapan anda (pemberat, ambang, kalibrasi)."
+            "p": "Aplikasi menyimpan ukuran anda: tarikh, apa yang diukur (bunyi, getaran atau cahaya), satu nilai setiap saat, nama dan nota yang anda berikan, model iPhone yang digunakan, serta tetapan anda (pemberat, ambang, kalibrasi)."
           },
           {
             "p": "Data ini disimpan di peranti anda, dan pembangun tidak mempunyai akses kepadanya. Seperti data aplikasi lain, ia mungkin terdapat dalam sandaran peranti anda jika anda telah menghidupkannya. Anda boleh padam setiap rekod dalam Sejarah; memadam aplikasi akan memadam semua rekod tersebut."
@@ -87,7 +109,8 @@
           {
             "ul": [
               "<strong>Kongsi ringkasan</strong> : teks ini melalui alat kongsi iOS (AirDrop, Mesej, Email…) dan mengandungi tarikh, tahap, puncak dan nota ukuran.",
-              "<strong>Eksport bacaan (CSV)</strong> : fail ini mengandungi masa dan tahap setiap saat. Anda memilih tempat untuk menyimpannya atau siapa yang ingin dikirimkan; ia kemudian tunduk kepada terma perkhidmatan yang dipilih."
+              "<strong>Laporan PDF</strong> (Pemantau Bunyi Pro) : dokumen ini mengandungi nama, tarikh, tahap, graf, puncak, tetapan, model iPhone dan nota ukuran. Anda memilih tempat untuk menyimpannya atau kepada siapa ia dihantar.",
+              "<strong>Eksport data pengukuran (CSV)</strong> : fail ini mengandungi masa dan nilai setiap saat. Anda memilih tempat untuk menyimpannya atau kepada siapa ia dihantar; fail itu kemudian tertakluk kepada terma perkhidmatan yang anda pilih."
             ]
           }
         ]
@@ -96,7 +119,10 @@
         "h": "Iklan, pembelian dan penjejakan",
         "blocks": [
           {
-            "p": "Sound Level adalah percuma. Ia tidak mengandungi iklan, pembelian dalam aplikasi, penjejak atau alat analitik atau statistik penggunaan."
+            "p": "Pemantau Bunyi tidak mengandungi iklan, penjejak, mahupun alat analitik atau statistik penggunaan. Pengukuran bunyi adalah percuma."
+          },
+          {
+            "p": "Pemantau Bunyi Pro dijual oleh Apple di App Store, yang mengendalikan pembayaran. Aplikasi hanya menerima pengesahan pembelian, dan tidak pernah menerima nama, alamat e-mel atau kaedah pembayaran anda. Untuk mengesahkan pembelian, ia berhubung dengan App Store Apple; ia tidak bersambung ke pelayan lain."
           }
         ]
       },
@@ -104,7 +130,7 @@
         "h": "Kanak-kanak",
         "blocks": [
           {
-            "p": "Aplikasi ini tidak mengumpul sebarang data dan sesuai untuk semua peringkat umur."
+            "p": "Aplikasi ini tidak mengumpul sebarang data dan sesuai untuk semua peringkat umur. Perkongsian Keluarga Apple membolehkan kebenaran ibu bapa diminta sebelum sesuatu pembelian dibuat."
           }
         ]
       },

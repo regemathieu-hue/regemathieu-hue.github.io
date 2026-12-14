@@ -25,7 +25,7 @@
       },
       {
         "q": "Folytatódik-e a mérés, ha az képernyő zárolva van?",
-        "a": "Igen. A mérés folytatódik képernyő zárolva vagy más alkalmazásban is; az iOS piros pontja jelzi, hogy a mikrofon figyel. Egy hívás megállítja és elmenti a felvételt. Alapértelmezés szerint a képernyő be van kapcsolva a mérés során: ezt a Beállításokban kikapcsolhatod."
+        "a": "Igen. A mérés akkor is folytatódik, ha a képernyő le van zárva, vagy ha egy másik alkalmazásban vagy; az iOS narancssárga pontja jelzi, hogy a mikrofon figyel. Ha egy hívás, ébresztő vagy Siri megszakítja, utána magától folytatódik. Alapértelmezés szerint a képernyő mérés közben bekapcsolva marad: ezt a Beállításokban kikapcsolhatod."
       },
       {
         "q": "Hogyan jegyezhetem fel egy szomszéd zaját?",
@@ -40,11 +40,19 @@
         "a": "Az Előzményekben húzd balra a felvételt, vagy nyisd meg, és válaszd a „Felvétel törlése” lehetőséget."
       },
       {
+        "q": "Mit old fel a Hangszint Pro?",
+        "a": "A Hangszint Pro egyszeri vásárlás, előfizetés nélkül. Minden méréshez PDF-jelentést ad, emellett rezgésmérést a gyorsulásmérővel és a megvilágítás becslését luxban a hátsó kamerával. A hangmérés, az előzmények, a megosztás és a CSV-exportálás ingyenes marad. A Családi megosztással az egész család használhatja."
+      },
+      {
+        "q": "Hogyan szerezhetem vissza a Hangszint Pro-t egy új iPhone-on?",
+        "a": "Jelentkezz be ugyanazzal az Apple-fiókkal, majd koppints a „Vásárlások visszaállítása” lehetőségre az alkalmazás Beállításaiban. A Pro újbóli fizetés nélkül ismét elérhető lesz."
+      },
+      {
         "q": "Az alkalmazás rögzíti, amit hall?",
         "a": "Nem. A mikrofon hangja csak a szint kiszámításához használható az iPhone-on, majd el van felejtve. Csak a szintek (egy másodpercenként) kerülnek tárolásra."
       }
     ],
-    "privacy_summary": "A Zajszint semmilyen személyes adatot nem gyűjt, nem rögzít hangot, nem kapcsolódik semmilyen kiszolgálóhoz, és nincs benne reklám, vásárlás vagy nyomon követő. A méréseid az eszközödön maradnak."
+    "privacy_summary": "A Hangszint nem gyűjt személyes adatokat, nem rögzít hangot vagy képet, és nem tartalmaz hirdetést vagy nyomkövetőt. A méréseid a készülékeden maradnak. Csak a Hangszint Pro megvásárlása zajlik az Apple App Store-ján keresztül."
   },
   "privacy": {
     "sections": [
@@ -52,7 +60,7 @@
         "h": "Összegzés",
         "blocks": [
           {
-            "p": "A Sound Level nem gyűjt személyes adatokat. Az alkalmazás offline működik, nem kapcsolódik semmilyen kiszolgálóhoz, és nem igényel fiókot. A mikrofon csak a hangszint kiszámításához használható: egyetlen hang sem rögzítődik vagy továbbítódik."
+            "p": "A Hangszint nem gyűjt személyes adatokat. Az alkalmazás nem kér fiókot, és semmit sem küld a fejlesztőnek. A mikrofon és a kamera csak mérésre szolgál: az alkalmazás sem hangot, sem képet nem rögzít és nem továbbít. Csak a Hangszint Pro megvásárlása zajlik az Apple App Store-ján keresztül."
           }
         ]
       },
@@ -68,10 +76,24 @@
         ]
       },
       {
+        "h": "A kamera és a gyorsulásmérő",
+        "blocks": [
+          {
+            "p": "A megvilágítás becsléséhez (Hangszint Pro) az alkalmazás a hátsó kamerát használja. Csak a kamera által választott expozíciós beállításokat olvassa ki, és ezekből számítja ki a megvilágítást luxban: egyetlen képet sem olvas be, ment el vagy küld el. A kamerához csak az első fényerősség-mérésedkor kér hozzáférést."
+          },
+          {
+            "p": "A rezgések méréséhez (Hangszint Pro) az alkalmazás mérés közben az iPhone gyorsulásmérőjét olvassa. Ezek az értékek csak a rezgésszint kiszámítására szolgálnak, a készüléken."
+          },
+          {
+            "p": "A kamerához való hozzáférést bármikor visszavonhatod a Beállítások › Adatvédelem és biztonság › Kamera menüben. Ekkor a fényerősség mérése nem lehetséges; az alkalmazás többi része normálisan működik."
+          }
+        ]
+      },
+      {
         "h": "Adatok",
         "blocks": [
           {
-            "p": "Az alkalmazás rögzíti a méréseidet: dátum, másodpercenkénti hangszint, név és megjegyzés, amit hozzáadnak, valamint beállításaid (súlyozás, küszöb, kalibrálás)."
+            "p": "Az alkalmazás elmenti a méréseidet: a dátumot, hogy mit mérsz (hang, rezgés vagy fény), másodpercenként egy értéket, a nevet és a megjegyzést, amelyet adsz nekik, a használt iPhone-modellt, valamint a beállításaidat (súlyozás, küszöbérték, kalibrálás)."
           },
           {
             "p": "Ezek az adatok a készülékeden tárolódnak, és a fejlesztő hozzáféréséhez nincs joga. Ahogy más alkalmazások adatát is, ezek szerepelhetnek a készüléked biztonsági mentéseiben, ha engedélyezted őket. Egyesével törölheted a méréseket az Előzményekben; az alkalmazás törlésével mindet eltávolítod."
@@ -87,7 +109,8 @@
           {
             "ul": [
               "<strong>Összegzés megosztása</strong>: a szöveg az iOS-os megosztási eszközökön (AirDrop, Üzenetek, E-mail…) halad át, és tartalmazza a dátumot, a szinteket, a csúcsértékeket és a mérés megjegyzését.",
-              "<strong>Olvasatok exportálása (CSV)</strong>: a fájl minden másodpercre tartalmazza az időpontot és a szinteket. Ön választhatja ki, hova menti vagy kinek küldi; ezután a kiválasztott szolgáltatás feltételei érvényesek rá."
+              "<strong>PDF-jelentés</strong> (Hangszint Pro): a dokumentum tartalmazza a mérés nevét, dátumát, szintjeit, grafikonját, csúcsértékeit, beállításait és megjegyzését, valamint az iPhone-modellt. Te választod ki, hova mented, vagy kinek küldöd el.",
+              "<strong>Mérési adatok exportálása (CSV)</strong>: a fájl minden másodpercre tartalmazza az időpontot és az értéket. Te választod ki, hova mented, vagy kinek küldöd el; ekkor a kiválasztott szolgáltatás feltételei vonatkoznak rá."
             ]
           }
         ]
@@ -96,7 +119,10 @@
         "h": "Hirdetések, vásárlások és nyomon követés",
         "blocks": [
           {
-            "p": "A Sound Level ingyenes. Nem tartalmaz hirdetéseket, belső vásárlásokat, nyomon követőket vagy használati statisztikákhoz kapcsolódó eszközöket."
+            "p": "A Hangszint nem tartalmaz hirdetéseket, nyomkövetőket, sem elemző- vagy használatistatisztikai eszközöket. A hangmérés ingyenes."
+          },
+          {
+            "p": "A Hangszint Pro-t az Apple értékesíti az App Store-ban, amely a fizetést is beszedi. Az alkalmazás csak a vásárlás visszaigazolását kapja meg, a nevedet, az e-mail-címedet vagy a fizetési módodat soha. A vásárlás ellenőrzéséhez az alkalmazás az Apple App Store-jához fordul; semmilyen más szerverhez nem csatlakozik."
           }
         ]
       },
@@ -104,7 +130,7 @@
         "h": "Gyerekek",
         "blocks": [
           {
-            "p": "Az alkalmazás nem gyűjt semmilyen adatot, és minden korosztály számára megfelelő."
+            "p": "Az alkalmazás nem gyűjt semmilyen adatot, és minden korosztály számára megfelelő. Az Apple Családi megosztás funkciójával vásárlás előtt kérhető a szülő jóváhagyása."
           }
         ]
       },

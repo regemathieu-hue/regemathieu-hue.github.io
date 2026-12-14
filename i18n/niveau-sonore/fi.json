@@ -25,7 +25,7 @@
       },
       {
         "q": "Jatkuuko mittaus, kun näyttö on lukittu?",
-        "a": "Kyllä. Mittaus jatkuu näytön lukituksen tai toisen sovelluksen käytön aikana; iOS:n oranssi piste osoittaa, että mikrofoni kuuntelee. Puhelun aikana mittaus keskeytyy ja tallentuu. Oletuksena näyttö pysyy päällä mittauksen ajan: voit poistaa tämän ominaisuuden Asetukset -valikosta."
+        "a": "Kyllä. Mittaus jatkuu, kun näyttö on lukittu tai käytät toista sovellusta; iOS:n oranssi piste kertoo, että mikrofoni kuuntelee. Jos puhelu, herätys tai Siri keskeyttää mittauksen, se jatkuu sen jälkeen itsestään. Oletuksena näyttö pysyy päällä mittauksen ajan: voit poistaa tämän käytöstä Asetukset-valikossa."
       },
       {
         "q": "Miten merkitään naapurin melua?",
@@ -40,11 +40,19 @@
         "a": "Historiassa vedä mittaus vasemmalle, tai avaa se ja valitse \"Poista mittaus\"."
       },
       {
+        "q": "Mitä Äänitaso Pro tuo käyttöön?",
+        "a": "Äänitaso Pro on kertaosto ilman tilausta. Se lisää jokaisesta mittauksesta PDF-raportin, värähtelyjen mittauksen kiihtyvyysanturilla ja valon arvioinnin lux-yksiköissä takakameralla. Äänen mittaus, historia, jakaminen ja CSV-vienti pysyvät ilmaisina. Perhejaon ansiosta koko perhe voi käyttää sitä."
+      },
+      {
+        "q": "Miten saan Äänitaso Pro -ostoksen takaisin uuteen iPhoneen?",
+        "a": "Kirjaudu sisään samalla Apple-tilillä ja napauta sitten sovelluksen Asetukset-valikossa \"Palauta ostokset\". Pro palautuu ilman, että maksat sen uudelleen."
+      },
+      {
         "q": "Tallentaa sovellus mitä se kuulee?",
         "a": "Ei. Mikrofonin ääni käytetään laskemaan tasoa vain iPhone:ssa, ja sen jälkeen se unohdetaan. Tallennetaan vain tasot (yksi sekunnissa)."
       }
     ],
-    "privacy_summary": "Sound Level ei kerää henkilökohtaisia tietoja, ei tallenna ääntä, ei yhdistä mihinkään palvelimeen eikä sisällä mainoksia, ostoksia tai seurantatyökaluja. Mittauksesi pysyvät laitteesi sisällä."
+    "privacy_summary": "Äänitaso ei kerää henkilötietoja, ei tallenna ääntä eikä kuvaa eikä sisällä mainoksia tai seurantatyökaluja. Mittauksesi pysyvät laitteellasi. Vain Äänitaso Pro -ostos tehdään Applen App Storen kautta."
   },
   "privacy": {
     "sections": [
@@ -52,7 +60,7 @@
         "h": "Yhteenveto",
         "blocks": [
           {
-            "p": "Sound Level ei kerää mitään henkilökohtaisia tietoja. Sovellus toimii ilman yhteyttä verkkoon, ei yhdistä mihinkään palvelimeen eikä vaadi tiliä. Mikrofoni käytetään vain äänitasojen laskemiseen: ääntä ei tallenneta tai lähetetä missään muodossa."
+            "p": "Äänitaso ei kerää henkilötietoja. Sovellus ei vaadi tiliä eikä lähetä mitään kehittäjälle. Mikrofonia ja kameraa käytetään vain mittaamiseen: ääntä tai kuvaa ei tallenneta eikä lähetetä. Vain Äänitaso Pro -ostos tehdään Applen App Storen kautta."
           }
         ]
       },
@@ -63,7 +71,21 @@
             "p": "Sovellus pyytää mikrofonin käyttöoikeutta melun mittaukseen. Ääni analysoidaan suoraan iPhone:ssa ja hävitetään heti: sitä ei koskaan tallenneta, säilytetä tai lähetetä mihinkään."
           },
           {
-            "p": "Voit poistaa tämän käyttöoikeuden milloin tahansa asetuksista › Yksityisyys ja turvallisuus › Mikrofoni. Sovellus ei voi sitten enää mitata."
+            "p": "Voit poistaa tämän käyttöoikeuden milloin tahansa kohdassa Asetukset › Tietosuoja ja suojaus › Mikrofoni. Sovellus ei voi sitten enää mitata."
+          }
+        ]
+      },
+      {
+        "h": "Kamera ja kiihtyvyysanturi",
+        "blocks": [
+          {
+            "p": "Valon arvioimiseen (Äänitaso Pro) sovellus käyttää takakameraa. Se lukee vain kameran valitsemat valotusasetukset ja päättelee niistä valaistusvoimakkuuden lux-yksiköissä: yhtään kuvaa ei lueta, tallenneta eikä lähetetä. Kameran käyttöoikeutta pyydetään vasta ensimmäisellä valon mittauksellasi."
+          },
+          {
+            "p": "Värähtelyjen mittaamiseen (Äänitaso Pro) sovellus lukee iPhonen kiihtyvyysanturia mittauksen aikana. Näitä arvoja käytetään vain värähtelytason laskemiseen laitteella."
+          },
+          {
+            "p": "Voit poistaa kameran käyttöoikeuden milloin tahansa kohdassa Asetukset › Tietosuoja ja suojaus › Kamera. Valon mittaus ei silloin ole enää mahdollista; muu sovellus toimii normaalisti."
           }
         ]
       },
@@ -71,7 +93,7 @@
         "h": "Tietosi",
         "blocks": [
           {
-            "p": "Sovellus tallentaa mittauksesi: päivämäärä, äänitaso sekunnin välein, mittauksen nimi ja muistiinpano sekä asetukset (painotus, hälytysraja, kalibrointi)."
+            "p": "Sovellus tallentaa mittauksesi: päivämäärän, mitä mitataan (ääni, värähtelyt tai valo), yhden arvon sekunnissa, niille antamasi nimen ja muistiinpanon, käytetyn iPhone-mallin sekä asetuksesi (painotus, raja-arvo, kalibrointi)."
           },
           {
             "p": "Nämä tiedot tallennetaan laitteesi sisään, eikä kehittäjällä ole siihen pääsyä. Kuten muiden sovellusten tiedot, ne voivat olla mukana laitteesi varmuuskopioissa, jos olet ottanut ne käyttöön. Voit poistaa jokaisen mittauksen historian kautta; sovelluksen poistaminen poistaa kaikki mittaukset."
@@ -82,12 +104,13 @@
         "h": "Jakaminen ja vienti",
         "blocks": [
           {
-            "p": "Mitään ei lähtee sovelluksesta ilman, että sinä valitset sen jakaa."
+            "p": "Mikään ei lähde sovelluksesta ilman, että itse päätät jakaa sen."
           },
           {
             "ul": [
               "<strong>Jaa yhteenveto</strong>: teksti siirtyy iOS:n jakotyökalujen (AirDrop, Viestit, Sähköposti…) kautta ja sisältää mittauksen päivämäärän, tasot, huippuarvot sekä muistiinpanon.",
-              "<strong>Vie lukemat (CSV)</strong>: tiedosto sisältää jokaisen sekunnin ajan ja tasot. Valitset, minne tallentaa tai kenelle lähettää; se on sitten palvelun valinnan mukaisia ehtoja noudattava."
+              "<strong>PDF-raportti</strong> (Äänitaso Pro): asiakirjassa on mittauksen nimi, päivämäärä, tasot, kuvaaja, huippuarvot, asetukset, iPhone-malli ja muistiinpano. Valitset, minne se tallennetaan tai kenelle se lähetetään.",
+              "<strong>Vie mittaustulokset (CSV)</strong>: tiedosto sisältää jokaisen sekunnin kellonajan ja arvon. Valitset, minne se tallennetaan tai kenelle se lähetetään; sen jälkeen siihen sovelletaan valitsemasi palvelun ehtoja."
             ]
           }
         ]
@@ -96,7 +119,10 @@
         "h": "Mainokset, ostokset ja seuranta",
         "blocks": [
           {
-            "p": "Sound Level on ilmainen. Sillä ei ole mainoksia, sisäisiä ostoksia, jäljitys- tai käyttötilastoja."
+            "p": "Äänitaso ei sisällä mainoksia, seurantatyökaluja eikä analytiikka- tai käyttötilastotyökaluja. Äänen mittaus on ilmaista."
+          },
+          {
+            "p": "Äänitaso Pro -ostoksen myy Apple App Storessa, joka hoitaa maksun. Sovellus saa vain vahvistuksen ostosta, ei koskaan nimeäsi, sähköpostiosoitettasi eikä maksutapaasi. Ostoksen tarkistamiseksi se ottaa yhteyden Applen App Storeen; se ei muodosta yhteyttä mihinkään muuhun palvelimeen."
           }
         ]
       },
@@ -104,7 +130,7 @@
         "h": "Lapset",
         "blocks": [
           {
-            "p": "Sovellus ei kerää mitään tietoja ja soveltuu kaikille ikäryhmille."
+            "p": "Sovellus ei kerää mitään tietoja ja sopii kaikenikäisille. Applen Perhejaon avulla ostoon voidaan vaatia vanhemman hyväksyntä."
           }
         ]
       },

@@ -25,7 +25,7 @@
       },
       {
         "q": "Apakah pengukuran tetap berlanjut saat layar terkunci?",
-        "a": "Ya. Pengukuran tetap berjalan meskipun layar terkunci atau saat menggunakan aplikasi lain; titik oranye di iOS menunjukkan bahwa mikrofon sedang mendengarkan. Panggilan telepon akan menghentikan dan menyimpan pengukuran tersebut. Secara default, layar tetap menyala selama pengukuran: Anda dapat mematikannya di Pengaturan."
+        "a": "Ya. Pengukuran tetap berjalan meskipun layar terkunci atau saat menggunakan aplikasi lain; titik oranye di iOS menunjukkan bahwa mikrofon sedang mendengarkan. Jika panggilan, alarm, atau Siri mengganggunya, pengukuran akan dilanjutkan secara otomatis setelahnya. Secara default, layar tetap menyala selama pengukuran: Anda dapat menonaktifkannya di Pengaturan."
       },
       {
         "q": "Bagaimana cara mencatat kebisingan dari tetangga?",
@@ -40,11 +40,19 @@
         "a": "Di Riwayat, geser pengukuran ke kiri, atau buka lalu pilih « Hapus rekaman »."
       },
       {
+        "q": "Fitur apa saja yang dibuka oleh Tingkat Suara Pro?",
+        "a": "Tingkat Suara Pro adalah pembelian satu kali, tanpa langganan. Pembelian ini menambahkan laporan PDF untuk setiap pengukuran, pengukuran getaran menggunakan akselerometer, dan perkiraan cahaya dalam lux menggunakan kamera belakang. Pengukuran suara, riwayat, berbagi, dan ekspor CSV tetap gratis. Dengan Berbagi Keluarga, seluruh keluarga bisa menikmatinya."
+      },
+      {
+        "q": "Bagaimana cara mendapatkan Tingkat Suara Pro kembali di iPhone baru?",
+        "a": "Masuk dengan Akun Apple yang sama, lalu ketuk Pulihkan Pembelian di Pengaturan aplikasi. Pro akan kembali tanpa perlu membayar lagi."
+      },
+      {
         "q": "Apakah aplikasi ini merekam apa yang didengarnya?",
         "a": "Tidak. Suara dari mikrofon hanya digunakan untuk menghitung tingkat kebisingan, di iPhone, lalu dibuang. Hanya tingkat kebisingan (satu per detik) yang disimpan."
       }
     ],
-    "privacy_summary": "Sound Level tidak mengumpulkan data pribadi apa pun, tidak merekam suara, tidak terhubung ke server mana pun, dan tidak memiliki iklan, pembelian dalam aplikasi, atau pelacak. Pengukuran Anda tetap berada di perangkat Anda."
+    "privacy_summary": "Tingkat Suara tidak mengumpulkan data pribadi, tidak merekam suara atau gambar apa pun, dan tidak memiliki iklan atau pelacak. Pengukuran Anda tetap berada di perangkat Anda. Hanya pembelian Tingkat Suara Pro yang melalui App Store Apple."
   },
   "privacy": {
     "sections": [
@@ -52,7 +60,7 @@
         "h": "Ringkasan",
         "blocks": [
           {
-            "p": "Sound Level tidak mengumpulkan data pribadi apa pun. Aplikasi ini berjalan secara offline, tidak terhubung ke server mana pun, dan tidak memerlukan akun. Mikrofon hanya digunakan untuk menghitung tingkat kebisingan: tidak ada suara yang direkam atau dikirim."
+            "p": "Tingkat Suara tidak mengumpulkan data pribadi. Aplikasi ini tidak memerlukan akun dan tidak mengirimkan apa pun ke pengembang. Mikrofon dan kamera hanya digunakan untuk mengukur: tidak ada suara atau gambar yang direkam atau dikirim. Hanya pembelian Tingkat Suara Pro yang melalui App Store Apple."
           }
         ]
       },
@@ -63,7 +71,21 @@
             "p": "Aplikasi ini meminta izin akses mikrofon untuk mengukur kebisingan. Suara dianalisis secara langsung di iPhone, lalu segera dilupakan: suara tersebut tidak pernah direkam, disimpan, atau dikirim ke mana pun."
           },
           {
-            "p": "Anda dapat mencabut izin ini kapan saja di Pengaturan › Privasi dan Keamanan › Mikrofon. Aplikasi tidak akan bisa mengukur setelah itu."
+            "p": "Anda dapat mencabut izin ini kapan saja di Pengaturan › Privasi & Keamanan › Mikrofon. Aplikasi tidak akan bisa mengukur setelah itu."
+          }
+        ]
+      },
+      {
+        "h": "Kamera dan akselerometer",
+        "blocks": [
+          {
+            "p": "Untuk memperkirakan cahaya (Tingkat Suara Pro), aplikasi menggunakan kamera belakang. Aplikasi hanya membaca pengaturan eksposur yang dipilih oleh kamera untuk menentukan tingkat pencahayaan dalam lux: tidak ada gambar yang dibaca, disimpan, atau dikirim. Akses ke kamera hanya diminta saat pengukuran cahaya pertama Anda."
+          },
+          {
+            "p": "Untuk mengukur getaran (Tingkat Suara Pro), aplikasi membaca akselerometer iPhone selama pengukuran. Nilai-nilai ini hanya digunakan untuk menghitung tingkat getaran, langsung di perangkat."
+          },
+          {
+            "p": "Anda dapat menarik izin kamera kapan saja melalui Pengaturan › Privasi & Keamanan › Kamera. Pengukuran cahaya tidak akan lagi bisa dilakukan; bagian lain aplikasi tetap berfungsi seperti biasa."
           }
         ]
       },
@@ -71,7 +93,7 @@
         "h": "Data Anda",
         "blocks": [
           {
-            "p": "Aplikasi menyimpan pengukuran Anda: tanggal, tingkat kebisingan per detik, nama dan catatan yang Anda berikan, serta pengaturan Anda (Bobot, Ambang peringatan, Kalibrasi)."
+            "p": "Aplikasi menyimpan pengukuran Anda: tanggal, apa yang diukur (suara, getaran, atau cahaya), satu nilai per detik, nama dan catatan yang Anda berikan, model iPhone yang digunakan, serta pengaturan Anda (pembobotan, ambang peringatan, kalibrasi)."
           },
           {
             "p": "Data ini disimpan di perangkat Anda, dan pengembang tidak memiliki akses ke dalamnya. Seperti data aplikasi lainnya, data ini dapat termasuk dalam cadangan perangkat Anda jika Anda telah mengaktifkannya. Anda dapat menghapus setiap rekaman di Riwayat; penghapusan aplikasi akan menghapus semuanya."
@@ -87,7 +109,8 @@
           {
             "ul": [
               "<strong>Bagikan ringkasan</strong>: teks melewati alat berbagi iOS (AirDrop, Pesan, Mail…) dan berisi tanggal, tingkat kebisingan, puncak, serta catatan pengukuran.",
-              "<strong>Ekspor pembacaan (CSV)</strong>: file berisi waktu dan tingkat tiap detik. Anda memilih tempat menyimpan atau siapa yang dikirimkan; file ini kemudian tunduk pada ketentuan layanan yang dipilih."
+              "<strong>Laporan PDF</strong> (Tingkat Suara Pro): dokumen ini berisi nama, tanggal, tingkat, grafik, puncak, pengaturan, model iPhone, dan catatan pengukuran. Anda memilih tempat menyimpannya atau kepada siapa mengirimnya.",
+              "<strong>Ekspor data pengukuran (CSV)</strong>: file berisi waktu dan nilai setiap detik. Anda memilih tempat menyimpannya atau kepada siapa mengirimnya; file ini kemudian tunduk pada ketentuan layanan yang Anda pilih."
             ]
           }
         ]
@@ -96,7 +119,10 @@
         "h": "Iklan, Pembelian, dan Pelacakan",
         "blocks": [
           {
-            "p": "Sound Level gratis. Aplikasi ini tidak memiliki iklan, pembelian dalam aplikasi, pelacak, atau alat analitik atau statistik penggunaan."
+            "p": "Tingkat Suara tidak berisi iklan, pelacak, maupun alat analitik atau statistik penggunaan apa pun. Pengukuran suara gratis."
+          },
+          {
+            "p": "Tingkat Suara Pro dijual oleh Apple di App Store, yang menangani pembayaran. Aplikasi hanya menerima konfirmasi pembelian, tidak pernah menerima nama, alamat email, atau metode pembayaran Anda. Untuk memverifikasi pembelian, aplikasi menghubungi App Store Apple; aplikasi tidak terhubung ke server lain mana pun."
           }
         ]
       },
@@ -104,7 +130,7 @@
         "h": "Anak-anak",
         "blocks": [
           {
-            "p": "Aplikasi ini tidak mengumpulkan data dan cocok untuk semua usia."
+            "p": "Aplikasi ini tidak mengumpulkan data apa pun dan cocok untuk semua usia. Fitur Berbagi Keluarga Apple memungkinkan orang tua menyetujui pembelian terlebih dahulu."
           }
         ]
       },

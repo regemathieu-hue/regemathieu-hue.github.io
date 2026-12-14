@@ -25,7 +25,7 @@
       },
       {
         "q": "Ekran kilidindeyken ölçüm devam eder mi?",
-        "a": "Evet. Ölçüm, ekran kilitliyken veya başka bir uygulamada da devam eder; iOS'da mikrofonun dinlediğini gösteren turuncu nokta görünür. Telefon araması ölçümü durdurur ve kaydeder. Varsayılan olarak ölçüm sırasında ekran açık tutulur; bunu Ayarlar'dan kapatabilirsiniz."
+        "a": "Evet. Ölçüm, ekran kilitliyken veya başka bir uygulamadayken de devam eder; iOS'taki turuncu nokta mikrofonun dinlediğini gösterir. Bir arama, alarm veya Siri ölçümü keserse, ölçüm ardından kendiliğinden devam eder. Varsayılan olarak ölçüm sırasında ekran açık kalır: bunu Ayarlar'dan kapatabilirsiniz."
       },
       {
         "q": "Komşunun gürültüsünü nasıl kaydedebilirim?",
@@ -40,11 +40,19 @@
         "a": "Geçmiş'te ölçümü sola kaydırın veya açın ve «Kaydı sil» seçeneğini seçin."
       },
       {
+        "q": "Ses seviyesi Pro neyin kilidini açar?",
+        "a": "Ses seviyesi Pro, abonelik gerektirmeyen tek seferlik bir satın almadır. Her ölçüm için PDF raporu, ivmeölçerle titreşim ölçümü ve arka kamerayla lux cinsinden ışık tahmini ekler. Ses ölçümü, geçmiş, paylaşım ve CSV dışa aktarımı ücretsiz kalır. Aile Paylaşımı sayesinde tüm aileniz bundan yararlanır."
+      },
+      {
+        "q": "Yeni bir iPhone'da Ses seviyesi Pro'yu nasıl geri yüklerim?",
+        "a": "Aynı Apple Hesabı ile oturum açın, ardından uygulamanın Ayarlar bölümünde «Satın Alınanları Geri Yükle» seçeneğine dokunun. Pro, tekrar ödeme yapmadan geri gelir."
+      },
+      {
         "q": "Uygulama ne duyduğunu kaydeder mi?",
         "a": "Hayır. Mikrofon sesi yalnızca düzeyi hesaplamak için iPhone'da kullanılır ve ardından unutulur. Sadece düzeyler (her saniye bir) kaydedilir."
       }
     ],
-    "privacy_summary": "Gürültü Düzeyi hiçbir kişisel veri toplamaz, hiçbir ses kaydı yapmaz, hiçbir sunucuya bağlanmaz ve reklam, satın alma veya izleyici içermez. Ölçümleriniz cihazınızda kalır."
+    "privacy_summary": "Sound Level hiçbir kişisel veri toplamaz, hiçbir ses veya görüntü kaydetmez ve reklam ya da izleyici içermez. Ölçümleriniz cihazınızda kalır. Yalnızca Ses seviyesi Pro satın alımı Apple'ın App Store'u üzerinden gerçekleşir."
   },
   "privacy": {
     "sections": [
@@ -52,7 +60,7 @@
         "h": "Özet",
         "blocks": [
           {
-            "p": "Sound Level kişisel veri toplamaz. Uygulama çevrimdışı çalışır, hiçbir sunucuya bağlanmaz ve hesap gerektirmez. Mikrofon sadece ses seviyesini hesaplamak için kullanılır: hiçbir ses kaydedilmez veya iletmez."
+            "p": "Sound Level hiçbir kişisel veri toplamaz. Uygulama hesap gerektirmez ve geliştiriciye hiçbir şey göndermez. Mikrofon ve kamera yalnızca ölçüm için kullanılır: hiçbir ses veya görüntü kaydedilmez ya da iletilmez. Yalnızca Ses seviyesi Pro satın alımı Apple'ın App Store'u üzerinden gerçekleşir."
           }
         ]
       },
@@ -68,10 +76,24 @@
         ]
       },
       {
+        "h": "Kamera ve ivmeölçer",
+        "blocks": [
+          {
+            "p": "Işık tahmini için (Ses seviyesi Pro) uygulama arka kamerayı kullanır. Yalnızca kameranın seçtiği pozlama ayarlarını okuyarak lux cinsinden aydınlık düzeyini hesaplar: hiçbir görüntü okunmaz, kaydedilmez veya gönderilmez. Kamera erişimi yalnızca ilk ışık ölçümünüzde istenir."
+          },
+          {
+            "p": "Titreşimleri ölçmek için (Ses seviyesi Pro) uygulama, ölçüm sırasında iPhone'un ivmeölçerini okur. Bu değerler yalnızca cihaz üzerinde bir titreşim düzeyi hesaplamak için kullanılır."
+          },
+          {
+            "p": "Kamera erişimini istediğiniz zaman Ayarlar › Gizlilik ve Güvenlik › Kamera menüsünden kaldırabilirsiniz. Bu durumda ışık ölçümü artık yapılamaz; uygulamanın geri kalanı normal şekilde çalışır."
+          }
+        ]
+      },
+      {
         "h": "Verileriniz",
         "blocks": [
           {
-            "p": "Uygulama ölçümlerinizin kaydını tutar: tarih, saniyede bir ses seviyesi, onlara verdiğiniz isim ve not, ayrıca ayarlarınız (ağırlıklandırma, uyarı eşiği, kalibrasyon)."
+            "p": "Uygulama ölçümlerinizi kaydeder: tarih, neyin ölçüldüğü (ses, titreşim veya ışık), saniyede bir değer, onlara verdiğiniz isim ve not, kullanılan iPhone modeli ve ayarlarınız (ağırlıklandırma, uyarı eşiği, kalibrasyon)."
           },
           {
             "p": "Bu veriler cihazınızda saklanır ve geliştirici bunlara erişemez. Diğer uygulamaların verileri gibi, etkinse cihaz yedeklemelerine dahil olabilirler. Geçmişteki her kaydı tek tek silebilirsiniz; uygulamayı silmek tümünü siler."
@@ -87,7 +109,8 @@
           {
             "ul": [
               "<strong>Özet Paylaş</strong>: metin iOS paylaşım araçları (AirDrop, Mesajlar, Posta…) aracılığıyla geçer ve ölçümün tarihi, seviyeleri, zirveleri ve notu içerir.",
-              "<strong>Okumaları dışa aktar (CSV)</strong>: dosya her saniyenin saati ve seviyesini içerir. Dosyayı nereye kaydetmek veya kime göndermek istediğinizi seçersiniz; ardından seçilen hizmetin koşullarına tabi tutulur."
+              "<strong>PDF raporu</strong> (Ses seviyesi Pro): belge, ölçümün ismini, tarihini, seviyelerini, grafiğini, zirvelerini, ayarlarını, iPhone modelini ve notunu içerir. Belgeyi nereye kaydedeceğinizi veya kime göndereceğinizi siz seçersiniz.",
+              "<strong>CSV dışa aktarımı</strong>: dosya her saniyenin saatini ve değerini içerir. Dosyayı nereye kaydedeceğinizi veya kime göndereceğinizi siz seçersiniz; dosya bundan sonra seçtiğiniz hizmetin koşullarına tabidir."
             ]
           }
         ]
@@ -96,7 +119,10 @@
         "h": "Reklam, satın alma ve izleme",
         "blocks": [
           {
-            "p": "Ses Seviyesi ücretsizdir. Hiçbir reklam, iç içe satın alma, izleyici veya kullanım istatistikleri gibi araçlar içermez."
+            "p": "Sound Level hiçbir reklam, izleyici, analiz ya da kullanım istatistiği aracı içermez. Ses ölçümü ücretsizdir."
+          },
+          {
+            "p": "Ses seviyesi Pro, Apple tarafından App Store'da satılır ve ödemeyi App Store tahsil eder. Uygulama yalnızca satın alma onayını alır; adınızı, e-posta adresinizi veya ödeme yönteminizi asla almaz. Satın almayı doğrulamak için Apple'ın App Store'una başvurur; başka hiçbir sunucuya bağlanmaz."
           }
         ]
       },
@@ -104,7 +130,7 @@
         "h": "Çocuklar",
         "blocks": [
           {
-            "p": "Uygulama hiçbir veri toplamaz ve tüm yaş grupları için uygundur."
+            "p": "Uygulama hiçbir veri toplamaz ve her yaşa uygundur. Apple'ın Aile Paylaşımı, bir satın alma işleminden önce ebeveyn onayı istenmesini sağlar."
           }
         ]
       },

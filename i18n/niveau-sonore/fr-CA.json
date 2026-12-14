@@ -25,7 +25,7 @@
       },
       {
         "q": "La mesure continue-t-elle quand l'écran est verrouillé ?",
-        "a": "Oui. La mesure continue écran verrouillé ou dans une autre application ; le point orange d'iOS indique que le micro écoute. Un appel téléphonique l'arrête et l'enregistre. Par défaut, l'écran reste allumé pendant une mesure : vous pouvez le désactiver dans les Réglages."
+        "a": "Oui. La mesure continue écran verrouillé ou dans une autre application ; le point orange d'iOS indique que le micro écoute. Si un appel, une alarme ou Siri l'interrompt, elle reprend toute seule ensuite. Par défaut, l'écran reste allumé pendant une mesure : vous pouvez le désactiver dans les Réglages."
       },
       {
         "q": "Comment noter le bruit d'un voisin ?",
@@ -40,11 +40,19 @@
         "a": "Dans l'historique, balayez la mesure vers la gauche, ou ouvrez-la et choisissez « Supprimer la mesure »."
       },
       {
+        "q": "Que débloque Niveau sonore Pro ?",
+        "a": "Niveau sonore Pro est un achat unique, sans abonnement. Il ajoute le rapport PDF de chaque mesure, la mesure des vibrations avec l'accéléromètre et l'estimation de la lumière en lux avec la caméra arrière. La mesure du son, l'historique, le partage et l'export CSV restent gratuits. Avec le partage familial, toute la famille en profite."
+      },
+      {
+        "q": "Comment retrouver Niveau sonore Pro sur un nouvel iPhone ?",
+        "a": "Connectez-vous avec le même compte Apple, puis touchez Restaurer les achats dans les Réglages de l'application. Le Pro revient sans payer une seconde fois."
+      },
+      {
         "q": "L'application enregistre-t-elle ce qu'elle entend ?",
         "a": "Non. Le son du micro sert uniquement à calculer le niveau, sur l'iPhone, puis il est oublié. Seuls les niveaux (un par seconde) sont enregistrés."
       }
     ],
-    "privacy_summary": "Niveau sonore ne collecte aucune donnée personnelle, n'enregistre aucun son, ne se connecte à aucun serveur et ne contient ni publicité, ni achat, ni traceur. Vos mesures restent sur votre appareil."
+    "privacy_summary": "Niveau sonore ne collecte aucune donnée personnelle, n'enregistre aucun son ni aucune image et ne contient ni publicité ni traceur. Vos mesures restent sur votre appareil. Seul l'achat de Niveau sonore Pro passe par l'App Store d'Apple."
   },
   "privacy": {
     "sections": [
@@ -52,7 +60,7 @@
         "h": "En résumé",
         "blocks": [
           {
-            "p": "Niveau sonore ne collecte aucune donnée personnelle. L'application fonctionne hors ligne, ne se connecte à aucun serveur et ne demande aucun compte. Le micro sert uniquement à calculer un niveau sonore : aucun son n'est enregistré ni transmis."
+            "p": "Niveau sonore ne collecte aucune donnée personnelle. L'application ne demande aucun compte et n'envoie rien au développeur. Le micro et la caméra servent uniquement à mesurer : aucun son ni aucune image n'est enregistré ou transmis. Seul l'achat de Niveau sonore Pro passe par l'App Store d'Apple."
           }
         ]
       },
@@ -68,10 +76,24 @@
         ]
       },
       {
+        "h": "La caméra et l'accéléromètre",
+        "blocks": [
+          {
+            "p": "Pour estimer la lumière (Niveau sonore Pro), l'application utilise la caméra arrière. Elle lit seulement les réglages d'exposition choisis par la caméra pour en déduire un éclairement en lux : aucune image n'est lue, enregistrée ni envoyée. L'accès à la caméra n'est demandé qu'à votre première mesure de lumière."
+          },
+          {
+            "p": "Pour mesurer les vibrations (Niveau sonore Pro), l'application lit l'accéléromètre de l'iPhone pendant la mesure. Ces valeurs servent seulement à calculer un niveau de vibration, sur l'appareil."
+          },
+          {
+            "p": "Vous pouvez retirer l'accès à la caméra à tout moment dans Réglages › Confidentialité et sécurité › Appareil photo. La mesure de la lumière n'est alors plus possible ; le reste de l'application fonctionne normalement."
+          }
+        ]
+      },
+      {
         "h": "Vos données",
         "blocks": [
           {
-            "p": "L'application enregistre vos mesures : la date, un niveau sonore par seconde, le nom et la note que vous leur donnez, ainsi que vos réglages (pondération, seuil, étalonnage)."
+            "p": "L'application enregistre vos mesures : la date, ce qui est mesuré (son, vibrations ou lumière), une valeur par seconde, le nom et la note que vous leur donnez, le modèle d'iPhone utilisé, ainsi que vos réglages (pondération, seuil, étalonnage)."
           },
           {
             "p": "Ces données sont enregistrées sur votre appareil, et le développeur n'y a pas accès. Comme les données des autres applis, elles peuvent figurer dans les sauvegardes de votre appareil si vous les avez activées. Vous pouvez supprimer chaque mesure dans l'historique ; la suppression de l'application les efface toutes."
@@ -87,7 +109,8 @@
           {
             "ul": [
               "<strong>Partage d'un résumé</strong> : le texte passe par les outils d'iOS (AirDrop, Messages, Mail…) et contient la date, les niveaux, les pics et la note de la mesure.",
-              "<strong>Export CSV</strong> : le fichier contient l'heure et les niveaux de chaque seconde. Vous choisissez où l'enregistrer ou à qui l'envoyer ; il est alors soumis aux conditions du service choisi."
+              "<strong>Rapport PDF</strong> (Niveau sonore Pro) : le document contient le nom, la date, les niveaux, le graphique, les pics, les réglages, le modèle d'iPhone et la note de la mesure. Vous choisissez où l'enregistrer ou à qui l'envoyer.",
+              "<strong>Export CSV</strong> : le fichier contient l'heure et la valeur de chaque seconde. Vous choisissez où l'enregistrer ou à qui l'envoyer ; il est alors soumis aux conditions du service choisi."
             ]
           }
         ]
@@ -96,7 +119,10 @@
         "h": "Publicité, achats et suivi",
         "blocks": [
           {
-            "p": "Niveau sonore est gratuite. Elle ne contient aucune publicité, aucun achat intégré, aucun traceur et aucun outil d'analyse ou de statistiques d'utilisation."
+            "p": "Niveau sonore ne contient aucune publicité, aucun traceur et aucun outil d'analyse ou de statistiques d'utilisation. La mesure du son est gratuite."
+          },
+          {
+            "p": "Niveau sonore Pro est vendu par Apple sur l'App Store, qui encaisse le paiement. L'application reçoit seulement la confirmation de l'achat, jamais votre nom, votre adresse e-mail ni votre moyen de paiement. Pour vérifier l'achat, elle interroge l'App Store d'Apple ; elle ne se connecte à aucun autre serveur."
           }
         ]
       },
@@ -104,7 +130,7 @@
         "h": "Enfants",
         "blocks": [
           {
-            "p": "L'application ne collecte aucune donnée et convient à tous les âges."
+            "p": "L'application ne collecte aucune donnée et convient à tous les âges. Le Partage familial d'Apple permet de demander l'accord d'un parent avant un achat."
           }
         ]
       },

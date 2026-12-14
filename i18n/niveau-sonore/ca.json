@@ -25,7 +25,7 @@
       },
       {
         "q": "La mesura continua quan l' pantalla està bloquejada?",
-        "a": "Sí. La mesura continua amb la pantalla bloquejada o en una altra aplicació; el punt taronja d'iOS indica que el microfòn escolta. Un llamada telefònica l’atura i l’emmagatzema. Per defecte, la pantalla roman encesa durant la mesura: podeu desactivar-ho a la Configuració."
+        "a": "Sí. La mesura continua amb la pantalla bloquejada o en una altra aplicació; el punt taronja d'iOS indica que el micròfon escolta. Si una trucada, una alarma o Siri l'interromp, es reprèn sola després. Per defecte, la pantalla roman encesa durant una mesura: podeu desactivar-ho als Ajustos."
       },
       {
         "q": "Com registrar el soroll d’un veí?",
@@ -40,11 +40,19 @@
         "a": "A l'Històric, desplaceu la mesura cap a l'esquerra o obriu-la i trieu «Esborrar gravació»."
       },
       {
+        "q": "Què desbloqueja Nivell de so Pro?",
+        "a": "Nivell de so Pro és una compra única, sense subscripció. Afegeix l'informe PDF de cada mesura, la mesura de les vibracions amb l'acceleròmetre i l'estimació de la llum en lux amb la càmera posterior. La mesura del so, l'historial, l'opció de compartir i l'exportació CSV continuen sent gratuïts. Amb En família, tota la família en gaudeix."
+      },
+      {
+        "q": "Com recupero Nivell de so Pro en un iPhone nou?",
+        "a": "Inicieu la sessió amb el mateix compte d'Apple i, després, toqueu «Restaura les compres» als Ajustos de l'aplicació. El Pro torna sense haver de pagar-lo de nou."
+      },
+      {
         "q": "L'aplicació guarda el que escolta?",
         "a": "No. El so del micròfon només s'utilitza per calcular el nivell, a l'iPhone, i després es descarta. Només es guarden els nivells (un per segon)."
       }
     ],
-    "privacy_summary": "Sound Level no recull cap dada personal, no grava cap so, no s'connecta a cap servidor i no conté publicitat, compres ni rastrejadors. Les vostres mesures romanen al vostre dispositiu."
+    "privacy_summary": "Nivell de so no recull cap dada personal, no grava cap so ni cap imatge i no conté publicitat ni rastrejadors. Les vostres mesures es queden al vostre dispositiu. Només la compra de Nivell de so Pro passa per l'App Store d'Apple."
   },
   "privacy": {
     "sections": [
@@ -52,7 +60,7 @@
         "h": "En resum",
         "blocks": [
           {
-            "p": "Sound Level no recull cap dada personal. L'aplicació funciona fora de línia, no es connecta a cap servidor i no necessita cap compte. El microfòn s'utilitza només per calcular un nivell sonor: cap so es registra ni transmet."
+            "p": "Nivell de so no recull cap dada personal. L'aplicació no requereix cap compte i no envia res al desenvolupador. El micròfon i la càmera només serveixen per mesurar: no es grava ni es transmet cap so ni cap imatge. Només la compra de Nivell de so Pro passa per l'App Store d'Apple."
           }
         ]
       },
@@ -63,7 +71,21 @@
             "p": "L'aplicació demana accés al microfòn per mesurar el soroll. El so es analitza en temps real a l'iPhone, i llavors s'oblida immediatament: no es registra mai, no es conserva ni es transmet cap on."
           },
           {
-            "p": "Podeu retirar aquesta autorització en qualsevol moment a Configuració › Privacitat i seguretat › Micro. L'aplicació ja no podrà mesurar."
+            "p": "Podeu retirar aquesta autorització en qualsevol moment a Configuració › Privacitat i seguretat › Micròfon. L'aplicació ja no podrà mesurar."
+          }
+        ]
+      },
+      {
+        "h": "La càmera i l'acceleròmetre",
+        "blocks": [
+          {
+            "p": "Per estimar la llum (Nivell de so Pro), l'aplicació utilitza la càmera posterior. Només llegeix els ajustos d'exposició triats per la càmera per deduir-ne una il·luminància en lux: no es llegeix, no es desa ni s'envia cap imatge. L'accés a la càmera només es demana a la vostra primera mesura de llum."
+          },
+          {
+            "p": "Per mesurar les vibracions (Nivell de so Pro), l'aplicació llegeix l'acceleròmetre de l'iPhone durant la mesura. Aquests valors només serveixen per calcular un nivell de vibració, a l'aparell."
+          },
+          {
+            "p": "Podeu retirar l'accés a la càmera en qualsevol moment a Configuració › Privacitat i seguretat › Càmera. Aleshores ja no es pot mesurar la llum; la resta de l'aplicació funciona amb normalitat."
           }
         ]
       },
@@ -71,7 +93,7 @@
         "h": "Les vostres dades",
         "blocks": [
           {
-            "p": "L'aplicació guarda les vostres mesures: la data, un nivell sonor per segon, el nom i la nota que hi doneu, així com els vostres ajustos (ponderació, límit, calibratge)."
+            "p": "L'aplicació desa les vostres mesures: la data, el que es mesura (so, vibracions o llum), un valor per segon, el nom i la nota que els doneu, el model d'iPhone utilitzat, així com els vostres ajustos (ponderació, llindar, calibratge)."
           },
           {
             "p": "Aquestes dades es guarden al vostre dispositiu, i el desenvolupador no hi té accés. Com les dades d'altres aplicacions, poden incloure's en les còpies de seguretat del vostre dispositiu si les heu activat. Podeu suprimir cada mesura a l'Històric; la supressió de l'aplicació les esborra totes."
@@ -87,7 +109,8 @@
           {
             "ul": [
               "<strong>Compartir resum</strong>: el text passa per les eines d'iOS (AirDrop, Missatges, Correu…) i conté la data, els nivells, els pics i la nota de la mesura.",
-              "<strong>Exporta les lectures (CSV)</strong>: el fitxer conté l'hora i els nivells de cada segon. Tu trius on desar-lo o a qui enviar-lo; llavors queda sotmès als termes del servei triat."
+              "<strong>Informe PDF</strong> (Nivell de so Pro): el document conté el nom, la data, els nivells, el gràfic, els pics, els ajustos, el model d'iPhone i la nota de la mesura. Trieu on desar-lo o a qui enviar-lo.",
+              "<strong>Exporta les lectures (CSV)</strong>: el fitxer conté l'hora i el valor de cada segon. Trieu on desar-lo o a qui enviar-lo; a partir d'aquí queda subjecte a les condicions del servei triat."
             ]
           }
         ]
@@ -96,7 +119,10 @@
         "h": "Publicitat, compres i seguiment",
         "blocks": [
           {
-            "p": "Sound Level és gratuïta. No conté publicitat, cap compra dins l'aplicació, cap rastrejador ni cap eina d'anàlisi o estadístiques d'ús."
+            "p": "Nivell de so no conté cap publicitat, cap rastrejador ni cap eina d'anàlisi o d'estadístiques d'ús. La mesura del so és gratuïta."
+          },
+          {
+            "p": "Nivell de so Pro el ven Apple a l'App Store, que cobra el pagament. L'aplicació només rep la confirmació de la compra, mai el vostre nom, la vostra adreça electrònica ni el vostre mitjà de pagament. Per verificar la compra, consulta l'App Store d'Apple; no es connecta a cap altre servidor."
           }
         ]
       },
@@ -104,7 +130,7 @@
         "h": "Nens",
         "blocks": [
           {
-            "p": "L'aplicació no recull cap dada i és adequada per a totes les edats."
+            "p": "L'aplicació no recull cap dada i és adequada per a totes les edats. En família d'Apple permet demanar l'autorització d'un pare o una mare abans d'una compra."
           }
         ]
       },

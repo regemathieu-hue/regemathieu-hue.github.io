@@ -25,7 +25,7 @@
       },
       {
         "q": "Läuft die Messung weiter, wenn der Bildschirm gesperrt ist?",
-        "a": "Ja. Die Messung läuft weiter, auch wenn der Bildschirm gesperrt ist oder in einer anderen App aktiv ist; das orange Feld in iOS zeigt an, dass das Mikrofon aktiv ist. Ein Anruf unterbricht die Messung und speichert sie. Standardmäßig bleibt der Bildschirm während der Messung eingeschaltet: Sie können dies in den Einstellungen deaktivieren."
+        "a": "Ja. Die Messung läuft bei gesperrtem Bildschirm oder in einer anderen App weiter; der orange Punkt von iOS zeigt an, dass das Mikrofon zuhört. Wird sie durch einen Anruf, einen Wecker oder Siri unterbrochen, läuft sie danach von selbst weiter. Standardmäßig bleibt der Bildschirm während einer Messung eingeschaltet: Sie können dies in den Einstellungen deaktivieren."
       },
       {
         "q": "Wie dokumentiere ich den Lärm eines Nachbarn?",
@@ -40,11 +40,19 @@
         "a": "Im Verlauf wischen Sie die Messung nach links, oder öffnen Sie sie und wählen „Aufnahme löschen“."
       },
       {
+        "q": "Was schaltet Schallpegel Pro frei?",
+        "a": "Schallpegel Pro ist ein Einmalkauf ohne Abo. Es bietet zusätzlich einen PDF-Bericht für jede Messung, die Messung von Vibrationen mit dem Beschleunigungssensor und die Schätzung der Beleuchtungsstärke in Lux mit der Rückkamera. Die Schallmessung, der Verlauf, das Teilen und der CSV-Export bleiben kostenlos. Mit der Familienfreigabe profitiert die ganze Familie davon."
+      },
+      {
+        "q": "Wie erhalte ich Schallpegel Pro auf einem neuen iPhone wieder?",
+        "a": "Melden Sie sich mit demselben Apple Account an und tippen Sie dann in den Einstellungen der App auf „Käufe wiederherstellen“. Pro ist danach wieder verfügbar, ohne dass Sie ein zweites Mal bezahlen."
+      },
+      {
         "q": "Speichert die App, was sie hört?",
         "a": "Nein. Der Mikrofonsound dient nur zur Berechnung des Pegels auf dem iPhone und wird danach verworfen. Es werden nur die Pegel (einer pro Sekunde) gespeichert."
       }
     ],
-    "privacy_summary": "Sound Level sammelt keine personenbezogenen Daten, nimmt kein Audio auf, verbindet sich mit keinem Server und enthält weder Werbung noch Käufe noch Tracking-Elemente. Ihre Messungen bleiben auf Ihrem Gerät."
+    "privacy_summary": "Schallpegel sammelt keine personenbezogenen Daten, zeichnet weder Ton noch Bild auf und enthält weder Werbung noch Tracker. Ihre Messungen bleiben auf Ihrem Gerät. Nur der Kauf von Schallpegel Pro erfolgt über den App Store von Apple."
   },
   "privacy": {
     "sections": [
@@ -52,7 +60,7 @@
         "h": "Zusammenfassung",
         "blocks": [
           {
-            "p": "Sound Level sammelt keine personenbezogenen Daten. Die App funktioniert offline, verbindet sich mit keinem Server und erfordert kein Konto. Das Mikrofon dient ausschließlich zur Berechnung des Schallpegels: Es wird kein Ton aufgezeichnet oder übertragen."
+            "p": "Schallpegel sammelt keine personenbezogenen Daten. Die App erfordert kein Konto und sendet nichts an den Entwickler. Mikrofon und Kamera dienen ausschließlich zur Messung: Es wird weder Ton noch Bild aufgezeichnet oder übertragen. Nur der Kauf von Schallpegel Pro erfolgt über den App Store von Apple."
           }
         ]
       },
@@ -63,7 +71,21 @@
             "p": "Die App bittet um Zugriff auf das Mikrofon, um Lärm zu messen. Der Ton wird direkt auf dem iPhone analysiert und sofort vergessen: Er wird weder aufgezeichnet, noch gespeichert oder irgendwohin gesendet."
           },
           {
-            "p": "Sie können diese Berechtigung jederzeit in Einstellungen › Datenschutz und Sicherheit › Mikrofon widerrufen. Die App kann dann nicht mehr messen."
+            "p": "Sie können diese Berechtigung jederzeit in Einstellungen › Datenschutz & Sicherheit › Mikrofon widerrufen. Die App kann dann nicht mehr messen."
+          }
+        ]
+      },
+      {
+        "h": "Die Kamera und der Beschleunigungssensor",
+        "blocks": [
+          {
+            "p": "Zur Schätzung des Lichts (Schallpegel Pro) verwendet die App die Rückkamera. Sie liest nur die von der Kamera gewählten Belichtungseinstellungen aus, um daraus eine Beleuchtungsstärke in Lux abzuleiten: Es wird kein Bild gelesen, gespeichert oder gesendet. Der Zugriff auf die Kamera wird erst bei Ihrer ersten Lichtmessung angefragt."
+          },
+          {
+            "p": "Um Vibrationen zu messen (Schallpegel Pro), liest die App den Beschleunigungssensor des iPhone während der Messung aus. Diese Werte dienen ausschließlich zur Berechnung eines Vibrationsniveaus auf dem Gerät."
+          },
+          {
+            "p": "Sie können den Zugriff auf die Kamera jederzeit in Einstellungen › Datenschutz & Sicherheit › Kamera widerrufen. Die Lichtmessung ist dann nicht mehr möglich; der Rest der App funktioniert normal weiter."
           }
         ]
       },
@@ -71,7 +93,7 @@
         "h": "Ihre Daten",
         "blocks": [
           {
-            "p": "Die App speichert Ihre Messungen: das Datum, ein Schallpegel pro Sekunde, den Namen und die Notiz, die Sie ihnen geben, sowie Ihre Einstellungen (Gewichtung, Warnschwelle, Kalibrierung)."
+            "p": "Die App speichert Ihre Messungen: das Datum, was gemessen wird (Schall, Vibrationen oder Licht), einen Wert pro Sekunde, den Namen und die Notiz, die Sie ihnen geben, das verwendete iPhone-Modell sowie Ihre Einstellungen (Gewichtung, Schwellenwert, Kalibrierung)."
           },
           {
             "p": "Diese Daten werden auf Ihrem Gerät gespeichert, und der Entwickler hat keinen Zugriff darauf. Wie die Daten anderer Apps können sie in den Sicherungskopien Ihres Geräts enthalten sein, falls Sie diese aktiviert haben. Sie können jede Aufnahme im Verlauf löschen; das Löschen der App löscht sie alle."
@@ -87,7 +109,8 @@
           {
             "ul": [
               "<strong>Zusammenfassung teilen</strong>: Der Text wird über die iOS-Teilungsfunktionen (AirDrop, Nachrichten, Mail…) versendet und enthält Datum, Pegel, Spitzenwerte und die Notiz der Messung.",
-              "<strong>Werte exportieren (CSV)</strong>: Die Datei enthält Uhrzeit und Pegel für jede Sekunde. Sie wählen aus, wo sie gespeichert oder wem sie gesendet wird; danach unterliegt sie den Bedingungen des gewählten Dienstes."
+              "<strong>PDF-Bericht</strong> (Schallpegel Pro): Das Dokument enthält den Namen, das Datum, die Pegel, das Diagramm, die Spitzenwerte, die Einstellungen, das iPhone-Modell und die Notiz der Messung. Sie wählen aus, wo es gespeichert oder wem es gesendet wird.",
+              "<strong>Messwerte exportieren (CSV)</strong>: Die Datei enthält die Uhrzeit und den Wert jeder Sekunde. Sie wählen aus, wo sie gespeichert oder wem sie gesendet wird; danach unterliegt sie den Bedingungen des gewählten Dienstes."
             ]
           }
         ]
@@ -96,7 +119,10 @@
         "h": "Werbeinhalte, Käufe und Verfolgung",
         "blocks": [
           {
-            "p": "Sound Level ist kostenlos. Es enthält keine Werbung, keine In-App-Käufe, keine Tracker und keine Analyse- oder Nutzungsstatistik-Tools."
+            "p": "Schallpegel enthält keine Werbung, keine Tracking-Tools und keine Analyse- oder Nutzungsstatistik-Tools. Die Schallmessung ist kostenlos."
+          },
+          {
+            "p": "Schallpegel Pro wird von Apple im App Store verkauft, der die Zahlung abwickelt. Die App erhält nur die Bestätigung des Kaufs, niemals Ihren Namen, Ihre E-Mail-Adresse oder Ihre Zahlungsmethode. Um den Kauf zu überprüfen, fragt sie den App Store von Apple ab; sie verbindet sich mit keinem anderen Server."
           }
         ]
       },
@@ -104,7 +130,7 @@
         "h": "Kinder",
         "blocks": [
           {
-            "p": "Die App sammelt keine Daten und eignet sich für alle Altersgruppen."
+            "p": "Die App sammelt keine Daten und eignet sich für alle Altersgruppen. Mit der Familienfreigabe von Apple kann vor einem Kauf die Zustimmung eines Elternteils eingeholt werden."
           }
         ]
       },
