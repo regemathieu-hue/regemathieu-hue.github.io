@@ -1,0 +1,57 @@
+{
+  "support": {
+    "subtitle": "L'entretien de la maison au bon moment : chaudière, filtres, détecteurs, détartrage, gouttières, avec un rappel le jour dit",
+    "contact": "Une question, une idée ou un souci avec l'application ? Écrivez-moi :<br>{email}",
+    "faq": [
+      {"q": "Par où commencer ?", "a": "Touchez « Décrire mon logement », donnez-lui un nom, choisissez maison ou appartement et cochez ses équipements (chaudière, cheminée ou poêle, climatisation, VMC, lave-vaisselle, sèche-linge, jardin, piscine). Logis propose alors les tâches qui vont avec : gardez celles qui vous concernent, vous pourrez en ajouter ou en créer d'autres ensuite. L'application a quatre onglets : « Aujourd'hui », « Tâches », « Historique » et « Réglages »."},
+      {"q": "Comment marquer une tâche comme faite ?", "a": "Dans « Aujourd'hui », touchez le rond à gauche de la tâche. Un bandeau « Annuler » reste quelques secondes en bas de l'écran si vous vous êtes trompé. Pour noter une autre date, un coût ou une note (artisan, pièce changée…), balayez la tâche vers la droite et choisissez « Faite… », ou ouvrez la tâche et touchez « Marquer comme faite… »."},
+      {"q": "Comment reporter une tâche ?", "a": "Balayez-la vers la gauche dans « Aujourd'hui » : « Demain » ou « Dans une semaine ». Vous pouvez aussi la maintenir appuyée, ou l'ouvrir et changer la date de « Prochaine fois »."},
+      {"q": "Comment est calculée la prochaine date ?", "a": "Une tâche qui revient régulièrement repart du jour où vous l'avez faite : un filtre nettoyé tous les 2 mois et fait le 10 mars revient le 10 mai, même si vous l'aviez fait en retard. Une tâche « une seule fois » est rangée quand elle est faite ; elle reste dans l'historique. Les tâches de saison (purger les radiateurs, nettoyer les gouttières, hiverner la piscine…) tombent d'abord le 1er de leur mois."},
+      {"q": "Que montrent les deux anneaux ?", "a": "« Cette semaine » compare les tâches faites cette semaine à celles faites plus celles qui restent dues avant la fin de la semaine, retards compris. Le second anneau fait de même pour la saison en cours (trois mois : printemps, été, automne ou hiver). Dans l'hémisphère sud, activez « Hémisphère sud » dans les réglages : les saisons et le mois des tâches saisonnières sont alors inversés."},
+      {"q": "Je ne reçois pas de rappels, pourquoi ?", "a": "Vérifiez que « Rappels » est activé dans les réglages de Logis, et que les notifications de Logis sont autorisées dans Réglages > Notifications > Logis sur votre appareil. Logis envoie une notification le jour où des tâches tombent, à l'heure choisie (9 h par défaut), avec la liste des tâches du jour. Une tâche déjà en retard ne déclenche pas de nouvelle notification : elle reste en haut de « Aujourd'hui »."},
+      {"q": "Comment ajouter une tâche qui n'est pas dans le catalogue ?", "a": "Touchez « + » dans « Aujourd'hui », ou « + » puis « Nouvelle tâche » dans « Tâches ». Donnez-lui un titre, une catégorie, une fréquence (tous les N jours, semaines, mois ou ans) ou désactivez « Revient régulièrement » pour une tâche à faire une seule fois. « Depuis le catalogue » propose les tâches qui conviennent à votre logement et que vous ne suivez pas encore."},
+      {"q": "Les fréquences proposées sont-elles fiables ?", "a": "Ce sont des fréquences courantes, données à titre indicatif. La notice de l'appareil, votre contrat d'entretien, votre assurance ou la réglementation locale font foi : certaines tâches (entretien de la chaudière, ramonage…) peuvent être obligatoires à une fréquence précise selon votre pays ou votre région. Chaque fréquence se modifie en ouvrant la tâche."},
+      {"q": "Qu'est-ce que Logis Pro ?", "a": "La version gratuite suit un logement et jusqu'à 15 tâches, avec les rappels et l'historique. Logis Pro retire ces limites (tâches et logements sans limite) et ajoute le coût de chaque entretien, les dépenses de l'année par catégorie et l'export de l'historique. C'est un abonnement à renouvellement automatique, à la semaine, au mois ou à l'année ; le prix de chaque durée s'affiche dans l'application, dans votre devise. Passer d'une durée à l'autre ne fait pas payer deux fois : l'App Store gère le changement."},
+      {"q": "Comment gérer, résilier ou restaurer l'abonnement ?", "a": "Dans Logis : Réglages > Logis Pro > « Changer de formule ou résilier ». Vous pouvez aussi passer par les réglages de votre compte Apple (Réglages > votre nom > Abonnements). La résiliation prend effet à la fin de la période payée. Sur un nouvel appareil, touchez « Restaurer mes achats » sur l'écran Logis Pro, avec le même compte Apple."},
+      {"q": "Comment suivre plusieurs logements ?", "a": "Avec Logis Pro, ajoutez une résidence secondaire, une location ou une maison de famille dans Réglages > Logements. Chacune a ses équipements, ses tâches et son historique. Le nom du logement affiché, en haut à gauche, permet de passer de l'un à l'autre."},
+      {"q": "Comment exporter l'historique ?", "a": "Avec Logis Pro, ouvrez « Historique » et touchez le bouton de partage en haut à droite. Logis crée un fichier CSV (date, logement, tâche, catégorie, coût, notes, séparés par des points-virgules) que vous pouvez ouvrir dans Numbers ou Excel, envoyer par e-mail ou enregistrer dans Fichiers. Pratique pour garder une trace des entretiens au moment d'une vente."},
+      {"q": "Où sont enregistrées mes données, et que se passe-t-il si je change d'appareil ?", "a": "Tout est enregistré sur votre iPhone ou votre iPad, dans le stockage privé de l'application, sans compte. Il n'y a pas de synchronisation entre appareils. Vos données font partie de la sauvegarde de votre appareil (iCloud ou ordinateur) : en restaurant cette sauvegarde sur le nouvel appareil, vous les retrouvez. Supprimer l'application les efface."}
+    ],
+    "privacy_summary": "Logis ne collecte aucune donnée. Vos logements, vos tâches et votre historique restent sur votre iPhone ou votre iPad."
+  },
+  "privacy": {
+    "sections": [
+      {"h": "En résumé", "blocks": [
+        {"p": "Logis ne collecte aucune donnée. Ce que vous enregistrez dans l'application reste sur votre iPhone ou votre iPad."},
+        {"ul": [
+          "Pas de compte, pas de publicité, pas de suivi : l'application ne contient aucun outil d'analyse ni de publicité, et ne vous identifie d'aucune manière.",
+          "Le catalogue de tâches est livré avec l'application : rien n'est téléchargé.",
+          "L'abonnement Logis Pro est traité par Apple : l'application apprend seulement s'il est actif, jamais vos informations de paiement."
+        ]}
+      ]},
+      {"h": "Vos logements, vos tâches et votre historique", "blocks": [
+        {"p": "Les noms et équipements de vos logements, vos tâches, leurs dates, vos notes et les coûts que vous notez sont enregistrés dans le stockage privé de l'application, sur votre appareil. Ils ne sont transmis à personne, pas même au développeur."},
+        {"p": "Supprimer l'application efface ces données. Elles peuvent être incluses dans les sauvegardes iCloud ou locales de votre appareil, que vous gérez vous-même dans les réglages d'Apple."},
+        {"p": "L'export de l'historique crée un fichier CSV sur votre appareil ; c'est vous qui choisissez à qui ou où l'envoyer."}
+      ]},
+      {"h": "Rappels", "blocks": [
+        {"p": "Les rappels sont des notifications programmées sur l'appareil, à partir de vos tâches. Ils ne passent par aucun serveur. Vous pouvez les couper dans les réglages de Logis ou dans ceux de l'appareil."}
+      ]},
+      {"h": "Abonnement", "blocks": [
+        {"p": "L'achat, le renouvellement et la résiliation de Logis Pro sont gérés par l'App Store, selon la politique de confidentialité d'Apple. L'application lit seulement sur l'appareil si un abonnement est en cours et jusqu'à quand."}
+      ]},
+      {"h": "Liens vers l'aide", "blocks": [
+        {"p": "Les liens « Aide », « Confidentialité » et « Conditions d'utilisation » des réglages s'ouvrent dans votre navigateur. L'application n'y transmet aucune information."}
+      ]},
+      {"h": "Enfants", "blocks": [
+        {"p": "Logis ne collecte aucune donnée, y compris auprès des enfants."}
+      ]},
+      {"h": "Modifications", "blocks": [
+        {"p": "Si cette politique change, la nouvelle version sera publiée sur cette page avec sa date de mise à jour."}
+      ]},
+      {"h": "Contact", "blocks": [
+        {"p": "Pour toute question concernant cette politique : {email}"}
+      ]}
+    ]
+  }
+}

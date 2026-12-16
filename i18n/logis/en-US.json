@@ -1,0 +1,57 @@
+{
+  "support": {
+    "subtitle": "Home upkeep at the right time: boiler, filters, smoke alarms, descaling, gutters, with a reminder on the day",
+    "contact": "A question, an idea or a problem with the app? Write to me:<br>{email}",
+    "faq": [
+      {"q": "Where do I start?", "a": "Tap “Describe My Home”, give it a name, choose house or apartment and check its equipment (boiler, fireplace or stove, air conditioning, ventilation, dishwasher, dryer, garden, pool). Logis then suggests the tasks that go with it: keep the ones that apply to you, and add or create more later. The app has four tabs: “Today”, “Tasks”, “History” and “Settings”."},
+      {"q": "How do I mark a task as done?", "a": "In “Today”, tap the circle to the left of the task. An “Undo” banner stays at the bottom of the screen for a few seconds in case of a mistake. To record another date, a cost or a note (contractor, part replaced…), swipe the task to the right and choose “Done…”, or open the task and tap “Mark as Done…”."},
+      {"q": "How do I postpone a task?", "a": "Swipe it to the left in “Today”: “Tomorrow” or “In a week”. You can also touch and hold it, or open it and change the “Next time” date."},
+      {"q": "How is the next date calculated?", "a": "A repeating task starts again from the day you did it: a filter cleaned every 2 months and done on March 10 comes back on May 10, even if you did it late. A one-time task is put away once done; it stays in the history. Seasonal tasks (bleeding the radiators, cleaning the gutters, winterizing the pool…) first fall on the 1st of their month."},
+      {"q": "What do the two rings show?", "a": "“This week” compares the tasks done this week with those done plus those still due before the end of the week, overdue ones included. The second ring does the same for the current season (three months: spring, summer, autumn or winter). In the Southern Hemisphere, turn on “Southern Hemisphere” in Settings: the seasons and the month of seasonal tasks are then flipped."},
+      {"q": "Why am I not getting reminders?", "a": "Check that “Reminders” is on in Logis settings, and that notifications for Logis are allowed in Settings > Notifications > Logis on your device. Logis sends a notification on the day tasks are due, at the time you choose (9 AM by default), with that day's task list. A task that is already overdue does not trigger a new notification: it stays at the top of “Today”."},
+      {"q": "How do I add a task that isn't in the catalog?", "a": "Tap “+” in “Today”, or “+” then “New Task” in “Tasks”. Give it a title, a category and a frequency (every N days, weeks, months or years), or turn off “Repeats” for a one-time task. “From the Catalog” suggests the tasks that suit your home and that you don't track yet."},
+      {"q": "Are the suggested frequencies reliable?", "a": "They are common frequencies, given as a guide. The appliance manual, your service contract, your insurance or local regulations take precedence: some tasks (boiler servicing, chimney sweeping…) may be required at a set frequency depending on your country or region. Each frequency can be changed by opening the task."},
+      {"q": "What is Logis Pro?", "a": "The free version tracks one home and up to 15 tasks, with reminders and history. Logis Pro removes these limits (unlimited tasks and homes) and adds the cost of each job, the year's spending by category and the history export. It is an auto-renewable subscription, weekly, monthly or yearly; the price of each option is shown in the app, in your currency. Switching from one option to another doesn't charge you twice: the App Store handles the change."},
+      {"q": "How do I manage, cancel or restore my subscription?", "a": "In Logis: Settings > Logis Pro > “Change plan or cancel”. You can also go through your Apple Account settings (Settings > your name > Subscriptions). Canceling takes effect at the end of the paid period. On a new device, tap “Restore Purchases” on the Logis Pro screen, with the same Apple Account."},
+      {"q": "How do I track several homes?", "a": "With Logis Pro, add a second home, a rental or a family house in Settings > Homes. Each has its own equipment, tasks and history. The name of the home shown at the top left lets you switch between them."},
+      {"q": "How do I export the history?", "a": "With Logis Pro, open “History” and tap the share button at the top right. Logis creates a CSV file (date, home, task, category, cost, notes, separated by semicolons) that you can open in Numbers or Excel, send by email or save to Files. Handy for keeping a record of upkeep when you sell a home."},
+      {"q": "Where is my data stored, and what happens if I change devices?", "a": "Everything is stored on your iPhone or iPad, in the app's private storage, with no account. There is no syncing between devices. Your data is part of your device backup (iCloud or computer): restore that backup on the new device to get it back. Deleting the app erases it."}
+    ],
+    "privacy_summary": "Logis collects no data. Your homes, tasks and history stay on your iPhone or iPad."
+  },
+  "privacy": {
+    "sections": [
+      {"h": "Summary", "blocks": [
+        {"p": "Logis collects no data. What you record in the app stays on your iPhone or iPad."},
+        {"ul": [
+          "No account, no ads, no tracking: the app contains no analytics or advertising tools and does not identify you in any way.",
+          "The task catalog ships with the app: nothing is downloaded.",
+          "The Logis Pro subscription is handled by Apple: the app only learns whether it is active, never your payment details."
+        ]}
+      ]},
+      {"h": "Your homes, tasks and history", "blocks": [
+        {"p": "The names and equipment of your homes, your tasks, their dates, your notes and the costs you record are stored in the app's private storage, on your device. They are not sent to anyone, not even the developer."},
+        {"p": "Deleting the app erases this data. It may be included in iCloud or local backups of your device, which you manage yourself in Apple's settings."},
+        {"p": "The history export creates a CSV file on your device; you choose who or where to send it."}
+      ]},
+      {"h": "Reminders", "blocks": [
+        {"p": "Reminders are notifications scheduled on the device from your tasks. They do not go through any server. You can turn them off in Logis settings or in the device settings."}
+      ]},
+      {"h": "Subscription", "blocks": [
+        {"p": "Purchasing, renewing and canceling Logis Pro are handled by the App Store, under Apple's privacy policy. The app only reads, on the device, whether a subscription is active and until when."}
+      ]},
+      {"h": "Help links", "blocks": [
+        {"p": "The “Help”, “Privacy” and “Terms of Use” links in Settings open in your browser. The app sends no information to them."}
+      ]},
+      {"h": "Children", "blocks": [
+        {"p": "Logis collects no data, including from children."}
+      ]},
+      {"h": "Changes", "blocks": [
+        {"p": "If this policy changes, the new version will be published on this page with its update date."}
+      ]},
+      {"h": "Contact", "blocks": [
+        {"p": "For any question about this policy: {email}"}
+      ]}
+    ]
+  }
+}

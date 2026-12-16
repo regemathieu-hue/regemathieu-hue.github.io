@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr-FR" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logis – Support</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="alternate" hreflang="en-US" href="https://regemathieu-hue.github.io/logis/en-US/index.html">
+  <link rel="alternate" hreflang="fr-FR" href="https://regemathieu-hue.github.io/logis/fr-FR/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://regemathieu-hue.github.io/logis/index.html">
+  <script>
+  (function () {
+    var available = ["en-US", "fr-FR"], skip = ["fr-FR"], fallback = "en-US";
+    var langs = (navigator.languages || [navigator.language || ""]).map(String);
+    var target = null;
+    for (var i = 0; i < langs.length && !target; i++) {
+      var l = langs[i], base = l.split("-")[0].toLowerCase();
+      if (available.indexOf(l) >= 0) { target = l; break; }
+      if (base === "zh") {
+        var zh = /hant|tw|hk|mo/i.test(l) ? "zh-Hant" : "zh-Hans";
+        if (available.indexOf(zh) >= 0) { target = zh; break; }
+      }
+      for (var j = 0; j < available.length; j++) {
+        if (available[j].split("-")[0].toLowerCase() === base) { target = available[j]; break; }
+      }
+    }
+    target = target || fallback;
+    if (target && skip.indexOf(target) < 0) { location.replace(target + "/index.html"); }
+  })();
+  </script>
+</head>
+<body>
+
+  <h1>Logis</h1>
+  <p class="subtitle">L'entretien de la maison au bon moment : chaudière, filtres, détecteurs, détartrage, gouttières, avec un rappel le jour dit</p>
+  <p class="lang-switch"><a href="#languages">Autres langues ↓</a></p>
+
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Une question, une idée ou un souci avec l'application ? Écrivez-moi :<br><a href="mailto:regemathieu.applis@icloud.com">regemathieu.applis@icloud.com</a></p>
+  </div>
+
+  <h2>FAQ</h2>
+
+  <div class="faq-item">
+    <p class="faq-q">Par où commencer ?</p>
+    <p class="faq-a">Touchez « Décrire mon logement », donnez-lui un nom, choisissez maison ou appartement et cochez ses équipements (chaudière, cheminée ou poêle, climatisation, VMC, lave-vaisselle, sèche-linge, jardin, piscine). Logis propose alors les tâches qui vont avec : gardez celles qui vous concernent, vous pourrez en ajouter ou en créer d'autres ensuite. L'application a quatre onglets : « Aujourd'hui », « Tâches », « Historique » et « Réglages ».</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Comment marquer une tâche comme faite ?</p>
+    <p class="faq-a">Dans « Aujourd'hui », touchez le rond à gauche de la tâche. Un bandeau « Annuler » reste quelques secondes en bas de l'écran si vous vous êtes trompé. Pour noter une autre date, un coût ou une note (artisan, pièce changée…), balayez la tâche vers la droite et choisissez « Faite… », ou ouvrez la tâche et touchez « Marquer comme faite… ».</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Comment reporter une tâche ?</p>
+    <p class="faq-a">Balayez-la vers la gauche dans « Aujourd'hui » : « Demain » ou « Dans une semaine ». Vous pouvez aussi la maintenir appuyée, ou l'ouvrir et changer la date de « Prochaine fois ».</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Comment est calculée la prochaine date ?</p>
+    <p class="faq-a">Une tâche qui revient régulièrement repart du jour où vous l'avez faite : un filtre nettoyé tous les 2 mois et fait le 10 mars revient le 10 mai, même si vous l'aviez fait en retard. Une tâche « une seule fois » est rangée quand elle est faite ; elle reste dans l'historique. Les tâches de saison (purger les radiateurs, nettoyer les gouttières, hiverner la piscine…) tombent d'abord le 1er de leur mois.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Que montrent les deux anneaux ?</p>
+    <p class="faq-a">« Cette semaine » compare les tâches faites cette semaine à celles faites plus celles qui restent dues avant la fin de la semaine, retards compris. Le second anneau fait de même pour la saison en cours (trois mois : printemps, été, automne ou hiver). Dans l'hémisphère sud, activez « Hémisphère sud » dans les réglages : les saisons et le mois des tâches saisonnières sont alors inversés.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Je ne reçois pas de rappels, pourquoi ?</p>
+    <p class="faq-a">Vérifiez que « Rappels » est activé dans les réglages de Logis, et que les notifications de Logis sont autorisées dans Réglages > Notifications > Logis sur votre appareil. Logis envoie une notification le jour où des tâches tombent, à l'heure choisie (9 h par défaut), avec la liste des tâches du jour. Une tâche déjà en retard ne déclenche pas de nouvelle notification : elle reste en haut de « Aujourd'hui ».</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Comment ajouter une tâche qui n'est pas dans le catalogue ?</p>
+    <p class="faq-a">Touchez « + » dans « Aujourd'hui », ou « + » puis « Nouvelle tâche » dans « Tâches ». Donnez-lui un titre, une catégorie, une fréquence (tous les N jours, semaines, mois ou ans) ou désactivez « Revient régulièrement » pour une tâche à faire une seule fois. « Depuis le catalogue » propose les tâches qui conviennent à votre logement et que vous ne suivez pas encore.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Les fréquences proposées sont-elles fiables ?</p>
+    <p class="faq-a">Ce sont des fréquences courantes, données à titre indicatif. La notice de l'appareil, votre contrat d'entretien, votre assurance ou la réglementation locale font foi : certaines tâches (entretien de la chaudière, ramonage…) peuvent être obligatoires à une fréquence précise selon votre pays ou votre région. Chaque fréquence se modifie en ouvrant la tâche.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Qu'est-ce que Logis Pro ?</p>
+    <p class="faq-a">La version gratuite suit un logement et jusqu'à 15 tâches, avec les rappels et l'historique. Logis Pro retire ces limites (tâches et logements sans limite) et ajoute le coût de chaque entretien, les dépenses de l'année par catégorie et l'export de l'historique. C'est un abonnement à renouvellement automatique, à la semaine, au mois ou à l'année ; le prix de chaque durée s'affiche dans l'application, dans votre devise. Passer d'une durée à l'autre ne fait pas payer deux fois : l'App Store gère le changement.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Comment gérer, résilier ou restaurer l'abonnement ?</p>
+    <p class="faq-a">Dans Logis : Réglages > Logis Pro > « Changer de formule ou résilier ». Vous pouvez aussi passer par les réglages de votre compte Apple (Réglages > votre nom > Abonnements). La résiliation prend effet à la fin de la période payée. Sur un nouvel appareil, touchez « Restaurer mes achats » sur l'écran Logis Pro, avec le même compte Apple.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Comment suivre plusieurs logements ?</p>
+    <p class="faq-a">Avec Logis Pro, ajoutez une résidence secondaire, une location ou une maison de famille dans Réglages > Logements. Chacune a ses équipements, ses tâches et son historique. Le nom du logement affiché, en haut à gauche, permet de passer de l'un à l'autre.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Comment exporter l'historique ?</p>
+    <p class="faq-a">Avec Logis Pro, ouvrez « Historique » et touchez le bouton de partage en haut à droite. Logis crée un fichier CSV (date, logement, tâche, catégorie, coût, notes, séparés par des points-virgules) que vous pouvez ouvrir dans Numbers ou Excel, envoyer par e-mail ou enregistrer dans Fichiers. Pratique pour garder une trace des entretiens au moment d'une vente.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Où sont enregistrées mes données, et que se passe-t-il si je change d'appareil ?</p>
+    <p class="faq-a">Tout est enregistré sur votre iPhone ou votre iPad, dans le stockage privé de l'application, sans compte. Il n'y a pas de synchronisation entre appareils. Vos données font partie de la sauvegarde de votre appareil (iCloud ou ordinateur) : en restaurant cette sauvegarde sur le nouvel appareil, vous les retrouvez. Supprimer l'application les efface.</p>
+  </div>
+
+
+  <h2>Politique de confidentialité</h2>
+  <div class="card">
+    <p>Logis ne collecte aucune donnée. Vos logements, vos tâches et votre historique restent sur votre iPhone ou votre iPad.<br><br>
+    <a href="privacy.html">Lire la politique de confidentialité complète →</a></p>
+  </div>
+
+  <h2 id="languages">Cette page dans d'autres langues</h2>
+  <ul class="languages">
+    <li><a href="en-US/index.html" hreflang="en-US" lang="en-US">English (US)</a></li>
+    <li><a href="fr-FR/index.html" hreflang="fr-FR" lang="fr-FR">Français (France)</a></li>
+  </ul>
+
+  <footer>© 2026 Mathieu REGE · <a href="../">Toutes mes applications</a></footer>
+
+</body>
+</html>
