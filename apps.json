@@ -13,6 +13,7 @@
     { "id": "carnet-de-ruches", "name": "Hive Notebook", "names": { "ar-SA": "دفتر المنحل", "ca": "Quadern d'arnes", "cs": "Včelařský zápisník", "da": "Biavlerens notesbog", "de-DE": "Imker-Notizbuch", "el": "Σημειωματάριο μελισσοκόμου", "es-ES": "Cuaderno de colmenas", "es-MX": "Cuaderno de colmenas", "fi": "Mehiläishoitajan muistikirja", "fr-CA": "Carnet de ruches", "fr-FR": "Carnet de ruches", "he": "יומן כוורות", "hi": "मधुमक्खी पालन डायरी", "hr": "Pčelarski dnevnik", "hu": "Méhésznapló", "id": "Catatan Peternak Lebah", "it": "Quaderno delle arnie", "ja": "養蜂ノート", "ko": "양봉 노트", "ms": "Buku Nota Lebah", "nl-NL": "Imkerlogboek", "no": "Birøkterens notatbok", "pl": "Notatnik pszczelarza", "pt-BR": "Caderno do apicultor", "pt-PT": "Caderno do apicultor", "ro": "Carnet de stupină", "ru": "Дневник пчеловода", "sk": "Zápisník včelára", "sv": "Biodlarens anteckningsbok", "th": "สมุดบันทึกผู้เลี้ยงผึ้ง", "tr": "Arıcı Defteri", "uk": "Щоденник пасічника", "vi": "Sổ tay nuôi ong", "zh-Hans": "养蜂记录本", "zh-Hant": "養蜂筆記本" }, "updated": "2026-11-24" },
     { "id": "convert-everything", "name": "Convert Everything", "updated": "2026-05-02" },
     { "id": "fait-tout", "name": "Fait-tout", "updated": "2026-11-30" },
+    { "id": "fishingmate", "name": "FishingMate", "locales": ["fr-FR", "en-US"], "updated": "2026-12-16" },
     { "id": "flashbooth", "name": "Flashbooth", "updated": "2026-10-22" },
     { "id": "lilune", "name": "Lilune", "updated": "2026-11-21" },
     { "id": "logis", "name": "Logis", "locales": ["fr-FR", "en-US"], "updated": "2026-12-16" },

@@ -1,0 +1,158 @@
+{
+  "support": {
+    "subtitle": "The best times to fish, tides, weather, the moon and your catch log",
+    "contact": "A question, an idea or a problem with the app? Write to me:<br>{email}",
+    "faq": [
+      {
+        "q": "Where do I start?",
+        "a": "Allow location access the first time you open the app: the Today tab then shows the day's score where you are, its best times, the tide, the weather, the sun and the moon. If you would rather not share your location, save a spot in the Spots tab and FishingMate will work it out for that spot. The app has four tabs: Today, Forecast, Log and Spots."
+      },
+      {
+        "q": "How is the day's score worked out?",
+        "a": "Each half-hour of the day is scored on the solunar periods (the moon at its highest or lowest, moonrise and moonset), the light (dawn and dusk), the moon phase, the movement of the tide at sea and the weather (falling pressure adds to the score, strong wind and storms take away from it). The day's score, out of 100, is the average of its best times. \"Best times\" groups the highest-scoring half-hours, with the reasons. These are guidelines drawn from anglers' experience, not a promise of a catch."
+      },
+      {
+        "q": "What are major and minor periods?",
+        "a": "They are the solunar periods. A major period lasts about two hours around the time the moon is highest or lowest in the sky. A minor period lasts about an hour around moonrise or moonset. You will find them under \"Sun and moon\" on the day screen."
+      },
+      {
+        "q": "Where do the tides come from, and are they reliable?",
+        "a": "FishingMate works out tides on your iPhone, offline, from 2026 to 2045, from constants published by the Technical University of Munich (DGFI-TUM): more than 3,000 tide gauges around the world (TICON-3) and, between them, a global ocean model (EOT20). The screen shows which of the two is used and how far away it is. Compared with official US predictions, high and low tide times are within a few minutes near a tide gauge; they can be further off at the far end of a bay or estuary with no tide gauge nearby. Heights are relative to mean sea level, not to chart datum: do not use them for navigation, and always check the official tide tables before setting out on foot or by boat."
+      },
+      {
+        "q": "Why is there no tide for my spot?",
+        "a": "A freshwater spot (lake, river, pond) has no tide: its score is based on the sun, the moon and the weather. At sea, the tide is shown if the spot is within about 30 km (20 miles) of the coast covered by the model. In the Mediterranean and other seas with a very small tide, it is shown but does not count towards the score."
+      },
+      {
+        "q": "Where does the weather come from?",
+        "a": "From Apple Weather, for the place shown: temperature, sky and wind hour by hour, and pressure. It needs an internet connection; without one, the tide, moon, sun and score (without the weather) are still available."
+      },
+      {
+        "q": "How do I log a catch?",
+        "a": "In Log, tap \"+\". Choose the species and, if you like, add the weight, length, bait, technique, a photo and a note, and say whether the fish was released. The moon phase and the state of the tide at the time of the catch are saved automatically; so is the weather if you save the catch on the same day. To edit or delete a catch, open it and tap Edit."
+      },
+      {
+        "q": "How do I save and choose a spot?",
+        "a": "In Spots, tap \"+\", move the map to put the crosshair on your spot, give it a name, say whether it is at sea or on fresh water, then tap Save. To show it in Today, tap the place name at the top left of the screen and choose the spot, or \"My location\" to go back to where you are. To delete a spot, swipe it to the left in the list."
+      },
+      {
+        "q": "What is FishingMate Pro?",
+        "a": "The free version gives you today's forecast, an unlimited catch log and one spot. FishingMate Pro adds forecasts for the next 7 days, as many spots as you like, statistics on your catches (species, moon phase, tide, time of day) and export of your log as a CSV file. It is an auto-renewing subscription, weekly, monthly or yearly; the yearly plan starts with a one-week free trial for new subscribers. The price of each plan is shown in the app, in your currency."
+      },
+      {
+        "q": "How do I manage, cancel or restore my subscription?",
+        "a": "In FishingMate: tap the gear at the top right of Today, then \"Manage subscription\". You can also use your Apple Account settings (Settings > your name > Subscriptions). Cancelling takes effect at the end of the paid period; to avoid being charged, cancel at least 24 hours before. On a new device, tap \"Restore purchases\" on the FishingMate Pro screen, with the same Apple Account."
+      },
+      {
+        "q": "How do I export my log?",
+        "a": "With FishingMate Pro, open Log, tap the statistics button at the top left, then \"Export log (CSV)\". The file (one row per catch, comma-separated values) opens in Numbers or Excel, and can be sent by email or saved to Files."
+      },
+      {
+        "q": "Where is my data stored, and what happens if I change iPhone?",
+        "a": "Your catches, photos and spots are stored on your iPhone, in the app's private storage, with no account. There is no sync between devices. They are part of your iPhone backup (iCloud or computer): restore that backup on the new iPhone and you will find them again. Deleting the app erases them."
+      }
+    ],
+    "privacy_summary": "FishingMate collects no data. Your catches, photos and spots stay on your iPhone."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "In short",
+        "blocks": [
+          {
+            "p": "FishingMate collects no data. What you save in the app stays on your iPhone."
+          },
+          {
+            "ul": [
+              "No account, no ads, no tracking: the app contains no analytics or advertising tools and does not identify you in any way.",
+              "Tides, sun, moon and the day's score are worked out on your iPhone, from data that ships with the app.",
+              "Only the weather sends a location to an outside service: Apple Weather.",
+              "The FishingMate Pro subscription is handled by Apple: the app only learns whether it is active, never your payment details."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Location",
+        "blocks": [
+          {
+            "p": "If you allow it, FishingMate uses your location while you are using the app, never in the background, to work out the tides, moon and best times where you are, and to request the weather. The app does not save your location, except when you save a spot or a catch: it is then kept with that spot or catch, on your iPhone."
+          },
+          {
+            "p": "You can refuse or withdraw this permission in your iPhone's settings: FishingMate then works with the spots you place on the map."
+          }
+        ]
+      },
+      {
+        "h": "Weather",
+        "blocks": [
+          {
+            "p": "To show the weather, the app sends the place shown (your location or a spot's) to the Apple Weather service (WeatherKit). Apple receives this location without any identifier relating to you, under its own privacy policy. The developer of FishingMate receives nothing."
+          }
+        ]
+      },
+      {
+        "h": "Map",
+        "blocks": [
+          {
+            "p": "The map in the Spots tab is provided by Apple Maps, which loads images of the area shown under Apple's privacy policy."
+          }
+        ]
+      },
+      {
+        "h": "Your catches, photos and spots",
+        "blocks": [
+          {
+            "p": "Your catches (species, weight, length, bait, technique, notes, conditions at the time), their photos and your spots are stored in the app's private storage, on your iPhone. They are not sent to anyone, not even the developer. The photos you choose are copied into the app: FishingMate has no access to the rest of your photo library."
+          },
+          {
+            "p": "Deleting the app erases this data. It may be included in your iPhone's iCloud or local backups, which you manage yourself in Apple's settings."
+          },
+          {
+            "p": "Exporting your log creates a CSV file on your iPhone; you choose who to send it to or where to save it."
+          }
+        ]
+      },
+      {
+        "h": "Subscription",
+        "blocks": [
+          {
+            "p": "Buying, renewing and cancelling FishingMate Pro are handled by the App Store, under Apple's privacy policy. The app only reads, on the iPhone, whether a subscription is active and until when."
+          }
+        ]
+      },
+      {
+        "h": "Help links",
+        "blocks": [
+          {
+            "p": "The Help, Privacy and Terms of Use links open in your browser. The app sends no information to them."
+          }
+        ]
+      },
+      {
+        "h": "Children",
+        "blocks": [
+          {
+            "p": "FishingMate collects no data, including from children."
+          }
+        ]
+      },
+      {
+        "h": "Changes",
+        "blocks": [
+          {
+            "p": "If this policy changes, the new version will be published on this page with its update date."
+          }
+        ]
+      },
+      {
+        "h": "Contact",
+        "blocks": [
+          {
+            "p": "For any question about this policy: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

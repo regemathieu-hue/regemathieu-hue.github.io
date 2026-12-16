@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr-FR" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FishingMate – Support</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="alternate" hreflang="en-US" href="https://regemathieu-hue.github.io/fishingmate/en-US/index.html">
+  <link rel="alternate" hreflang="fr-FR" href="https://regemathieu-hue.github.io/fishingmate/fr-FR/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://regemathieu-hue.github.io/fishingmate/index.html">
+  <script>
+  (function () {
+    var available = ["en-US", "fr-FR"], skip = ["fr-FR"], fallback = "en-US";
+    var langs = (navigator.languages || [navigator.language || ""]).map(String);
+    var target = null;
+    for (var i = 0; i < langs.length && !target; i++) {
+      var l = langs[i], base = l.split("-")[0].toLowerCase();
+      if (available.indexOf(l) >= 0) { target = l; break; }
+      if (base === "zh") {
+        var zh = /hant|tw|hk|mo/i.test(l) ? "zh-Hant" : "zh-Hans";
+        if (available.indexOf(zh) >= 0) { target = zh; break; }
+      }
+      for (var j = 0; j < available.length; j++) {
+        if (available[j].split("-")[0].toLowerCase() === base) { target = available[j]; break; }
+      }
+    }
+    target = target || fallback;
+    if (target && skip.indexOf(target) < 0) { location.replace(target + "/index.html"); }
+  })();
+  </script>
+</head>
+<body>
+
+  <h1>FishingMate</h1>
+  <p class="subtitle">Les meilleurs moments pour pêcher, les marées, la météo, la lune et votre carnet de prises</p>
+  <p class="lang-switch"><a href="#languages">Autres langues ↓</a></p>
+
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Une question, une idée ou un souci avec l'application ? Écrivez-moi :<br><a href="mailto:regemathieu.applis@icloud.com">regemathieu.applis@icloud.com</a></p>
+  </div>
+
+  <h2>FAQ</h2>
+
+  <div class="faq-item">
+    <p class="faq-q">Par où commencer ?</p>
+    <p class="faq-a">Autorisez la position au premier lancement : l'onglet « Aujourd'hui » affiche alors la note de la journée là où vous êtes, ses meilleurs moments, la marée, la météo, le soleil et la lune. Si vous préférez ne pas partager votre position, enregistrez un coin dans l'onglet « Coins » : FishingMate fera ses calculs pour ce coin. L'application a quatre onglets : « Aujourd'hui », « Prévisions », « Journal » et « Coins ».</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Comment est calculée la note de la journée ?</p>
+    <p class="faq-a">Chaque demi-heure de la journée reçoit une note selon les périodes solunaires (la lune au plus haut ou au plus bas, son lever et son coucher), la lumière (aube et crépuscule), la phase de la lune, le mouvement de la marée en mer et la météo (une pression en baisse compte en plus, le vent fort et l'orage en moins). La note de la journée, sur 100, est la moyenne de ses meilleurs moments. Les « Meilleurs moments » regroupent les demi-heures les mieux notées, avec leurs raisons. Ce sont des repères tirés des habitudes des pêcheurs, pas une promesse de prise.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Que sont les périodes majeures et mineures ?</p>
+    <p class="faq-a">Ce sont les périodes solunaires. Une période majeure dure environ deux heures autour du moment où la lune passe au plus haut ou au plus bas dans le ciel. Une période mineure dure environ une heure autour de son lever ou de son coucher. Elles figurent dans « Soleil et lune », sur l'écran du jour.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">D'où viennent les marées, et sont-elles fiables ?</p>
+    <p class="faq-a">FishingMate calcule les marées sur votre iPhone, sans réseau, de 2026 à 2045, à partir de constantes publiées par l'Université technique de Munich (DGFI-TUM) : plus de 3 000 marégraphes dans le monde (TICON-3) et, entre eux, un modèle océanique mondial (EOT20). L'écran indique laquelle des deux sources est utilisée et à quelle distance. Comparées aux prévisions officielles américaines, les heures de pleine et basse mer s'écartent de quelques minutes près d'un marégraphe ; elles peuvent s'écarter davantage au fond d'une baie ou d'un estuaire loin de tout marégraphe. Les hauteurs sont données par rapport au niveau moyen de la mer, et non au zéro des cartes marines : ne vous en servez pas pour naviguer, et vérifiez toujours la marée officielle (en France, celle du SHOM) avant de partir à pied ou en bateau.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Pourquoi n'y a-t-il pas de marée pour mon coin ?</p>
+    <p class="faq-a">Un coin d'eau douce (lac, rivière, étang) n'a pas de marée : sa note tient compte du soleil, de la lune et de la météo. En mer, la marée s'affiche si le coin est à moins d'une trentaine de kilomètres de la côte couverte par le modèle. En Méditerranée et dans les autres mers où la marée est très faible, elle est affichée mais ne compte pas dans la note.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">D'où vient la météo ?</p>
+    <p class="faq-a">D'Apple Météo, pour la position affichée : température, ciel et vent heure par heure, et pression. Il faut une connexion internet ; sans elle, la marée, la lune, le soleil et la note (sans la météo) restent disponibles.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Comment noter une prise ?</p>
+    <p class="faq-a">Dans « Journal », touchez « + ». Choisissez l'espèce, ajoutez si vous voulez le poids, la taille, l'appât, la technique, une photo et une note, et indiquez si le poisson a été relâché. La phase de la lune et l'état de la marée au moment de la prise sont notés automatiquement ; la météo l'est aussi si vous enregistrez la prise le jour même. Pour modifier ou supprimer une prise, ouvrez-la et touchez « Modifier ».</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Comment enregistrer et choisir un coin ?</p>
+    <p class="faq-a">Dans « Coins », touchez « + », déplacez la carte pour placer la croix sur votre coin, donnez-lui un nom, indiquez s'il est en mer ou en eau douce, puis touchez « Enregistrer ». Pour l'afficher dans « Aujourd'hui », touchez le nom du lieu en haut à gauche de l'écran et choisissez le coin, ou « Ma position » pour revenir à votre position. Pour supprimer un coin, balayez-le vers la gauche dans la liste.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Qu'est-ce que FishingMate Pro ?</p>
+    <p class="faq-a">La version gratuite donne la journée en cours, le carnet de prises sans limite et un coin. FishingMate Pro ajoute les prévisions des 7 prochains jours, autant de coins que vous voulez, les statistiques de vos prises (espèces, phase de la lune, marée, heure) et l'export du carnet en fichier CSV. C'est un abonnement à renouvellement automatique, à la semaine, au mois ou à l'année ; l'abonnement annuel commence par une semaine d'essai gratuite pour un nouvel abonné. Le prix de chaque durée s'affiche dans l'application, dans votre devise.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Comment gérer, résilier ou restaurer l'abonnement ?</p>
+    <p class="faq-a">Dans FishingMate : touchez la roue dentée en haut à droite de « Aujourd'hui », puis « Gérer mon abonnement ». Vous pouvez aussi passer par les réglages de votre compte Apple (Réglages > votre nom > Abonnements). La résiliation prend effet à la fin de la période payée ; pour ne pas être prélevé, résiliez au moins 24 heures avant. Sur un nouvel appareil, touchez « Restaurer mes achats » sur l'écran FishingMate Pro, avec le même compte Apple.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Comment exporter mon carnet ?</p>
+    <p class="faq-a">Avec FishingMate Pro, ouvrez « Journal », touchez le bouton des statistiques en haut à gauche, puis « Exporter le journal (CSV) ». Le fichier (une ligne par prise, valeurs séparées par des virgules) s'ouvre dans Numbers ou Excel, et peut être envoyé par e-mail ou enregistré dans Fichiers.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Où sont enregistrées mes données, et que se passe-t-il si je change d'iPhone ?</p>
+    <p class="faq-a">Vos prises, vos photos et vos coins sont enregistrés sur votre iPhone, dans le stockage privé de l'application, sans compte. Il n'y a pas de synchronisation entre appareils. Ils font partie de la sauvegarde de votre iPhone (iCloud ou ordinateur) : en restaurant cette sauvegarde sur le nouvel iPhone, vous les retrouvez. Supprimer l'application les efface.</p>
+  </div>
+
+
+  <h2>Politique de confidentialité</h2>
+  <div class="card">
+    <p>FishingMate ne collecte aucune donnée. Vos prises, vos photos et vos coins restent sur votre iPhone.<br><br>
+    <a href="privacy.html">Lire la politique de confidentialité complète →</a></p>
+  </div>
+
+  <h2 id="languages">Cette page dans d'autres langues</h2>
+  <ul class="languages">
+    <li><a href="en-US/index.html" hreflang="en-US" lang="en-US">English (US)</a></li>
+    <li><a href="fr-FR/index.html" hreflang="fr-FR" lang="fr-FR">Français (France)</a></li>
+  </ul>
+
+  <footer>© 2026 Mathieu REGE · <a href="../">Toutes mes applications</a></footer>
+
+</body>
+</html>
