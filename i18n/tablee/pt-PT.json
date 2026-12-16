@@ -9,7 +9,7 @@
       },
       {
         "q": "Que jogos são suportados?",
-        "a": "A belote, a coinche, o tarô, o Scrabble, o Uno, o Skyjo, o 6 nimmt!, o Yams (folha de pontuação completa) e o Mölkky. Para todos os outros jogos de pontos (rummy, stop…), utilize o jogo livre: ganha a pontuação mais alta ou a mais baixa, conforme a sua escolha."
+        "a": "A belote, a coinche, o tarô, o Scrabble, o Uno, o Skyjo, o 6 nimmt!, o Yams (folha de pontuação completa) e o Mölkky. Com o Tablée Pro, uma compra única: Phase 10, Wizard e Oh Hell. Para todos os outros jogos de pontos (rummy, stop…), utilize o jogo livre: ganha a pontuação mais alta ou a mais baixa, conforme a sua escolha."
       },
       {
         "q": "As minhas regras são diferentes: posso alterá-las?",
@@ -38,9 +38,17 @@
       {
         "q": "Como apagar tudo?",
         "a": "Em Definições › «Apagar todos os dados». Se a sincronização com o iCloud estiver ativada, os dados do Tablée são também apagados nos seus outros dispositivos sincronizados. Esta ação é definitiva: exporte primeiro uma cópia de segurança se quiser guardar as suas partidas."
+      },
+      {
+        "q": "O que desbloqueia o Tablée Pro?",
+        "a": "O Tablée Pro é uma compra única, sem subscrição. Adiciona Phase 10, Wizard e Oh Hell, bem como os jogos das versões futuras. Todos os outros jogos permanecem gratuitos, e uma partida já iniciada continua sempre jogável. Com a Partilha com a família, toda a família beneficia dele."
+      },
+      {
+        "q": "Como recupero o Tablée Pro num iPhone novo?",
+        "a": "Inicie sessão com a mesma Conta Apple e, depois, toque em Restaurar compras nas Definições da app. O Pro volta sem ter de pagar novamente."
       }
     ],
-    "privacy_summary": "O Tablée não recolhe quaisquer dados pessoais, não se liga a nenhum servidor do programador e não tem publicidade, compras nem rastreadores. As suas partidas ficam nos seus dispositivos e, se a sincronização estiver ativada, no seu iCloud."
+    "privacy_summary": "O Tablée não recolhe quaisquer dados pessoais, não se liga a nenhum servidor do programador e não tem publicidade nem rastreadores. As suas partidas ficam nos seus dispositivos e, se a sincronização estiver ativada, no seu iCloud. Apenas a compra do Tablée Pro passa pela App Store da Apple."
   },
   "privacy": {
     "sections": [
@@ -48,7 +56,7 @@
         "h": "Em resumo",
         "blocks": [
           {
-            "p": "O Tablée não recolhe quaisquer dados pessoais. A app funciona offline, não se liga a nenhum servidor do programador e não pede qualquer conta. Tudo o que introduz fica nos seus dispositivos e, se a sincronização com o iCloud estiver ativada, no seu iCloud, a menos que escolha partilhá-lo ou exportá-lo."
+            "p": "O Tablée não recolhe quaisquer dados pessoais. A app funciona offline, não se liga a nenhum servidor do programador e não pede qualquer conta. Tudo o que introduz fica nos seus dispositivos e, se a sincronização com o iCloud estiver ativada, no seu iCloud, a menos que escolha partilhá-lo ou exportá-lo. Apenas a compra do Tablée Pro passa pela App Store da Apple."
           }
         ]
       },
@@ -90,7 +98,10 @@
         "h": "Publicidade, compras e rastreio",
         "blocks": [
           {
-            "p": "O Tablée é gratuito. Não contém publicidade, compras integradas, rastreadores nem ferramentas de análise ou de estatísticas de utilização."
+            "p": "O Tablée é gratuito e o Tablée Pro, uma compra única, adiciona Phase 10, Wizard e Oh Hell. A app não contém publicidade, rastreadores nem ferramentas de análise ou de estatísticas de utilização."
+          },
+          {
+            "p": "O Tablée Pro é vendido pela Apple na App Store, que processa o pagamento. A app recebe apenas a confirmação da compra, nunca o seu nome, endereço de e-mail nem método de pagamento. Para verificar a compra, contacta a App Store da Apple."
           }
         ]
       },
@@ -98,7 +109,7 @@
         "h": "Crianças",
         "blocks": [
           {
-            "p": "A app não recolhe quaisquer dados e é adequada a todas as idades."
+            "p": "A app não recolhe quaisquer dados e é adequada a todas as idades. A Partilha com a família da Apple permite pedir a autorização de um dos pais antes de uma compra."
           }
         ]
       },

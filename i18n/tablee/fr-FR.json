@@ -9,7 +9,7 @@
       },
       {
         "q": "Quels jeux sont pris en charge ?",
-        "a": "La belote, la coinche, le tarot, le Scrabble, le Uno, le Skyjo, le 6 qui prend, le Yams (grille complète) et le Mölkky. Pour tous les autres jeux à points (rami, petits bacs…), utilisez le jeu libre : le plus haut ou le plus bas score gagne, selon votre choix."
+        "a": "La belote, la coinche, le tarot, le Scrabble, le Uno, le Skyjo, le 6 qui prend, le Yams (grille complète) et le Mölkky. Avec Tablée Pro, en achat unique : Phase 10, Wizard et Rikiki. Pour tous les autres jeux à points (rami, petits bacs…), utilisez le jeu libre : le plus haut ou le plus bas score gagne, selon votre choix."
       },
       {
         "q": "Mes règles sont différentes : puis-je les changer ?",
@@ -38,9 +38,17 @@
       {
         "q": "Comment tout effacer ?",
         "a": "Dans Réglages › « Effacer toutes les données ». Si la synchronisation iCloud est activée, les données de Tablée sont aussi effacées sur vos autres appareils synchronisés. Cette action est définitive : exportez d'abord une sauvegarde si vous voulez garder vos parties."
+      },
+      {
+        "q": "Que débloque Tablée Pro ?",
+        "a": "Tablée Pro est un achat unique, sans abonnement. Il ajoute Phase 10, Wizard et Rikiki, et les jeux des prochaines versions. Tous les autres jeux restent gratuits, et une partie déjà commencée reste toujours jouable. Avec le partage familial, toute la famille en profite."
+      },
+      {
+        "q": "Comment retrouver Tablée Pro sur un nouvel iPhone ?",
+        "a": "Connectez-vous avec le même compte Apple, puis touchez Restaurer les achats dans les Réglages de l'application. Le Pro revient sans payer une seconde fois."
       }
     ],
-    "privacy_summary": "Tablée ne collecte aucune donnée personnelle, ne se connecte à aucun serveur du développeur et ne contient ni publicité, ni achat, ni traceur. Vos parties restent sur vos appareils et, si la synchronisation est activée, dans votre iCloud."
+    "privacy_summary": "Tablée ne collecte aucune donnée personnelle, ne se connecte à aucun serveur du développeur et ne contient ni publicité ni traceur. Vos parties restent sur vos appareils et, si la synchronisation est activée, dans votre iCloud. Seul l'achat de Tablée Pro passe par l'App Store d'Apple."
   },
   "privacy": {
     "sections": [
@@ -48,7 +56,7 @@
         "h": "En résumé",
         "blocks": [
           {
-            "p": "Tablée ne collecte aucune donnée personnelle. L'application fonctionne hors ligne, ne se connecte à aucun serveur du développeur et ne demande aucun compte. Tout ce que vous saisissez reste sur vos appareils et, si la synchronisation iCloud est activée, dans votre iCloud, sauf si vous choisissez de le partager ou de l'exporter."
+            "p": "Tablée ne collecte aucune donnée personnelle. L'application fonctionne hors ligne, ne se connecte à aucun serveur du développeur et ne demande aucun compte. Tout ce que vous saisissez reste sur vos appareils et, si la synchronisation iCloud est activée, dans votre iCloud, sauf si vous choisissez de le partager ou de l'exporter. Seul l'achat de Tablée Pro passe par l'App Store d'Apple."
           }
         ]
       },
@@ -90,7 +98,10 @@
         "h": "Publicité, achats et suivi",
         "blocks": [
           {
-            "p": "Tablée est gratuite. Elle ne contient aucune publicité, aucun achat intégré, aucun traceur et aucun outil d'analyse ou de statistiques d'utilisation."
+            "p": "Tablée est gratuite, et Tablée Pro, en achat unique, ajoute Phase 10, Wizard et Rikiki. L'application ne contient aucune publicité, aucun traceur et aucun outil d'analyse ou de statistiques d'utilisation."
+          },
+          {
+            "p": "Tablée Pro est vendu par Apple sur l'App Store, qui encaisse le paiement. L'application reçoit seulement la confirmation de l'achat, jamais votre nom, votre adresse e-mail ni votre moyen de paiement. Pour vérifier l'achat, elle interroge l'App Store d'Apple."
           }
         ]
       },
@@ -98,7 +109,7 @@
         "h": "Enfants",
         "blocks": [
           {
-            "p": "L'application ne collecte aucune donnée et convient à tous les âges."
+            "p": "L'application ne collecte aucune donnée et convient à tous les âges. Le Partage familial d'Apple permet de demander l'accord d'un parent avant un achat."
           }
         ]
       },

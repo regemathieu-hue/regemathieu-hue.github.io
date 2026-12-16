@@ -9,7 +9,7 @@
       },
       {
         "q": "Permainan apa yang disokong?",
-        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Yams (helaian skor penuh) dan Mölkky. Untuk semua permainan bermata yang lain (rummy, Petit Bac…), gunakan permainan bebas: skor tertinggi atau terendah menang, mengikut pilihan anda."
+        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Yams (helaian skor penuh) dan Mölkky. Dengan Tablée Pro, pembelian sekali sahaja: Phase 10, Wizard dan Oh Hell. Untuk semua permainan bermata yang lain (rummy, Petit Bac…), gunakan permainan bebas: skor tertinggi atau terendah menang, mengikut pilihan anda."
       },
       {
         "q": "Peraturan saya berbeza: bolehkah saya mengubahnya?",
@@ -38,9 +38,17 @@
       {
         "q": "Bagaimana cara memadam semuanya?",
         "a": "Dalam Tetapan › “Padam semua data”. Jika penyegerakan iCloud aktif, data Tablée juga dipadam pada peranti anda yang lain yang disegerakkan. Tindakan ini tidak boleh dipulihkan: eksport sandaran dahulu jika anda mahu menyimpan permainan anda."
+      },
+      {
+        "q": "Apakah yang dibuka kunci oleh Tablée Pro?",
+        "a": "Tablée Pro ialah pembelian sekali sahaja, tanpa langganan. Ia menambah Phase 10, Wizard dan Oh Hell, serta permainan dalam versi akan datang. Semua permainan lain kekal percuma, dan permainan yang telah dimulakan sentiasa boleh dimainkan. Dengan Perkongsian Keluarga, seluruh keluarga dapat menikmatinya."
+      },
+      {
+        "q": "Bagaimana saya mendapat Tablée Pro semula di iPhone baharu?",
+        "a": "Daftar masuk dengan Akaun Apple yang sama, kemudian ketik Pulihkan Pembelian dalam Tetapan aplikasi. Pro akan kembali tanpa perlu membayar sekali lagi."
       }
     ],
-    "privacy_summary": "Tablée tidak mengumpul sebarang data peribadi, tidak bersambung ke mana-mana pelayan pembangun dan tidak mengandungi iklan, pembelian atau penjejak. Permainan anda kekal pada peranti anda dan, jika penyegerakan aktif, dalam iCloud anda."
+    "privacy_summary": "Tablée tidak mengumpul sebarang data peribadi, tidak bersambung ke mana-mana pelayan pembangun dan tidak mengandungi iklan atau penjejak. Permainan anda kekal pada peranti anda dan, jika penyegerakan aktif, dalam iCloud anda. Hanya pembelian Tablée Pro dibuat melalui App Store Apple."
   },
   "privacy": {
     "sections": [
@@ -48,7 +56,7 @@
         "h": "Ringkasnya",
         "blocks": [
           {
-            "p": "Tablée tidak mengumpul sebarang data peribadi. Apl ini berfungsi di luar talian, tidak bersambung ke mana-mana pelayan pembangun dan tidak memerlukan akaun. Semua yang anda masukkan kekal pada peranti anda dan, jika penyegerakan iCloud aktif, dalam iCloud anda, melainkan anda memilih untuk berkongsi atau mengeksportnya."
+            "p": "Tablée tidak mengumpul sebarang data peribadi. Apl ini berfungsi di luar talian, tidak bersambung ke mana-mana pelayan pembangun dan tidak memerlukan akaun. Semua yang anda masukkan kekal pada peranti anda dan, jika penyegerakan iCloud aktif, dalam iCloud anda, melainkan anda memilih untuk berkongsi atau mengeksportnya. Hanya pembelian Tablée Pro dibuat melalui App Store Apple."
           }
         ]
       },
@@ -90,7 +98,10 @@
         "h": "Iklan, pembelian dan penjejakan",
         "blocks": [
           {
-            "p": "Tablée percuma. Ia tidak mengandungi sebarang iklan, pembelian dalam apl, penjejak atau alat analitik atau statistik penggunaan."
+            "p": "Tablée percuma, dan Tablée Pro, pembelian sekali sahaja, menambah Phase 10, Wizard dan Oh Hell. Aplikasi ini tidak mengandungi sebarang iklan, penjejak atau alat analitik atau statistik penggunaan."
+          },
+          {
+            "p": "Tablée Pro dijual oleh Apple di App Store, yang mengendalikan pembayaran. Aplikasi hanya menerima pengesahan pembelian, dan tidak pernah menerima nama, alamat e-mel atau kaedah pembayaran anda. Untuk mengesahkan pembelian, ia berhubung dengan App Store Apple."
           }
         ]
       },
@@ -98,7 +109,7 @@
         "h": "Kanak-kanak",
         "blocks": [
           {
-            "p": "Aplikasi ini tidak mengumpul sebarang data dan sesuai untuk semua peringkat umur."
+            "p": "Aplikasi ini tidak mengumpul sebarang data dan sesuai untuk semua peringkat umur. Perkongsian Keluarga Apple membolehkan kebenaran ibu bapa diminta sebelum sesuatu pembelian dibuat."
           }
         ]
       },

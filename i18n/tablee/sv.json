@@ -9,7 +9,7 @@
       },
       {
         "q": "Vilka spel stöds?",
-        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Yams (fullständigt protokoll) och Mölkky. För alla andra spel med poäng (Rummy, Scattergories …) använder du fritt spel: den högsta eller den lägsta poängen vinner, som du väljer."
+        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Yams (fullständigt protokoll) och Mölkky. Med Tablée Pro, ett engångsköp: Phase 10, Wizard och Plump. För alla andra spel med poäng (Rummy, Scattergories …) använder du fritt spel: den högsta eller den lägsta poängen vinner, som du väljer."
       },
       {
         "q": "Mina regler ser annorlunda ut: kan jag ändra dem?",
@@ -38,9 +38,17 @@
       {
         "q": "Hur raderar jag allt?",
         "a": "Via Inställningar › ”Radera all data”. Om iCloud-synkroniseringen är på raderas Tablées data även på dina andra synkroniserade enheter. Det går inte att ångra: exportera först en säkerhetskopia om du vill behålla dina partier."
+      },
+      {
+        "q": "Vad låser Tablée Pro upp?",
+        "a": "Tablée Pro är ett engångsköp utan prenumeration. Det lägger till Phase 10, Wizard och Plump samt spelen i framtida versioner. Alla andra spel förblir gratis, och ett parti som du redan har börjat kan alltid spelas vidare. Med Familjedelning kan hela familjen använda det."
+      },
+      {
+        "q": "Hur återfår jag Tablée Pro på en ny iPhone?",
+        "a": "Logga in med samma Apple-konto och tryck sedan på Återställ köp i appens Inställningar. Tablée Pro kommer tillbaka utan att du behöver betala en gång till."
       }
     ],
-    "privacy_summary": "Tablée samlar inte in några personuppgifter, ansluter inte till någon server hos utvecklaren och innehåller varken reklam, köp eller spårare. Dina partier stannar på dina enheter och, om synkroniseringen är på, i din iCloud."
+    "privacy_summary": "Tablée samlar inte in några personuppgifter, ansluter inte till någon server hos utvecklaren och innehåller varken reklam eller spårare. Dina partier stannar på dina enheter och, om synkroniseringen är på, i din iCloud. Endast köpet av Tablée Pro går genom Apples App Store."
   },
   "privacy": {
     "sections": [
@@ -48,7 +56,7 @@
         "h": "I korthet",
         "blocks": [
           {
-            "p": "Tablée samlar inte in några personuppgifter. Appen fungerar offline, ansluter inte till någon server hos utvecklaren och kräver inget konto. Allt du skriver in stannar på dina enheter och, om iCloud-synkroniseringen är på, i din iCloud, om du inte själv väljer att dela eller exportera det."
+            "p": "Tablée samlar inte in några personuppgifter. Appen fungerar offline, ansluter inte till någon server hos utvecklaren och kräver inget konto. Allt du skriver in stannar på dina enheter och, om iCloud-synkroniseringen är på, i din iCloud, om du inte själv väljer att dela eller exportera det. Endast köpet av Tablée Pro går genom Apples App Store."
           }
         ]
       },
@@ -90,7 +98,10 @@
         "h": "Reklam, köp och spårning",
         "blocks": [
           {
-            "p": "Tablée är gratis. Appen innehåller ingen reklam, inga köp i appen, inga spårare och inga verktyg för analys eller användningsstatistik."
+            "p": "Tablée är gratis och Tablée Pro, ett engångsköp, lägger till Phase 10, Wizard och Plump. Appen innehåller ingen reklam, inga spårare och inga verktyg för analys eller användningsstatistik."
+          },
+          {
+            "p": "Tablée Pro säljs av Apple i App Store, som hanterar betalningen. Appen får endast en bekräftelse på köpet, aldrig ditt namn, din e-postadress eller din betalningsmetod. För att verifiera köpet kontaktar appen Apples App Store."
           }
         ]
       },
@@ -98,7 +109,7 @@
         "h": "Barn",
         "blocks": [
           {
-            "p": "Appen samlar inte in några uppgifter och passar alla åldrar."
+            "p": "Appen samlar inte in några uppgifter och passar alla åldrar. Med Apples Familjedelning kan en förälder godkänna ett köp innan det sker."
           }
         ]
       },

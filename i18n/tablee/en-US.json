@@ -9,7 +9,7 @@
       },
       {
         "q": "Which games are supported?",
-        "a": "Belote, coinche, French tarot, Scrabble, Uno, Skyjo, Take 6!, Yams (full score sheet) and Mölkky. For any other points game (rummy, Scattergories…), use free play: the highest or lowest score wins, as you choose."
+        "a": "Belote, coinche, French tarot, Scrabble, Uno, Skyjo, Take 6!, Yams (full score sheet) and Mölkky. With Tablée Pro, a one-time purchase: Phase 10, Wizard and Oh Hell. For any other points game (rummy, Scattergories…), use free play: the highest or lowest score wins, as you choose."
       },
       {
         "q": "My rules are different. Can I change them?",
@@ -38,9 +38,17 @@
       {
         "q": "How do I erase everything?",
         "a": "In Settings › “Erase all data”. If iCloud sync is on, Tablée's data is also erased on your other synced devices. This can't be undone: export a backup first if you want to keep your games."
+      },
+      {
+        "q": "What does Tablée Pro unlock?",
+        "a": "Tablée Pro is a one-time purchase, with no subscription. It adds Phase 10, Wizard and Oh Hell, and the games of future versions. All other games stay free, and a game you have already started always stays playable. With Family Sharing, the whole family gets it."
+      },
+      {
+        "q": "How do I get Tablée Pro back on a new iPhone?",
+        "a": "Sign in with the same Apple Account, then tap Restore Purchases in the app's Settings. Pro comes back without paying a second time."
       }
     ],
-    "privacy_summary": "Tablée doesn't collect any personal data, doesn't connect to any server of the developer's and has no ads, purchases or trackers. Your games stay on your devices and, if sync is turned on, in your iCloud."
+    "privacy_summary": "Tablée doesn't collect any personal data, doesn't connect to any server of the developer's and has no ads or trackers. Your games stay on your devices and, if sync is turned on, in your iCloud. Only the purchase of Tablée Pro goes through Apple's App Store."
   },
   "privacy": {
     "sections": [
@@ -48,7 +56,7 @@
         "h": "In short",
         "blocks": [
           {
-            "p": "Tablée doesn't collect any personal data. The app works offline, doesn't connect to any server of the developer's and requires no account. Everything you enter stays on your devices and, if iCloud sync is turned on, in your iCloud, unless you choose to share or export it."
+            "p": "Tablée doesn't collect any personal data. The app works offline, doesn't connect to any server of the developer's and requires no account. Everything you enter stays on your devices and, if iCloud sync is turned on, in your iCloud, unless you choose to share or export it. Only the purchase of Tablée Pro goes through Apple's App Store."
           }
         ]
       },
@@ -90,7 +98,10 @@
         "h": "Ads, purchases and tracking",
         "blocks": [
           {
-            "p": "Tablée is free. It contains no ads, no in-app purchases, no trackers and no analytics or usage statistics tools."
+            "p": "Tablée is free, and Tablée Pro, a one-time purchase, adds Phase 10, Wizard and Oh Hell. The app contains no ads, no trackers and no analytics or usage statistics tools."
+          },
+          {
+            "p": "Tablée Pro is sold by Apple on the App Store, which takes the payment. The app only receives confirmation of the purchase, never your name, your email address or your payment method. To check the purchase, it asks Apple's App Store."
           }
         ]
       },
@@ -98,7 +109,7 @@
         "h": "Children",
         "blocks": [
           {
-            "p": "The app doesn't collect any data and is suitable for all ages."
+            "p": "The app doesn't collect any data and is suitable for all ages. Apple's Family Sharing lets a parent approve a purchase first."
           }
         ]
       },

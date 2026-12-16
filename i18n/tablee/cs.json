@@ -9,7 +9,7 @@
       },
       {
         "q": "Které hry aplikace podporuje?",
-        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Yams (kompletní tabulka) a Mölkky. Pro všechny ostatní hry na body (rummy, Město jméno zvíře…) použijte volnou hru: vyhrává nejvyšší nebo nejnižší skóre, podle toho, co si zvolíte."
+        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Yams (kompletní tabulka) a Mölkky. S Tablée Pro (jednorázový nákup): Phase 10, Wizard a Oh Hell. Pro všechny ostatní hry na body (rummy, Město jméno zvíře…) použijte volnou hru: vyhrává nejvyšší nebo nejnižší skóre, podle toho, co si zvolíte."
       },
       {
         "q": "Hraji podle jiných pravidel: můžu je změnit?",
@@ -38,9 +38,17 @@
       {
         "q": "Jak všechno smazat?",
         "a": "V Nastavení › „Smazat všechna data“. Pokud je zapnutá synchronizace přes iCloud, data Tablée se smažou i na vašich dalších synchronizovaných zařízeních. Tato akce je nevratná: pokud chcete partie zachovat, nejprve exportujte zálohu."
+      },
+      {
+        "q": "Co odemyká Tablée Pro?",
+        "a": "Tablée Pro je jednorázový nákup bez předplatného. Přidává Phase 10, Wizard a Oh Hell i hry z budoucích verzí. Všechny ostatní hry zůstávají zdarma a partie, kterou jste již začali, zůstane vždy hratelná. S Rodinným sdílením ho může využívat celá rodina."
+      },
+      {
+        "q": "Jak získat Tablée Pro zpět na novém iPhonu?",
+        "a": "Přihlaste se stejným Účtem Apple a pak v Nastavení aplikace klepněte na Obnovit nákupy. Tablée Pro se vrátí bez druhé platby."
       }
     ],
-    "privacy_summary": "Tablée neshromažďuje žádné osobní údaje, nepřipojuje se k žádnému serveru vývojáře a neobsahuje reklamu, nákupy ani sledovací prvky. Vaše partie zůstávají ve vašich zařízeních a, pokud je synchronizace zapnutá, ve vašem iCloudu."
+    "privacy_summary": "Tablée neshromažďuje žádné osobní údaje, nepřipojuje se k žádnému serveru vývojáře a neobsahuje reklamu ani sledovací prvky. Vaše partie zůstávají ve vašich zařízeních a, pokud je synchronizace zapnutá, ve vašem iCloudu. Pouze nákup Tablée Pro probíhá přes App Store společnosti Apple."
   },
   "privacy": {
     "sections": [
@@ -48,7 +56,7 @@
         "h": "Stručně",
         "blocks": [
           {
-            "p": "Tablée neshromažďuje žádné osobní údaje. Aplikace funguje offline, nepřipojuje se k žádnému serveru vývojáře a nevyžaduje žádný účet. Vše, co zadáte, zůstává ve vašich zařízeních a, pokud je synchronizace přes iCloud zapnutá, ve vašem iCloudu, pokud se to nerozhodnete sdílet nebo exportovat."
+            "p": "Tablée neshromažďuje žádné osobní údaje. Aplikace funguje offline, nepřipojuje se k žádnému serveru vývojáře a nevyžaduje žádný účet. Vše, co zadáte, zůstává ve vašich zařízeních a, pokud je synchronizace přes iCloud zapnutá, ve vašem iCloudu, pokud se to nerozhodnete sdílet nebo exportovat. Pouze nákup Tablée Pro probíhá přes App Store společnosti Apple."
           }
         ]
       },
@@ -90,7 +98,10 @@
         "h": "Reklama, nákupy a sledování",
         "blocks": [
           {
-            "p": "Tablée je zdarma. Neobsahuje žádnou reklamu, žádné nákupy v aplikaci, žádné sledovací prvky ani nástroje pro analýzu či statistiky používání."
+            "p": "Tablée je zdarma a Tablée Pro, jednorázový nákup, přidává Phase 10, Wizard a Oh Hell. Aplikace neobsahuje žádnou reklamu, žádné sledovací prvky ani nástroje pro analýzu či statistiky používání."
+          },
+          {
+            "p": "Tablée Pro prodává společnost Apple v App Storu, který přijímá platbu. Aplikace obdrží pouze potvrzení o nákupu, nikdy vaše jméno, e-mailovou adresu ani platební metodu. K ověření nákupu se aplikace dotazuje App Storu společnosti Apple."
           }
         ]
       },
@@ -98,7 +109,7 @@
         "h": "Děti",
         "blocks": [
           {
-            "p": "Aplikace neshromažďuje žádné údaje a je vhodná pro všechny věkové kategorie."
+            "p": "Aplikace neshromažďuje žádné údaje a je vhodná pro všechny věkové kategorie. Rodinné sdílení od Apple umožňuje vyžádat si před nákupem souhlas rodiče."
           }
         ]
       },

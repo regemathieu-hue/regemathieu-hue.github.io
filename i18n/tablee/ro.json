@@ -9,7 +9,7 @@
       },
       {
         "q": "Ce jocuri sunt acceptate?",
-        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Yams (cu foaia de scor completă) și Mölkky. Pentru toate celelalte jocuri cu puncte (remi, Petit bac…), folosiți jocul liber: câștigă scorul cel mai mare sau cel mai mic, după alegerea dumneavoastră."
+        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Yams (cu foaia de scor completă) și Mölkky. Cu Tablée Pro, o achiziție unică: Phase 10, Wizard și Whist. Pentru toate celelalte jocuri cu puncte (remi, Petit bac…), folosiți jocul liber: câștigă scorul cel mai mare sau cel mai mic, după alegerea dumneavoastră."
       },
       {
         "q": "Regulile mele sunt diferite: le pot schimba?",
@@ -38,9 +38,17 @@
       {
         "q": "Cum șterg tot?",
         "a": "În Setări › „Șterge toate datele”. Dacă sincronizarea iCloud este activată, datele Tablée sunt șterse și pe celelalte dispozitive sincronizate. Această acțiune este definitivă: exportați mai întâi o copie de rezervă dacă doriți să vă păstrați partidele."
+      },
+      {
+        "q": "Ce deblochează Tablée Pro?",
+        "a": "Tablée Pro este o achiziție unică, fără abonament. Adaugă Phase 10, Wizard și Whist, precum și jocurile din versiunile viitoare. Toate celelalte jocuri rămân gratuite, iar o partidă deja începută rămâne mereu jucabilă. Cu Partajare familială, toată familia beneficiază de această achiziție."
+      },
+      {
+        "q": "Cum recuperez Tablée Pro pe un iPhone nou?",
+        "a": "Autentificați-vă cu același cont Apple, apoi apăsați Restaurează achizițiile în fila Setări a aplicației. Pro revine fără să plătiți a doua oară."
       }
     ],
-    "privacy_summary": "Tablée nu colectează nicio dată personală, nu se conectează la niciun server al dezvoltatorului și nu conține reclame, achiziții sau instrumente de urmărire. Partidele dumneavoastră rămân pe dispozitivele dumneavoastră și, dacă sincronizarea este activată, în iCloud-ul dumneavoastră."
+    "privacy_summary": "Tablée nu colectează nicio dată personală, nu se conectează la niciun server al dezvoltatorului și nu conține reclame sau instrumente de urmărire. Partidele dumneavoastră rămân pe dispozitivele dumneavoastră și, dacă sincronizarea este activată, în iCloud-ul dumneavoastră. Doar achiziția Tablée Pro trece prin App Store-ul Apple."
   },
   "privacy": {
     "sections": [
@@ -48,7 +56,7 @@
         "h": "Pe scurt",
         "blocks": [
           {
-            "p": "Tablée nu colectează nicio dată personală. Aplicația funcționează offline, nu se conectează la niciun server al dezvoltatorului și nu cere niciun cont. Tot ce introduceți rămâne pe dispozitivele dumneavoastră și, dacă sincronizarea iCloud este activată, în iCloud-ul dumneavoastră, cu excepția cazului în care alegeți să partajați sau să exportați."
+            "p": "Tablée nu colectează nicio dată personală. Aplicația funcționează offline, nu se conectează la niciun server al dezvoltatorului și nu cere niciun cont. Tot ce introduceți rămâne pe dispozitivele dumneavoastră și, dacă sincronizarea iCloud este activată, în iCloud-ul dumneavoastră, cu excepția cazului în care alegeți să partajați sau să exportați. Doar achiziția Tablée Pro trece prin App Store-ul Apple."
           }
         ]
       },
@@ -90,7 +98,10 @@
         "h": "Reclame, achiziții și urmărire",
         "blocks": [
           {
-            "p": "Tablée este gratuită. Nu conține reclame, achiziții în aplicație, instrumente de urmărire sau instrumente de analiză ori de statistici de utilizare."
+            "p": "Tablée este gratuită, iar Tablée Pro, o achiziție unică, adaugă Phase 10, Wizard și Whist. Aplicația nu conține reclame, instrumente de urmărire sau instrumente de analiză ori de statistici de utilizare."
+          },
+          {
+            "p": "Tablée Pro este vândut de Apple în App Store, care încasează plata. Aplicația primește doar confirmarea achiziției, niciodată numele dumneavoastră, adresa de e-mail sau metoda de plată. Pentru a verifica achiziția, aplicația interoghează App Store-ul Apple."
           }
         ]
       },
@@ -98,7 +109,7 @@
         "h": "Copii",
         "blocks": [
           {
-            "p": "Aplicația nu colectează nicio dată și e potrivită pentru toate vârstele."
+            "p": "Aplicația nu colectează nicio dată și e potrivită pentru toate vârstele. Funcția Partajare familială de la Apple permite solicitarea acordului unui părinte înainte de o achiziție."
           }
         ]
       },

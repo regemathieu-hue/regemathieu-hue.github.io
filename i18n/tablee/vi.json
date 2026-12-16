@@ -9,7 +9,7 @@
       },
       {
         "q": "Những trò chơi nào được hỗ trợ?",
-        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Yams (bảng điểm đầy đủ) và Mölkky. Với mọi trò chơi tính điểm khác (rummy, Petit bac…), hãy dùng chơi tự do: điểm cao nhất hoặc thấp nhất thắng, tùy bạn chọn."
+        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Yams (bảng điểm đầy đủ) và Mölkky. Với Tablée Pro, giao dịch mua một lần: Phase 10, Wizard và Oh Hell. Với mọi trò chơi tính điểm khác (rummy, Petit bac…), hãy dùng chơi tự do: điểm cao nhất hoặc thấp nhất thắng, tùy bạn chọn."
       },
       {
         "q": "Luật của tôi khác: tôi có thể thay đổi không?",
@@ -38,9 +38,17 @@
       {
         "q": "Làm sao để xóa tất cả?",
         "a": "Trong Cài đặt › “Xóa toàn bộ dữ liệu”. Nếu đồng bộ iCloud đang bật, dữ liệu của Tablée cũng bị xóa trên các thiết bị khác đã đồng bộ của bạn. Thao tác này không thể hoàn lại: hãy xuất bản sao lưu trước nếu bạn muốn giữ các ván chơi."
+      },
+      {
+        "q": "Tablée Pro mở khóa những gì?",
+        "a": "Tablée Pro là giao dịch mua một lần, không phải gói đăng ký. Gói này bổ sung Phase 10, Wizard và Oh Hell, cùng các trò chơi trong các phiên bản tiếp theo. Tất cả các trò chơi khác vẫn miễn phí, và một ván đã bắt đầu luôn có thể tiếp tục chơi được. Với Chia sẻ trong gia đình, cả gia đình đều dùng được."
+      },
+      {
+        "q": "Làm thế nào để khôi phục Tablée Pro trên một chiếc iPhone mới?",
+        "a": "Đăng nhập bằng cùng một Tài khoản Apple, sau đó chạm vào Khôi phục giao dịch mua trong Cài đặt của ứng dụng. Pro sẽ được khôi phục mà không cần thanh toán thêm lần nào nữa."
       }
     ],
-    "privacy_summary": "Tablée không thu thập bất kỳ dữ liệu cá nhân nào, không kết nối với máy chủ nào của nhà phát triển và không có quảng cáo, mua hàng hay trình theo dõi. Các ván chơi của bạn nằm lại trên các thiết bị của bạn và, nếu bật đồng bộ, trong iCloud của bạn."
+    "privacy_summary": "Tablée không thu thập bất kỳ dữ liệu cá nhân nào, không kết nối với máy chủ nào của nhà phát triển và không có quảng cáo hay trình theo dõi. Các ván chơi của bạn nằm lại trên các thiết bị của bạn và, nếu bật đồng bộ, trong iCloud của bạn. Chỉ riêng giao dịch mua Tablée Pro được thực hiện qua App Store của Apple."
   },
   "privacy": {
     "sections": [
@@ -48,7 +56,7 @@
         "h": "Tóm tắt",
         "blocks": [
           {
-            "p": "Tablée không thu thập bất kỳ dữ liệu cá nhân nào. Ứng dụng hoạt động ngoại tuyến, không kết nối với máy chủ nào của nhà phát triển và không yêu cầu tài khoản. Mọi thứ bạn nhập vẫn nằm trên các thiết bị của bạn và, nếu bật đồng bộ iCloud, trong iCloud của bạn, trừ khi bạn chọn chia sẻ hoặc xuất ra."
+            "p": "Tablée không thu thập bất kỳ dữ liệu cá nhân nào. Ứng dụng hoạt động ngoại tuyến, không kết nối với máy chủ nào của nhà phát triển và không yêu cầu tài khoản. Mọi thứ bạn nhập vẫn nằm trên các thiết bị của bạn và, nếu bật đồng bộ iCloud, trong iCloud của bạn, trừ khi bạn chọn chia sẻ hoặc xuất ra. Chỉ riêng giao dịch mua Tablée Pro được thực hiện qua App Store của Apple."
           }
         ]
       },
@@ -90,7 +98,10 @@
         "h": "Quảng cáo, mua hàng và theo dõi",
         "blocks": [
           {
-            "p": "Tablée miễn phí. Ứng dụng không có quảng cáo, không có mua hàng trong ứng dụng, không có trình theo dõi và không có công cụ phân tích hay thống kê sử dụng nào."
+            "p": "Tablée miễn phí, và Tablée Pro, một giao dịch mua một lần, bổ sung Phase 10, Wizard và Oh Hell. Ứng dụng không có quảng cáo, không có trình theo dõi và không có công cụ phân tích hay thống kê sử dụng nào."
+          },
+          {
+            "p": "Tablée Pro được Apple bán trên App Store, nơi xử lý thanh toán. Ứng dụng chỉ nhận xác nhận mua hàng, không bao giờ nhận tên, địa chỉ email hay phương thức thanh toán của bạn. Để kiểm tra giao dịch mua, ứng dụng liên hệ với App Store của Apple."
           }
         ]
       },
@@ -98,7 +109,7 @@
         "h": "Trẻ em",
         "blocks": [
           {
-            "p": "Ứng dụng không thu thập dữ liệu nào và phù hợp với mọi lứa tuổi."
+            "p": "Ứng dụng không thu thập dữ liệu nào và phù hợp với mọi lứa tuổi. Tính năng Chia sẻ trong gia đình của Apple cho phép yêu cầu sự đồng ý của phụ huynh trước khi mua hàng."
           }
         ]
       },

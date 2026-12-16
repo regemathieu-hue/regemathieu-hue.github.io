@@ -9,7 +9,7 @@
       },
       {
         "q": "Milyen játékokat támogat?",
-        "a": "A belote-ot, a coinche-t, a tarokkot, a Scrabble-t, az Uno-t, a Skyjo-t, a 6 nimmt! játékot, a Yams-t (teljes pontozólappal) és a Mölkkyt. Az összes többi pontozós játékhoz (römi, Scattergories…) használja a szabad játékot: a legmagasabb vagy a legalacsonyabb pontszám nyer, az Ön választása szerint."
+        "a": "A belote-ot, a coinche-t, a tarokkot, a Scrabble-t, az Uno-t, a Skyjo-t, a 6 nimmt! játékot, a Yams-t (teljes pontozólappal) és a Mölkkyt. A Tablée Pro egyszeri megvásárlásával pedig a Phase 10-et, a Wizardot és a Rikikit. Az összes többi pontozós játékhoz (römi, Scattergories…) használja a szabad játékot: a legmagasabb vagy a legalacsonyabb pontszám nyer, az Ön választása szerint."
       },
       {
         "q": "Nálunk mások a szabályok: megváltoztathatom őket?",
@@ -38,9 +38,17 @@
       {
         "q": "Hogyan törölhetek mindent?",
         "a": "A Beállítások › „Minden adat törlése” menüpontban. Ha az iCloud-szinkronizálás be van kapcsolva, a Tablée adatai a többi szinkronizált eszközéről is törlődnek. Ez a művelet végleges: ha meg szeretné őrizni a játszmáit, előbb exportáljon egy biztonsági mentést."
+      },
+      {
+        "q": "Mit old fel a Tablée Pro?",
+        "a": "A Tablée Pro egyszeri vásárlás, előfizetés nélkül. Hozzáadja a Phase 10-et, a Wizardot és a Rikikit, valamint a későbbi verziók játékait. Az összes többi játék ingyenes marad, és egy már elkezdett játszma mindig játszható marad. A Családi megosztással az egész család élvezheti."
+      },
+      {
+        "q": "Hogyan lesz újra elérhető a Tablée Pro egy új iPhone-on?",
+        "a": "Jelentkezzen be ugyanazzal az Apple-fiókkal, majd koppintson a Vásárlások visszaállítása gombra az alkalmazás Beállítások lapján. A Tablée Pro újabb fizetés nélkül ismét elérhető lesz."
       }
     ],
-    "privacy_summary": "A Tablée semmilyen személyes adatot nem gyűjt, nem csatlakozik a fejlesztő egyetlen szerveréhez sem, és nincs benne reklám, vásárlás vagy nyomkövető. A játszmái az Ön eszközein maradnak, és ha a szinkronizálás be van kapcsolva, az iCloudjában."
+    "privacy_summary": "A Tablée semmilyen személyes adatot nem gyűjt, nem csatlakozik a fejlesztő egyetlen szerveréhez sem, és nincs benne reklám vagy nyomkövető. A játszmái az Ön eszközein maradnak, és ha a szinkronizálás be van kapcsolva, az iCloudjában. Csak a Tablée Pro vásárlása történik az Apple App Store-on keresztül."
   },
   "privacy": {
     "sections": [
@@ -48,7 +56,7 @@
         "h": "Röviden",
         "blocks": [
           {
-            "p": "A Tablée semmilyen személyes adatot nem gyűjt. Az alkalmazás kapcsolat nélkül működik, nem csatlakozik a fejlesztő egyetlen szerveréhez sem, és nem kér fiókot. Minden, amit megad, az Ön eszközein marad, és ha az iCloud-szinkronizálás be van kapcsolva, az iCloudjában, hacsak nem dönt a megosztása vagy exportálása mellett."
+            "p": "A Tablée semmilyen személyes adatot nem gyűjt. Az alkalmazás kapcsolat nélkül működik, nem csatlakozik a fejlesztő egyetlen szerveréhez sem, és nem kér fiókot. Minden, amit megad, az Ön eszközein marad, és ha az iCloud-szinkronizálás be van kapcsolva, az iCloudjában, hacsak nem dönt a megosztása vagy exportálása mellett. Csak a Tablée Pro vásárlása történik az Apple App Store-on keresztül."
           }
         ]
       },
@@ -90,7 +98,10 @@
         "h": "Reklám, vásárlások és követés",
         "blocks": [
           {
-            "p": "A Tablée ingyenes. Nincs benne reklám, alkalmazáson belüli vásárlás, nyomkövető, sem elemző vagy használati statisztikát gyűjtő eszköz."
+            "p": "A Tablée ingyenes, az egyszeri vásárlással megvehető Tablée Pro pedig hozzáadja a Phase 10-et, a Wizardot és a Rikikit. Az alkalmazásban nincs reklám, nyomkövető, sem elemző vagy használati statisztikát gyűjtő eszköz."
+          },
+          {
+            "p": "A Tablée Pro értékesítését az Apple végzi az App Store-ban, amely a fizetést is beszedi. Az alkalmazás csak a vásárlás visszaigazolását kapja meg, az Ön nevét, e-mail-címét és fizetési módját soha. A vásárlás ellenőrzéséhez az Apple App Store-jához fordul."
           }
         ]
       },
@@ -98,7 +109,7 @@
         "h": "Gyerekek",
         "blocks": [
           {
-            "p": "Az alkalmazás semmilyen adatot nem gyűjt, és minden korosztály számára alkalmas."
+            "p": "Az alkalmazás semmilyen adatot nem gyűjt, és minden korosztály számára alkalmas. Az Apple Családi megosztás funkciójával vásárlás előtt a szülő jóváhagyása kérhető."
           }
         ]
       },

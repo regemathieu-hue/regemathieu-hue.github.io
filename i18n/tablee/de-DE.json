@@ -9,7 +9,7 @@
       },
       {
         "q": "Welche Spiele werden unterstützt?",
-        "a": "Belote, Coinche, Tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Kniffel (vollständiger Block) und Mölkky. Für alle anderen Spiele mit Punkten (Rommé, Stadt, Land, Fluss …) nutzen Sie das freie Spiel: Je nach Ihrer Wahl gewinnt die höchste oder die niedrigste Punktzahl."
+        "a": "Belote, Coinche, Tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Kniffel (vollständiger Block) und Mölkky. Mit Tablée Pro, einem Einmalkauf: Phase 10, Wizard und Stiche-Raten. Für alle anderen Spiele mit Punkten (Rommé, Stadt, Land, Fluss …) nutzen Sie das freie Spiel: Je nach Ihrer Wahl gewinnt die höchste oder die niedrigste Punktzahl."
       },
       {
         "q": "Meine Regeln sind anders: Kann ich sie ändern?",
@@ -38,9 +38,17 @@
       {
         "q": "Wie lösche ich alles?",
         "a": "Unter Einstellungen › „Alle Daten löschen“. Ist die iCloud-Synchronisierung eingeschaltet, werden die Daten von Tablée auch auf Ihren anderen synchronisierten Geräten gelöscht. Dies ist endgültig: Exportieren Sie zuerst eine Sicherung, wenn Sie Ihre Partien behalten möchten."
+      },
+      {
+        "q": "Was schaltet Tablée Pro frei?",
+        "a": "Tablée Pro ist ein Einmalkauf ohne Abo. Es fügt Phase 10, Wizard und Stiche-Raten sowie die Spiele künftiger Versionen hinzu. Alle anderen Spiele bleiben kostenlos, und eine bereits begonnene Partie bleibt jederzeit spielbar. Mit der Familienfreigabe profitiert die ganze Familie davon."
+      },
+      {
+        "q": "Wie erhalte ich Tablée Pro auf einem neuen iPhone wieder?",
+        "a": "Melden Sie sich mit demselben Apple Account an und tippen Sie dann in den Einstellungen der App auf „Käufe wiederherstellen“. Tablée Pro wird ohne erneute Zahlung wiederhergestellt."
       }
     ],
-    "privacy_summary": "Tablée erhebt keine personenbezogenen Daten, verbindet sich mit keinem Server des Entwicklers und enthält weder Werbung noch Käufe noch Tracker. Ihre Partien bleiben auf Ihren Geräten und, wenn die Synchronisierung eingeschaltet ist, in Ihrer iCloud."
+    "privacy_summary": "Tablée erhebt keine personenbezogenen Daten, verbindet sich mit keinem Server des Entwicklers und enthält weder Werbung noch Tracker. Ihre Partien bleiben auf Ihren Geräten und, wenn die Synchronisierung eingeschaltet ist, in Ihrer iCloud. Nur der Kauf von Tablée Pro erfolgt über den App Store von Apple."
   },
   "privacy": {
     "sections": [
@@ -48,7 +56,7 @@
         "h": "Kurz gesagt",
         "blocks": [
           {
-            "p": "Tablée erhebt keine personenbezogenen Daten. Die App funktioniert offline, verbindet sich mit keinem Server des Entwicklers und verlangt kein Konto. Alles, was Sie eingeben, bleibt auf Ihren Geräten und, wenn die iCloud-Synchronisierung eingeschaltet ist, in Ihrer iCloud, es sei denn, Sie entscheiden sich, es zu teilen oder zu exportieren."
+            "p": "Tablée erhebt keine personenbezogenen Daten. Die App funktioniert offline, verbindet sich mit keinem Server des Entwicklers und verlangt kein Konto. Alles, was Sie eingeben, bleibt auf Ihren Geräten und, wenn die iCloud-Synchronisierung eingeschaltet ist, in Ihrer iCloud, es sei denn, Sie entscheiden sich, es zu teilen oder zu exportieren. Nur der Kauf von Tablée Pro erfolgt über den App Store von Apple."
           }
         ]
       },
@@ -90,7 +98,10 @@
         "h": "Werbung, Käufe und Tracking",
         "blocks": [
           {
-            "p": "Tablée ist kostenlos. Die App enthält keine Werbung, keine In-App-Käufe, keine Tracker und keine Analyse- oder Nutzungsstatistik-Werkzeuge."
+            "p": "Tablée ist kostenlos, und Tablée Pro, ein Einmalkauf, fügt Phase 10, Wizard und Stiche-Raten hinzu. Die App enthält keine Werbung, keine Tracker und keine Analyse- oder Nutzungsstatistik-Werkzeuge."
+          },
+          {
+            "p": "Tablée Pro wird von Apple im App Store verkauft, der die Zahlung abwickelt. Die App erhält nur die Bestätigung des Kaufs, niemals Ihren Namen, Ihre E-Mail-Adresse oder Ihre Zahlungsmethode. Um den Kauf zu überprüfen, fragt sie den App Store von Apple ab."
           }
         ]
       },
@@ -98,7 +109,7 @@
         "h": "Kinder",
         "blocks": [
           {
-            "p": "Die App erhebt keine Daten und ist für alle Altersgruppen geeignet."
+            "p": "Die App erhebt keine Daten und ist für alle Altersgruppen geeignet. Die Familienfreigabe von Apple ermöglicht es einem Elternteil, einen Kauf vorher zu genehmigen."
           }
         ]
       },

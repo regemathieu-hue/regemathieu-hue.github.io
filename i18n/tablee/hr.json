@@ -9,7 +9,7 @@
       },
       {
         "q": "Koje su igre podržane?",
-        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Jamb (cijeli listić) i Mölkky. Za sve ostale igre s bodovima (remi, petit bac…) upotrijebite slobodnu igru: pobjeđuje najviši ili najniži rezultat, prema vašem izboru."
+        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Jamb (cijeli listić) i Mölkky. Uz Tablée Pro (jednokratna kupnja): Phase 10, Wizard i Oh Hell. Za sve ostale igre s bodovima (remi, petit bac…) upotrijebite slobodnu igru: pobjeđuje najviši ili najniži rezultat, prema vašem izboru."
       },
       {
         "q": "Moja su pravila drukčija: mogu li ih promijeniti?",
@@ -38,9 +38,17 @@
       {
         "q": "Kako sve izbrisati?",
         "a": "U Postavkama › „Izbriši sve podatke”. Ako je iCloud sinkronizacija uključena, podaci aplikacije Tablée brišu se i na vašim drugim sinkroniziranim uređajima. Ta je radnja trajna: ako želite zadržati partije, prvo izvezite sigurnosnu kopiju."
+      },
+      {
+        "q": "Što otključava Tablée Pro?",
+        "a": "Tablée Pro je jednokratna kupnja bez pretplate. Dodaje Phase 10, Wizard i Oh Hell te igre iz budućih verzija. Sve ostale igre ostaju besplatne, a već započetu partiju uvijek možete nastaviti igrati. Uz Dijeljenje s obitelji koristi ga cijela obitelj."
+      },
+      {
+        "q": "Kako vratiti Tablée Pro na novom iPhoneu?",
+        "a": "Prijavite se istim Apple računom, a zatim dodirnite Vrati kupnje na kartici Postavke u aplikaciji. Tablée Pro vraća se bez ponovnog plaćanja."
       }
     ],
-    "privacy_summary": "Tablée ne prikuplja nikakve osobne podatke, ne povezuje se ni s jednim poslužiteljem razvojnog programera i ne sadrži oglase, kupnje ni alate za praćenje. Vaše partije ostaju na vašim uređajima i, ako je sinkronizacija uključena, u vašem iCloudu."
+    "privacy_summary": "Tablée ne prikuplja nikakve osobne podatke, ne povezuje se ni s jednim poslužiteljem razvojnog programera i ne sadrži oglase ni alate za praćenje. Vaše partije ostaju na vašim uređajima i, ako je sinkronizacija uključena, u vašem iCloudu. Jedino kupnja Tablée Pro prolazi kroz Appleov App Store."
   },
   "privacy": {
     "sections": [
@@ -48,7 +56,7 @@
         "h": "Ukratko",
         "blocks": [
           {
-            "p": "Tablée ne prikuplja nikakve osobne podatke. Aplikacija radi izvan mreže, ne povezuje se ni s jednim poslužiteljem razvojnog programera i ne traži račun. Sve što unesete ostaje na vašim uređajima i, ako je iCloud sinkronizacija uključena, u vašem iCloudu, osim ako ne odlučite to podijeliti ili izvesti."
+            "p": "Tablée ne prikuplja nikakve osobne podatke. Aplikacija radi izvan mreže, ne povezuje se ni s jednim poslužiteljem razvojnog programera i ne traži račun. Sve što unesete ostaje na vašim uređajima i, ako je iCloud sinkronizacija uključena, u vašem iCloudu, osim ako ne odlučite to podijeliti ili izvesti. Jedino kupnja Tablée Pro prolazi kroz Appleov App Store."
           }
         ]
       },
@@ -90,7 +98,10 @@
         "h": "Oglasi, kupnje i praćenje",
         "blocks": [
           {
-            "p": "Tablée je besplatna. Ne sadrži oglase, kupnje unutar aplikacije, alate za praćenje ni alate za analitiku ili statistiku korištenja."
+            "p": "Tablée je besplatna, a Tablée Pro, jednokratna kupnja, dodaje Phase 10, Wizard i Oh Hell. Aplikacija ne sadrži oglase, alate za praćenje ni alate za analitiku ili statistiku korištenja."
+          },
+          {
+            "p": "Tablée Pro prodaje Apple u App Storeu, koji naplaćuje kupnju. Aplikacija prima samo potvrdu kupnje, nikada vaše ime, adresu e-pošte ni način plaćanja. Za provjeru kupnje aplikacija se obraća Appleovu App Storeu."
           }
         ]
       },
@@ -98,7 +109,7 @@
         "h": "Djeca",
         "blocks": [
           {
-            "p": "Aplikacija ne prikuplja nikakve podatke i prikladna je za sve uzraste."
+            "p": "Aplikacija ne prikuplja nikakve podatke i prikladna je za sve uzraste. Appleovo Dijeljenje s obitelji omogućuje da se prije kupnje zatraži odobrenje roditelja."
           }
         ]
       },

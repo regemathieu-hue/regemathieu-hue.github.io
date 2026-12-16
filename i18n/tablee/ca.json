@@ -9,7 +9,7 @@
       },
       {
         "q": "Quins jocs admet?",
-        "a": "La belote, la coinche, el tarot, el Scrabble, el Uno, l'Skyjo, el 6 nimmt!, el Yams (full de puntuació complet) i el Mölkky. Per a tots els altres jocs de punts (rummy, petit bac…), feu servir el joc lliure: guanya la puntuació més alta o la més baixa, segons trieu."
+        "a": "La belote, la coinche, el tarot, el Scrabble, el Uno, l'Skyjo, el 6 nimmt!, el Yams (full de puntuació complet) i el Mölkky. Amb Tablée Pro, una compra única: Phase 10, Wizard i Oh Hell. Per a tots els altres jocs de punts (rummy, petit bac…), feu servir el joc lliure: guanya la puntuació més alta o la més baixa, segons trieu."
       },
       {
         "q": "Les meves normes són diferents: les puc canviar?",
@@ -38,9 +38,17 @@
       {
         "q": "Com ho puc esborrar tot?",
         "a": "A Ajustos › «Esborra totes les dades». Si la sincronització amb iCloud està activada, les dades de Tablée també s'esborren als vostres altres dispositius sincronitzats. Aquesta acció és definitiva: exporteu primer una còpia de seguretat si voleu conservar les vostres partides."
+      },
+      {
+        "q": "Què desbloqueja Tablée Pro?",
+        "a": "Tablée Pro és una compra única, sense subscripció. Afegeix Phase 10, Wizard i Oh Hell, i els jocs de les versions futures. Tots els altres jocs continuen sent gratuïts, i una partida ja començada sempre es pot continuar jugant. Amb En família, tota la família en gaudeix."
+      },
+      {
+        "q": "Com recupero Tablée Pro en un iPhone nou?",
+        "a": "Inicieu la sessió amb el mateix compte d'Apple i, després, toqueu Restaura les compres als Ajustos de l'aplicació. Tablée Pro torna sense haver-lo de pagar de nou."
       }
     ],
-    "privacy_summary": "Tablée no recull cap dada personal, no es connecta a cap servidor del desenvolupador i no conté ni publicitat, ni compres, ni rastrejadors. Les vostres partides es queden als vostres dispositius i, si la sincronització està activada, al vostre iCloud."
+    "privacy_summary": "Tablée no recull cap dada personal, no es connecta a cap servidor del desenvolupador i no conté ni publicitat ni rastrejadors. Les vostres partides es queden als vostres dispositius i, si la sincronització està activada, al vostre iCloud. Només la compra de Tablée Pro passa per l'App Store d'Apple."
   },
   "privacy": {
     "sections": [
@@ -48,7 +56,7 @@
         "h": "En resum",
         "blocks": [
           {
-            "p": "Tablée no recull cap dada personal. L'aplicació funciona sense connexió, no es connecta a cap servidor del desenvolupador i no demana cap compte. Tot el que introduïu es queda als vostres dispositius i, si la sincronització amb iCloud està activada, al vostre iCloud, tret que trieu compartir-ho o exportar-ho."
+            "p": "Tablée no recull cap dada personal. L'aplicació funciona sense connexió, no es connecta a cap servidor del desenvolupador i no demana cap compte. Tot el que introduïu es queda als vostres dispositius i, si la sincronització amb iCloud està activada, al vostre iCloud, tret que trieu compartir-ho o exportar-ho. Només la compra de Tablée Pro passa per l'App Store d'Apple."
           }
         ]
       },
@@ -90,7 +98,10 @@
         "h": "Publicitat, compres i seguiment",
         "blocks": [
           {
-            "p": "Tablée és gratuïta. No conté cap publicitat, cap compra integrada, cap rastrejador ni cap eina d'anàlisi o d'estadístiques d'ús."
+            "p": "Tablée és gratuïta, i Tablée Pro, una compra única, afegeix Phase 10, Wizard i Oh Hell. L'aplicació no conté cap publicitat, cap rastrejador ni cap eina d'anàlisi o d'estadístiques d'ús."
+          },
+          {
+            "p": "Apple ven Tablée Pro a l'App Store, que cobra el pagament. L'aplicació només rep la confirmació de la compra, mai el vostre nom, la vostra adreça electrònica ni el vostre mitjà de pagament. Per verificar la compra, l'aplicació consulta l'App Store d'Apple."
           }
         ]
       },
@@ -98,7 +109,7 @@
         "h": "Menors",
         "blocks": [
           {
-            "p": "L'aplicació no recull cap dada i és apta per a totes les edats."
+            "p": "L'aplicació no recull cap dada i és apta per a totes les edats. La funció En família d'Apple permet demanar l'autorització d'un pare o una mare abans d'una compra."
           }
         ]
       },

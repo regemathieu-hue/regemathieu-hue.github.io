@@ -9,7 +9,7 @@
       },
       {
         "q": "Jakie gry są obsługiwane?",
-        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Generał (pełna tabela wyników) i Mölkky. W przypadku wszystkich pozostałych gier na punkty (remik, państwa-miasta…) proszę użyć gry dowolnej: wygrywa najwyższy lub najniższy wynik, według Państwa wyboru."
+        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Generał (pełna tabela wyników) i Mölkky. Z Tablée Pro (jednorazowy zakup): Phase 10, Wizard i Oh Hell. W przypadku wszystkich pozostałych gier na punkty (remik, państwa-miasta…) proszę użyć gry dowolnej: wygrywa najwyższy lub najniższy wynik, według Państwa wyboru."
       },
       {
         "q": "Moje zasady są inne: czy mogę je zmienić?",
@@ -38,9 +38,17 @@
       {
         "q": "Jak wszystko usunąć?",
         "a": "Proszę wejść w Ustawienia › „Usuń wszystkie dane”. Jeśli synchronizacja iCloud jest włączona, dane Tablée zostaną usunięte także na pozostałych zsynchronizowanych urządzeniach. Tej operacji nie można cofnąć: jeśli chcą Państwo zachować partie, proszę najpierw wyeksportować kopię zapasową."
+      },
+      {
+        "q": "Co odblokowuje Tablée Pro?",
+        "a": "Tablée Pro to jednorazowy zakup, bez subskrypcji. Dodaje Phase 10, Wizard i Oh Hell oraz gry z przyszłych wersji. Wszystkie pozostałe gry pozostają darmowe, a już rozpoczętą partię zawsze można dokończyć. Dzięki Chmurze rodzinnej z Tablée Pro korzysta cała rodzina."
+      },
+      {
+        "q": "Jak odzyskać Tablée Pro na nowym iPhonie?",
+        "a": "Proszę zalogować się na to samo Konto Apple, a następnie stuknąć Przywróć zakupy na karcie Ustawienia aplikacji. Tablée Pro wraca bez ponownej płatności."
       }
     ],
-    "privacy_summary": "Tablée nie zbiera żadnych danych osobowych, nie łączy się z żadnym serwerem dewelopera i nie zawiera reklam, zakupów ani trackerów. Państwa partie zostają na Państwa urządzeniach oraz, jeśli synchronizacja jest włączona, w Państwa iCloud."
+    "privacy_summary": "Tablée nie zbiera żadnych danych osobowych, nie łączy się z żadnym serwerem dewelopera i nie zawiera reklam ani trackerów. Państwa partie zostają na Państwa urządzeniach oraz, jeśli synchronizacja jest włączona, w Państwa iCloud. Jedynie zakup Tablée Pro odbywa się przez App Store firmy Apple."
   },
   "privacy": {
     "sections": [
@@ -48,7 +56,7 @@
         "h": "W skrócie",
         "blocks": [
           {
-            "p": "Tablée nie zbiera żadnych danych osobowych. Aplikacja działa offline, nie łączy się z żadnym serwerem dewelopera i nie wymaga konta. Wszystko, co Państwo wpiszą, zostaje na Państwa urządzeniach oraz, jeśli synchronizacja iCloud jest włączona, w Państwa iCloud, chyba że zdecydują się to udostępnić lub wyeksportować."
+            "p": "Tablée nie zbiera żadnych danych osobowych. Aplikacja działa offline, nie łączy się z żadnym serwerem dewelopera i nie wymaga konta. Wszystko, co Państwo wpiszą, zostaje na Państwa urządzeniach oraz, jeśli synchronizacja iCloud jest włączona, w Państwa iCloud, chyba że zdecydują się to udostępnić lub wyeksportować. Jedynie zakup Tablée Pro odbywa się przez App Store firmy Apple."
           }
         ]
       },
@@ -90,7 +98,10 @@
         "h": "Reklamy, zakupy i śledzenie",
         "blocks": [
           {
-            "p": "Tablée jest bezpłatna. Nie zawiera reklam, zakupów w aplikacji, trackerów ani narzędzi analitycznych czy statystyk użytkowania."
+            "p": "Tablée jest bezpłatna, a Tablée Pro, jednorazowy zakup, dodaje Phase 10, Wizard i Oh Hell. Aplikacja nie zawiera reklam, trackerów ani narzędzi analitycznych czy statystyk użytkowania."
+          },
+          {
+            "p": "Tablée Pro jest sprzedawany przez Apple w App Store, który pobiera płatność. Aplikacja otrzymuje tylko potwierdzenie zakupu, nigdy Państwa imienia i nazwiska, adresu e-mail ani metody płatności. Aby zweryfikować zakup, aplikacja łączy się z App Store firmy Apple."
           }
         ]
       },
@@ -98,7 +109,7 @@
         "h": "Dzieci",
         "blocks": [
           {
-            "p": "Aplikacja nie zbiera żadnych danych i jest odpowiednia dla osób w każdym wieku."
+            "p": "Aplikacja nie zbiera żadnych danych i jest odpowiednia dla osób w każdym wieku. Chmura rodzinna Apple umożliwia wymaganie zgody rodzica przed zakupem."
           }
         ]
       },

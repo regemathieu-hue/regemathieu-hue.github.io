@@ -9,7 +9,7 @@
       },
       {
         "q": "Welke spellen worden ondersteund?",
-        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Yams (volledig scoreblok) en Mölkky. Voor alle andere spellen met punten (rummy, petit bac …) gebruikt u het vrije spel: de hoogste of de laagste score wint, naar keuze."
+        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Yams (volledig scoreblok) en Mölkky. Met Tablée Pro, een eenmalige aankoop: Phase 10, Wizard en Boerenbridge. Voor alle andere spellen met punten (rummy, petit bac …) gebruikt u het vrije spel: de hoogste of de laagste score wint, naar keuze."
       },
       {
         "q": "Mijn regels zijn anders: kan ik ze aanpassen?",
@@ -38,9 +38,17 @@
       {
         "q": "Hoe wis ik alles?",
         "a": "Via Instellingen › ‘Alle gegevens wissen’. Als de iCloud-synchronisatie aanstaat, worden de gegevens van Tablée ook gewist op uw andere gesynchroniseerde apparaten. Dit is definitief: exporteer eerst een back-up als u uw spellen wilt bewaren."
+      },
+      {
+        "q": "Wat ontgrendelt Tablée Pro?",
+        "a": "Tablée Pro is een eenmalige aankoop, zonder abonnement. Het voegt Phase 10, Wizard en Boerenbridge toe, plus de spellen van toekomstige versies. Alle andere spellen blijven gratis, en een partij die al gestart is, blijft altijd speelbaar. Met Delen met gezin profiteert uw hele gezin ervan."
+      },
+      {
+        "q": "Hoe krijg ik Tablée Pro terug op een nieuwe iPhone?",
+        "a": "Meld u aan met hetzelfde Apple Account en tik daarna op Herstel aankopen in de Instellingen van de app. Tablée Pro komt terug zonder dat u opnieuw hoeft te betalen."
       }
     ],
-    "privacy_summary": "Tablée verzamelt geen persoonsgegevens, maakt geen verbinding met een server van de ontwikkelaar en bevat geen reclame, aankopen of trackers. Uw spellen blijven op uw apparaten en, als de synchronisatie aanstaat, in uw iCloud."
+    "privacy_summary": "Tablée verzamelt geen persoonsgegevens, maakt geen verbinding met een server van de ontwikkelaar en bevat geen reclame of trackers. Uw spellen blijven op uw apparaten en, als de synchronisatie aanstaat, in uw iCloud. Alleen de aankoop van Tablée Pro gaat via de App Store van Apple."
   },
   "privacy": {
     "sections": [
@@ -48,7 +56,7 @@
         "h": "In het kort",
         "blocks": [
           {
-            "p": "Tablée verzamelt geen persoonsgegevens. De app werkt offline, maakt geen verbinding met een server van de ontwikkelaar en vraagt geen account. Alles wat u invoert blijft op uw apparaten en, als de iCloud-synchronisatie aanstaat, in uw iCloud, tenzij u ervoor kiest het te delen of te exporteren."
+            "p": "Tablée verzamelt geen persoonsgegevens. De app werkt offline, maakt geen verbinding met een server van de ontwikkelaar en vraagt geen account. Alles wat u invoert blijft op uw apparaten en, als de iCloud-synchronisatie aanstaat, in uw iCloud, tenzij u ervoor kiest het te delen of te exporteren. Alleen de aankoop van Tablée Pro gaat via de App Store van Apple."
           }
         ]
       },
@@ -90,7 +98,10 @@
         "h": "Reclame, aankopen en tracking",
         "blocks": [
           {
-            "p": "Tablée is gratis. De app bevat geen reclame, geen in-app-aankopen, geen trackers en geen tools voor analyse of gebruiksstatistieken."
+            "p": "Tablée is gratis, en Tablée Pro, een eenmalige aankoop, voegt Phase 10, Wizard en Boerenbridge toe. De app bevat geen reclame, geen trackers en geen tools voor analyse of gebruiksstatistieken."
+          },
+          {
+            "p": "Tablée Pro wordt door Apple verkocht in de App Store, die de betaling afhandelt. De app ontvangt alleen de bevestiging van de aankoop, nooit uw naam, e-mailadres of betaalmethode. Om de aankoop te controleren, raadpleegt de app de App Store van Apple."
           }
         ]
       },
@@ -98,7 +109,7 @@
         "h": "Kinderen",
         "blocks": [
           {
-            "p": "De app verzamelt geen gegevens en is geschikt voor alle leeftijden."
+            "p": "De app verzamelt geen gegevens en is geschikt voor alle leeftijden. Met Delen met gezin van Apple kan eerst de toestemming van een ouder worden gevraagd voor een aankoop."
           }
         ]
       },

@@ -9,7 +9,7 @@
       },
       {
         "q": "Aké hry sú podporované?",
-        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Yams (kompletná tabuľka) a Mölkky. Pre všetky ostatné hry na body (rummy, mesto-zviera-vec…) použite voľnú hru: vyhráva najvyššie alebo najnižšie skóre, podľa vášho výberu."
+        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Yams (kompletná tabuľka) a Mölkky. S Tablée Pro (jednorazový nákup): Phase 10, Wizard a Oh Hell. Pre všetky ostatné hry na body (rummy, mesto-zviera-vec…) použite voľnú hru: vyhráva najvyššie alebo najnižšie skóre, podľa vášho výberu."
       },
       {
         "q": "Hrám podľa iných pravidiel: môžem ich zmeniť?",
@@ -38,9 +38,17 @@
       {
         "q": "Ako všetko vymazať?",
         "a": "V Nastaveniach › „Vymazať všetky údaje“. Ak je zapnutá synchronizácia cez iCloud, údaje Tablée sa vymažú aj na vašich ďalších synchronizovaných zariadeniach. Táto akcia je nezvratná: ak chcete partie zachovať, najprv exportujte zálohu."
+      },
+      {
+        "q": "Čo odomyká Tablée Pro?",
+        "a": "Tablée Pro je jednorazový nákup bez predplatného. Pridáva Phase 10, Wizard a Oh Hell aj hry z budúcich verzií. Všetky ostatné hry zostávajú zadarmo a už začatá partia zostane vždy hrateľná. S Rodinným zdieľaním ho môže využívať celá rodina."
+      },
+      {
+        "q": "Ako získam Tablée Pro späť na novom iPhone?",
+        "a": "Prihláste sa rovnakým účtom Apple, potom v aplikácii na karte Nastavenia klepnite na Obnoviť nákupy. Tablée Pro sa vráti bez opätovnej platby."
       }
     ],
-    "privacy_summary": "Tablée nezbiera žiadne osobné údaje, nepripája sa k žiadnemu serveru vývojára a neobsahuje reklamy, nákupy ani sledovače. Vaše partie zostávajú vo vašich zariadeniach a, ak je synchronizácia zapnutá, vo vašom iCloude."
+    "privacy_summary": "Tablée nezbiera žiadne osobné údaje, nepripája sa k žiadnemu serveru vývojára a neobsahuje reklamy ani sledovače. Vaše partie zostávajú vo vašich zariadeniach a, ak je synchronizácia zapnutá, vo vašom iCloude. Len nákup Tablée Pro prechádza cez App Store spoločnosti Apple."
   },
   "privacy": {
     "sections": [
@@ -48,7 +56,7 @@
         "h": "Zhrnutie",
         "blocks": [
           {
-            "p": "Tablée nezbiera žiadne osobné údaje. Aplikácia funguje offline, nepripája sa k žiadnemu serveru vývojára a nevyžaduje žiadny účet. Všetko, čo zadáte, zostáva vo vašich zariadeniach a, ak je synchronizácia cez iCloud zapnutá, vo vašom iCloude, pokiaľ sa to nerozhodnete zdieľať alebo exportovať."
+            "p": "Tablée nezbiera žiadne osobné údaje. Aplikácia funguje offline, nepripája sa k žiadnemu serveru vývojára a nevyžaduje žiadny účet. Všetko, čo zadáte, zostáva vo vašich zariadeniach a, ak je synchronizácia cez iCloud zapnutá, vo vašom iCloude, pokiaľ sa to nerozhodnete zdieľať alebo exportovať. Len nákup Tablée Pro prechádza cez App Store spoločnosti Apple."
           }
         ]
       },
@@ -90,7 +98,10 @@
         "h": "Reklamy, nákupy a sledovanie",
         "blocks": [
           {
-            "p": "Tablée je zadarmo. Neobsahuje žiadne reklamy, žiadne nákupy v aplikácii, žiadne sledovače ani nástroje na analýzu či štatistiky používania."
+            "p": "Tablée je zadarmo a Tablée Pro, jednorazový nákup, pridáva Phase 10, Wizard a Oh Hell. Aplikácia neobsahuje žiadne reklamy, žiadne sledovače ani nástroje na analýzu či štatistiky používania."
+          },
+          {
+            "p": "Tablée Pro predáva spoločnosť Apple v App Store, ktorý inkasuje platbu. Aplikácia dostane iba potvrdenie o nákupe, nikdy nie vaše meno, e-mailovú adresu ani spôsob platby. Na overenie nákupu sa aplikácia obracia na App Store spoločnosti Apple."
           }
         ]
       },
@@ -98,7 +109,7 @@
         "h": "Deti",
         "blocks": [
           {
-            "p": "Aplikácia nezbiera žiadne údaje a je vhodná pre všetky vekové kategórie."
+            "p": "Aplikácia nezbiera žiadne údaje a je vhodná pre všetky vekové kategórie. Rodinné zdieľanie od Apple umožňuje vyžiadať si súhlas rodiča pred nákupom."
           }
         ]
       },

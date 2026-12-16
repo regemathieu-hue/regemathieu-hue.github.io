@@ -9,7 +9,7 @@
       },
       {
         "q": "Hvilke spil understøttes?",
-        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Yatzy (komplet pointblok) og Mölkky. Til alle andre spil med point (Rummy, Scattergories …) bruger du det frie spil: den højeste eller den laveste score vinder, som du vælger."
+        "a": "Belote, coinche, tarot, Scrabble, Uno, Skyjo, 6 nimmt!, Yatzy (komplet pointblok) og Mölkky. Med Tablée Pro, et engangskøb: Phase 10, Wizard og Oh Hell. Til alle andre spil med point (Rummy, Scattergories …) bruger du det frie spil: den højeste eller den laveste score vinder, som du vælger."
       },
       {
         "q": "Mine regler er anderledes: kan jeg ændre dem?",
@@ -38,9 +38,17 @@
       {
         "q": "Hvordan sletter jeg alt?",
         "a": "Under Indstillinger › »Slet alle data«. Hvis iCloud-synkronisering er slået til, slettes Tablées data også på dine andre synkroniserede enheder. Det kan ikke fortrydes: eksportér først en sikkerhedskopi, hvis du vil beholde dine spil."
+      },
+      {
+        "q": "Hvad låser Tablée Pro op for?",
+        "a": "Tablée Pro er et engangskøb uden abonnement. Det tilføjer Phase 10, Wizard og Oh Hell samt spillene i fremtidige versioner. Alle andre spil forbliver gratis, og et spil, du allerede er begyndt på, kan altid spilles videre. Med Familiedeling får hele familien glæde af det."
+      },
+      {
+        "q": "Hvordan finder jeg Tablée Pro igen på en ny iPhone?",
+        "a": "Log ind med den samme Apple-konto, og tryk derefter på Gendan køb i appens Indstillinger. Tablée Pro kommer tilbage, uden at du skal betale en gang til."
       }
     ],
-    "privacy_summary": "Tablée indsamler ingen personlige oplysninger, opretter ikke forbindelse til nogen server hos udvikleren og indeholder hverken reklamer, køb eller trackere. Dine spil bliver på dine enheder og, hvis synkronisering er slået til, i din iCloud."
+    "privacy_summary": "Tablée indsamler ingen personlige oplysninger, opretter ikke forbindelse til nogen server hos udvikleren og indeholder hverken reklamer eller trackere. Dine spil bliver på dine enheder og, hvis synkronisering er slået til, i din iCloud. Kun købet af Tablée Pro går gennem Apples App Store."
   },
   "privacy": {
     "sections": [
@@ -48,7 +56,7 @@
         "h": "Kort fortalt",
         "blocks": [
           {
-            "p": "Tablée indsamler ingen personlige oplysninger. Appen fungerer offline, opretter ikke forbindelse til nogen server hos udvikleren og kræver ingen konto. Alt, hvad du skriver ind, bliver på dine enheder og, hvis iCloud-synkronisering er slået til, i din iCloud, medmindre du selv vælger at dele eller eksportere det."
+            "p": "Tablée indsamler ingen personlige oplysninger. Appen fungerer offline, opretter ikke forbindelse til nogen server hos udvikleren og kræver ingen konto. Alt, hvad du skriver ind, bliver på dine enheder og, hvis iCloud-synkronisering er slået til, i din iCloud, medmindre du selv vælger at dele eller eksportere det. Kun købet af Tablée Pro går gennem Apples App Store."
           }
         ]
       },
@@ -90,7 +98,10 @@
         "h": "Reklamer, køb og sporing",
         "blocks": [
           {
-            "p": "Tablée er gratis. Appen indeholder ingen reklamer, ingen køb i appen, ingen trackere og ingen værktøjer til analyse eller brugsstatistik."
+            "p": "Tablée er gratis, og Tablée Pro, et engangskøb, tilføjer Phase 10, Wizard og Oh Hell. Appen indeholder ingen reklamer, ingen trackere og ingen værktøjer til analyse eller brugsstatistik."
+          },
+          {
+            "p": "Tablée Pro sælges af Apple i App Store, som håndterer betalingen. Appen modtager kun bekræftelsen af købet, aldrig dit navn, din e-mailadresse eller din betalingsmetode. For at kontrollere købet spørger appen Apples App Store."
           }
         ]
       },
@@ -98,7 +109,7 @@
         "h": "Børn",
         "blocks": [
           {
-            "p": "Appen indsamler ingen data og er egnet til alle aldre."
+            "p": "Appen indsamler ingen data og er egnet til alle aldre. Med Apples Familiedeling kan en forælder godkende et køb på forhånd."
           }
         ]
       },
