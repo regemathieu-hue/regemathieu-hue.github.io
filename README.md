@@ -61,7 +61,7 @@ ar-SA, ca, cs, da, de-DE, el, en-AU, en-CA, en-GB, en-US, es-ES, es-MX, fi, fr-C
 | Tablée | https://regemathieu-hue.github.io/tablee/ | https://regemathieu-hue.github.io/tablee/privacy.html |
 | Verdure | https://regemathieu-hue.github.io/verdure/ | https://regemathieu-hue.github.io/verdure/privacy.html |
 
-`flashbooth/galerie/` est écrite à la main, hors de `build.py` : c'est la page de la galerie iCloud de Flashbooth, ouverte par le QR code de l'appli. Ses textes sont dans `textes.js`, ses jetons CloudKit (publics, en lecture seule, limités à ce domaine) dans `galerie.js`.
+La page de la galerie iCloud de Flashbooth est dans un autre dépôt, `flashbooth/flashbooth.github.io` (https://flashbooth.github.io/). Après un changement de la politique de confidentialité de Flashbooth, relancer `tools/politique_galerie.py` (dépôt des applis) pour y mettre à jour la copie.
 
 Une langue précise : `https://regemathieu-hue.github.io/<appli>/<langue>/` et `.../<langue>/privacy.html`.
 
