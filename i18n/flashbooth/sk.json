@@ -32,6 +32,7 @@
         { "p": "Každé povolenie sa vyžiada až vo chvíli, keď danú funkciu použijete, a môžete ho kedykoľvek odobrať v Nastaveniach svojho zariadenia." },
         { "ul": [
           "<strong>Fotoaparát</strong>: na snímanie fotiek počas fotenia.",
+          "<strong>Mikrofón</strong>: Flashbooth počúva hudbu, aby uvítacia obrazovka blikala do rytmu. Zvuk sa nikdy nenahráva.",
           "<strong>Bluetooth</strong>: na ovládanie kamery GoPro.",
           "<strong>Lokálna sieť</strong>: na pripojenie k Wi-Fi fotoaparátom (Lumix, Canon, GoPro) a k vašej galérii v lokálnej sieti.",
           "<strong>Fotky (iba pridávanie)</strong>: na ukladanie fotopásov a GIFov do aplikácie Fotky. Aplikácia vašu knižnicu fotiek nečíta." ] } ] },

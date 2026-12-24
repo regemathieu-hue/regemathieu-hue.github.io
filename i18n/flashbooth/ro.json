@@ -32,6 +32,7 @@
         { "p": "Fiecare permisiune este solicitată doar în momentul în care folosiți funcția respectivă și o puteți retrage din Configurările dispozitivului dvs." },
         { "ul": [
           "<strong>Cameră</strong>: pentru a face pozele sesiunii.",
+          "<strong>Microfon</strong>: Flashbooth ascultă muzica pentru a face ecranul de întâmpinare să clipească în ritm. Sunetul nu este niciodată înregistrat.",
           "<strong>Bluetooth</strong>: pentru a controla o cameră GoPro.",
           "<strong>Rețea locală</strong>: pentru a vă conecta la aparatele foto Wi-Fi (Lumix, Canon, GoPro) și la galeria dvs. din rețeaua locală.",
           "<strong>Poze (doar adăugare)</strong>: pentru a salva planșele și GIF-urile în aplicația Poze. Aplicația nu citește biblioteca dvs. foto." ] } ] },

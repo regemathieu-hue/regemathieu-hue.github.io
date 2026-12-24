@@ -32,6 +32,7 @@
         { "p": "Hver tilladelse bliver først bedt om, når du bruger den pågældende funktion, og du kan fjerne den igen i Indstillinger på din enhed." },
         { "ul": [
           "<strong>Kamera</strong>: til at tage fotos under sessionen.",
+          "<strong>Mikrofon</strong>: Flashbooth lytter til musikken, så velkomstskærmen blinker i takt. Lyden optages aldrig.",
           "<strong>Bluetooth</strong>: til at styre en GoPro.",
           "<strong>Lokalt netværk</strong>: til at forbinde til Wi-Fi-kameraer (Lumix, Canon, GoPro) og til dit galleri på det lokale netværk.",
           "<strong>Fotos (kun tilføj)</strong>: til at gemme fotostriber og GIF’er i appen Fotos. Appen læser ikke dit fotobibliotek." ] } ] },

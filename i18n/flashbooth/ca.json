@@ -32,6 +32,7 @@
         { "p": "Cada permís només es demana en el moment en què fa servir la funció corresponent, i pot retirar-lo a la Configuració del seu dispositiu." },
         { "ul": [
           "<strong>Càmera</strong>: per fer les fotos de la sessió.",
+          "<strong>Micròfon</strong>: Flashbooth escolta la música per fer parpellejar la pantalla d'inici al ritme. El so no es grava mai.",
           "<strong>Bluetooth</strong>: per controlar una GoPro.",
           "<strong>Xarxa local</strong>: per connectar-se a les càmeres Wi-Fi (Lumix, Canon, GoPro) i a la seva galeria a la xarxa local.",
           "<strong>Fotos (només afegir)</strong>: per desar les tires i els GIF a l'app Fotos. L'aplicació no llegeix la seva fototeca." ] } ] },

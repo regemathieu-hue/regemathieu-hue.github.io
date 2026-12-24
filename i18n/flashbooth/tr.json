@@ -32,6 +32,7 @@
         { "p": "Her izin yalnızca ilgili özelliği kullandığınız anda istenir ve aygıtınızın Ayarlar bölümünden geri alabilirsiniz." },
         { "ul": [
           "<strong>Kamera</strong>: çekim seansının fotoğraflarını çekmek için.",
+          "<strong>Mikrofon</strong>: Flashbooth, karşılama ekranının ritimle yanıp sönmesi için müziği dinler. Ses asla kaydedilmez.",
           "<strong>Bluetooth</strong>: bir GoPro'yu kontrol etmek için.",
           "<strong>Yerel Ağ</strong>: Wi-Fi kameralara (Lumix, Canon, GoPro) ve yerel ağdaki galerinize bağlanmak için.",
           "<strong>Fotoğraflar (yalnızca ekleme)</strong>: fotoğraf şeritlerini ve GIF'leri Fotoğraflar uygulamasına kaydetmek için. Uygulama fotoğraf arşivinizi okumaz." ] } ] },

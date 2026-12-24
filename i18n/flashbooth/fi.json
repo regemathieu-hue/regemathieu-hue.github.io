@@ -32,6 +32,7 @@
         { "p": "Kutakin käyttöoikeutta pyydetään vasta, kun käytätte kyseistä toimintoa, ja voitte peruuttaa sen laitteenne Asetuksista." },
         { "ul": [
           "<strong>Kamera</strong>: kuvaussession kuvien ottamiseen.",
+          "<strong>Mikrofoni</strong>: Flashbooth kuuntelee musiikkia, jotta tervetulonäyttö vilkkuu tahdissa. Ääntä ei koskaan tallenneta.",
           "<strong>Bluetooth</strong>: GoPro-kameran ohjaamiseen.",
           "<strong>Lähiverkko</strong>: yhteyden muodostamiseen Wi-Fi-kameroihin (Lumix, Canon, GoPro) ja lähiverkossa olevaan galleriaanne.",
           "<strong>Kuvat (vain lisääminen)</strong>: kuvaliuskojen ja GIF-animaatioiden tallentamiseen Kuvat-sovellukseen. Sovellus ei lue kuvakirjastoanne." ] } ] },

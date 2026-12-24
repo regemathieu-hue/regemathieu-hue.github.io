@@ -32,6 +32,7 @@
         { "p": "Varje behörighet begärs först när du använder den aktuella funktionen, och du kan återkalla den i Inställningar på din enhet." },
         { "ul": [
           "<strong>Kamera</strong>: för att ta bilderna under sessionen.",
+          "<strong>Mikrofon</strong>: Flashbooth lyssnar på musiken för att få välkomstskärmen att blinka i takt. Ljudet spelas aldrig in.",
           "<strong>Bluetooth</strong>: för att styra en GoPro.",
           "<strong>Lokalt nätverk</strong>: för att ansluta till Wi-Fi-kameror (Lumix, Canon, GoPro) och till ditt galleri i det lokala nätverket.",
           "<strong>Bilder (endast lägg till)</strong>: för att spara fotoremsor och GIF-filer i appen Bilder. Appen läser inte ditt bildbibliotek." ] } ] },

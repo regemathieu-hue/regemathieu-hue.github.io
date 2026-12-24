@@ -32,6 +32,7 @@
         { "p": "Cada permissão só é pedida no momento em que a função correspondente é utilizada, e pode ser retirada nas Definições do dispositivo." },
         { "ul": [
           "<strong>Câmara</strong>: para tirar as fotografias da sessão.",
+          "<strong>Microfone</strong>: O Flashbooth ouve a música para fazer piscar o ecrã de boas-vindas ao ritmo. O som nunca é gravado.",
           "<strong>Bluetooth</strong>: para controlar uma GoPro.",
           "<strong>Rede local</strong>: para ligar às câmaras Wi-Fi (Lumix, Canon, GoPro) e à galeria na rede local.",
           "<strong>Fotografias (apenas adicionar)</strong>: para guardar as tiras e os GIF na aplicação Fotografias. A aplicação não lê a fototeca." ] } ] },

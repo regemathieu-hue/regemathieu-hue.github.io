@@ -32,6 +32,7 @@
         { "p": "Svaka se dozvola traži tek u trenutku kada koristite dotičnu funkciju, a možete je opozvati u Postavkama svog uređaja." },
         { "ul": [
           "<strong>Kamera</strong>: za snimanje fotografija tijekom sesije.",
+          "<strong>Mikrofon</strong>: Flashbooth sluša glazbu kako bi zaslon dobrodošlice treperio u ritmu. Zvuk se nikad ne snima.",
           "<strong>Bluetooth</strong>: za upravljanje GoPro kamerom.",
           "<strong>Lokalna mreža</strong>: za povezivanje s Wi-Fi fotoaparatima (Lumix, Canon, GoPro) i s vašom galerijom na lokalnoj mreži.",
           "<strong>Foto (samo dodavanje)</strong>: za spremanje foto-traka i GIF-ova u aplikaciju Foto. Aplikacija ne čita vašu fototeku." ] } ] },

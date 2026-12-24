@@ -32,6 +32,7 @@
         { "p": "Az alkalmazás minden engedélyt csak akkor kér, amikor Ön az adott funkciót használja, és az engedélyt a készülék Beállításaiban bármikor visszavonhatja." },
         { "ul": [
           "<strong>Kamera</strong>: a fotózás során készülő fotókhoz.",
+          "<strong>Mikrofon</strong>: A Flashbooth figyeli a zenét, hogy az üdvözlőképernyő ütemre villogjon. A hangot soha nem rögzíti.",
           "<strong>Bluetooth</strong>: GoPro kamera vezérléséhez.",
           "<strong>Helyi hálózat</strong>: a Wi-Fi-s fényképezőgépekhez (Lumix, Canon, GoPro) és a helyi hálózaton lévő galériájához való csatlakozáshoz.",
           "<strong>Fotók (csak hozzáadás)</strong>: a fotócsíkok és GIF-ek Fotók alkalmazásba mentéséhez. Az alkalmazás nem olvassa a fotókönyvtárát." ] } ] },

@@ -32,6 +32,7 @@
         { "p": "Hver tillatelse blir først etterspurt når du bruker den aktuelle funksjonen, og du kan trekke den tilbake i Innstillinger på enheten din." },
         { "ul": [
           "<strong>Kamera</strong>: for å ta bildene under økten.",
+          "<strong>Mikrofon</strong>: Flashbooth lytter til musikken for å få velkomstskjermen til å blinke i takt. Lyden tas aldri opp.",
           "<strong>Bluetooth</strong>: for å styre en GoPro.",
           "<strong>Lokalt nettverk</strong>: for å koble til Wi-Fi-kameraer (Lumix, Canon, GoPro) og til galleriet ditt på det lokale nettverket.",
           "<strong>Bilder (kun legg til)</strong>: for å lagre fotostriper og GIF-er i Bilder-appen. Appen leser ikke bildebiblioteket ditt." ] } ] },

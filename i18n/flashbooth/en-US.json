@@ -32,6 +32,7 @@
         { "p": "Each permission is only requested when you use the related feature, and you can revoke it in your device's Settings." },
         { "ul": [
           "<strong>Camera</strong>: to take the session's photos.",
+          "<strong>Microphone</strong>: Flashbooth listens to the music to make the welcome screen flash to the beat. Sound is never recorded.",
           "<strong>Bluetooth</strong>: to control a GoPro.",
           "<strong>Local Network</strong>: to connect to Wi-Fi cameras (Lumix, Canon, GoPro) and to your gallery on the local network.",
           "<strong>Photos (add only)</strong>: to save photo strips and GIFs to the Photos app. The app does not read your photo library." ] } ] },

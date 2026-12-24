@@ -32,6 +32,7 @@
         { "p": "Każde uprawnienie jest wymagane dopiero w momencie użycia danej funkcji i można je cofnąć w Ustawieniach urządzenia." },
         { "ul": [
           "<strong>Aparat</strong>: do wykonywania zdjęć podczas sesji.",
+          "<strong>Mikrofon</strong>: Flashbooth słucha muzyki, aby ekran powitalny migał w jej rytm. Dźwięk nigdy nie jest nagrywany.",
           "<strong>Bluetooth</strong>: do sterowania kamerą GoPro.",
           "<strong>Sieć lokalna</strong>: do łączenia się z aparatami Wi-Fi (Lumix, Canon, GoPro) oraz z Państwa galerią w sieci lokalnej.",
           "<strong>Zdjęcia (tylko dodawanie)</strong>: do zapisywania plansz i GIF-ów w aplikacji Zdjęcia. Aplikacja nie odczytuje Państwa biblioteki zdjęć." ] } ] },

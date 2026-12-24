@@ -32,6 +32,7 @@
         { "p": "Mỗi quyền chỉ được yêu cầu khi bạn sử dụng tính năng liên quan, và bạn có thể thu hồi trong Cài đặt của thiết bị." },
         { "ul": [
           "<strong>Camera</strong>: để chụp ảnh trong buổi chụp.",
+          "<strong>Micrô</strong>: Flashbooth nghe nhạc để màn hình chào mừng nháy sáng theo nhịp. Âm thanh không bao giờ được ghi lại.",
           "<strong>Bluetooth</strong>: để điều khiển GoPro.",
           "<strong>Mạng cục bộ</strong>: để kết nối với máy ảnh Wi-Fi (Lumix, Canon, GoPro) và với thư viện của bạn trên mạng cục bộ.",
           "<strong>Ảnh (chỉ thêm)</strong>: để lưu dải ảnh và GIF vào ứng dụng Ảnh. Ứng dụng không đọc thư viện ảnh của bạn." ] } ] },

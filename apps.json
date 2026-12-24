@@ -14,7 +14,7 @@
     { "id": "convert-everything", "name": "Convert Everything", "updated": "2026-05-02" },
     { "id": "fait-tout", "name": "Fait-tout", "updated": "2026-11-30" },
     { "id": "fishingmate", "name": "FishingMate", "locales": ["fr-FR", "en-US"], "updated": "2026-12-16" },
-    { "id": "flashbooth", "name": "Flashbooth", "updated": "2026-10-22" },
+    { "id": "flashbooth", "name": "Flashbooth", "updated": "2026-12-24" },
     { "id": "lilune", "name": "Lilune", "updated": "2026-11-21" },
     { "id": "logis", "name": "Logis", "locales": ["fr-FR", "en-US"], "updated": "2026-12-16" },
     { "id": "niveau-sonore", "name": "Sound Level", "names": { "fr-FR": "Niveau sonore", "fr-CA": "Niveau sonore" }, "updated": "2026-12-14" },

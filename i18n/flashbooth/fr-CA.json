@@ -32,6 +32,7 @@
         { "p": "Chaque autorisation n'est demandée qu'au moment où vous utilisez la fonction concernée, et vous pouvez la retirer dans les Réglages de votre appareil." },
         { "ul": [
           "<strong>Caméra</strong> : pour prendre les photos de la séance.",
+          "<strong>Micro</strong> : Flashbooth écoute la musique pour faire clignoter l'écran d'accueil en rythme. Le son n'est jamais enregistré.",
           "<strong>Bluetooth</strong> : pour piloter une GoPro.",
           "<strong>Réseau local</strong> : pour se connecter aux appareils photo Wi-Fi (Lumix, Canon, GoPro) et à votre galerie sur le réseau local.",
           "<strong>Photos (ajout seulement)</strong> : pour enregistrer les planches et les GIF dans l'app Photos. L'application ne lit pas votre photothèque." ] } ] },

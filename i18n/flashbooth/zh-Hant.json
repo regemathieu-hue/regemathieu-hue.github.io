@@ -32,6 +32,7 @@
         { "p": "每項權限只會在您使用相關功能時才會要求，您可以隨時在裝置的「設定」中撤銷。" },
         { "ul": [
           "<strong>相機</strong>：用於拍攝本場活動的相片。",
+          "<strong>麥克風</strong>：Flashbooth 會聆聽音樂，讓歡迎螢幕隨節奏閃爍。聲音絕不會被錄製。",
           "<strong>藍牙</strong>：用於控制 GoPro。",
           "<strong>區域網路</strong>：用於連接 Wi-Fi 相機（Lumix、Canon、GoPro）以及區域網路上的相簿伺服器。",
           "<strong>照片（僅新增）</strong>：用於將拼貼相片條與 GIF 儲存到「照片」App。App 不會讀取您的照片圖庫。" ] } ] },

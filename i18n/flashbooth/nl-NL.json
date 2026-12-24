@@ -32,6 +32,7 @@
         { "p": "Elke toestemming wordt pas gevraagd op het moment dat u de betreffende functie gebruikt, en u kunt die intrekken in de Instellingen van uw apparaat." },
         { "ul": [
           "<strong>Camera</strong>: om de foto’s van de sessie te maken.",
+          "<strong>Microfoon</strong>: Flashbooth luistert naar de muziek om het welkomstscherm op het ritme te laten flitsen. Het geluid wordt nooit opgenomen.",
           "<strong>Bluetooth</strong>: om een GoPro te bedienen.",
           "<strong>Lokaal netwerk</strong>: om verbinding te maken met wifi-camera’s (Lumix, Canon, GoPro) en met uw galerij op het lokale netwerk.",
           "<strong>Foto’s (alleen toevoegen)</strong>: om de fotostrips en gifs te bewaren in de app Foto’s. De app leest uw fotobibliotheek niet." ] } ] },

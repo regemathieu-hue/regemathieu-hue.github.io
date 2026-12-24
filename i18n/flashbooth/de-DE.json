@@ -32,6 +32,7 @@
         { "p": "Jede Berechtigung wird erst angefordert, wenn Sie die entsprechende Funktion verwenden, und Sie können sie in den Einstellungen Ihres Geräts jederzeit wieder entziehen." },
         { "ul": [
           "<strong>Kamera</strong>: zum Aufnehmen der Fotos während der Session.",
+          "<strong>Mikrofon</strong>: Flashbooth hört die Musik mit, damit der Willkommensbildschirm im Takt blinkt. Der Ton wird nie aufgenommen.",
           "<strong>Bluetooth</strong>: zum Steuern einer GoPro.",
           "<strong>Lokales Netzwerk</strong>: zum Verbinden mit WLAN-Kameras (Lumix, Canon, GoPro) und mit Ihrer Galerie im lokalen Netzwerk.",
           "<strong>Fotos (nur Hinzufügen)</strong>: zum Speichern der Fotostreifen und GIFs in der App „Fotos“. Die App liest Ihre Mediathek nicht." ] } ] },
