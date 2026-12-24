@@ -1,7 +1,7 @@
 "use strict";
 (() => {
   // Jetons web CloudKit : publics par nature, limités à ce site. Ils ne permettent que de lire une fiche dont on a le nom.
-  const JETONS = { production: "", development: "" };
+  const JETONS = { production: "", development: "851381d9712d0b7f7cd4cc1dbabf43930a8c0600e6cda04ae15455c462a0a0d5" };
   const BASE = new URLSearchParams(location.search).has("dev") ? "development" : "production";
   const URL_BASE = `https://api.apple-cloudkit.com/database/1/iCloud.com.regemathieu.flashbooth/${BASE}/public/records/lookup`;
   const PAR_PAGE = 30;
