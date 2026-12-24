@@ -19,13 +19,14 @@
   "privacy": {
     "sections": [
       { "h": "Özetle", "blocks": [
-        { "p": "Flashbooth hiçbir kişisel veri toplamaz ve geliştiricinin hiçbir fotoğrafa erişimi yoktur. Etkinlikleriniz sırasında çekilen fotoğraflar aygıtınıza kaydedilir. Yalnızca siz paylaştığınızda ya da çevrimiçi galeriyi veya bir klasöre kopyalamayı kendiniz etkinleştirdiğinizde aygıttan çıkar." } ] },
+        { "p": "Flashbooth hiçbir kişisel veri toplamaz ve geliştiricinin hiçbir fotoğrafa erişimi yoktur. Etkinlikleriniz sırasında çekilen fotoğraflar aygıtınıza kaydedilir. Yalnızca siz paylaştığınızda ya da çevrimiçi galeriyi veya bir klasöre kopyalamayı kendiniz etkinleştirdiğinizde aygıttan çıkar. Tek istisna: iCloud galerisini açarsanız etkinliğin fotoğrafları Apple'da, uygulamanın geliştirici tarafından yönetilen iCloud alanında saklanır." } ] },
       { "h": "Fotoğraflar", "blocks": [
         { "p": "Fotoğraflar, fotoğraf şeritleri ve GIF'ler etkinliğin albümünde, aygıtınızda saklanır. Bunları istediğiniz zaman uygulamadan silebilirsiniz; uygulamayı silmek de bunları siler." } ] },
       { "h": "Paylaşım", "blocks": [
         { "p": "Paylaşım, iOS araçları (AirDrop, Mesajlar, Mail, Fotoğraflar, yazdırma…) üzerinden yapılır. Bu pencerelere girilen e-posta adresleri veya telefon numaraları iOS tarafından yönetilir: Flashbooth bunları okumaz ve saklamaz." } ] },
       { "h": "İsteğe bağlı seçenekler", "blocks": [
         { "ul": [
+          "<strong>iCloud galerisi</strong> (varsayılan olarak kapalı): etkinliğin adını, fotoğraflarını, GIF'lerini ve videolarını uygulamanın Apple tarafından barındırılan iCloud alanına gönderir. QR koduna veya bağlantıya sahip herkes bunları görebilir. Geliştirici bu alanı yönetir ve teknik olarak erişebilir; bunu yalnızca süresi dolan fotoğrafları silmek veya bir bildirimi ele almak için yapar. Her şey son gönderimden 30 gün sonra otomatik olarak silinir ve fotoğraflar uygulamadan daha önce de silinebilir.",
           "<strong>Çevrimiçi galeri</strong> (varsayılan olarak kapalı): etkinliğin fotoğraflarını, QR kod ile erişilebilir olmaları için adresini girdiğiniz sunucuya gönderir. Bu sunucu geliştirici tarafından değil, sizin tarafınızdan seçilir ve yönetilir. Erişim anahtarı aygıtın güvenli anahtar zincirinde saklanır. Fotoğraflar uygulama içinden sunucudan silinebilir.",
           "<strong>Klasöre kopyalama</strong> (varsayılan olarak kapalı): albümü seçtiğiniz klasöre (iCloud Drive veya Dosyalar uygulamasındaki başka bir hizmet) kopyalar. Dosyalar bu durumda o hizmetin koşullarına tabi olur." ] } ] },
       { "h": "İstenen izinler", "blocks": [

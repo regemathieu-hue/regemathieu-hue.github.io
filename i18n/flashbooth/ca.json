@@ -19,13 +19,14 @@
   "privacy": {
     "sections": [
       { "h": "En resum", "blocks": [
-        { "p": "Flashbooth no recull cap dada personal i el desenvolupador no té accés a cap foto. Les fotos fetes durant els seus esdeveniments es desen al seu dispositiu. Només en surten quan vostè les comparteix, o si és vostè qui activa la galeria en línia o la còpia a una carpeta." } ] },
+        { "p": "Flashbooth no recull cap dada personal i el desenvolupador no té accés a cap foto. Les fotos fetes durant els seus esdeveniments es desen al seu dispositiu. Només en surten quan vostè les comparteix, o si és vostè qui activa la galeria en línia o la còpia a una carpeta. L'única excepció: si s'activa la galeria iCloud, les fotos de l'esdeveniment s'emmagatzemen a Apple, a l'espai iCloud de l'aplicació, gestionat pel desenvolupador." } ] },
       { "h": "Les fotos", "blocks": [
         { "p": "Les fotos, les tires i els GIF es conserven a l'àlbum de l'esdeveniment, al seu dispositiu. Pot eliminar-les en qualsevol moment des de l'aplicació; en eliminar l'aplicació també s'esborren." } ] },
       { "h": "Compartir", "blocks": [
         { "p": "Per compartir es fan servir les eines d'iOS (AirDrop, Missatges, Mail, Fotos, impressió…). Les adreces de correu o els números introduïts en aquestes finestres els gestiona iOS: Flashbooth no els llegeix ni els conserva." } ] },
       { "h": "Opcions facultatives", "blocks": [
         { "ul": [
+          "<strong>Galeria iCloud</strong> (desactivada per defecte): envia el nom, les fotos, els GIF i els vídeos de l'esdeveniment a l'espai iCloud de l'aplicació, allotjat per Apple. Qualsevol persona que tingui el codi QR o l'enllaç els pot veure. El desenvolupador gestiona aquest espai i tècnicament hi pot accedir; només ho fa per esborrar fotos caducades o atendre una denúncia. Tot s'esborra automàticament 30 dies després de l'últim enviament, i les fotos es poden eliminar abans des de l'aplicació.",
           "<strong>Galeria en línia</strong> (desactivada per defecte): envia les fotos de l'esdeveniment al servidor l'adreça del qual introdueix vostè, perquè siguin accessibles mitjançant un codi QR. Aquest servidor el tria i el gestiona vostè, no el desenvolupador. La seva clau d'accés es desa al clauer segur del dispositiu. Les fotos es poden eliminar del servidor des de l'aplicació.",
           "<strong>Còpia en una carpeta</strong> (desactivada per defecte): copia l'àlbum a la carpeta que vostè triï (iCloud Drive o un altre servei de l'app Fitxers). Els fitxers queden llavors subjectes a les condicions d'aquest servei." ] } ] },
       { "h": "Permisos sol·licitats", "blocks": [

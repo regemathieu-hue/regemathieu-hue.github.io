@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<!-- Galerie iCloud de Flashbooth : lit la base publique CloudKit avec le code placé après le « # ».
+     Page écrite à la main (pas générée par build.py). Textes : textes.js. -->
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob: https://*.icloud-content.com; media-src blob: https://*.icloud-content.com; connect-src https://api.apple-cloudkit.com https://*.icloud-content.com; base-uri 'none'; form-action 'none'">
+  <title>Flashbooth</title>
+  <link rel="stylesheet" href="galerie.css">
+</head>
+<body>
+  <header>
+    <h1 id="titre">Flashbooth</h1>
+    <p id="info"></p>
+  </header>
+  <main>
+    <p id="message" role="status"></p>
+    <button id="reessayer" type="button" hidden></button>
+    <ul id="grille"></ul>
+    <div id="suite" aria-hidden="true"></div>
+  </main>
+  <footer>
+    <a id="appli" href="https://apps.apple.com/app/id6820636218">Flashbooth</a>
+    <a id="confidentialite" href="../privacy.html"></a>
+    <a id="signaler" href="#"></a>
+  </footer>
+  <dialog id="visionneuse">
+    <div id="cadre"></div>
+    <nav>
+      <button id="precedente" type="button">‹</button>
+      <button id="partager" type="button" hidden></button>
+      <a id="telecharger" class="bouton"></a>
+      <button id="suivante" type="button">›</button>
+      <button id="fermer" type="button">✕</button>
+    </nav>
+  </dialog>
+  <noscript>JavaScript is required to view the photos.</noscript>
+  <script src="textes.js"></script>
+  <script src="galerie.js"></script>
+</body>
+</html>

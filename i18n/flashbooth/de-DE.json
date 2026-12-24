@@ -19,13 +19,14 @@
   "privacy": {
     "sections": [
       { "h": "Kurz gesagt", "blocks": [
-        { "p": "Flashbooth erhebt keine personenbezogenen Daten, und der Entwickler hat auf keine Fotos Zugriff. Die während Ihrer Veranstaltungen aufgenommenen Fotos werden auf Ihrem Gerät gespeichert. Sie verlassen es nur, wenn Sie sie teilen oder wenn Sie selbst die Online-Galerie oder das Kopieren in einen Ordner aktivieren." } ] },
+        { "p": "Flashbooth erhebt keine personenbezogenen Daten, und der Entwickler hat auf keine Fotos Zugriff. Die während Ihrer Veranstaltungen aufgenommenen Fotos werden auf Ihrem Gerät gespeichert. Sie verlassen es nur, wenn Sie sie teilen oder wenn Sie selbst die Online-Galerie oder das Kopieren in einen Ordner aktivieren. Einzige Ausnahme: Wenn Sie die iCloud-Galerie aktivieren, werden die Fotos der Veranstaltung bei Apple im iCloud-Bereich der App gespeichert, den der Entwickler verwaltet." } ] },
       { "h": "Die Fotos", "blocks": [
         { "p": "Fotos, Fotostreifen und GIFs werden im Album der Veranstaltung auf Ihrem Gerät aufbewahrt. Sie können sie jederzeit in der App löschen; das Löschen der App entfernt sie ebenfalls." } ] },
       { "h": "Teilen", "blocks": [
         { "p": "Das Teilen läuft über die Werkzeuge von iOS (AirDrop, Nachrichten, Mail, Fotos, Drucken …). Die in diesen Fenstern eingegebenen E-Mail-Adressen oder Telefonnummern werden von iOS verwaltet: Flashbooth liest sie nicht und speichert sie nicht." } ] },
       { "h": "Optionale Funktionen", "blocks": [
         { "ul": [
+          "<strong>iCloud-Galerie</strong> (standardmäßig deaktiviert): sendet Name, Fotos, GIFs und Videos der Veranstaltung in den iCloud-Bereich der App, der von Apple gehostet wird. Wer den QR-Code oder den Link hat, kann sie ansehen. Der Entwickler verwaltet diesen Bereich und kann technisch darauf zugreifen; er tut dies nur, um abgelaufene Fotos zu löschen oder eine Meldung zu bearbeiten. Alles wird 30 Tage nach dem letzten Upload automatisch gelöscht, und Fotos können in der App schon vorher gelöscht werden.",
           "<strong>Online-Galerie</strong> (standardmäßig deaktiviert): sendet die Fotos der Veranstaltung an den Server, dessen Adresse Sie eingeben, um sie per QR-Code zugänglich zu machen. Diesen Server wählen und verwalten Sie, nicht der Entwickler. Sein Zugangsschlüssel wird im sicheren Schlüsselbund des Geräts gespeichert. Die Fotos können aus der App heraus vom Server gelöscht werden.",
           "<strong>Kopie in einen Ordner</strong> (standardmäßig deaktiviert): kopiert das Album in den Ordner Ihrer Wahl (iCloud Drive oder ein anderer Dienst der App „Dateien“). Die Dateien unterliegen dann den Bedingungen dieses Dienstes." ] } ] },
       { "h": "Angeforderte Berechtigungen", "blocks": [

@@ -19,13 +19,14 @@
   "privacy": {
     "sections": [
       { "h": "Ringkasnya", "blocks": [
-        { "p": "Flashbooth tidak mengumpul sebarang data peribadi dan pembangun tidak mempunyai akses kepada mana-mana foto. Foto yang diambil semasa acara anda disimpan pada peranti anda. Foto hanya keluar daripada peranti apabila anda berkongsinya, atau jika anda sendiri mengaktifkan galeri dalam talian atau penyalinan ke folder." } ] },
+        { "p": "Flashbooth tidak mengumpul sebarang data peribadi dan pembangun tidak mempunyai akses kepada mana-mana foto. Foto yang diambil semasa acara anda disimpan pada peranti anda. Foto hanya keluar daripada peranti apabila anda berkongsinya, atau jika anda sendiri mengaktifkan galeri dalam talian atau penyalinan ke folder. Satu-satunya pengecualian: jika anda menghidupkan galeri iCloud, foto acara disimpan di Apple, dalam ruang iCloud aplikasi yang diurus oleh pembangun." } ] },
       { "h": "Foto", "blocks": [
         { "p": "Foto, jalur foto dan GIF disimpan dalam album acara, pada peranti anda. Anda boleh memadamkannya pada bila-bila masa daripada aplikasi; memadamkan aplikasi juga akan memadamkannya." } ] },
       { "h": "Perkongsian", "blocks": [
         { "p": "Perkongsian dibuat melalui alat iOS (AirDrop, Mesej, Mel, Foto, cetakan…). Alamat e-mel atau nombor telefon yang dimasukkan dalam tetingkap tersebut diuruskan oleh iOS: Flashbooth tidak membaca dan tidak menyimpannya." } ] },
       { "h": "Pilihan tambahan", "blocks": [
         { "ul": [
+          "<strong>Galeri iCloud</strong> (dinyahaktifkan secara lalai): menghantar nama, foto, GIF dan video acara ke ruang iCloud aplikasi, yang dihoskan oleh Apple. Sesiapa yang mempunyai kod QR atau pautan boleh melihatnya. Pembangun mengurus ruang ini dan secara teknikal boleh mengaksesnya, tetapi hanya berbuat demikian untuk memadamkan foto yang tamat tempoh atau mengendalikan laporan. Semuanya dipadamkan secara automatik 30 hari selepas penghantaran terakhir, dan foto boleh dipadamkan lebih awal daripada aplikasi.",
           "<strong>Galeri dalam talian</strong> (dinyahaktifkan secara lalai): menghantar foto acara ke pelayan yang alamatnya anda masukkan, supaya boleh diakses melalui kod QR. Pelayan ini dipilih dan diuruskan oleh anda, bukan oleh pembangun. Kunci aksesnya disimpan dalam rantai kunci selamat peranti. Foto boleh dipadamkan daripada pelayan melalui aplikasi.",
           "<strong>Salin ke folder</strong> (dinyahaktifkan secara lalai): menyalin album ke folder yang anda pilih (iCloud Drive atau perkhidmatan lain dalam aplikasi Fail). Fail tersebut kemudiannya tertakluk kepada terma perkhidmatan berkenaan." ] } ] },
       { "h": "Kebenaran yang diminta", "blocks": [

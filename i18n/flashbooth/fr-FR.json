@@ -19,13 +19,14 @@
   "privacy": {
     "sections": [
       { "h": "En résumé", "blocks": [
-        { "p": "Flashbooth ne collecte aucune donnée personnelle et le développeur n'a accès à aucune photo. Les photos prises pendant vos événements sont enregistrées sur votre appareil. Elles n'en sortent que lorsque vous les partagez, ou si vous activez vous-même la galerie en ligne ou la copie vers un dossier." } ] },
+        { "p": "Flashbooth ne collecte aucune donnée personnelle et le développeur n'a accès à aucune photo. Les photos prises pendant vos événements sont enregistrées sur votre appareil. Elles n'en sortent que lorsque vous les partagez, ou si vous activez vous-même la galerie en ligne ou la copie vers un dossier. Seule exception : si vous activez la galerie iCloud, les photos de l'événement sont stockées chez Apple, dans l'espace iCloud de l'application, géré par le développeur." } ] },
       { "h": "Les photos", "blocks": [
         { "p": "Les photos, planches et GIF sont conservés dans l'album de l'événement, sur votre appareil. Vous pouvez les supprimer à tout moment depuis l'application ; la suppression de l'application les efface également." } ] },
       { "h": "Partage", "blocks": [
         { "p": "Le partage passe par les outils d'iOS (AirDrop, Messages, Mail, Photos, impression…). Les adresses e-mail ou numéros saisis dans ces fenêtres sont gérés par iOS : Flashbooth ne les lit pas et ne les conserve pas." } ] },
       { "h": "Options facultatives", "blocks": [
         { "ul": [
+          "<strong>Galerie iCloud</strong> (désactivée par défaut) : envoie le nom, les photos, les GIF et les vidéos de l'événement dans l'espace iCloud de l'application, hébergé par Apple. Toute personne qui a le QR code ou le lien peut les voir. Le développeur gère cet espace et peut techniquement y accéder ; il ne le fait que pour effacer les photos périmées ou traiter un signalement. Tout est effacé automatiquement 30 jours après le dernier envoi, et les photos peuvent être supprimées avant depuis l'application.",
           "<strong>Galerie en ligne</strong> (désactivée par défaut) : envoie les photos de l'événement vers le serveur dont vous saisissez l'adresse, afin de les rendre accessibles par QR code. Ce serveur est choisi et géré par vous, pas par le développeur. Sa clé d'accès est stockée dans le trousseau sécurisé de l'appareil. Les photos peuvent être supprimées du serveur depuis l'application.",
           "<strong>Copie dans un dossier</strong> (désactivée par défaut) : copie l'album dans le dossier que vous choisissez (iCloud Drive ou un autre service de l'app Fichiers). Les fichiers sont alors soumis aux conditions de ce service." ] } ] },
       { "h": "Autorisations demandées", "blocks": [

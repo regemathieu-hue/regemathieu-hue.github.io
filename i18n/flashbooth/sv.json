@@ -19,13 +19,14 @@
   "privacy": {
     "sections": [
       { "h": "I korthet", "blocks": [
-        { "p": "Flashbooth samlar inte in några personuppgifter, och utvecklaren har inte tillgång till några bilder. Bilderna som tas under dina evenemang sparas på din enhet. De lämnar den bara när du delar dem, eller om du själv aktiverar onlinegalleriet eller kopiering till en mapp." } ] },
+        { "p": "Flashbooth samlar inte in några personuppgifter, och utvecklaren har inte tillgång till några bilder. Bilderna som tas under dina evenemang sparas på din enhet. De lämnar den bara när du delar dem, eller om du själv aktiverar onlinegalleriet eller kopiering till en mapp. Enda undantaget: om du slår på iCloud-galleriet lagras evenemangets bilder hos Apple, i appens iCloud-utrymme, som utvecklaren administrerar." } ] },
       { "h": "Bilderna", "blocks": [
         { "p": "Bilder, fotoremsor och GIF-filer sparas i evenemangets album på din enhet. Du kan när som helst radera dem från appen; om du tar bort appen raderas de också." } ] },
       { "h": "Delning", "blocks": [
         { "p": "Delning sker via verktygen i iOS (AirDrop, Meddelanden, Mail, Bilder, utskrift …). E-postadresser eller telefonnummer som anges i dessa fönster hanteras av iOS: Flashbooth varken läser eller sparar dem." } ] },
       { "h": "Valfria funktioner", "blocks": [
         { "ul": [
+          "<strong>iCloud-galleri</strong> (avstängt som standard): skickar evenemangets namn, bilder, GIF:ar och videor till appens iCloud-utrymme, som Apple driftar. Alla som har QR-koden eller länken kan se dem. Utvecklaren administrerar utrymmet och har teknisk möjlighet att komma åt det, men gör det bara för att radera utgångna bilder eller hantera en anmälan. Allt raderas automatiskt 30 dagar efter den senaste uppladdningen, och bilder kan raderas tidigare från appen.",
           "<strong>Onlinegalleri</strong> (avstängt som standard): skickar evenemangets bilder till den server vars adress du anger, så att de kan nås via en QR-kod. Servern väljs och hanteras av dig, inte av utvecklaren. Åtkomstnyckeln lagras i enhetens säkra nyckelring. Bilderna kan raderas från servern via appen.",
           "<strong>Kopia till en mapp</strong> (avstängt som standard): kopierar albumet till den mapp du väljer (iCloud Drive eller en annan tjänst i appen Filer). Filerna omfattas då av den tjänstens villkor." ] } ] },
       { "h": "Behörigheter som begärs", "blocks": [

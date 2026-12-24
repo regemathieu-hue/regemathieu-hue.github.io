@@ -19,13 +19,14 @@
   "privacy": {
     "sections": [
       { "h": "Kort fortalt", "blocks": [
-        { "p": "Flashbooth samler ikke inn noen personopplysninger, og utvikleren har ikke tilgang til noen bilder. Bildene som tas under arrangementene dine, lagres på enheten din. De forlater den bare når du deler dem, eller hvis du selv slår på nettgalleriet eller kopiering til en mappe." } ] },
+        { "p": "Flashbooth samler ikke inn noen personopplysninger, og utvikleren har ikke tilgang til noen bilder. Bildene som tas under arrangementene dine, lagres på enheten din. De forlater den bare når du deler dem, eller hvis du selv slår på nettgalleriet eller kopiering til en mappe. Eneste unntak: Hvis du slår på iCloud-galleriet, lagres bildene fra arrangementet hos Apple, i appens iCloud-område, som utvikleren administrerer." } ] },
       { "h": "Bildene", "blocks": [
         { "p": "Bilder, fotostriper og GIF-er oppbevares i arrangementets album på enheten din. Du kan når som helst slette dem fra appen; sletter du appen, forsvinner de også." } ] },
       { "h": "Deling", "blocks": [
         { "p": "Deling skjer gjennom verktøyene i iOS (AirDrop, Meldinger, Mail, Bilder, utskrift …). E-postadresser eller telefonnumre som skrives inn i disse vinduene, håndteres av iOS: Flashbooth verken leser eller lagrer dem." } ] },
       { "h": "Valgfrie funksjoner", "blocks": [
         { "ul": [
+          "<strong>iCloud-galleri</strong> (slått av som standard): sender arrangementets navn, bilder, GIF-er og videoer til appens iCloud-område, som driftes av Apple. Alle som har QR-koden eller lenken, kan se dem. Utvikleren administrerer området og har teknisk mulighet til å få tilgang, men gjør det bare for å slette utløpte bilder eller behandle en rapport. Alt slettes automatisk 30 dager etter siste opplasting, og bilder kan slettes tidligere fra appen.",
           "<strong>Nettgalleri</strong> (slått av som standard): sender bildene fra arrangementet til serveren du skriver inn adressen til, slik at de kan nås via en QR-kode. Serveren velges og administreres av deg, ikke av utvikleren. Tilgangsnøkkelen lagres i enhetens sikre nøkkelring. Bildene kan slettes fra serveren via appen.",
           "<strong>Kopi til en mappe</strong> (slått av som standard): kopierer albumet til mappen du velger (iCloud Drive eller en annen tjeneste i Filer-appen). Filene er da underlagt vilkårene til den tjenesten." ] } ] },
       { "h": "Tillatelser som etterspørres", "blocks": [

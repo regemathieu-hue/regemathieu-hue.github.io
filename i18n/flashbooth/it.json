@@ -19,13 +19,14 @@
   "privacy": {
     "sections": [
       { "h": "In breve", "blocks": [
-        { "p": "Flashbooth non raccoglie alcun dato personale e lo sviluppatore non ha accesso ad alcuna foto. Le foto scattate durante i suoi eventi vengono salvate sul suo dispositivo. Ne escono solo quando le condivide, oppure se è lei ad attivare la galleria online o la copia in una cartella." } ] },
+        { "p": "Flashbooth non raccoglie alcun dato personale e lo sviluppatore non ha accesso ad alcuna foto. Le foto scattate durante i suoi eventi vengono salvate sul suo dispositivo. Ne escono solo quando le condivide, oppure se è lei ad attivare la galleria online o la copia in una cartella. Unica eccezione: se si attiva la galleria iCloud, le foto dell'evento sono archiviate presso Apple, nello spazio iCloud dell'app, gestito dallo sviluppatore." } ] },
       { "h": "Le foto", "blocks": [
         { "p": "Foto, strisce fotografiche e GIF sono conservate nell'album dell'evento, sul suo dispositivo. Può eliminarle in qualsiasi momento dall'app; anche l'eliminazione dell'app le cancella." } ] },
       { "h": "Condivisione", "blocks": [
         { "p": "La condivisione passa dagli strumenti di iOS (AirDrop, Messaggi, Mail, Foto, stampa…). Gli indirizzi email o i numeri inseriti in quelle finestre sono gestiti da iOS: Flashbooth non li legge e non li conserva." } ] },
       { "h": "Opzioni facoltative", "blocks": [
         { "ul": [
+          "<strong>Galleria iCloud</strong> (disattivata per impostazione predefinita): invia il nome, le foto, le GIF e i video dell'evento nello spazio iCloud dell'app, ospitato da Apple. Chiunque abbia il codice QR o il link può vederli. Lo sviluppatore gestisce questo spazio e tecnicamente può accedervi; lo fa solo per eliminare foto scadute o gestire una segnalazione. Tutto viene eliminato automaticamente 30 giorni dopo l'ultimo invio e le foto possono essere eliminate prima dall'app.",
           "<strong>Galleria online</strong> (disattivata per impostazione predefinita): invia le foto dell'evento al server di cui inserisce l'indirizzo, per renderle accessibili tramite codice QR. Quel server è scelto e gestito da lei, non dallo sviluppatore. La sua chiave di accesso è memorizzata nel portachiavi sicuro del dispositivo. Le foto possono essere eliminate dal server dall'app.",
           "<strong>Copia in una cartella</strong> (disattivata per impostazione predefinita): copia l'album nella cartella che sceglie (iCloud Drive o un altro servizio dell'app File). I file sono quindi soggetti alle condizioni di quel servizio." ] } ] },
       { "h": "Autorizzazioni richieste", "blocks": [

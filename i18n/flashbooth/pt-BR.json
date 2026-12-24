@@ -19,13 +19,14 @@
   "privacy": {
     "sections": [
       { "h": "Em resumo", "blocks": [
-        { "p": "O Flashbooth não coleta nenhum dado pessoal, e o desenvolvedor não tem acesso a nenhuma foto. As fotos tiradas durante seus eventos são salvas no seu aparelho. Elas só saem dele quando você as compartilha ou se você mesmo ativar a galeria on-line ou a cópia para uma pasta." } ] },
+        { "p": "O Flashbooth não coleta nenhum dado pessoal, e o desenvolvedor não tem acesso a nenhuma foto. As fotos tiradas durante seus eventos são salvas no seu aparelho. Elas só saem dele quando você as compartilha ou se você mesmo ativar a galeria on-line ou a cópia para uma pasta. Única exceção: se você ativar a galeria do iCloud, as fotos do evento ficam armazenadas na Apple, no espaço do iCloud do aplicativo, administrado pelo desenvolvedor." } ] },
       { "h": "As fotos", "blocks": [
         { "p": "As fotos, tiras e GIFs ficam guardados no álbum do evento, no seu aparelho. Você pode apagá-los a qualquer momento pelo app; desinstalar o app também os apaga." } ] },
       { "h": "Compartilhamento", "blocks": [
         { "p": "O compartilhamento usa as ferramentas do iOS (AirDrop, Mensagens, Mail, Fotos, impressão…). Os endereços de e-mail ou números digitados nessas telas são gerenciados pelo iOS: o Flashbooth não os lê nem os guarda." } ] },
       { "h": "Opções facultativas", "blocks": [
         { "ul": [
+          "<strong>Galeria do iCloud</strong> (desativada por padrão): envia o nome, as fotos, os GIFs e os vídeos do evento para o espaço do iCloud do aplicativo, hospedado pela Apple. Qualquer pessoa com o QR code ou o link pode vê-los. O desenvolvedor administra esse espaço e tecnicamente pode acessá-lo, mas só faz isso para apagar fotos vencidas ou tratar uma denúncia. Tudo é apagado automaticamente 30 dias após o último envio, e as fotos podem ser apagadas antes pelo aplicativo.",
           "<strong>Galeria on-line</strong> (desativada por padrão): envia as fotos do evento para o servidor cujo endereço você informa, para que possam ser acessadas por QR code. Esse servidor é escolhido e gerenciado por você, não pelo desenvolvedor. A chave de acesso fica armazenada nas chaves seguras do aparelho. As fotos podem ser apagadas do servidor pelo app.",
           "<strong>Cópia para uma pasta</strong> (desativada por padrão): copia o álbum para a pasta que você escolher (iCloud Drive ou outro serviço do app Arquivos). Os arquivos ficam então sujeitos aos termos desse serviço." ] } ] },
       { "h": "Permissões solicitadas", "blocks": [

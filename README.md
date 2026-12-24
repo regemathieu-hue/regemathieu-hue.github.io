@@ -61,6 +61,8 @@ ar-SA, ca, cs, da, de-DE, el, en-AU, en-CA, en-GB, en-US, es-ES, es-MX, fi, fr-C
 | Tablée | https://regemathieu-hue.github.io/tablee/ | https://regemathieu-hue.github.io/tablee/privacy.html |
 | Verdure | https://regemathieu-hue.github.io/verdure/ | https://regemathieu-hue.github.io/verdure/privacy.html |
 
+`flashbooth/galerie/` est écrite à la main, hors de `build.py` : c'est la page de la galerie iCloud de Flashbooth, ouverte par le QR code de l'appli. Ses textes sont dans `textes.js`, ses jetons CloudKit (publics, en lecture seule, limités à ce domaine) dans `galerie.js`.
+
 Une langue précise : `https://regemathieu-hue.github.io/<appli>/<langue>/` et `.../<langue>/privacy.html`.
 
 `nuitclaire/soiree.html` est la page d'invitation ouverte par les liens « soirée » partagés depuis Nuit Claire : ne pas la renommer ni la déplacer, l'app pointe vers cette adresse.
