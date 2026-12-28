@@ -25,7 +25,7 @@
       },
       {
         "q": "How do I update the engine hours?",
-        "a": "On the “On Board” tab, tap “Engine Hours” and copy the hour meter from the helm. Maintenance or a fill-up recorded with higher hours also moves the meter forward, and engine-hour reminders are updated right away. Check the number before saving: the meter can only go up, and a lower value is ignored."
+        "a": "On the “On Board” tab, tap “Engine Hours” and copy the hour meter from the helm. Maintenance or a fill-up recorded with higher hours also moves the meter forward, and engine-hour reminders are updated right away. If you made a mistake, tap “Engine Hours” again and enter the right number, even if it is lower. If the boat's hour meter was replaced, also correct “At hour meter” in your reminders."
       },
       {
         "q": "Are the suggested intervals reliable?",
@@ -33,11 +33,11 @@
       },
       {
         "q": "How is fuel consumption calculated?",
-        "a": "Between two full tanks where engine hours are recorded: the liters added since the first one, divided by the hours elapsed. Partial fill-ups in between are counted. You therefore need at least two fill-ups in a row marked “Full tank”, each with its hours. The figure shown is the average over all your fill-ups. If your boat has several engines, always record the hours of the same engine. Quantities are in liters."
+        "a": "Between two full tanks where engine hours are recorded: the liters added since the first one, divided by the hours elapsed. Partial fill-ups in between are counted. You therefore need at least two fill-ups in a row marked “Full tank”, each with its hours. The figure shown is the average over all your fill-ups. With several engines, each fill-up counts for the engine you choose; if a single tank feeds them all, always choose the same one. Quantities are in liters."
       },
       {
         "q": "Why am I not getting notifications?",
-        "a": "Notifications are part of My Boat Pro. Check that “Due date alerts” is turned on in the app's settings, and that its notifications are allowed in your device's settings. You get a notification at 9 a.m. on the day of each dated reminder, and 30 days before a document expires. There is none for a document that already expires in less than 30 days when you add it, or for a task that is already overdue. Engine hours never trigger one: a reminder that follows both a date and engine hours only notifies you on its date, even if the hours are reached first. Keep an eye on these in “Maintenance”, under “To do”."
+        "a": "Notifications are part of My Boat Pro. Check that “Due date alerts” is turned on in the app's settings, and that its notifications are allowed in your device's settings. They arrive at 9 a.m.: on the day of each dated reminder; 30 days before a document expires, 7 days before, then on the day itself. For engine hours, you are notified the following morning when the meter you record gets close to the due hours, then when it reaches them: the app only knows the hours you enter. A task whose date has already passed does not trigger a new one."
       },
       {
         "q": "What is My Boat Pro?",
@@ -45,15 +45,15 @@
       },
       {
         "q": "How do I manage, cancel or restore the subscription?",
-        "a": "In the app, open the settings (the gear on the “On Board” tab), then tap “Change plan or cancel”. You can also use your Apple Account settings (Settings > your name > Subscriptions). To avoid renewal, cancel at least 24 hours before the end of the current period; My Boat Pro stays active until then. On a new device signed in to the same Apple Account, the subscription is normally recognized when you open the app. If it isn't, add your boat first, then tap “Restore Purchases” in the app's settings."
+        "a": "In the app, open the settings (the gear on the “On Board” tab), then tap “Change plan or cancel”. You can also use your Apple Account settings (Settings > your name > Subscriptions). To avoid renewal, cancel at least 24 hours before the end of the current period; My Boat Pro stays active until then. On a new device signed in to the same Apple Account, the subscription is normally recognized when you open the app. If it isn't, tap “Restore Purchases” on the welcome screen or, if your boat has already been added, in the app's settings."
       },
       {
         "q": "What happens to my data if I stop the subscription?",
-        "a": "Nothing is deleted. The boats you already created stay available, with their log, fill-ups and reminders. Documents stay saved on your device, but you can no longer open them or delete them one by one until you subscribe again: before the subscription ends, delete the ones you do not want to keep. Statistics and export also stop, and so do notifications the next time you open the app."
+        "a": "Nothing is deleted. The boats you already created stay available, with their log, fill-ups and reminders. You can still open, edit and delete the documents you already saved; to add one or attach a file, you need to subscribe again. Statistics and export also stop, and so do notifications the next time you open the app."
       },
       {
         "q": "How do I store the boat's documents?",
-        "a": "With My Boat Pro, open “Documents” and tap “+” at the top right. Attach a photo or a PDF, and enter an expiration date if the document has one: insurance, license, inspection… The app keeps its own copy, but hold on to the original: without a subscription, documents can no longer be opened in the app."
+        "a": "With My Boat Pro, open “Documents” and tap “+” at the top right. Attach a photo or a PDF, and enter an expiration date if the document has one: insurance, license, inspection… The app keeps its own copy, but hold on to the original: deleting the app also erases the documents."
       },
       {
         "q": "How do I track several boats?",
@@ -61,7 +61,7 @@
       },
       {
         "q": "How do I export my log?",
-        "a": "With My Boat Pro, open the settings and choose “Export log (CSV)” or “Export fill-ups (CSV)”. The file covers the boat being shown. It opens in Numbers or Excel (if Excel puts everything in a single column, choose the semicolon as the delimiter), and you can send it or save it to Files."
+        "a": "With My Boat Pro, open the settings and choose “Export log (CSV)” or “Export fill-ups (CSV)”. The file covers the boat being shown. It opens in Numbers or Excel, with the usual separators for the region set on your device, and you can send it or save it to Files."
       },
       {
         "q": "Where is my data stored, and what if I change devices?",
@@ -97,7 +97,7 @@
             "p": "Deleting a boat erases its log, fill-ups, reminders and documents. Deleting the app erases all your data. It may be included in your device's iCloud or local backups, which you manage yourself in Apple's settings."
           },
           {
-            "p": "With My Boat Pro, opening the settings prepares the CSV export files in a temporary folder on the device, which iOS clears on its own. They go nowhere until you share them: you choose where to send them, and to whom."
+            "p": "Exporting creates a CSV file at the moment you share it; you choose where to send it, and to whom. The temporary copy kept on the device is erased the next time you open the app."
           }
         ]
       },
@@ -105,7 +105,7 @@
         "h": "Photos and documents",
         "blocks": [
           {
-            "p": "To attach a photo or a PDF, you choose it in the iOS photo or file picker: the app only receives the item you chose and has no access to the rest of your photos or files. It keeps a copy in its private storage, erased when you delete the document or the boat. If you choose a photo or a file and then cancel, or choose another one before saving, the first copy stays in that storage until you delete the app."
+            "p": "To attach a photo or a PDF, you choose it in the iOS photo or file picker: the app only receives the item you chose and has no access to the rest of your photos or files. It keeps a copy in its private storage, erased when you delete the document or the boat. If you choose a photo or a file and then cancel, its copy is erased when the form closes, or at the latest the next time you open the app."
           }
         ]
       },

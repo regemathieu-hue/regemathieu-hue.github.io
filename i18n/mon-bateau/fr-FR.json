@@ -25,7 +25,7 @@
       },
       {
         "q": "Comment mettre à jour les heures moteur ?",
-        "a": "Sur l'onglet « Bord », touchez « Heures moteur » et recopiez le compteur du tableau de bord. Un entretien ou un plein noté avec des heures plus élevées fait aussi avancer le compteur, et les rappels aux heures moteur se recalculent aussitôt. Vérifiez le nombre avant d'enregistrer : le compteur ne peut qu'augmenter, une valeur plus basse est ignorée."
+        "a": "Sur l'onglet « Bord », touchez « Heures moteur » et recopiez le compteur du tableau de bord. Un entretien ou un plein noté avec des heures plus élevées fait aussi avancer le compteur, et les rappels aux heures moteur se recalculent aussitôt. En cas d'erreur, touchez de nouveau « Heures moteur » et saisissez le bon nombre, même s'il est plus bas. Si le compteur du bateau a été remplacé, corrigez aussi « Au compteur » dans vos rappels."
       },
       {
         "q": "Les intervalles proposés sont-ils fiables ?",
@@ -33,11 +33,11 @@
       },
       {
         "q": "Comment est calculée la consommation ?",
-        "a": "Entre deux pleins complets dont les heures moteur sont notées : les litres ajoutés depuis le premier, divisés par les heures écoulées. Les pleins partiels faits entre les deux sont comptés. Il faut donc au moins deux pleins marqués « Plein complet » qui se suivent, chacun avec ses heures. Le chiffre affiché est la moyenne sur tous vos pleins. Si votre bateau a plusieurs moteurs, notez toujours les heures du même moteur. Les quantités sont en litres."
+        "a": "Entre deux pleins complets dont les heures moteur sont notées : les litres ajoutés depuis le premier, divisés par les heures écoulées. Les pleins partiels faits entre les deux sont comptés. Il faut donc au moins deux pleins marqués « Plein complet » qui se suivent, chacun avec ses heures. Le chiffre affiché est la moyenne sur tous vos pleins. Avec plusieurs moteurs, chaque plein compte pour le moteur choisi ; si un seul réservoir les alimente, choisissez toujours le même. Les quantités sont en litres."
       },
       {
         "q": "Je ne reçois pas de notification, pourquoi ?",
-        "a": "Les notifications font partie de Mon bateau Pro. Vérifiez que « Alertes des échéances » est activé dans les réglages de l'application, et que ses notifications sont autorisées dans les réglages de votre appareil. Vous recevez une notification à 9 h le jour de chaque échéance datée, et 30 jours avant l'expiration d'un document. Il n'y en a pas pour un document qui expire déjà dans moins de 30 jours quand vous l'ajoutez, ni pour une tâche déjà en retard. Les heures moteur n'en déclenchent jamais : un rappel qui suit une date et des heures ne prévient qu'à sa date, même si les heures sont atteintes avant. Surveillez ces échéances dans « Entretien », sous « À faire »."
+        "a": "Les notifications font partie de Mon bateau Pro. Vérifiez que « Alertes des échéances » est activé dans les réglages de l'application, et que ses notifications sont autorisées dans les réglages de votre appareil. Elles arrivent à 9 h : le jour de chaque échéance datée ; 30 jours avant l'expiration d'un document, 7 jours avant, puis le jour même. Pour les heures moteur, vous êtes prévenu le matin qui suit, quand le compteur que vous notez approche de l'échéance, puis quand il l'atteint : l'application ne connaît que les heures que vous saisissez. Une tâche dont la date est déjà passée n'en déclenche pas de nouvelle."
       },
       {
         "q": "Qu'est-ce que Mon bateau Pro ?",
@@ -45,15 +45,15 @@
       },
       {
         "q": "Comment gérer, résilier ou restaurer l'abonnement ?",
-        "a": "Dans l'application, ouvrez les réglages (la roue dentée de l'onglet « Bord ») puis touchez « Changer de formule ou résilier ». Vous pouvez aussi passer par les réglages de votre compte Apple (Réglages > votre nom > Abonnements). Pour éviter le renouvellement, résiliez au moins 24 heures avant la fin de la période en cours ; Mon bateau Pro reste actif jusque-là. Sur un nouvel appareil relié au même compte Apple, l'abonnement est normalement reconnu à l'ouverture de l'application. Sinon, ajoutez d'abord votre bateau, puis touchez « Restaurer mes achats » dans les réglages de l'application."
+        "a": "Dans l'application, ouvrez les réglages (la roue dentée de l'onglet « Bord ») puis touchez « Changer de formule ou résilier ». Vous pouvez aussi passer par les réglages de votre compte Apple (Réglages > votre nom > Abonnements). Pour éviter le renouvellement, résiliez au moins 24 heures avant la fin de la période en cours ; Mon bateau Pro reste actif jusque-là. Sur un nouvel appareil relié au même compte Apple, l'abonnement est normalement reconnu à l'ouverture de l'application. Sinon, touchez « Restaurer mes achats » sur l'écran d'accueil ou, si votre bateau est déjà créé, dans les réglages de l'application."
       },
       {
         "q": "Que deviennent mes données si j'arrête l'abonnement ?",
-        "a": "Rien n'est effacé. Vos bateaux déjà créés restent accessibles, avec leur journal, leurs pleins et leurs rappels. Les documents restent enregistrés sur votre appareil, mais vous ne pouvez plus les ouvrir ni les supprimer un par un tant que l'abonnement n'est pas repris : supprimez avant la fin de l'abonnement ceux que vous ne voulez pas garder. Les statistiques et l'export s'arrêtent aussi, de même que les notifications dès que vous rouvrez l'application."
+        "a": "Rien n'est effacé. Vos bateaux déjà créés restent accessibles, avec leur journal, leurs pleins et leurs rappels. Vous pouvez toujours ouvrir, modifier et supprimer les documents déjà enregistrés ; pour en ajouter ou joindre un fichier, il faut reprendre l'abonnement. Les statistiques et l'export s'arrêtent aussi, de même que les notifications dès que vous rouvrez l'application."
       },
       {
         "q": "Comment ranger les papiers du bateau ?",
-        "a": "Avec Mon bateau Pro, ouvrez « Documents » et touchez « + », en haut à droite. Joignez une photo ou un PDF, et indiquez une date d'expiration si le papier en a une : assurance, permis, contrôle… L'application garde sa propre copie, mais conservez l'original : sans abonnement, les documents ne s'ouvrent plus dans l'application."
+        "a": "Avec Mon bateau Pro, ouvrez « Documents » et touchez « + », en haut à droite. Joignez une photo ou un PDF, et indiquez une date d'expiration si le papier en a une : assurance, permis, contrôle… L'application garde sa propre copie, mais conservez l'original : supprimer l'application efface aussi les documents."
       },
       {
         "q": "Comment suivre plusieurs bateaux ?",
@@ -61,7 +61,7 @@
       },
       {
         "q": "Comment exporter mon carnet ?",
-        "a": "Avec Mon bateau Pro, ouvrez les réglages et choisissez « Exporter le journal (CSV) » ou « Exporter les pleins (CSV) ». Le fichier concerne le bateau affiché. Il s'ouvre dans Numbers ou Excel (si Excel met tout dans une seule colonne, choisissez le point-virgule comme séparateur), et vous pouvez l'envoyer ou l'enregistrer dans Fichiers."
+        "a": "Avec Mon bateau Pro, ouvrez les réglages et choisissez « Exporter le journal (CSV) » ou « Exporter les pleins (CSV) ». Le fichier concerne le bateau affiché. Il s'ouvre dans Numbers ou Excel, avec les séparateurs habituels de la région réglée sur votre appareil, et vous pouvez l'envoyer ou l'enregistrer dans Fichiers."
       },
       {
         "q": "Où sont enregistrées mes données, et que se passe-t-il si je change d'appareil ?",
@@ -97,7 +97,7 @@
             "p": "Supprimer un bateau efface son journal, ses pleins, ses rappels et ses documents. Supprimer l'application efface toutes vos données. Elles peuvent être incluses dans les sauvegardes iCloud ou locales de votre appareil, que vous gérez vous-même dans les réglages d'Apple."
           },
           {
-            "p": "Avec Mon bateau Pro, l'ouverture des réglages prépare les fichiers CSV de l'export, dans un dossier temporaire de l'appareil qu'iOS vide de lui-même. Ils ne partent nulle part tant que vous ne les partagez pas : c'est vous qui choisissez à qui ou où les envoyer."
+            "p": "L'export crée un fichier CSV au moment où vous le partagez ; c'est vous qui choisissez à qui ou où l'envoyer. La copie temporaire gardée sur l'appareil est effacée à l'ouverture suivante de l'application."
           }
         ]
       },
@@ -105,7 +105,7 @@
         "h": "Photos et documents",
         "blocks": [
           {
-            "p": "Pour joindre une photo ou un PDF, vous le choisissez dans le sélecteur d'iOS : l'application ne reçoit que l'élément choisi et n'a pas accès au reste de vos photos ni de vos fichiers. Elle en garde une copie dans son stockage privé, effacée quand vous supprimez le document ou le bateau. Si vous choisissez une photo ou un fichier puis annulez ou en choisissez un autre avant d'enregistrer, la première copie reste dans ce stockage jusqu'à la suppression de l'application."
+            "p": "Pour joindre une photo ou un PDF, vous le choisissez dans le sélecteur d'iOS : l'application ne reçoit que l'élément choisi et n'a pas accès au reste de vos photos ni de vos fichiers. Elle en garde une copie dans son stockage privé, effacée quand vous supprimez le document ou le bateau. Si vous choisissez une photo ou un fichier puis annulez, sa copie est effacée à la fermeture de la fiche, ou au plus tard à l'ouverture suivante de l'application."
           }
         ]
       },
