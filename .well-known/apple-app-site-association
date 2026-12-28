@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["V3SYWEA394.com.mathieurege.loanbox"],
+        "components": [
+          {
+            "/": "/m/",
+            "#": "*",
+            "comment": "Étiquettes de Clubothèque : /m/#<registre>/<objet>"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -19,7 +19,10 @@ validate_i18n.py                 vérifie qu'une traduction a la même structure
 <appli>/privacy.html             politique en français + redirection vers la langue du navigateur
 <appli>/<langue>/index.html      support traduit        (généré, ne pas éditer)
 <appli>/<langue>/privacy.html    politique traduite     (généré, ne pas éditer)
-_redirections/                   pages à copier dans les anciens dépôts (non publiées)
+_redirections/                   pages à copier dans les anciens dépôts
+m/index.html                     page ouverte par les étiquettes de Clubothèque quand l'appli n'est pas installée
+.well-known/apple-app-site-association   liens que l'iPhone ouvre dans une appli (Clubothèque : /m/)
+.nojekyll                        sans lui, GitHub Pages ne publie pas .well-known (ni les dossiers en _, publiés avec lui)
 ```
 
 Les URL déclarées dans App Store Connect ne changent pas : `<appli>/` et `<appli>/privacy.html`. Elles affichent le français, redirigent vers la langue du navigateur si elle est disponible (sinon vers l'anglais) et listent toutes les langues en bas de page. Chaque page porte des liens `hreflang` vers ses traductions.
@@ -66,3 +69,5 @@ La page de la galerie iCloud de Flashbooth est dans un autre dépôt, `flashboot
 Une langue précise : `https://regemathieu-hue.github.io/<appli>/<langue>/` et `.../<langue>/privacy.html`.
 
 `nuitclaire/soiree.html` est la page d'invitation ouverte par les liens « soirée » partagés depuis Nuit Claire : ne pas la renommer ni la déplacer, l'app pointe vers cette adresse.
+
+`m/index.html` est l'adresse imprimée sur les étiquettes de Clubothèque (`https://regemathieu-hue.github.io/m/#<registre>/<objet>`) : ne jamais la renommer ni la déplacer. L'iPhone lit `apple-app-site-association` par le serveur d'Apple, pas directement sur le site : un changement peut mettre du temps à arriver.
