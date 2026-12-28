@@ -59,6 +59,7 @@ ar-SA, ca, cs, da, de-DE, el, en-AU, en-CA, en-GB, en-US, es-ES, es-MX, fi, fr-C
 | Convert Everything | https://regemathieu-hue.github.io/convert-everything/ | https://regemathieu-hue.github.io/convert-everything/privacy.html |
 | Flashbooth | https://regemathieu-hue.github.io/flashbooth/ | https://regemathieu-hue.github.io/flashbooth/privacy.html |
 | Lilune | https://regemathieu-hue.github.io/lilune/ | https://regemathieu-hue.github.io/lilune/privacy.html |
+| Mon bateau (My Boat) | https://regemathieu-hue.github.io/mon-bateau/ | https://regemathieu-hue.github.io/mon-bateau/privacy.html |
 | Nimalo | https://regemathieu-hue.github.io/nimalo/ | https://regemathieu-hue.github.io/nimalo/privacy.html |
 | Nuit Claire | https://regemathieu-hue.github.io/nuitclaire/ | https://regemathieu-hue.github.io/nuitclaire/privacy.html |
 | Tablée | https://regemathieu-hue.github.io/tablee/ | https://regemathieu-hue.github.io/tablee/privacy.html |
