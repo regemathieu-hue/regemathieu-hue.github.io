@@ -1,0 +1,165 @@
+{
+  "support": {
+    "subtitle": "A hajód karbantartási naplója: karbantartás, javítások, üzemóra, üzemanyag és dokumentumok egy helyen",
+    "contact": "Kérdés, ötlet vagy probléma az alkalmazással? Írj nekem:<br>{email}",
+    "faq": [
+      {
+        "q": "Hol kezdjem?",
+        "a": "Koppints a „Saját hajó hozzáadása” gombra, és add meg a hajó nevét, típusát és motorját, valamint az üzemóra-számláló állását. Az alkalmazás ezután javasolja a szokásos karbantartási emlékeztetőket (olajcsere, anódok, algásodásgátló festék, téliesítés…): tartsd meg azokat, amelyekre szükséged van; később mindent módosíthatsz. Az alkalmazásban négy fül van: „A fedélzeten”, „Karbantartás”, „Üzemanyag” és „Dokumentumok”."
+      },
+      {
+        "q": "Hogyan jegyezzek fel egy karbantartást vagy javítást?",
+        "a": "Az „A fedélzeten” fülön koppints a „Karbantartás elvégzve” gombra, vagy a „Karbantartás” fülön a „+” gombra, majd a „Munka elvégzésének rögzítése” elemre. Add meg a dátumot, az üzemórát és a költséget, majd koppints a „Mentés” gombra. Minden, amit rögzítesz, megjelenik a „Karbantartás” fül „Napló” részében, ahol keresőmező is van."
+      },
+      {
+        "q": "Hogyan hozhatok létre emlékeztetőt?",
+        "a": "A „Karbantartás” fülön koppints a „+” gombra, majd az „Új emlékeztető” elemre. Az emlékeztető dátumhoz, üzemórához vagy mindkettőhöz köthető: ez utóbbi esetben az számít, amelyik előbb bekövetkezik. Példa: olajcsere 12 havonta vagy 100 üzemóránként. Egyszeri feladat esetén töröld az „Ezután minden” mezőben előre kitöltött számot (mindkét helyen, ha az emlékeztető az üzemórát is követi)."
+      },
+      {
+        "q": "Mi történik, amikor az „Elvégezve” gombra koppintok?",
+        "a": "Az alkalmazás kéri a dátumot, az üzemórát és a költséget. Amikor a „Mentés” gombra koppintasz, hozzáadja a munkát a naplóhoz, és ettől a naptól és üzemórától számítja ki a következő esedékességet. A nem ismétlődő emlékeztető eltűnik a listáról; a munka a naplóban marad."
+      },
+      {
+        "q": "Mit jelent a „Késve” és a „Nemsokára”?",
+        "a": "„Késve”: a tervezett dátum elmúlt, vagy a motor túllépte a tervezett üzemórát. „Nemsokára”: a feladat 30 napon belül esedékes, vagy már csak kevés üzemóra van hátra az esedékességig (az időköz 10%-a, 5 és 25 óra között). Az „A fedélzeten” fülön az első öt látható; a többi megtekintéséhez koppints az „Összes karbantartás” elemre."
+      },
+      {
+        "q": "Hogyan frissíthetem az üzemórát?",
+        "a": "Az „A fedélzeten” fülön koppints az „Üzemóra” elemre, és írd be a kormányállásban lévő üzemóra-számláló állását. A magasabb üzemórával rögzített karbantartás vagy tankolás is előrébb viszi a számlálót, és az üzemórához kötött emlékeztetők azonnal frissülnek. Ha hibáztál, koppints újra az „Üzemóra” elemre, és írd be a helyes számot, akkor is, ha az alacsonyabb. Ha a hajó üzemóra-számlálóját kicserélték, javítsd ki az emlékeztetőidben az „Üzemóra-számlálónál” mezőt is."
+      },
+      {
+        "q": "Megbízhatóak az ajánlott időközök?",
+        "a": "Ezek szokásos időközök, csak tájékoztató jellegűek. A motor és a hajó kezelési útmutatója, a biztosításod és a helyi szabályozás az irányadó. Minden időköz módosítható az emlékeztető megnyitásával."
+      },
+      {
+        "q": "Hogyan történik a fogyasztás kiszámítása?",
+        "a": "Két olyan teletankolás között, amelynél az üzemóra is rögzítve van: az első óta betöltött literek száma osztva az eltelt üzemórákkal. A közben végzett részleges tankolások is beleszámítanak. Ezért legalább két egymást követő, „Tele tank” jelölésű tankolásra van szükség, mindkettőnél megadott üzemórával. A megjelenített érték az összes tankolásod átlaga. Több motor esetén minden tankolás a kiválasztott motorhoz tartozik; ha egyetlen tartály látja el mindegyiket, mindig ugyanazt a motort válaszd. A mennyiségek literben értendők."
+      },
+      {
+        "q": "Miért nem kapok értesítéseket?",
+        "a": "Az értesítések a Hajóm Pro részét képezik. Ellenőrizd, hogy az „Esedékességi értesítések” be vannak-e kapcsolva az alkalmazás beállításaiban, és hogy az alkalmazás értesítései engedélyezve vannak-e a készülék beállításaiban. Az értesítések reggel 9 órakor érkeznek: minden dátumhoz kötött emlékeztető napján; a dokumentumok lejárata előtt 30 nappal, 7 nappal, majd a lejárat napján. Üzemóra esetén a következő reggelen kapsz értesítést, amikor az általad rögzített óraállás közeledik az esedékes üzemórához, majd amikor eléri azt: az alkalmazás csak az általad megadott üzemórát ismeri. Az a feladat, amelynek a dátuma már elmúlt, nem vált ki új értesítést."
+      },
+      {
+        "q": "Mi az a Hajóm Pro?",
+        "a": "Az ingyenes verzióval egy hajót követhetsz nyomon: karbantartási és javítási napló, üzemóra, tankolások és emlékeztetők az alkalmazáson belül. A Hajóm Pro ezt a következőkkel egészíti ki: korlátlan számú hajó, üzemanyag-fogyasztás, átlagos literár és a kiadások évenkénti grafikonja, dokumentumok lejárati dátummal, értesítések és CSV-exportálás. Ez egy automatikusan megújuló előfizetés, heti, havi vagy éves időtartammal; az egyes lehetőségek ára az alkalmazásban látható, a saját pénznemedben."
+      },
+      {
+        "q": "Hogyan kezelhetem, mondhatom le vagy állíthatom vissza az előfizetést?",
+        "a": "Az alkalmazásban nyisd meg a beállításokat (a fogaskerék az „A fedélzeten” fülön), majd koppints az „Alapfoglalat váltása vagy megszüntetése” elemre. Az Apple-fiókod beállításait is használhatod (Beállítások > a neved > Előfizetések). A megújulás elkerüléséhez legalább 24 órával az aktuális időszak vége előtt mondd le az előfizetést; a Hajóm Pro addig aktív marad. Ha új készüléken ugyanabba az Apple-fiókba jelentkezel be, az alkalmazás a megnyitásakor általában felismeri az előfizetést. Ha mégsem, koppints a „Vásárlások visszaállítása” gombra az üdvözlőképernyőn, vagy ha már hozzáadtad a hajódat, az alkalmazás beállításaiban."
+      },
+      {
+        "q": "Mi történik az adataimmal, ha lemondom az előfizetést?",
+        "a": "Semmi sem törlődik. A már létrehozott hajóid továbbra is elérhetők, a naplójukkal, tankolásaikkal és emlékeztetőikkel együtt. A már mentett dokumentumokat továbbra is megnyithatod, szerkesztheted és törölheted; új dokumentum hozzáadásához vagy fájl csatolásához újra elő kell fizetned. A statisztikák és az exportálás is leáll, az értesítések pedig akkor, amikor legközelebb megnyitod az alkalmazást."
+      },
+      {
+        "q": "Hogyan tároljam a hajó dokumentumait?",
+        "a": "A Hajóm Pro előfizetéssel nyisd meg a „Dokumentumok” fület, és koppints a jobb felső sarokban lévő „+” gombra. Csatolj egy fotót vagy PDF-et, és add meg a lejárati dátumot, ha a dokumentumnak van ilyen: biztosítás, hajóvezetői engedély, ellenőrzés… Az alkalmazás saját másolatot őriz meg, de az eredetit is tartsd meg: az alkalmazás törlése a dokumentumokat is törli."
+      },
+      {
+        "q": "Hogyan követhetek nyomon több hajót?",
+        "a": "A Hajóm Pro előfizetéssel koppints az „A fedélzeten” fül bal felső sarkában lévő ikonra, majd a „Hajó hozzáadása” elemre. Ugyanebben a menüben válthatsz a hajók között, és szerkesztheted az éppen megjelenített hajót."
+      },
+      {
+        "q": "Hogyan exportálhatom a naplómat?",
+        "a": "A Hajóm Pro előfizetéssel nyisd meg a beállításokat, és válaszd a „Napló exportálása (CSV)” vagy a „Tankolások exportálása (CSV)” lehetőséget. A fájl az éppen megjelenített hajó adatait tartalmazza. A Numbers vagy az Excel alkalmazásban nyílik meg, a készüléken beállított régióban szokásos elválasztójelekkel, és elküldheted vagy mentheted a Fájlok alkalmazásba."
+      },
+      {
+        "q": "Hol tárolódnak az adataim, és mi történik, ha készüléket cserélek?",
+        "a": "Minden az iPhone-odon vagy iPadeden tárolódik, fiók nélkül. A készülékek között nincs szinkronizálás. Az adataid a készülék biztonsági mentésének részét képezik (iCloud vagy számítógép): ha ezt a biztonsági mentést visszaállítod az új készüléken, visszakapod őket. Az alkalmazás törlése az adataidat is törli."
+      }
+    ],
+    "privacy_summary": "A Hajóm semmilyen adatot nem gyűjt. A hajóid, a naplód, a tankolásaid és a dokumentumaid az iPhone-odon vagy iPadeden maradnak."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Röviden",
+        "blocks": [
+          {
+            "p": "A Hajóm semmilyen adatot nem gyűjt. Amit az alkalmazásban rögzítesz, az iPhone-odon vagy iPadeden marad."
+          },
+          {
+            "ul": [
+              "Nincs fiók, nincs hirdetés, nincs követés: az alkalmazás nem tartalmaz elemzési vagy hirdetési eszközöket.",
+              "Az alkalmazás nem használja a helyadataidat, és a naplódból semmit sem küld szerverre. Kizárólag az Apple App Store áruházával lép kapcsolatba, az árak és az előfizetés miatt.",
+              "A Hajóm Pro előfizetést az Apple kezeli: az alkalmazás csak azt tudja meg, hogy melyik csomag aktív és meddig, a fizetési adataidat soha."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "A hajóid és a naplód",
+        "blocks": [
+          {
+            "p": "A hajóid adatai (név, modell, lajstromszám, honi kikötő, motorok), a karbantartási naplód, a tankolásaid, az emlékeztetőid, a költségeid és a megjegyzéseid az alkalmazás privát tárhelyén, a készülékeden tárolódnak. Ezeket senki sem kapja meg, még a fejlesztő sem."
+          },
+          {
+            "p": "Egy hajó törlése a naplóját, a tankolásait, az emlékeztetőit és a dokumentumait is törli. Az alkalmazás törlése az összes adatodat törli. Az adataid szerepelhetnek a készülék iCloud- vagy helyi biztonsági mentéseiben, amelyeket te magad kezelsz az Apple beállításaiban."
+          },
+          {
+            "p": "Az exportálás abban a pillanatban hoz létre egy CSV-fájlt, amikor megosztod; te döntöd el, hova és kinek küldöd. A készüléken maradó ideiglenes másolat az alkalmazás következő megnyitásakor törlődik."
+          }
+        ]
+      },
+      {
+        "h": "Fotók és dokumentumok",
+        "blocks": [
+          {
+            "p": "Fotó vagy PDF csatolásához az iOS fotó- vagy fájlválasztójában választod ki az elemet: az alkalmazás csak a kiválasztott elemet kapja meg, és nem fér hozzá a többi fotódhoz vagy fájlodhoz. A privát tárhelyén megőriz róla egy másolatot, amely a dokumentum vagy a hajó törlésekor törlődik. Ha kiválasztasz egy fotót vagy fájlt, majd megszakítod a műveletet, a másolat az űrlap bezárásakor, de legkésőbb az alkalmazás következő megnyitásakor törlődik."
+          }
+        ]
+      },
+      {
+        "h": "Értesítések",
+        "blocks": [
+          {
+            "p": "Az értesítések ütemezése a készüléken történik, az emlékeztetőid és a dokumentumaid lejárati dátuma alapján. Semmilyen szerveren nem haladnak át. Alapértelmezés szerint ki vannak kapcsolva; az alkalmazás beállításaiban kapcsolhatod be őket, és bármikor kikapcsolhatod ugyanott vagy a készülék beállításaiban."
+          }
+        ]
+      },
+      {
+        "h": "Előfizetés",
+        "blocks": [
+          {
+            "p": "A Hajóm Pro megvásárlását, megújítását és lemondását az App Store kezeli, az Apple adatvédelmi szabályzata szerint. Az alkalmazás csak azt olvassa ki, hogy van-e aktív előfizetés, melyik az (heti, havi vagy éves), és meddig érvényes."
+          }
+        ]
+      },
+      {
+        "h": "Hivatkozások és üzenetek",
+        "blocks": [
+          {
+            "p": "Az „Infó” képernyőn és a beállításokban található hivatkozások egy weboldalt, az App Store-t vagy az e-mail-alkalmazásodat nyitják meg. Az alkalmazás semmilyen adatot nem küld a naplódból."
+          },
+          {
+            "p": "Ha az alkalmazásból írsz a támogatásnak, az üzenet előre tartalmazza az alkalmazás verzióját, a készüléked modelljét és az iOS verzióját, ami segít a probléma megértésében. Küldés előtt látod ezeket a sorokat, és törölheted őket. Az üzeneted és a címed kizárólag a válaszadást szolgálja."
+          }
+        ]
+      },
+      {
+        "h": "Gyermekek",
+        "blocks": [
+          {
+            "p": "A Hajóm semmilyen adatot nem gyűjt, még gyermekektől sem."
+          }
+        ]
+      },
+      {
+        "h": "Módosítások",
+        "blocks": [
+          {
+            "p": "Ha ez a szabályzat megváltozik, az új verzió ezen az oldalon jelenik meg, a frissítés dátumával."
+          }
+        ]
+      },
+      {
+        "h": "Kapcsolat",
+        "blocks": [
+          {
+            "p": "Ha kérdésed van ezzel a szabályzattal kapcsolatban: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

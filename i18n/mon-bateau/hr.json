@@ -1,0 +1,165 @@
+{
+  "support": {
+    "subtitle": "Dnevnik održavanja vašeg broda: održavanje, popravci, radni sati motora, gorivo i dokumenti na jednom mjestu",
+    "contact": "Imate pitanje, ideju ili problem s aplikacijom? Pošaljite mi poruku:<br>{email}",
+    "faq": [
+      {
+        "q": "Odakle početi?",
+        "a": "Dodirnite „Dodaj svoj brod“ i unesite ime, vrstu i motor broda te broj sati prikazan na brojaču sati. Aplikacija zatim predlaže uobičajene podsjetnike za održavanje (zamjena ulja, anode, antivegetativni premaz, zimovanje…): zadržite one koji se odnose na vas; sve možete kasnije promijeniti. Aplikacija ima četiri kartice: „Na brodu“, „Održavanje“, „Gorivo“ i „Dokumenti“."
+      },
+      {
+        "q": "Kako zabilježiti održavanje ili popravak?",
+        "a": "Na kartici „Na brodu“ dodirnite „Održavanje obavljeno“ ili na kartici „Održavanje“ dodirnite „+“, a zatim „Zabilježi obavljen rad“. Unesite datum, radne sate motora i trošak, a zatim dodirnite „Spremi“. Sve što zabilježite pojavljuje se na kartici „Održavanje“, u odjeljku „Dnevnik“, s poljem za pretraživanje."
+      },
+      {
+        "q": "Kako napraviti podsjetnik?",
+        "a": "Na kartici „Održavanje“ dodirnite „+“, a zatim „Novo podsjetnik“. Podsjetnik može pratiti datum, radne sate motora ili oboje: u tom slučaju vrijedi rok koji prvi nastupi. Primjer: zamjena ulja svakih 12 mjeseci ili svakih 100 sati. Za zadatak koji se obavlja samo jednom izbrišite broj koji je već upisan u polju „Zatim svakih“ (i u polju „Zatim svake“ ako podsjetnik prati i radne sate motora)."
+      },
+      {
+        "q": "Što se događa kada dodirnete „Učinjeno“?",
+        "a": "Aplikacija traži da unesete datum, radne sate motora i trošak. Kada dodirnete „Spremi“, ona dodaje obavljeni rad u dnevnik i izračunava sljedeći rok na temelju tog datuma i tih sati. Podsjetnik koji se ne ponavlja nestaje s popisa; obavljeni rad ostaje u dnevniku."
+      },
+      {
+        "q": "Što znače „Zakašnjelo“ i „Uskoro“?",
+        "a": "„Zakašnjelo“: predviđeni datum je prošao ili je predviđeni broj sati premašen. „Uskoro“: rok je unutar sljedećih 30 dana ili je do njega ostalo malo radnih sati motora (10 % intervala, između 5 i 25 sati). Kartica „Na brodu“ prikazuje prvih pet zadataka; dodirnite „Cijelo održavanje“ da biste vidjeli ostale."
+      },
+      {
+        "q": "Kako ažurirati radne sate motora?",
+        "a": "Na kartici „Na brodu“ dodirnite „Radni sati motora“ i prepišite stanje brojača sati s upravljačkog mjesta. Održavanje ili točenje goriva zabilježeno s većim brojem sati također pomiče brojač naprijed, a podsjetnici vezani uz radne sate motora odmah se ažuriraju. Ako pogriješite, ponovno dodirnite „Radni sati motora“ i unesite ispravan broj, čak i ako je manji. Ako je brojač sati na brodu zamijenjen, ispravite i „Na brojaču sati“ u svojim podsjetnicima."
+      },
+      {
+        "q": "Jesu li predloženi intervali pouzdani?",
+        "a": "To su uobičajeni intervali, navedeni kao smjernice. Prednost imaju upute za vaš motor i brod, vaše osiguranje i lokalni propisi. Svaki interval možete promijeniti otvaranjem podsjetnika."
+      },
+      {
+        "q": "Kako se izračunava potrošnja goriva?",
+        "a": "Između dva puna spremnika kod kojih su zabilježeni radni sati motora: litre dodane nakon prvoga podijeljene s brojem proteklih sati. Djelomična točenja goriva između njih također se računaju. Zato su potrebna najmanje dva uzastopna točenja goriva označena s „Pun spremnik“, svako sa svojim radnim satima. Prikazani broj prosjek je svih vaših točenja goriva. Ako imate više motora, svako se točenje goriva računa za motor koji odaberete; ako ih sve napaja jedan spremnik, uvijek birajte isti motor. Količine su u litrama."
+      },
+      {
+        "q": "Zašto ne dobivam obavijesti?",
+        "a": "Obavijesti su dio pretplate Moj brod Pro. Provjerite je li u postavkama aplikacije uključena opcija „Obavijesti o rokovima“ i jesu li obavijesti aplikacije dopuštene u postavkama vašeg uređaja. Stižu u 9 sati ujutro: na dan svakog podsjetnika s datumom; 30 dana prije isteka dokumenta, 7 dana prije te na sam dan isteka. Za radne sate motora obavijest dobivate sljedećeg jutra nakon što se stanje brojača sati koje zabilježite približi roku, a zatim nakon što ga dosegne: aplikacija zna samo za sate koje unesete. Zadatak čiji je datum već prošao ne pokreće novu obavijest."
+      },
+      {
+        "q": "Što je Moj brod Pro?",
+        "a": "Besplatna verzija prati jedan brod: dnevnik održavanja i popravaka, radne sate motora, točenja goriva i podsjetnike unutar aplikacije. Moj brod Pro dodaje neograničen broj brodova, potrošnju goriva, prosječnu cijenu po litri i grafikon troškova po godinama, dokumente s datumom isteka, obavijesti i izvoz u CSV. To je pretplata koja se automatski obnavlja, tjedna, mjesečna ili godišnja; cijena svake opcije prikazana je u aplikaciji, u vašoj valuti."
+      },
+      {
+        "q": "Kako upravljati pretplatom, otkazati je ili vratiti?",
+        "a": "U aplikaciji otvorite postavke (zupčanik na kartici „Na brodu“), a zatim dodirnite „Promijeni paket ili prekini“. Možete koristiti i postavke svojeg Apple računa (Postavke > vaše ime > Pretplate). Da biste izbjegli obnovu, otkažite pretplatu najmanje 24 sata prije kraja tekućeg razdoblja; Moj brod Pro ostaje aktivan do tada. Na novom uređaju prijavljenom na isti Apple račun pretplata se obično prepoznaje kada otvorite aplikaciju. Ako se to ne dogodi, dodirnite „Vrati kupovine“ na zaslonu dobrodošlice ili, ako je vaš brod već dodan, u postavkama aplikacije."
+      },
+      {
+        "q": "Što se događa s mojim podacima ako prekinem pretplatu?",
+        "a": "Ništa se ne briše. Brodovi koje ste već dodali ostaju dostupni, sa svojim dnevnikom, točenjima goriva i podsjetnicima. I dalje možete otvarati, uređivati i brisati već spremljene dokumente; da biste dodali novi ili priložili datoteku, morate se ponovno pretplatiti. Statistika i izvoz također prestaju biti dostupni, a obavijesti prestaju kada sljedeći put otvorite aplikaciju."
+      },
+      {
+        "q": "Kako pohraniti dokumente broda?",
+        "a": "Uz pretplatu Moj brod Pro otvorite karticu „Dokumenti“ i dodirnite „+“ u gornjem desnom kutu. Priložite fotografiju ili PDF i unesite datum isteka ako ga dokument ima: osiguranje, dozvola za upravljanje brodicom, pregled… Aplikacija čuva vlastitu kopiju, ali sačuvajte izvornik: brisanjem aplikacije brišu se i dokumenti."
+      },
+      {
+        "q": "Kako pratiti više brodova?",
+        "a": "Uz pretplatu Moj brod Pro dodirnite ikonu u gornjem lijevom kutu kartice „Na brodu“, a zatim „Dodaj brod“. Isti izbornik omogućuje prebacivanje s jednog broda na drugi i uređivanje broda koji je prikazan."
+      },
+      {
+        "q": "Kako izvesti svoj dnevnik?",
+        "a": "Uz pretplatu Moj brod Pro otvorite postavke i odaberite „Izvoz dnevnika (CSV)“ ili „Izvoz točenja goriva (CSV)“. Datoteka se odnosi na prikazani brod. Otvara se u aplikaciji Numbers ili Excel, s uobičajenim razdjelnicima za regiju postavljenu na vašem uređaju, a možete je poslati ili spremiti u aplikaciju Datoteke."
+      },
+      {
+        "q": "Gdje su pohranjeni moji podaci i što ako promijenim uređaj?",
+        "a": "Sve je pohranjeno na vašem iPhoneu ili iPadu, bez računa. Nema sinkronizacije između uređaja. Vaši su podaci dio sigurnosne kopije vašeg uređaja (iCloud ili računalo): kada tu sigurnosnu kopiju vratite na novi uređaj, ponovno ćete ih imati. Brisanjem aplikacije brišu se i podaci."
+      }
+    ],
+    "privacy_summary": "Moj brod ne prikuplja nikakve podatke. Vaši brodovi, vaš dnevnik, točenja goriva i dokumenti ostaju na vašem iPhoneu ili iPadu."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Ukratko",
+        "blocks": [
+          {
+            "p": "Moj brod ne prikuplja nikakve podatke. Sve što zapišete u aplikaciji ostaje na vašem iPhoneu ili iPadu."
+          },
+          {
+            "ul": [
+              "Bez računa, bez reklama, bez praćenja: aplikacija nema alate za analitiku ni oglašavanje.",
+              "Aplikacija ne koristi vašu lokaciju i ništa iz vašeg dnevnika ne šalje poslužitelju. Kontaktira samo Appleov App Store, radi cijena i pretplate.",
+              "Pretplatu Moj brod Pro obrađuje Apple: aplikacija saznaje samo koji je paket aktivan i do kada, a nikada vaše podatke o plaćanju."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Vaši brodovi i vaš dnevnik",
+        "blocks": [
+          {
+            "p": "Podaci o vašim brodovima (ime, model, registracija, matična luka, motori), vaš dnevnik održavanja, točenja goriva, podsjetnici, troškovi i bilješke spremaju se u privatnu pohranu aplikacije na vašem uređaju. Ne prosljeđuju se nikome, čak ni razvojnom programeru."
+          },
+          {
+            "p": "Brisanjem broda brišu se njegov dnevnik, točenja goriva, podsjetnici i dokumenti. Brisanjem aplikacije brišu se svi vaši podaci. Oni mogu biti uključeni u iCloud ili lokalne sigurnosne kopije vašeg uređaja, kojima sami upravljate u Appleovim postavkama."
+          },
+          {
+            "p": "Izvozom se stvara CSV datoteka u trenutku kada je dijelite; vi birate kamo ćete je i kome poslati. Privremena kopija koja se čuva na uređaju briše se kada sljedeći put otvorite aplikaciju."
+          }
+        ]
+      },
+      {
+        "h": "Fotografije i dokumenti",
+        "blocks": [
+          {
+            "p": "Da biste priložili fotografiju ili PDF, odabirete ih u iOS biraču fotografija ili datoteka: aplikacija prima samo stavku koju ste odabrali i nema pristup ostalim vašim fotografijama ni datotekama. Njezinu kopiju čuva u svojoj privatnoj pohrani, a ta se kopija briše kada izbrišete dokument ili brod. Ako odaberete fotografiju ili datoteku, a zatim odustanete, njezina se kopija briše kada se obrazac zatvori ili najkasnije kada sljedeći put otvorite aplikaciju."
+          }
+        ]
+      },
+      {
+        "h": "Obavijesti",
+        "blocks": [
+          {
+            "p": "Obavijesti se zakazuju na uređaju, na temelju vaših podsjetnika i datuma isteka vaših dokumenata. Ne prolaze ni kroz kakav poslužitelj. Prema zadanim su postavkama isključene; uključujete ih u postavkama aplikacije, a možete ih isključiti u bilo kojem trenutku, ondje ili u postavkama uređaja."
+          }
+        ]
+      },
+      {
+        "h": "Pretplata",
+        "blocks": [
+          {
+            "p": "Kupnjom, obnavljanjem i otkazivanjem pretplate Moj brod Pro upravlja App Store, u skladu s Appleovim pravilima privatnosti. Aplikacija čita samo je li pretplata aktivna, koja je (tjedna, mjesečna ili godišnja) i do kada vrijedi."
+          }
+        ]
+      },
+      {
+        "h": "Poveznice i poruke",
+        "blocks": [
+          {
+            "p": "Poveznice na zaslonu „O aplikaciji“ i u postavkama otvaraju web-stranicu, App Store ili vašu aplikaciju za e-poštu. Aplikacija ne šalje nikakve informacije iz vašeg dnevnika."
+          },
+          {
+            "p": "Ako iz aplikacije pišete podršci, poruka se priprema s verzijom aplikacije, modelom vašeg uređaja i verzijom iOS-a kako bi se lakše razumio problem. Te retke vidite prije slanja i možete ih izbrisati. Vaša poruka i vaša adresa koriste se samo kako bi vam se odgovorilo."
+          }
+        ]
+      },
+      {
+        "h": "Djeca",
+        "blocks": [
+          {
+            "p": "Moj brod ne prikuplja nikakve podatke, pa ni od djece."
+          }
+        ]
+      },
+      {
+        "h": "Promjene",
+        "blocks": [
+          {
+            "p": "Ako se ova pravila privatnosti promijene, nova verzija bit će objavljena na ovoj stranici s datumom ažuriranja."
+          }
+        ]
+      },
+      {
+        "h": "Kontakt",
+        "blocks": [
+          {
+            "p": "Za sva pitanja o ovim pravilima privatnosti: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

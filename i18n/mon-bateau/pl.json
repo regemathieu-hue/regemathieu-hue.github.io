@@ -1,0 +1,165 @@
+{
+  "support": {
+    "subtitle": "Dziennik konserwacji Twojej łodzi: konserwacja, naprawy, motogodziny, paliwo i dokumenty w jednym miejscu",
+    "contact": "Masz pytanie, pomysł lub problem z aplikacją? Napisz do mnie:<br>{email}",
+    "faq": [
+      {
+        "q": "Od czego zacząć?",
+        "a": "Stuknij „Dodaj moją łódź” i podaj nazwę, typ i silnik łodzi oraz liczbę godzin widoczną na liczniku motogodzin. Aplikacja zaproponuje wtedy typowe przypomnienia o konserwacji (wymiana oleju, anody, farba przeciwporostowa, zimowanie…): zostaw te, które Cię dotyczą; wszystko możesz później zmienić. Aplikacja ma cztery karty: „Na pokładzie”, „Konserwacja”, „Paliwo” i „Dokumenty”."
+      },
+      {
+        "q": "Jak zanotować konserwację lub naprawę?",
+        "a": "Na karcie „Na pokładzie” stuknij „Wykonana konserwacja” albo na karcie „Konserwacja” stuknij „+”, a następnie „Zanotuj wykonane prace”. Wprowadź datę, motogodziny i koszt, a potem stuknij „Zapisz”. Wszystko, co zanotujesz, pojawi się na karcie „Konserwacja”, w części „Dziennik”, w której jest też pole wyszukiwania."
+      },
+      {
+        "q": "Jak utworzyć przypomnienie?",
+        "a": "Na karcie „Konserwacja” stuknij „+”, a następnie „Nowe przypomnienie”. Przypomnienie może zależeć od daty, od motogodzin lub od obu naraz: wtedy liczy się ten termin, który nadejdzie wcześniej. Przykład: wymiana oleju co 12 miesięcy lub co 100 motogodzin. W przypadku zadania jednorazowego usuń liczbę wpisaną już w polu „Potem co” (w obu miejscach, jeśli przypomnienie zależy też od motogodzin)."
+      },
+      {
+        "q": "Co się stanie, gdy stuknę „Wykonane”?",
+        "a": "Aplikacja poprosi o podanie daty, motogodzin i kosztu. Gdy stukniesz „Zapisz”, doda wykonaną pracę do dziennika i obliczy następny termin na podstawie tej daty i tych motogodzin. Przypomnienie, które się nie powtarza, zniknie z listy; praca pozostanie w dzienniku."
+      },
+      {
+        "q": "Co oznaczają „Opóźnione” i „Wkrótce”?",
+        "a": "„Opóźnione”: zaplanowana data minęła lub zaplanowana liczba motogodzin została przekroczona. „Wkrótce”: termin przypada w ciągu 30 dni albo pozostało do niego niewiele motogodzin (10% odstępu, od 5 do 25 godzin). Karta „Na pokładzie” pokazuje pięć pierwszych pozycji; stuknij „Cała konserwacja”, aby zobaczyć pozostałe."
+      },
+      {
+        "q": "Jak aktualizować licznik motogodzin?",
+        "a": "Na karcie „Na pokładzie” stuknij „Motogodziny” i przepisz wskazanie licznika motogodzin ze stanowiska sterowania. Konserwacja lub tankowanie zapisane z większą liczbą motogodzin również przesuwa licznik do przodu, a przypomnienia zależne od motogodzin są od razu aktualizowane. W razie pomyłki ponownie stuknij „Motogodziny” i wpisz poprawną wartość, nawet jeśli jest niższa. Jeśli licznik motogodzin na łodzi został wymieniony, popraw także pole „Na liczniku motogodzin” w przypomnieniach."
+      },
+      {
+        "q": "Czy proponowane odstępy między konserwacjami są wiarygodne?",
+        "a": "Są to typowe odstępy, podane orientacyjnie. Pierwszeństwo mają instrukcje obsługi silnika i łodzi, Twoje ubezpieczenie oraz lokalne przepisy. Każdy odstęp możesz zmienić, otwierając przypomnienie."
+      },
+      {
+        "q": "Jak obliczane jest zużycie paliwa?",
+        "a": "Między dwoma tankowaniami do pełna, przy których zapisano motogodziny: litry dolane od pierwszego z nich podzielone przez liczbę godzin, które upłynęły. Częściowe tankowania pomiędzy nimi są uwzględniane. Potrzebujesz więc co najmniej dwóch kolejnych tankowań oznaczonych jako „Do pełna”, każdego z zapisanymi motogodzinami. Wyświetlana wartość to średnia ze wszystkich Twoich tankowań. Przy kilku silnikach każde tankowanie liczy się dla wybranego silnika; jeśli jeden zbiornik zasila wszystkie silniki, wybieraj zawsze ten sam. Ilości podawane są w litrach."
+      },
+      {
+        "q": "Dlaczego nie otrzymuję powiadomień?",
+        "a": "Powiadomienia są częścią wersji Moja łódź Pro. Sprawdź, czy opcja „Powiadomienia o terminach” jest włączona w ustawieniach aplikacji oraz czy powiadomienia z aplikacji są dozwolone w ustawieniach urządzenia. Przychodzą o 9:00 rano: w dniu terminu każdego przypomnienia z datą; 30 dni przed wygaśnięciem dokumentu, 7 dni przed nim, a potem w samym dniu wygaśnięcia. W przypadku motogodzin otrzymasz powiadomienie następnego dnia rano, gdy zapisany przez Ciebie stan licznika zbliży się do terminu, a potem gdy go osiągnie: aplikacja zna tylko te godziny, które wpisujesz. Zadanie, którego data już minęła, nie wywołuje nowego powiadomienia."
+      },
+      {
+        "q": "Czym jest Moja łódź Pro?",
+        "a": "Bezpłatna wersja obejmuje jedną łódź: dziennik konserwacji i napraw, motogodziny, tankowania oraz przypomnienia w aplikacji. Wersja Moja łódź Pro dodaje nieograniczoną liczbę łodzi, zużycie paliwa, średnią cenę litra i wykres wydatków w poszczególnych latach, dokumenty z datą ważności, powiadomienia oraz eksport do pliku CSV. Jest to subskrypcja odnawiana automatycznie: tygodniowa, miesięczna lub roczna; cena każdej opcji jest podana w aplikacji, w Twojej walucie."
+      },
+      {
+        "q": "Jak zarządzać subskrypcją, anulować ją lub przywrócić?",
+        "a": "W aplikacji otwórz ustawienia (ikona koła zębatego na karcie „Na pokładzie”), a następnie stuknij „Zmień plan lub anuluj”. Możesz też skorzystać z ustawień swojego konta Apple (Ustawienia > Twoje imię i nazwisko > Subskrypcje). Aby uniknąć odnowienia, anuluj subskrypcję co najmniej 24 godziny przed końcem bieżącego okresu; do tego czasu wersja Moja łódź Pro pozostanie aktywna. Na nowym urządzeniu zalogowanym do tego samego konta Apple subskrypcja jest zwykle rozpoznawana po otwarciu aplikacji. Jeśli tak się nie stanie, stuknij „Przywróć zakupy” na ekranie powitalnym lub, jeśli Twoja łódź została już dodana, w ustawieniach aplikacji."
+      },
+      {
+        "q": "Co się stanie z moimi danymi, jeśli zakończę subskrypcję?",
+        "a": "Nic nie zostanie usunięte. Utworzone już łodzie pozostają dostępne wraz ze swoim dziennikiem, tankowaniami i przypomnieniami. Nadal możesz otwierać, edytować i usuwać zapisane już dokumenty; aby dodać nowy lub dołączyć plik, musisz ponownie wykupić subskrypcję. Statystyki i eksport również przestają działać, podobnie jak powiadomienia, gdy następnym razem otworzysz aplikację."
+      },
+      {
+        "q": "Jak przechowywać dokumenty łodzi?",
+        "a": "W wersji Moja łódź Pro otwórz kartę „Dokumenty” i stuknij „+” w prawym górnym rogu. Dołącz zdjęcie lub plik PDF i podaj datę ważności, jeśli dokument ją ma: ubezpieczenie, patent, przegląd… Aplikacja przechowuje własną kopię, ale zachowaj oryginał: usunięcie aplikacji powoduje również usunięcie dokumentów."
+      },
+      {
+        "q": "Jak zarządzać kilkoma łodziami?",
+        "a": "W wersji Moja łódź Pro stuknij ikonę w lewym górnym rogu karty „Na pokładzie”, a następnie „Dodaj łódź”. To samo menu pozwala przełączać się między łodziami i edytować tę, która jest wyświetlana."
+      },
+      {
+        "q": "Jak wyeksportować swój dziennik?",
+        "a": "W wersji Moja łódź Pro otwórz ustawienia i wybierz „Eksport dziennika (CSV)” lub „Eksport tankowań (CSV)”. Plik obejmuje wyświetlaną łódź. Otwiera się w aplikacji Numbers lub Excel, z separatorami typowymi dla regionu ustawionego na Twoim urządzeniu; możesz go wysłać lub zapisać w aplikacji Pliki."
+      },
+      {
+        "q": "Gdzie są przechowywane moje dane i co się stanie, jeśli zmienię urządzenie?",
+        "a": "Wszystko jest zapisywane na Twoim iPhonie lub iPadzie, bez konta. Dane nie są synchronizowane między urządzeniami. Są one częścią backupu Twojego urządzenia (w iCloud lub na komputerze): gdy odtworzysz ten backup na nowym urządzeniu, odzyskasz je. Usunięcie aplikacji powoduje ich usunięcie."
+      }
+    ],
+    "privacy_summary": "Moja łódź nie zbiera żadnych danych. Twoje łodzie, dziennik, tankowania i dokumenty pozostają na Twoim iPhonie lub iPadzie."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "W skrócie",
+        "blocks": [
+          {
+            "p": "Moja łódź nie zbiera żadnych danych. Wszystko, co zapiszesz w aplikacji, pozostaje na Twoim iPhonie lub iPadzie."
+          },
+          {
+            "ul": [
+              "Brak konta, brak reklam, brak śledzenia: aplikacja nie zawiera narzędzi analitycznych ani reklamowych.",
+              "Aplikacja nie korzysta z Twojej lokalizacji i nie wysyła na żaden serwer niczego z Twojego dziennika. Łączy się tylko z App Store firmy Apple, w celu pobrania cen i obsługi subskrypcji.",
+              "Subskrypcja Moja łódź Pro jest obsługiwana przez Apple: aplikacja dowiaduje się tylko, który plan jest aktywny i do kiedy, a nigdy nie poznaje Twoich danych płatniczych."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Twoje łodzie i Twój dziennik",
+        "blocks": [
+          {
+            "p": "Informacje o Twoich łodziach (nazwa, model, numer rejestracyjny, port macierzysty, silniki), Twój dziennik konserwacji, tankowania, przypomnienia, koszty i notatki są zapisywane w prywatnej pamięci aplikacji na Twoim urządzeniu. Nie są przekazywane nikomu, nawet deweloperowi."
+          },
+          {
+            "p": "Usunięcie łodzi powoduje usunięcie jej dziennika, tankowań, przypomnień i dokumentów. Usunięcie aplikacji powoduje usunięcie wszystkich Twoich danych. Dane mogą być uwzględnione w backupach Twojego urządzenia (w iCloud lub lokalnych), którymi zarządzasz samodzielnie w ustawieniach Apple."
+          },
+          {
+            "p": "Eksport tworzy plik CSV w chwili, gdy go udostępniasz; to Ty wybierasz, gdzie i komu go wysłać. Kopia tymczasowa przechowywana na urządzeniu jest usuwana przy następnym otwarciu aplikacji."
+          }
+        ]
+      },
+      {
+        "h": "Zdjęcia i dokumenty",
+        "blocks": [
+          {
+            "p": "Aby dołączyć zdjęcie lub plik PDF, wybierasz je w oknie wyboru zdjęć lub plików systemu iOS: aplikacja otrzymuje tylko wybrany element i nie ma dostępu do pozostałych zdjęć ani plików. Przechowuje jego kopię w swojej prywatnej pamięci; kopia jest usuwana, gdy usuniesz dokument lub łódź. Jeśli wybierzesz zdjęcie lub plik, a następnie anulujesz, jego kopia zostanie usunięta przy zamknięciu formularza albo najpóźniej przy następnym otwarciu aplikacji."
+          }
+        ]
+      },
+      {
+        "h": "Powiadomienia",
+        "blocks": [
+          {
+            "p": "Powiadomienia są planowane na urządzeniu na podstawie Twoich przypomnień i dat ważności dokumentów. Nie przechodzą przez żaden serwer. Domyślnie są wyłączone; włączasz je w ustawieniach aplikacji i możesz je wyłączyć w dowolnym momencie, w tym samym miejscu lub w ustawieniach urządzenia."
+          }
+        ]
+      },
+      {
+        "h": "Subskrypcja",
+        "blocks": [
+          {
+            "p": "Zakup, odnawianie i anulowanie subskrypcji Moja łódź Pro obsługuje App Store zgodnie z polityką prywatności Apple. Aplikacja odczytuje tylko informację o tym, czy subskrypcja jest aktywna, która to subskrypcja (tygodniowa, miesięczna czy roczna) i do kiedy."
+          }
+        ]
+      },
+      {
+        "h": "Linki i wiadomości",
+        "blocks": [
+          {
+            "p": "Linki na ekranie „O aplikacji” i w ustawieniach otwierają stronę internetową, App Store lub Twoją aplikację pocztową. Aplikacja nie wysyła żadnych informacji z Twojego dziennika."
+          },
+          {
+            "p": "Jeśli napiszesz do pomocy technicznej z poziomu aplikacji, przygotowana wiadomość będzie zawierać wersję aplikacji, model urządzenia i wersję systemu iOS, aby ułatwić zrozumienie problemu. Widzisz te wiersze przed wysłaniem i możesz je usunąć. Twoja wiadomość i Twój adres służą wyłącznie do udzielenia Ci odpowiedzi."
+          }
+        ]
+      },
+      {
+        "h": "Dzieci",
+        "blocks": [
+          {
+            "p": "Moja łódź nie zbiera żadnych danych, również od dzieci."
+          }
+        ]
+      },
+      {
+        "h": "Zmiany",
+        "blocks": [
+          {
+            "p": "Jeśli ta polityka zostanie zmieniona, nowa wersja zostanie opublikowana na tej stronie z datą aktualizacji."
+          }
+        ]
+      },
+      {
+        "h": "Kontakt",
+        "blocks": [
+          {
+            "p": "W przypadku jakichkolwiek pytań dotyczących tej polityki: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

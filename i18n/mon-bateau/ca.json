@@ -1,0 +1,165 @@
+{
+  "support": {
+    "subtitle": "El diari de manteniment del vostre vaixell: manteniment, reparacions, hores de motor, combustible i documents en un mateix lloc",
+    "contact": "Una pregunta, una idea o un problema amb l'aplicació? Escriviu-me:<br>{email}",
+    "faq": [
+      {
+        "q": "Per on començo?",
+        "a": "Toqueu «Afegir el meu vaixell» i indiqueu-ne el nom, el tipus i el motor, amb les hores que mostra el comptador d'hores. L'aplicació proposa llavors recordatoris de manteniment habituals (canvi d'oli, ànodes, antiincrustant, hivernada…): conserveu els que s'apliquin al vostre cas; després ho podreu canviar tot. L'aplicació té quatre pestanyes: «A bord», «Manteniment», «Combustible» i «Documents»."
+      },
+      {
+        "q": "Com puc registrar un manteniment o una reparació?",
+        "a": "A la pestanya «A bord», toqueu «Manteniment fet», o bé, a «Manteniment», toqueu «+» i després «Registre un treball fet». Indiqueu la data, les hores de motor i el cost, i després toqueu «Guardar». Tot el que registreu apareix a «Manteniment», a l'apartat «Diari», amb un camp de cerca."
+      },
+      {
+        "q": "Com es crea un recordatori?",
+        "a": "A «Manteniment», toqueu «+» i després «Recordatori nou». Un recordatori pot dependre d'una data, de les hores de motor o de totes dues coses: en aquest darrer cas, compta el que arribi primer. Exemple: un canvi d'oli cada 12 mesos o cada 100 hores. Per a una tasca que només s'ha de fer una vegada, esborreu el nombre que ja apareix a «Després cada» (i a «Després totes les», si el recordatori també depèn de les hores de motor)."
+      },
+      {
+        "q": "Què passa quan toco «Fet»?",
+        "a": "L'aplicació us demana la data, les hores de motor i el cost. Quan toqueu «Guardar», afegeix el treball al diari i calcula el venciment següent a partir d'aquell dia i d'aquelles hores. Un recordatori que no es repeteix desapareix de la llista; el treball es conserva al diari."
+      },
+      {
+        "q": "Què volen dir «Pendent» i «Aviat»?",
+        "a": "«Pendent»: la data o les hores previstes ja han passat. «Aviat»: la tasca venç en els 30 dies següents, o bé falten poques hores de motor perquè venci (el 10% de l'interval, entre 5 i 25 hores). La pestanya «A bord» mostra les cinc primeres tasques; toqueu «Tot el manteniment» per veure les altres."
+      },
+      {
+        "q": "Com puc actualitzar les hores de motor?",
+        "a": "A la pestanya «A bord», toqueu «Hores de motor» i copieu el valor del comptador d'hores del quadre de comandament. Un manteniment o un repostatge registrat amb més hores també fa avançar el comptador, i els recordatoris per hores de motor s'actualitzen immediatament. Si us heu equivocat, torneu a tocar «Hores de motor» i introduïu el nombre correcte, encara que sigui més baix. Si s'ha substituït el comptador d'hores del vaixell, corregiu també «Al comptador d'hores» als vostres recordatoris."
+      },
+      {
+        "q": "Els intervals proposats són fiables?",
+        "a": "Són intervals habituals, donats a títol orientatiu. El manual del vostre motor i el del vostre vaixell, la vostra assegurança i la normativa local tenen prioritat. Podeu modificar cada interval obrint el recordatori."
+      },
+      {
+        "q": "Com es calcula el consum de combustible?",
+        "a": "Entre dos repostatges amb el dipòsit ple i les hores de motor registrades: els litres afegits des del primer, dividits per les hores transcorregudes. Els repostatges parcials fets entremig també es compten. Per tant, calen almenys dos repostatges consecutius marcats com a «Dipòsit ple», cadascun amb les seves hores. La xifra que es mostra és la mitjana de tots els vostres repostatges. Amb diversos motors, cada repostatge compta per al motor que trieu; si un sol dipòsit els alimenta tots, trieu sempre el mateix motor. Les quantitats són en litres."
+      },
+      {
+        "q": "Per què no rebo notificacions?",
+        "a": "Les notificacions formen part d'El meu vaixell Pro. Comproveu que l'opció «Alertes de venciment» estigui activada a la configuració de l'aplicació i que les notificacions de l'aplicació estiguin permeses a la configuració del dispositiu. Arriben a les 9 del matí: el dia de cada recordatori amb data; 30 dies abans que caduqui un document, 7 dies abans i, finalment, el mateix dia. Pel que fa a les hores de motor, rebeu un avís l'endemà al matí quan el comptador que registreu s'acosta a les hores previstes, i un altre quan hi arriba: l'aplicació només coneix les hores que introduïu. Una tasca amb la data ja passada no genera cap notificació nova."
+      },
+      {
+        "q": "Què és El meu vaixell Pro?",
+        "a": "La versió gratuïta permet gestionar un sol vaixell: diari de manteniment i reparacions, hores de motor, repostatges i recordatoris dins de l'aplicació. El meu vaixell Pro afegeix vaixells sense límit, el consum de combustible, el preu mitjà per litre i un gràfic de despeses per any, els documents amb la data de caducitat, les notificacions i l'exportació en CSV. És una subscripció de renovació automàtica, setmanal, mensual o anual; el preu de cada opció es mostra a l'aplicació, en la vostra moneda."
+      },
+      {
+        "q": "Com puc gestionar, cancel·lar o restaurar la subscripció?",
+        "a": "A l'aplicació, obriu la configuració (la roda dentada de la pestanya «A bord») i toqueu «Canviar de fórmula o cancel·lar». També podeu fer-ho des de la configuració del vostre compte d'Apple (Configuració > el vostre nom > Subscripcions). Per evitar la renovació, cancel·leu la subscripció almenys 24 hores abans del final del període en curs; El meu vaixell Pro continuarà actiu fins aleshores. En un dispositiu nou que tingui la sessió iniciada amb el mateix compte d'Apple, la subscripció normalment es reconeix quan obriu l'aplicació. Si no és així, toqueu «Restaura les meves compres» a la pantalla de benvinguda o, si ja heu afegit el vaixell, a la configuració de l'aplicació."
+      },
+      {
+        "q": "Què passa amb les meves dades si deixo la subscripció?",
+        "a": "No s'esborra res. Els vaixells que ja heu creat continuen disponibles, amb el diari, els repostatges i els recordatoris. Encara podeu obrir, modificar i eliminar els documents que ja heu desat; per afegir-ne un o adjuntar un fitxer, cal que us torneu a subscriure. Les estadístiques i l'exportació també deixen de funcionar, igual que les notificacions la pròxima vegada que obriu l'aplicació."
+      },
+      {
+        "q": "Com puc guardar els documents del vaixell?",
+        "a": "Amb El meu vaixell Pro, obriu «Documents» i toqueu «+», a dalt a la dreta. Adjunteu una foto o un PDF, i indiqueu una data de caducitat si el document en té: assegurança, titulació nàutica, inspecció… L'aplicació en guarda una còpia pròpia, però conserveu l'original: si elimineu l'aplicació, també s'esborren els documents."
+      },
+      {
+        "q": "Com puc gestionar més d'un vaixell?",
+        "a": "Amb El meu vaixell Pro, toqueu la icona de dalt a l'esquerra de la pestanya «A bord» i després «Afegir una embarcació». El mateix menú permet canviar d'un vaixell a un altre i modificar el que es mostra."
+      },
+      {
+        "q": "Com puc exportar el meu diari?",
+        "a": "Amb El meu vaixell Pro, obriu la configuració i trieu «Exportar el registre (CSV)» o «Exportar els repostatges (CSV)». El fitxer correspon al vaixell que es mostra. S'obre amb el Numbers o l'Excel, amb els separadors habituals de la regió definida al vostre dispositiu, i podeu enviar-lo o desar-lo a l'aplicació Arxius."
+      },
+      {
+        "q": "On s'emmagatzemen les meves dades, i què passa si canvio de dispositiu?",
+        "a": "Tot es desa al vostre iPhone o iPad, sense cap compte. No hi ha sincronització entre dispositius. Les vostres dades formen part de la còpia de seguretat del dispositiu (iCloud o ordinador): quan restaureu aquesta còpia al dispositiu nou, les recupereu. Si elimineu l'aplicació, s'esborren."
+      }
+    ],
+    "privacy_summary": "El meu vaixell no recull cap dada. Els vostres vaixells, el vostre diari, els vostres repostatges i els vostres documents es queden al vostre iPhone o iPad."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "En resum",
+        "blocks": [
+          {
+            "p": "El meu vaixell no recull cap dada. El que registreu a l'aplicació es queda al vostre iPhone o iPad."
+          },
+          {
+            "ul": [
+              "Cap compte, cap publicitat, cap seguiment: l'aplicació no conté cap eina d'anàlisi ni de publicitat.",
+              "L'aplicació no utilitza la vostra ubicació i no envia res del vostre diari a cap servidor. Només es connecta a l'App Store d'Apple, per als preus i la subscripció.",
+              "La subscripció a El meu vaixell Pro la gestiona Apple: l'aplicació només sap quina opció està activa i fins quan, i no coneix mai les vostres dades de pagament."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Els vostres vaixells i el vostre diari",
+        "blocks": [
+          {
+            "p": "La informació dels vostres vaixells (nom, model, matrícula, port base, motors), el diari de manteniment, els repostatges, els recordatoris, els costos i les notes es desen a l'emmagatzematge privat de l'aplicació, al vostre dispositiu. No es transmeten a ningú, ni tan sols al desenvolupador."
+          },
+          {
+            "p": "Si elimineu un vaixell, s'esborren el seu diari, els repostatges, els recordatoris i els documents. Si elimineu l'aplicació, s'esborren totes les vostres dades. Aquestes dades poden estar incloses en les còpies de seguretat del dispositiu, a l'iCloud o locals, que gestioneu vós a la configuració d'Apple."
+          },
+          {
+            "p": "L'exportació crea un fitxer CSV en el moment en què el compartiu; vós trieu on l'envieu i a qui. La còpia temporal que es guarda al dispositiu s'esborra la pròxima vegada que obriu l'aplicació."
+          }
+        ]
+      },
+      {
+        "h": "Fotos i documents",
+        "blocks": [
+          {
+            "p": "Per adjuntar una foto o un PDF, l'heu de triar al selector de fotos o de fitxers de l'iOS: l'aplicació només rep l'element que heu triat i no té accés a la resta de les vostres fotos o fitxers. En guarda una còpia al seu emmagatzematge privat, que s'esborra quan elimineu el document o el vaixell. Si trieu una foto o un fitxer i després cancel·leu, la còpia s'esborra quan es tanca el formulari o, com a molt tard, la pròxima vegada que obriu l'aplicació."
+          }
+        ]
+      },
+      {
+        "h": "Notificacions",
+        "blocks": [
+          {
+            "p": "Les notificacions es programen al dispositiu, a partir dels vostres recordatoris i de les dates de caducitat dels vostres documents. No passen per cap servidor. Estan desactivades per defecte; les activeu vós a la configuració de l'aplicació i les podeu desactivar en qualsevol moment, allà mateix o a la configuració del dispositiu."
+          }
+        ]
+      },
+      {
+        "h": "Subscripció",
+        "blocks": [
+          {
+            "p": "La compra, la renovació i la cancel·lació d'El meu vaixell Pro les gestiona l'App Store, segons la política de privacitat d'Apple. L'aplicació només llegeix si hi ha una subscripció activa, quina és (setmanal, mensual o anual) i fins quan."
+          }
+        ]
+      },
+      {
+        "h": "Enllaços i missatges",
+        "blocks": [
+          {
+            "p": "Els enllaços de la pantalla «Quant a» i de la configuració obren una pàgina web, l'App Store o la vostra aplicació de correu electrònic. L'aplicació no envia cap informació del vostre diari."
+          },
+          {
+            "p": "Si escriviu a l'assistència des de l'aplicació, el missatge es prepara amb la versió de l'aplicació, el model del vostre dispositiu i la versió de l'iOS, per ajudar a entendre el problema. Veieu aquestes línies abans d'enviar el missatge i les podeu esborrar. El vostre missatge i la vostra adreça només s'utilitzen per respondre-us."
+          }
+        ]
+      },
+      {
+        "h": "Infants",
+        "blocks": [
+          {
+            "p": "El meu vaixell no recull cap dada, tampoc dels infants."
+          }
+        ]
+      },
+      {
+        "h": "Canvis",
+        "blocks": [
+          {
+            "p": "Si aquesta política canvia, la nova versió es publicarà en aquesta pàgina amb la data d'actualització."
+          }
+        ]
+      },
+      {
+        "h": "Contacte",
+        "blocks": [
+          {
+            "p": "Per a qualsevol pregunta sobre aquesta política: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

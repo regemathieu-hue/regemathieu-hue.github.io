@@ -1,0 +1,165 @@
+{
+  "support": {
+    "subtitle": "Das Wartungsprotokoll Ihres Boots: Wartung, Reparaturen, Motorstunden, Kraftstoff und Dokumente an einem Ort",
+    "contact": "Eine Frage, eine Idee oder ein Problem mit der App? Schreiben Sie mir:<br>{email}",
+    "faq": [
+      {
+        "q": "Wo fange ich an?",
+        "a": "Tippen Sie auf „Meinen Boot hinzufügen“ und geben Sie Name, Typ und Motor Ihres Boots ein, dazu die am Betriebsstundenzähler angezeigten Stunden. Die App schlägt dann gängige Wartungserinnerungen vor (Ölwechsel, Anoden, Antifouling, Einwinterung usw.): Behalten Sie diejenigen, die für Sie zutreffen; Sie können später alles ändern. Die App hat vier Tabs: „An Bord“, „Wartung“, „Kraftstoff“ und „Dokumente“."
+      },
+      {
+        "q": "Wie dokumentiere ich eine Wartung oder Reparatur?",
+        "a": "Tippen Sie im Tab „An Bord“ auf „Wartung durchgeführt“ oder im Tab „Wartung“ auf „+“ und dann auf „Arbeit erledigt notieren“. Geben Sie das Datum, die Motorstunden und die Kosten ein und tippen Sie anschließend auf „Speichern“. Alles, was Sie erfassen, erscheint im Tab „Wartung“ unter „Protokoll“, mit einem Suchfeld."
+      },
+      {
+        "q": "Wie erstelle ich eine Erinnerung?",
+        "a": "Tippen Sie im Tab „Wartung“ auf „+“ und dann auf „Neuer Erinnerung“. Eine Erinnerung kann sich nach einem Datum, nach den Motorstunden oder nach beidem richten: Im letzten Fall zählt, was zuerst eintritt. Beispiel: ein Ölwechsel alle 12 Monate oder alle 100 Stunden. Bei einer einmaligen Aufgabe löschen Sie die bereits eingetragene Zahl unter „Dann alle“ (an beiden Stellen, falls sich die Erinnerung auch nach den Motorstunden richtet)."
+      },
+      {
+        "q": "Was passiert, wenn ich auf „Erledigt“ tippe?",
+        "a": "Die App fragt nach dem Datum, den Motorstunden und den Kosten. Wenn Sie auf „Speichern“ tippen, fügt sie die Arbeit dem Protokoll hinzu und berechnet die nächste Fälligkeit ausgehend von diesem Tag und diesen Stunden. Eine Erinnerung, die sich nicht wiederholt, verschwindet aus der Liste; die Arbeit bleibt im Protokoll."
+      },
+      {
+        "q": "Was bedeuten „Überfällig“ und „Bald“?",
+        "a": "„Überfällig“: Das geplante Datum oder die geplanten Stunden sind überschritten. „Bald“: Die Aufgabe ist innerhalb der nächsten 30 Tage fällig, oder bis zur Fälligkeit bleiben nur noch wenige Motorstunden (10 % des Intervalls, zwischen 5 und 25 Stunden). Der Tab „An Bord“ zeigt die ersten fünf Aufgaben an; tippen Sie auf „Alle Wartung“, um die anderen zu sehen."
+      },
+      {
+        "q": "Wie aktualisiere ich die Motorstunden?",
+        "a": "Tippen Sie im Tab „An Bord“ auf „Motorstunden“ und übertragen Sie den Stand des Betriebsstundenzählers am Steuerstand. Auch eine Wartung oder eine Tankfüllung, die mit höheren Stunden erfasst wird, stellt den Zähler vor, und die Erinnerungen nach Motorstunden werden sofort neu berechnet. Bei einem Fehler tippen Sie erneut auf „Motorstunden“ und geben die richtige Zahl ein, auch wenn sie niedriger ist. Wenn der Betriebsstundenzähler des Boots ausgetauscht wurde, korrigieren Sie auch „Am Betriebsstundenzähler“ in Ihren Erinnerungen."
+      },
+      {
+        "q": "Sind die vorgeschlagenen Intervalle zuverlässig?",
+        "a": "Es sind typische Intervalle, die nur als Anhaltspunkt dienen. Die Handbücher Ihres Motors und Ihres Boots, Ihre Versicherung und die vor Ort geltenden Vorschriften haben Vorrang. Sie können jedes Intervall ändern, indem Sie die Erinnerung öffnen."
+      },
+      {
+        "q": "Wie wird der Verbrauch berechnet?",
+        "a": "Zwischen zwei vollen Tankfüllungen, bei denen die Motorstunden erfasst sind: die seit der ersten hinzugekommenen Liter, geteilt durch die vergangenen Stunden. Teilfüllungen dazwischen werden mitgezählt. Sie benötigen daher mindestens zwei aufeinanderfolgende Tankfüllungen, die als „vollgetankt“ markiert sind, jeweils mit ihren Motorstunden. Der angezeigte Wert ist der Durchschnitt über alle Ihre Tankfüllungen. Bei mehreren Motoren zählt jede Tankfüllung für den Motor, den Sie auswählen; wenn ein einziger Tank alle versorgt, wählen Sie immer denselben Motor aus. Die Mengen sind in Litern angegeben."
+      },
+      {
+        "q": "Warum erhalte ich keine Mitteilungen?",
+        "a": "Mitteilungen gehören zu Mein Boot Pro. Prüfen Sie, ob „Fälligkeitsbenachrichtigungen“ in den Einstellungen der App aktiviert ist und ob die Mitteilungen der App in den Einstellungen Ihres Geräts erlaubt sind. Sie kommen um 9 Uhr: am Tag jeder Erinnerung mit Datum; 30 Tage vor Ablauf eines Dokuments, 7 Tage davor und dann am Ablauftag selbst. Bei Motorstunden werden Sie am folgenden Morgen benachrichtigt, wenn sich der von Ihnen erfasste Zählerstand der Fälligkeit nähert, und dann, wenn er sie erreicht: Die App kennt nur die Stunden, die Sie eingeben. Eine Aufgabe, deren Datum bereits verstrichen ist, löst keine neue Mitteilung aus."
+      },
+      {
+        "q": "Was ist Mein Boot Pro?",
+        "a": "Mit der kostenlosen Version verwalten Sie ein Boot: Wartungs- und Reparaturprotokoll, Motorstunden, Tankfüllungen und Erinnerungen innerhalb der App. Mein Boot Pro bietet zusätzlich unbegrenzt viele Boote, den Kraftstoffverbrauch, den Durchschnittspreis pro Liter und ein Diagramm der Ausgaben nach Jahr, Dokumente mit ihrem Ablaufdatum, Mitteilungen und den CSV-Export. Es ist ein Abonnement mit automatischer Verlängerung, wöchentlich, monatlich oder jährlich; der Preis jeder Option wird in der App in Ihrer Währung angezeigt."
+      },
+      {
+        "q": "Wie kann ich mein Abonnement verwalten, kündigen oder wiederherstellen?",
+        "a": "Öffnen Sie in der App die Einstellungen (das Zahnrad im Tab „An Bord“) und tippen Sie dann auf „Plan wechseln oder kündigen“. Sie können auch die Einstellungen Ihres Apple Accounts verwenden (Einstellungen > Ihr Name > Abonnements). Um eine Verlängerung zu vermeiden, kündigen Sie mindestens 24 Stunden vor Ende des laufenden Zeitraums; Mein Boot Pro bleibt bis zum Ende dieses Zeitraums aktiv. Auf einem neuen Gerät, auf dem Sie mit demselben Apple Account angemeldet sind, wird das Abonnement normalerweise beim Öffnen der App erkannt. Falls nicht, tippen Sie auf „Käufe wiederherstellen“, und zwar auf dem Willkommensbildschirm oder, falls Ihr Boot bereits hinzugefügt wurde, in den Einstellungen der App."
+      },
+      {
+        "q": "Was geschieht mit meinen Daten, wenn ich das Abonnement beende?",
+        "a": "Es wird nichts gelöscht. Die Boote, die Sie bereits angelegt haben, bleiben verfügbar, mit ihrem Protokoll, ihren Tankfüllungen und ihren Erinnerungen. Sie können die bereits gespeicherten Dokumente weiterhin öffnen, bearbeiten und löschen; um eines hinzuzufügen oder eine Datei anzuhängen, müssen Sie das Abonnement erneut abschließen. Auch Statistiken und Export stehen dann nicht mehr zur Verfügung, und die Mitteilungen werden eingestellt, sobald Sie die App das nächste Mal öffnen."
+      },
+      {
+        "q": "Wie speichere ich die Dokumente des Boots?",
+        "a": "Öffnen Sie mit Mein Boot Pro den Tab „Dokumente“ und tippen Sie oben rechts auf „+“. Hängen Sie ein Foto oder ein PDF an und geben Sie ein Ablaufdatum ein, falls das Dokument eines hat: Versicherung, Bootsführerschein, Inspektion usw. Die App behält ihre eigene Kopie, aber bewahren Sie das Original auf: Wenn Sie die App löschen, werden auch die Dokumente gelöscht."
+      },
+      {
+        "q": "Wie verwalte ich mehrere Boote?",
+        "a": "Tippen Sie mit Mein Boot Pro auf das Symbol oben links im Tab „An Bord“ und dann auf „Boot hinzufügen“. Über dasselbe Menü können Sie von einem Boot zum anderen wechseln und das angezeigte Boot bearbeiten."
+      },
+      {
+        "q": "Wie exportiere ich mein Protokoll?",
+        "a": "Öffnen Sie mit Mein Boot Pro die Einstellungen und wählen Sie „Protokoll exportieren (CSV)“ oder „Tanken exportieren (CSV)“. Die Datei enthält die Daten des angezeigten Boots. Sie lässt sich in Numbers oder Excel öffnen, mit den üblichen Trennzeichen der auf Ihrem Gerät eingestellten Region, und Sie können sie senden oder in der App „Dateien“ sichern."
+      },
+      {
+        "q": "Wo werden meine Daten gespeichert, und was passiert, wenn ich mein Gerät wechsle?",
+        "a": "Alles wird auf Ihrem iPhone oder iPad gespeichert, ohne Konto. Es gibt keine Synchronisierung zwischen Geräten. Ihre Daten sind Teil des Backups Ihres Geräts (iCloud oder Computer): Wenn Sie dieses Backup auf dem neuen Gerät wiederherstellen, erhalten Sie sie zurück. Wenn Sie die App löschen, werden Ihre Daten gelöscht."
+      }
+    ],
+    "privacy_summary": "Mein Boot sammelt keine Daten. Ihre Boote, Ihr Protokoll, Ihre Tankfüllungen und Ihre Dokumente bleiben auf Ihrem iPhone oder iPad."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Kurz gesagt",
+        "blocks": [
+          {
+            "p": "Mein Boot sammelt keine Daten. Alles, was Sie in der App erfassen, bleibt auf Ihrem iPhone oder iPad."
+          },
+          {
+            "ul": [
+              "Kein Konto, keine Werbung, kein Tracking: Die App enthält weder Analyse- noch Werbetools.",
+              "Die App verwendet Ihren Standort nicht und sendet nichts aus Ihrem Protokoll an einen Server. Sie kontaktiert nur den App Store von Apple, für die Preise und das Abonnement.",
+              "Das Abonnement Mein Boot Pro wird von Apple abgewickelt: Die App erfährt nur, welcher Plan aktiv ist und bis wann, niemals Ihre Zahlungsdaten."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Ihre Boote und Ihr Protokoll",
+        "blocks": [
+          {
+            "p": "Die Angaben zu Ihren Booten (Name, Modell, Registrierung, Heimathafen, Motoren), Ihr Wartungsprotokoll, Ihre Tankfüllungen, Ihre Erinnerungen, Ihre Kosten und Ihre Notizen werden im privaten Speicher der App auf Ihrem Gerät gespeichert. Sie werden an niemanden weitergegeben, nicht einmal an den Entwickler."
+          },
+          {
+            "p": "Wenn Sie ein Boot löschen, werden auch sein Protokoll, seine Tankfüllungen, seine Erinnerungen und seine Dokumente gelöscht. Wenn Sie die App löschen, werden alle Ihre Daten gelöscht. Ihre Daten können in den iCloud-Backups oder lokalen Backups Ihres Geräts enthalten sein, die Sie selbst in den Einstellungen von Apple verwalten."
+          },
+          {
+            "p": "Beim Export wird eine CSV-Datei in dem Moment erstellt, in dem Sie sie teilen; Sie entscheiden, wohin und an wen sie gesendet wird. Die temporäre Kopie, die auf dem Gerät verbleibt, wird beim nächsten Öffnen der App gelöscht."
+          }
+        ]
+      },
+      {
+        "h": "Fotos und Dokumente",
+        "blocks": [
+          {
+            "p": "Um ein Foto oder ein PDF anzuhängen, wählen Sie es in der Foto- oder Dateiauswahl von iOS aus: Die App erhält nur das ausgewählte Element und hat keinen Zugriff auf Ihre übrigen Fotos oder Dateien. Sie behält eine Kopie in ihrem privaten Speicher, die gelöscht wird, wenn Sie das Dokument oder das Boot löschen. Wenn Sie ein Foto oder eine Datei auswählen und dann abbrechen, wird die Kopie beim Schließen des Formulars oder spätestens beim nächsten Öffnen der App gelöscht."
+          }
+        ]
+      },
+      {
+        "h": "Mitteilungen",
+        "blocks": [
+          {
+            "p": "Mitteilungen werden auf dem Gerät geplant, anhand Ihrer Erinnerungen und der Ablaufdaten Ihrer Dokumente. Sie laufen über keinen Server. Sie sind standardmäßig deaktiviert; Sie aktivieren sie in den Einstellungen der App und können sie jederzeit dort oder in den Einstellungen des Geräts deaktivieren."
+          }
+        ]
+      },
+      {
+        "h": "Abonnement",
+        "blocks": [
+          {
+            "p": "Der Kauf, die Verlängerung und die Kündigung von Mein Boot Pro werden vom App Store gemäß der Datenschutzrichtlinie von Apple abgewickelt. Die App liest nur aus, ob ein Abonnement aktiv ist, welches (wöchentlich, monatlich oder jährlich) und bis wann."
+          }
+        ]
+      },
+      {
+        "h": "Links und Nachrichten",
+        "blocks": [
+          {
+            "p": "Die Links auf dem Bildschirm „Info“ und in den Einstellungen öffnen eine Webseite, den App Store oder Ihre E-Mail-App. Die App sendet keine Informationen aus Ihrem Protokoll."
+          },
+          {
+            "p": "Wenn Sie von der App aus an den Support schreiben, wird die Nachricht bereits mit der App-Version, Ihrem Gerätemodell und der iOS-Version vorbereitet, um das Problem besser verstehen zu können. Sie sehen diese Zeilen vor dem Versand und können sie löschen. Ihre Nachricht und Ihre Adresse werden ausschließlich dazu verwendet, Ihnen zu antworten."
+          }
+        ]
+      },
+      {
+        "h": "Kinder",
+        "blocks": [
+          {
+            "p": "Mein Boot sammelt keine Daten, auch nicht von Kindern."
+          }
+        ]
+      },
+      {
+        "h": "Änderungen",
+        "blocks": [
+          {
+            "p": "Wenn sich diese Richtlinie ändert, wird die neue Version auf dieser Seite mit dem Aktualisierungsdatum veröffentlicht."
+          }
+        ]
+      },
+      {
+        "h": "Kontakt",
+        "blocks": [
+          {
+            "p": "Für Fragen zu dieser Richtlinie: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

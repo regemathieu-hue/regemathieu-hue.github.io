@@ -1,0 +1,165 @@
+{
+  "support": {
+    "subtitle": "Nhật ký bảo trì thuyền của bạn: bảo trì, sửa chữa, giờ máy, nhiên liệu và tài liệu ở cùng một nơi",
+    "contact": "Bạn có câu hỏi, ý tưởng hay gặp vấn đề với ứng dụng? Hãy viết cho tôi:<br>{email}",
+    "faq": [
+      {
+        "q": "Bắt đầu từ đâu?",
+        "a": "Chạm vào “Thêm chiếc thuyền của tôi” và nhập tên, loại và động cơ của thuyền, cùng số giờ hiển thị trên đồng hồ giờ máy. Sau đó, ứng dụng sẽ đề xuất các lời nhắc bảo trì phổ biến (thay dầu, anode chống ăn mòn, sơn chống hà, chuẩn bị qua đông…): giữ lại những mục phù hợp với bạn; sau này bạn có thể chỉnh sửa mọi thứ. Ứng dụng có bốn tab: “Trên tàu”, “Bảo trì”, “Xăng dầu” và “Tài liệu”."
+      },
+      {
+        "q": "Làm thế nào để ghi nhận một công việc bảo trì hoặc sửa chữa?",
+        "a": "Trên tab “Trên tàu”, chạm vào “Đã thực hiện bảo trì”, hoặc trong tab “Bảo trì”, chạm vào “+” rồi chọn “Ghi nhận công việc đã thực hiện”. Nhập ngày, giờ máy và chi phí, sau đó chạm vào “Lưu”. Mọi thứ bạn ghi lại sẽ xuất hiện trong tab “Bảo trì”, ở phần “Nhật ký”, có kèm trường tìm kiếm."
+      },
+      {
+        "q": "Tôi tạo lời nhắc như thế nào?",
+        "a": "Trong tab “Bảo trì”, chạm vào “+” rồi chọn “Nhắc nhở mới”. Một lời nhắc có thể dựa trên ngày, giờ máy hoặc cả hai: trong trường hợp đó, hạn nào đến trước sẽ được tính. Ví dụ: thay dầu mỗi 12 tháng hoặc mỗi 100 giờ. Đối với công việc chỉ thực hiện một lần, hãy xóa số đã điền sẵn trong mục “Sau đó mỗi” (ở cả hai chỗ nếu lời nhắc cũng dựa trên giờ máy)."
+      },
+      {
+        "q": "Khi tôi chạm vào “Đã thực hiện” thì điều gì xảy ra?",
+        "a": "Ứng dụng sẽ yêu cầu bạn nhập ngày, giờ máy và chi phí. Khi bạn chạm vào “Lưu”, ứng dụng sẽ thêm công việc vào nhật ký và tính hạn tiếp theo dựa trên ngày và số giờ đó. Một lời nhắc không lặp lại sẽ biến mất khỏi danh sách; công việc vẫn được giữ lại trong nhật ký."
+      },
+      {
+        "q": "“Trễ hạn” và “Sắp tới” có nghĩa là gì?",
+        "a": "“Trễ hạn”: đã qua ngày hoặc đã vượt số giờ máy dự kiến. “Sắp tới”: công việc sẽ đến hạn trong vòng 30 ngày, hoặc chỉ còn ít giờ máy trước khi đến hạn (10% chu kỳ, trong khoảng từ 5 đến 25 giờ). Tab “Trên tàu” hiển thị năm mục đầu tiên; chạm vào “Tất cả bảo trì” để xem các mục khác."
+      },
+      {
+        "q": "Làm thế nào để cập nhật số giờ máy?",
+        "a": "Trên tab “Trên tàu”, chạm vào “Giờ máy” và nhập lại số giờ trên đồng hồ giờ máy ở vị trí lái. Một công việc bảo trì hoặc một lần đổ nhiên liệu được ghi với số giờ cao hơn cũng sẽ làm tăng số giờ máy hiện tại, và các lời nhắc theo giờ máy sẽ được cập nhật ngay lập tức. Nếu nhập sai, hãy chạm lại vào “Giờ máy” và nhập con số đúng, ngay cả khi số đó thấp hơn. Nếu đồng hồ giờ máy của thuyền đã được thay, hãy sửa cả mục “Tại đồng hồ giờ máy” trong các lời nhắc của bạn."
+      },
+      {
+        "q": "Các chu kỳ đề xuất có đáng tin cậy không?",
+        "a": "Đây là các chu kỳ phổ biến, chỉ mang tính tham khảo. Sách hướng dẫn của động cơ và của thuyền, bảo hiểm của bạn và quy định địa phương luôn được ưu tiên áp dụng. Bạn có thể thay đổi từng chu kỳ bằng cách mở lời nhắc."
+      },
+      {
+        "q": "Mức tiêu thụ nhiên liệu được tính như thế nào?",
+        "a": "Giữa hai lần đổ đầy bình có ghi giờ máy: số lít đã đổ thêm kể từ lần đầu tiên, chia cho số giờ máy đã chạy. Các lần đổ không đầy bình ở giữa cũng được tính. Vì vậy, bạn cần ít nhất hai lần đổ nhiên liệu liên tiếp được đánh dấu “Đầy bình”, mỗi lần đều có ghi giờ máy. Con số hiển thị là mức trung bình của tất cả các lần đổ nhiên liệu của bạn. Nếu thuyền có nhiều động cơ, mỗi lần đổ nhiên liệu được tính cho động cơ bạn chọn; nếu một bình duy nhất cấp nhiên liệu cho tất cả, hãy luôn chọn cùng một động cơ. Số lượng được tính bằng lít."
+      },
+      {
+        "q": "Tại sao tôi không nhận được thông báo?",
+        "a": "Thông báo là tính năng của Thuyền của tôi Pro. Hãy kiểm tra xem “Thông báo hạn” đã được bật trong cài đặt của ứng dụng chưa, và thông báo của ứng dụng đã được cho phép trong cài đặt của thiết bị chưa. Thông báo được gửi lúc 9 giờ sáng: vào đúng ngày đến hạn của mỗi lời nhắc theo ngày; 30 ngày trước khi một tài liệu hết hạn, 7 ngày trước, rồi vào chính ngày đó. Đối với giờ máy, khi số giờ bạn ghi gần đến hạn, rồi khi số giờ đó đạt đến hạn, bạn sẽ được thông báo vào sáng hôm sau: ứng dụng chỉ biết số giờ mà bạn nhập. Một công việc có ngày đến hạn đã qua sẽ không kích hoạt thông báo mới."
+      },
+      {
+        "q": "Thuyền của tôi Pro là gì?",
+        "a": "Phiên bản miễn phí theo dõi một chiếc thuyền: nhật ký bảo trì và sửa chữa, giờ máy, các lần đổ nhiên liệu và lời nhắc trong ứng dụng. Thuyền của tôi Pro bổ sung số lượng thuyền không giới hạn, mức tiêu thụ nhiên liệu, giá trung bình mỗi lít và biểu đồ chi phí theo năm, tài liệu kèm ngày hết hạn, thông báo và tính năng xuất CSV. Đây là gói đăng ký tự động gia hạn, theo tuần, tháng hoặc năm; giá của từng lựa chọn được hiển thị trong ứng dụng, bằng đơn vị tiền tệ của bạn."
+      },
+      {
+        "q": "Làm thế nào để quản lý, hủy hoặc khôi phục gói đăng ký?",
+        "a": "Trong ứng dụng, mở cài đặt (biểu tượng bánh răng trên tab “Trên tàu”) rồi chạm vào “Đổi gói hoặc hủy”. Bạn cũng có thể vào phần cài đặt Tài khoản Apple của mình (Cài đặt > tên bạn > Đăng ký). Để tránh gia hạn, hãy hủy ít nhất 24 giờ trước khi chu kỳ hiện tại kết thúc; Thuyền của tôi Pro sẽ vẫn hoạt động cho đến thời điểm đó. Trên thiết bị mới đã đăng nhập vào cùng một Tài khoản Apple, gói đăng ký thường được nhận diện khi bạn mở ứng dụng. Nếu không, hãy chạm vào “Khôi phục mua hàng” trên màn hình chào mừng hoặc, nếu bạn đã thêm thuyền, trong cài đặt của ứng dụng."
+      },
+      {
+        "q": "Dữ liệu của tôi sẽ ra sao nếu tôi ngừng gói đăng ký?",
+        "a": "Không có gì bị xóa. Bạn vẫn truy cập được những chiếc thuyền đã tạo, cùng với nhật ký, các lần đổ nhiên liệu và lời nhắc của chúng. Bạn vẫn có thể mở, chỉnh sửa và xóa các tài liệu đã lưu; để thêm một tài liệu hoặc đính kèm tệp, bạn cần đăng ký lại. Thống kê và tính năng xuất dữ liệu cũng ngừng hoạt động; thông báo cũng sẽ ngừng kể từ lần tiếp theo bạn mở ứng dụng."
+      },
+      {
+        "q": "Làm thế nào để lưu trữ các tài liệu của thuyền?",
+        "a": "Với Thuyền của tôi Pro, hãy mở “Tài liệu” và chạm vào “+” ở góc trên bên phải. Đính kèm ảnh hoặc tệp PDF, và nhập ngày hết hạn nếu tài liệu có: bảo hiểm, bằng lái tàu, đăng kiểm… Ứng dụng lưu bản sao riêng của mình, nhưng hãy giữ lại bản gốc: xóa ứng dụng cũng sẽ xóa luôn các tài liệu."
+      },
+      {
+        "q": "Làm thế nào để theo dõi nhiều chiếc thuyền?",
+        "a": "Với Thuyền của tôi Pro, chạm vào biểu tượng ở góc trên bên trái của tab “Trên tàu”, rồi chọn “Thêm một chiếc thuyền”. Menu này cũng cho phép bạn chuyển đổi giữa các chiếc thuyền và chỉnh sửa chiếc đang được hiển thị."
+      },
+      {
+        "q": "Làm thế nào để xuất nhật ký của tôi?",
+        "a": "Với Thuyền của tôi Pro, hãy mở cài đặt và chọn “Xuất nhật ký (CSV)” hoặc “Xuất đổ nhiên liệu (CSV)”. Tệp này chứa dữ liệu của chiếc thuyền đang được hiển thị. Tệp mở được trong Numbers hoặc Excel, với các dấu phân cách thông thường của khu vực đã thiết lập trên thiết bị của bạn, và bạn có thể gửi đi hoặc lưu vào ứng dụng Tệp."
+      },
+      {
+        "q": "Dữ liệu của tôi được lưu ở đâu, và điều gì xảy ra nếu tôi đổi thiết bị?",
+        "a": "Tất cả đều được lưu trên iPhone hoặc iPad của bạn, không cần tài khoản. Không có đồng bộ giữa các thiết bị. Dữ liệu của bạn nằm trong bản sao lưu thiết bị (iCloud hoặc máy tính): khi khôi phục bản sao lưu đó lên thiết bị mới, bạn sẽ tìm lại được dữ liệu. Xóa ứng dụng sẽ xóa luôn dữ liệu."
+      }
+    ],
+    "privacy_summary": "Thuyền của tôi không thu thập bất kỳ dữ liệu nào. Thuyền, nhật ký, các lần đổ nhiên liệu và tài liệu của bạn đều được lưu giữ ngay trên iPhone hoặc iPad của bạn."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Tóm tắt",
+        "blocks": [
+          {
+            "p": "Thuyền của tôi không thu thập bất kỳ dữ liệu nào. Mọi thứ bạn ghi lại trong ứng dụng đều được lưu giữ ngay trên iPhone hoặc iPad của bạn."
+          },
+          {
+            "ul": [
+              "Không cần tài khoản, không quảng cáo, không theo dõi: ứng dụng không chứa công cụ phân tích hay quảng cáo nào.",
+              "Ứng dụng không sử dụng vị trí của bạn và không gửi bất kỳ thông tin nào từ nhật ký của bạn đến máy chủ. Ứng dụng chỉ kết nối với App Store của Apple, để lấy thông tin giá và xử lý gói đăng ký.",
+              "Gói đăng ký Thuyền của tôi Pro do Apple xử lý: ứng dụng chỉ biết gói nào đang hoạt động và đến khi nào, chứ không bao giờ biết thông tin thanh toán của bạn."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Thuyền và nhật ký của bạn",
+        "blocks": [
+          {
+            "p": "Thông tin về các chiếc thuyền của bạn (tên, mẫu thuyền, số đăng ký, cảng nhà, động cơ), nhật ký bảo trì, các lần đổ nhiên liệu, lời nhắc, chi phí và ghi chú được lưu trong bộ nhớ riêng của ứng dụng, trên thiết bị của bạn. Những thông tin này không được chuyển cho bất kỳ ai, kể cả nhà phát triển."
+          },
+          {
+            "p": "Xóa một chiếc thuyền sẽ xóa nhật ký, các lần đổ nhiên liệu, lời nhắc và tài liệu của thuyền đó. Xóa ứng dụng sẽ xóa toàn bộ dữ liệu của bạn. Dữ liệu này có thể nằm trong bản sao lưu iCloud hoặc bản sao lưu cục bộ của thiết bị, do bạn tự quản lý trong phần cài đặt của Apple."
+          },
+          {
+            "p": "Khi xuất dữ liệu, một tệp CSV được tạo ra ngay tại thời điểm bạn chia sẻ; chính bạn chọn gửi tệp đến đâu và cho ai. Bản sao tạm thời được giữ trên thiết bị sẽ bị xóa vào lần tiếp theo bạn mở ứng dụng."
+          }
+        ]
+      },
+      {
+        "h": "Ảnh và tài liệu",
+        "blocks": [
+          {
+            "p": "Để đính kèm ảnh hoặc tệp PDF, bạn chọn trong trình chọn ảnh hoặc tệp của iOS: ứng dụng chỉ nhận được mục bạn đã chọn và không có quyền truy cập vào các ảnh hay tệp còn lại của bạn. Ứng dụng giữ một bản sao trong bộ nhớ riêng của mình; bản sao này bị xóa khi bạn xóa tài liệu hoặc chiếc thuyền. Nếu bạn chọn ảnh hoặc tệp rồi hủy, bản sao sẽ bị xóa khi biểu mẫu đóng lại, hoặc muộn nhất là vào lần tiếp theo bạn mở ứng dụng."
+          }
+        ]
+      },
+      {
+        "h": "Thông báo",
+        "blocks": [
+          {
+            "p": "Thông báo được lên lịch ngay trên thiết bị, dựa trên các lời nhắc và ngày hết hạn của tài liệu của bạn. Thông báo không đi qua bất kỳ máy chủ nào. Theo mặc định, thông báo được tắt; bạn bật thông báo trong cài đặt của ứng dụng và có thể tắt bất cứ lúc nào, tại đó hoặc trong cài đặt của thiết bị."
+          }
+        ]
+      },
+      {
+        "h": "Gói đăng ký",
+        "blocks": [
+          {
+            "p": "Việc mua, gia hạn và hủy Thuyền của tôi Pro do App Store xử lý, theo chính sách quyền riêng tư của Apple. Ứng dụng chỉ đọc thông tin về việc có gói đăng ký nào đang hoạt động hay không, là gói nào (theo tuần, tháng hoặc năm) và đến khi nào."
+          }
+        ]
+      },
+      {
+        "h": "Liên kết và email",
+        "blocks": [
+          {
+            "p": "Các liên kết trên màn hình “Giới thiệu” và trong cài đặt sẽ mở một trang web, App Store hoặc ứng dụng email của bạn. Ứng dụng không gửi bất kỳ thông tin nào từ nhật ký của bạn."
+          },
+          {
+            "p": "Nếu bạn viết cho bộ phận hỗ trợ từ ứng dụng, email sẽ được soạn sẵn kèm phiên bản ứng dụng, mẫu thiết bị và phiên bản iOS để giúp hiểu rõ vấn đề. Bạn sẽ thấy những dòng này trước khi gửi và có thể xóa chúng. Nội dung email và địa chỉ email của bạn chỉ được dùng để trả lời bạn."
+          }
+        ]
+      },
+      {
+        "h": "Trẻ em",
+        "blocks": [
+          {
+            "p": "Thuyền của tôi không thu thập bất kỳ dữ liệu nào, kể cả từ trẻ em."
+          }
+        ]
+      },
+      {
+        "h": "Thay đổi",
+        "blocks": [
+          {
+            "p": "Nếu chính sách này thay đổi, phiên bản mới sẽ được đăng trên trang này kèm theo ngày cập nhật."
+          }
+        ]
+      },
+      {
+        "h": "Liên hệ",
+        "blocks": [
+          {
+            "p": "Mọi câu hỏi về chính sách này, vui lòng liên hệ: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

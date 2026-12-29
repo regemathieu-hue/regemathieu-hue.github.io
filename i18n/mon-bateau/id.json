@@ -1,0 +1,165 @@
+{
+  "support": {
+    "subtitle": "Buku catatan perawatan kapal Anda: perawatan, perbaikan, jam mesin, bahan bakar, dan dokumen di satu tempat",
+    "contact": "Ada pertanyaan, ide, atau masalah dengan aplikasi ini? Kirim pesan ke saya:<br>{email}",
+    "faq": [
+      {
+        "q": "Mulai dari mana?",
+        "a": "Ketuk “Tambahkan kapal saya” dan masukkan nama, jenis, dan mesinnya, beserta jam yang tertera pada penghitung jam. Aplikasi kemudian menyarankan pengingat perawatan umum (ganti oli, anoda, cat antifouling, persiapan musim dingin…): pertahankan yang sesuai untuk Anda; semuanya dapat diubah nanti. Aplikasi ini memiliki empat tab: “Di Kapal”, “Perawatan”, “Bahan Bakar”, dan “Dokumen”."
+      },
+      {
+        "q": "Bagaimana cara mencatat perawatan atau perbaikan?",
+        "a": "Di tab “Di Kapal”, ketuk “Perawatan dilakukan”, atau di dalam “Perawatan”, ketuk “+” lalu “Catat Pekerjaan yang Dilakukan”. Masukkan tanggal, jam mesin, dan biaya, lalu ketuk “Simpan”. Semua yang Anda catat akan muncul di dalam “Perawatan”, di bawah “Jurnal”, dengan kolom pencarian."
+      },
+      {
+        "q": "Bagaimana cara membuat pengingat?",
+        "a": "Di dalam “Perawatan”, ketuk “+” lalu “Pengingat Baru”. Sebuah pengingat dapat mengikuti tanggal, jam mesin, atau keduanya: jika keduanya, yang lebih dulu tercapai yang berlaku. Contoh: ganti oli setiap 12 bulan atau setiap 100 jam. Untuk tugas yang hanya dilakukan sekali, hapus angka yang sudah terisi di bagian “Kemudian setiap” (di kedua tempat jika pengingat juga mengikuti jam mesin)."
+      },
+      {
+        "q": "Apa yang terjadi ketika saya mengetuk “Selesai”?",
+        "a": "Aplikasi meminta tanggal, jam mesin, dan biaya. Ketika Anda mengetuk “Simpan”, aplikasi akan menambahkan pekerjaan ke dalam jurnal dan menghitung jatuh tempo berikutnya berdasarkan tanggal dan jam mesin tersebut. Pengingat yang tidak berulang akan hilang dari daftar; pekerjaannya tetap ada di jurnal."
+      },
+      {
+        "q": "Apa arti “Terlambat” dan “Segera”?",
+        "a": "“Terlambat”: tanggal atau jam mesin yang direncanakan sudah terlewat. “Segera”: tugas akan jatuh tempo dalam 30 hari, atau jam mesin yang tersisa sebelum jatuh tempo tinggal sedikit (10% dari interval, antara 5 dan 25 jam). Tab “Di Kapal” menampilkan lima yang pertama; ketuk “Semua perawatan” untuk melihat yang lain."
+      },
+      {
+        "q": "Bagaimana cara memperbarui jam mesin?",
+        "a": "Di tab “Di Kapal”, ketuk “Jam Mesin” dan salin angka dari penghitung jam di panel kemudi. Perawatan atau pengisian bahan bakar yang dicatat dengan jam mesin lebih tinggi juga akan memajukan penghitung jam, dan pengingat berdasarkan jam mesin langsung diperbarui. Jika terjadi kesalahan, ketuk “Jam Mesin” lagi dan masukkan angka yang benar, meskipun lebih rendah. Jika penghitung jam di kapal telah diganti, perbaiki juga “Pada penghitung jam” di pengingat Anda."
+      },
+      {
+        "q": "Apakah interval yang disarankan dapat diandalkan?",
+        "a": "Ini adalah interval umum yang diberikan sebagai panduan. Buku petunjuk mesin dan kapal Anda, asuransi Anda, serta peraturan setempat harus didahulukan. Setiap interval dapat diubah dengan membuka pengingatnya."
+      },
+      {
+        "q": "Bagaimana konsumsi bahan bakar dihitung?",
+        "a": "Antara dua pengisian penuh yang jam mesinnya dicatat: jumlah liter yang ditambahkan sejak pengisian pertama, dibagi dengan jam yang telah berlalu. Pengisian sebagian di antaranya juga diperhitungkan. Oleh karena itu, Anda membutuhkan setidaknya dua pengisian berturut-turut yang ditandai “Tangki penuh”, masing-masing dengan jam mesinnya. Angka yang ditampilkan adalah rata-rata dari semua pengisian Anda. Jika ada beberapa mesin, setiap pengisian dihitung untuk mesin yang Anda pilih; jika satu tangki menyuplai semuanya, selalu pilih mesin yang sama. Semua jumlah bahan bakar dinyatakan dalam liter."
+      },
+      {
+        "q": "Mengapa saya tidak menerima notifikasi?",
+        "a": "Notifikasi merupakan bagian dari Kapalku Pro. Pastikan “Peringatan jatuh tempo” diaktifkan di pengaturan aplikasi dan notifikasinya diizinkan di pengaturan perangkat Anda. Notifikasi muncul pukul 09.00: pada hari jatuh tempo setiap pengingat bertanggal; 30 hari dan 7 hari sebelum dokumen kedaluwarsa, lalu pada hari kedaluwarsanya. Untuk jam mesin, Anda akan diberi tahu keesokan paginya ketika penghitung jam yang Anda catat mendekati jam jatuh tempo, lalu ketika mencapainya: aplikasi hanya mengetahui jam yang Anda masukkan. Tugas yang tanggalnya sudah lewat tidak memicu notifikasi baru."
+      },
+      {
+        "q": "Apa itu Kapalku Pro?",
+        "a": "Versi gratis melacak satu kapal: jurnal perawatan dan perbaikan, jam mesin, pengisian bahan bakar, serta pengingat di dalam aplikasi. Kapalku Pro menambahkan jumlah kapal tanpa batas, konsumsi bahan bakar, harga rata-rata per liter dan grafik pengeluaran per tahun, dokumen beserta tanggal kedaluwarsanya, notifikasi, dan ekspor CSV. Ini adalah langganan yang diperpanjang secara otomatis, dengan pilihan mingguan, bulanan, atau tahunan; harga setiap pilihan ditampilkan di aplikasi, dalam mata uang Anda."
+      },
+      {
+        "q": "Bagaimana cara mengelola, membatalkan, atau memulihkan langganan?",
+        "a": "Di dalam aplikasi, buka pengaturan (ikon roda gigi di tab “Di Kapal”), lalu ketuk “Ubah paket atau batalkan”. Anda juga bisa melakukannya melalui pengaturan Akun Apple Anda (Pengaturan > nama Anda > Langganan). Untuk menghindari perpanjangan, batalkan setidaknya 24 jam sebelum akhir periode saat ini; Kapalku Pro tetap aktif hingga periode tersebut berakhir. Di perangkat baru yang menggunakan Akun Apple yang sama, langganan biasanya dikenali ketika Anda membuka aplikasi. Jika tidak, ketuk “Pulihkan Pembelian Saya” di layar selamat datang atau, jika kapal Anda sudah ditambahkan, di pengaturan aplikasi."
+      },
+      {
+        "q": "Apa yang terjadi pada data saya jika saya menghentikan langganan?",
+        "a": "Tidak ada yang dihapus. Kapal yang sudah Anda tambahkan tetap dapat diakses, beserta jurnal, catatan pengisian bahan bakar, dan pengingatnya. Anda masih bisa membuka, mengedit, dan menghapus dokumen yang sudah disimpan; untuk menambahkan dokumen baru atau melampirkan file, Anda perlu berlangganan lagi. Statistik dan ekspor juga berhenti; notifikasi pun berhenti saat Anda membuka aplikasi lagi."
+      },
+      {
+        "q": "Bagaimana cara menyimpan dokumen kapal?",
+        "a": "Dengan Kapalku Pro, buka “Dokumen” lalu ketuk “+” di kanan atas. Lampirkan foto atau PDF, dan masukkan tanggal kedaluwarsa jika dokumen tersebut memilikinya: asuransi, lisensi mengemudi kapal, pemeriksaan… Aplikasi menyimpan salinannya sendiri, tetapi tetap simpan dokumen aslinya: menghapus aplikasi juga akan menghapus dokumen di dalamnya."
+      },
+      {
+        "q": "Bagaimana cara melacak lebih dari satu kapal?",
+        "a": "Dengan Kapalku Pro, ketuk ikon di kiri atas tab “Di Kapal”, lalu “Tambahkan kapal”. Menu yang sama memungkinkan Anda beralih dari satu kapal ke kapal lain dan mengedit kapal yang sedang ditampilkan."
+      },
+      {
+        "q": "Bagaimana cara mengekspor buku catatan saya?",
+        "a": "Dengan Kapalku Pro, buka pengaturan dan pilih “Ekspor jurnal (CSV)” atau “Ekspor pengisian bahan bakar (CSV)”. File ini mencakup kapal yang sedang ditampilkan. File tersebut dapat dibuka di Numbers atau Excel, dengan pemisah yang lazim untuk wilayah yang diatur di perangkat Anda, dan Anda dapat mengirimkannya atau menyimpannya ke aplikasi File."
+      },
+      {
+        "q": "Di mana data saya disimpan, dan apa yang terjadi jika saya ganti perangkat?",
+        "a": "Semuanya disimpan di iPhone atau iPad Anda, tanpa akun. Tidak ada sinkronisasi antarperangkat. Data Anda merupakan bagian dari cadangan perangkat Anda (iCloud atau komputer): saat Anda memulihkan cadangan tersebut di perangkat baru, data Anda akan kembali. Menghapus aplikasi akan menghapus semua data tersebut."
+      }
+    ],
+    "privacy_summary": "Kapalku tidak mengumpulkan data apa pun. Kapal, jurnal, catatan pengisian bahan bakar, dan dokumen Anda tetap berada di iPhone atau iPad Anda."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Ringkasan",
+        "blocks": [
+          {
+            "p": "Kapalku tidak mengumpulkan data apa pun. Semua yang Anda catat dalam aplikasi tetap berada di iPhone atau iPad Anda."
+          },
+          {
+            "ul": [
+              "Tanpa akun, tanpa iklan, tanpa pelacakan: aplikasi ini tidak berisi alat analitik atau periklanan apa pun.",
+              "Aplikasi ini tidak menggunakan lokasi Anda dan tidak mengirim apa pun dari buku catatan Anda ke server. Aplikasi hanya menghubungi App Store Apple, untuk harga dan langganan.",
+              "Langganan Kapalku Pro diproses oleh Apple: aplikasi hanya mengetahui paket mana yang aktif dan sampai kapan, dan tidak pernah mengetahui informasi pembayaran Anda."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Kapal dan buku catatan Anda",
+        "blocks": [
+          {
+            "p": "Informasi kapal Anda (nama, model, registrasi, pelabuhan asal, mesin), jurnal perawatan, catatan pengisian bahan bakar, pengingat, biaya, dan catatan Anda disimpan di penyimpanan pribadi aplikasi, di perangkat Anda. Semua data ini tidak diteruskan kepada siapa pun, termasuk pengembang."
+          },
+          {
+            "p": "Menghapus kapal akan menghapus jurnal, catatan pengisian bahan bakar, pengingat, dan dokumennya. Menghapus aplikasi akan menghapus semua data Anda. Data tersebut dapat termasuk dalam cadangan iCloud atau cadangan lokal perangkat Anda, yang Anda kelola sendiri di pengaturan Apple."
+          },
+          {
+            "p": "Ekspor membuat file CSV pada saat Anda membagikannya; Anda sendiri yang memilih ke mana dan kepada siapa file itu dikirim. Salinan sementara yang disimpan di perangkat akan dihapus saat Anda membuka aplikasi lagi."
+          }
+        ]
+      },
+      {
+        "h": "Foto dan dokumen",
+        "blocks": [
+          {
+            "p": "Untuk melampirkan foto atau PDF, Anda memilihnya di pemilih foto atau file iOS: aplikasi hanya menerima item yang Anda pilih dan tidak memiliki akses ke foto atau file Anda yang lain. Aplikasi menyimpan salinannya di penyimpanan pribadi aplikasi; salinan ini dihapus saat Anda menghapus dokumen atau kapal tersebut. Jika Anda memilih foto atau file lalu membatalkan, salinannya akan dihapus saat formulir ditutup, atau paling lambat saat Anda membuka aplikasi lagi."
+          }
+        ]
+      },
+      {
+        "h": "Notifikasi",
+        "blocks": [
+          {
+            "p": "Notifikasi dijadwalkan di perangkat, berdasarkan pengingat Anda dan tanggal kedaluwarsa dokumen Anda. Notifikasi tidak melewati server mana pun. Secara default, notifikasi dimatikan; Anda mengaktifkannya di pengaturan aplikasi dan dapat mematikannya kapan saja, di tempat yang sama atau di pengaturan perangkat."
+          }
+        ]
+      },
+      {
+        "h": "Langganan",
+        "blocks": [
+          {
+            "p": "Pembelian, perpanjangan, dan pembatalan Kapalku Pro ditangani oleh App Store, sesuai kebijakan privasi Apple. Aplikasi hanya membaca apakah ada langganan yang aktif, yang mana (mingguan, bulanan, atau tahunan), dan sampai kapan."
+          }
+        ]
+      },
+      {
+        "h": "Tautan dan pesan",
+        "blocks": [
+          {
+            "p": "Tautan di layar “Tentang” dan di pengaturan membuka halaman web, App Store, atau aplikasi email Anda. Aplikasi tidak mengirimkan informasi apa pun dari buku catatan Anda."
+          },
+          {
+            "p": "Jika Anda menulis ke layanan dukungan melalui aplikasi, pesan disiapkan dengan mencantumkan versi aplikasi, model perangkat Anda, dan versi iOS, untuk membantu memahami masalahnya. Anda dapat melihat baris-baris ini sebelum mengirim dan dapat menghapusnya. Pesan dan alamat email Anda hanya digunakan untuk membalas Anda."
+          }
+        ]
+      },
+      {
+        "h": "Anak-anak",
+        "blocks": [
+          {
+            "p": "Kapalku tidak mengumpulkan data apa pun, termasuk dari anak-anak."
+          }
+        ]
+      },
+      {
+        "h": "Perubahan",
+        "blocks": [
+          {
+            "p": "Jika kebijakan ini berubah, versi barunya akan diterbitkan di halaman ini beserta tanggal pembaruannya."
+          }
+        ]
+      },
+      {
+        "h": "Kontak",
+        "blocks": [
+          {
+            "p": "Untuk pertanyaan apa pun mengenai kebijakan ini: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

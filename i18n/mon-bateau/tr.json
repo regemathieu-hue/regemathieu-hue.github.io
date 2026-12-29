@@ -1,0 +1,165 @@
+{
+  "support": {
+    "subtitle": "Teknenizin bakım günlüğü: bakım, tamir, motor saati, yakıt ve belgeler tek bir yerde",
+    "contact": "Uygulamayla ilgili bir sorunuz, fikriniz veya sorununuz mu var? Bana yazın:<br>{email}",
+    "faq": [
+      {
+        "q": "Nereden başlamalıyım?",
+        "a": "“Teknemi Ekle” seçeneğine dokunun ve teknenizin adını, türünü ve motorunu, saat sayacında görünen saatle birlikte girin. Uygulama ardından yaygın bakım hatırlatmaları (yağ değişimi, anotlar, zehirli boya, kışlama…) önerir: size uygun olanları tutun; daha sonra her şeyi değiştirebilirsiniz. Uygulamanın dört sekmesi vardır: “Teknede”, “Bakım”, “Yakıt” ve “Belgeler”."
+      },
+      {
+        "q": "Bir bakımı veya tamiri nasıl kaydedebilirim?",
+        "a": "“Teknede” sekmesinde “Yapılan bakım” seçeneğine dokunun veya “Bakım” sekmesinde önce “+” düğmesine, ardından “Yapılan İşin Kaydını Yap” seçeneğine dokunun. Tarihi, motor saatini ve maliyeti girin, sonra “Kaydet” düğmesine dokunun. Kaydettiğiniz her şey “Bakım” sekmesinin “Günlük” bölümünde, bir arama alanıyla birlikte görünür."
+      },
+      {
+        "q": "Hatırlatma nasıl oluşturulur?",
+        "a": "“Bakım” sekmesinde önce “+” düğmesine, ardından “Yeni Hatırlatma” seçeneğine dokunun. Bir hatırlatma tarihe, motor saatine veya her ikisine birden bağlı olabilir: ikisine birden bağlıysa hangisi önce gelirse o geçerli olur. Örnek: her 12 ayda bir veya her 100 saatte bir yağ değişimi. Tek seferlik bir iş için “Daha sonra her” alanında önceden yazılı olan sayıyı silin (hatırlatma motor saatine de bağlıysa sayıyı her iki yerde de silin)."
+      },
+      {
+        "q": "“Tamamlandı” düğmesine dokunduğumda ne olur?",
+        "a": "Uygulama tarihi, motor saatini ve maliyeti sorar. “Kaydet” düğmesine dokunduğunuzda işi günlüğe ekler ve bir sonraki son tarihi o güne ve o motor saatine göre hesaplar. Tekrarlanmayan bir hatırlatma listeden çıkar; yapılan iş ise günlükte kalır."
+      },
+      {
+        "q": "“Gecikmiş” ve “Yakın Zamanda” ne anlama geliyor?",
+        "a": "“Gecikmiş”: planlanan tarih veya motor saati geçmiştir. “Yakın Zamanda”: işin son tarihine en fazla 30 gün ya da az sayıda motor saati kalmıştır (aralığın %10'u, 5 ile 25 saat arasında). “Teknede” sekmesi ilk beş işi gösterir; diğerlerini görmek için “Tüm bakımlar” seçeneğine dokunun."
+      },
+      {
+        "q": "Motor saatini nasıl güncelleyebilirim?",
+        "a": "“Teknede” sekmesinde “Motor Saati” seçeneğine dokunun ve kumanda panelindeki saat sayacında yazan değeri girin. Daha yüksek bir motor saatiyle kaydedilen bir bakım veya yakıt alımı da sayacı ilerletir ve motor saatine bağlı hatırlatmalar hemen güncellenir. Hata yaptıysanız yeniden “Motor Saati” seçeneğine dokunun ve daha düşük olsa bile doğru sayıyı girin. Teknenin saat sayacı değiştirildiyse hatırlatmalarınızdaki “Saat sayacına göre” alanını da düzeltin."
+      },
+      {
+        "q": "Önerilen aralıklar güvenilir mi?",
+        "a": "Bunlar yaygın aralıklardır ve yol göstermek amacıyla verilir. Motorunuzun ve teknenizin kılavuzları, sigortanız ve yerel mevzuat önceliklidir. Her aralığı, ilgili hatırlatmayı açarak değiştirebilirsiniz."
+      },
+      {
+        "q": "Yakıt tüketimi nasıl hesaplanır?",
+        "a": "Deponun tamamen doldurulduğu ve motor saatinin kaydedildiği iki yakıt alımı arasında hesaplanır: ilkinden sonra eklenen litreler, geçen saate bölünür. Aradaki kısmi yakıt alımları da hesaba katılır. Bu nedenle “Depo dolu” olarak işaretlenmiş, art arda en az iki yakıt alımı gerekir ve her birinde motor saati girilmiş olmalıdır. Gösterilen değer, tüm yakıt alımlarınızın ortalamasıdır. Birden fazla motor varsa her yakıt alımı seçtiğiniz motor için sayılır; hepsini tek bir depo besliyorsa her zaman aynı motoru seçin. Miktarlar litre cinsindendir."
+      },
+      {
+        "q": "Bildirim alamıyorum, neden?",
+        "a": "Bildirimler Teknem Pro aboneliğine dahildir. Uygulamanın ayarlarında “Son tarih bildirimleri” seçeneğinin açık olduğunu ve cihazınızın ayarlarında uygulamanın bildirimlerine izin verildiğini kontrol edin. Bildirimler saat 09:00'da gelir: tarihli her hatırlatmanın gününde; bir belgenin süresi dolmadan 30 gün önce, 7 gün önce ve süresinin dolduğu gün. Motor saatine bağlı hatırlatmalarda, kaydettiğiniz sayaç değeri planlanan motor saatine yaklaştığında, sonra da bu değere ulaştığında ertesi sabah bildirim alırsınız: uygulama yalnızca sizin girdiğiniz motor saatlerini bilir. Tarihi zaten geçmiş bir iş yeni bir bildirim oluşturmaz."
+      },
+      {
+        "q": "Teknem Pro nedir?",
+        "a": "Ücretsiz sürüm tek bir tekneyi takip eder: bakım ve tamir günlüğü, motor saati, yakıt alımları ve uygulama içindeki hatırlatmalar. Teknem Pro ise sınırsız sayıda tekne, yakıt tüketimi, litre başına ortalama fiyat ve yıllara göre harcama grafiği, geçerlilik bitiş tarihleriyle birlikte belgeler, bildirimler ve CSV dışa aktarma özelliklerini ekler. Otomatik yenilenen bir aboneliktir; haftalık, aylık veya yıllık olabilir; her seçeneğin fiyatı uygulamada, kendi para biriminizde gösterilir."
+      },
+      {
+        "q": "Aboneliği nasıl yönetebilirim, iptal edebilirim veya geri yükleyebilirim?",
+        "a": "Uygulamada ayarları açın (“Teknede” sekmesindeki dişli simgesi), ardından “Abonelik değişikliği veya iptal et” seçeneğine dokunun. Bunu Apple Hesabı ayarlarınızdan da yapabilirsiniz (Ayarlar > adınız > Abonelikler). Yenilenmesini önlemek için mevcut dönemin bitiminden en az 24 saat önce iptal edin; Teknem Pro o zamana kadar aktif kalır. Aynı Apple Hesabı ile giriş yapılmış yeni bir cihazda abonelik normalde uygulamayı açtığınızda tanınır. Tanınmazsa karşılama ekranında veya, tekneniz zaten eklenmişse, uygulamanın ayarlarında “Satınalmalarımı Geri Yükle” seçeneğine dokunun."
+      },
+      {
+        "q": "Aboneliğimi sonlandırırsam verilerime ne olur?",
+        "a": "Hiçbir şey silinmez. Daha önce oluşturduğunuz tekneler günlükleri, yakıt alımları ve hatırlatmalarıyla birlikte erişilebilir kalır. Daha önce kaydettiğiniz belgeleri yine açabilir, düzenleyebilir ve silebilirsiniz; yeni bir belge veya dosya eklemek için yeniden abone olmanız gerekir. İstatistikler ve dışa aktarma da durur; bildirimler ise uygulamayı bir sonraki açışınızda durur."
+      },
+      {
+        "q": "Teknenin belgelerini nasıl saklarım?",
+        "a": "Teknem Pro ile “Belgeler” sekmesini açın ve sağ üstteki “+” düğmesine dokunun. Bir fotoğraf veya PDF ekleyin ve belgenin geçerlilik bitiş tarihi varsa bunu girin: sigorta, amatör denizci belgesi, denetim… Uygulama kendi kopyasını saklar, ancak siz belgenin aslını saklamaya devam edin: uygulamayı silmek belgeleri de siler."
+      },
+      {
+        "q": "Birden fazla tekne nasıl takip edilir?",
+        "a": "Teknem Pro ile “Teknede” sekmesinin sol üst köşesindeki simgeye, ardından “Bir Tekne Ekle” seçeneğine dokunun. Aynı menü, bir tekneden diğerine geçmenize ve görüntülenen tekneyi düzenlemenize de olanak tanır."
+      },
+      {
+        "q": "Günlüğümü nasıl dışa aktarırım?",
+        "a": "Teknem Pro ile ayarları açın ve “Günlüğü ihracat et (CSV)” veya “Yakıt alımlarını ihracat et (CSV)” seçeneğini seçin. Dosya, görüntülenen teknenin verilerini içerir. Numbers veya Excel'de, cihazınızda ayarlı bölgenin alışılmış ayırıcılarıyla açılır; dosyayı gönderebilir veya Dosyalar uygulamasına kaydedebilirsiniz."
+      },
+      {
+        "q": "Verilerim nerede saklanıyor ve cihaz değiştirirsem ne olur?",
+        "a": "Her şey iPhone'unuzda ya da iPad'inizde, hesap olmadan saklanır. Cihazlar arasında eşzamanlama yoktur. Verileriniz cihazınızın yedeklemesine (iCloud veya bilgisayar) dahildir: yeni cihaza bu yedeği geri yüklediğinizde verilere tekrar ulaşabilirsiniz. Uygulamayı silmek verilerinizi siler."
+      }
+    ],
+    "privacy_summary": "Teknem hiçbir veri toplamaz. Tekneleriniz, günlüğünüz, yakıt alımlarınız ve belgeleriniz iPhone'unuzda veya iPad'inizde kalır."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Özet",
+        "blocks": [
+          {
+            "p": "Teknem hiçbir veri toplamaz. Uygulamada kaydettiğiniz her şey iPhone'unuzda veya iPad'inizde kalır."
+          },
+          {
+            "ul": [
+              "Hesap yok, reklam yok, izleme yok: uygulama hiçbir analitik veya reklam aracı içermez.",
+              "Uygulama konumunuzu kullanmaz ve günlüğünüzdeki hiçbir şeyi bir sunucuya göndermez. Yalnızca Apple'ın App Store hizmetiyle iletişim kurar: fiyatlar ve abonelik için.",
+              "Teknem Pro aboneliğinin işlemlerini Apple yürütür: uygulama yalnızca hangi planın aktif olduğunu ve ne zamana kadar geçerli olduğunu öğrenir, ödeme bilgilerinizi ise asla öğrenmez."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Tekneleriniz ve günlüğünüz",
+        "blocks": [
+          {
+            "p": "Teknelerinizin bilgileri (ad, model, tescil, bağlama limanı, motorlar), bakım günlüğünüz, yakıt alımlarınız, hatırlatmalarınız, maliyetleriniz ve notlarınız uygulamanın cihazınızdaki özel depolama alanına kaydedilir. Bunlar hiç kimseye, geliştiriciye bile iletilmez."
+          },
+          {
+            "p": "Bir tekneyi silmek onun günlüğünü, yakıt alımlarını, hatırlatmalarını ve belgelerini de siler. Uygulamayı silmek tüm verilerinizi siler. Verileriniz, cihazınızın iCloud yedeklemelerine veya yerel yedeklemelerine dahil olabilir; bu yedeklemeleri Apple'ın ayarlarından kendiniz yönetirsiniz."
+          },
+          {
+            "p": "Dışa aktarma, paylaşım anında bir CSV dosyası oluşturur; dosyayı nereye ve kime göndereceğinizi siz seçersiniz. Cihazda tutulan geçici kopya, uygulamayı bir sonraki açışınızda silinir."
+          }
+        ]
+      },
+      {
+        "h": "Fotoğraflar ve belgeler",
+        "blocks": [
+          {
+            "p": "Bir fotoğraf veya PDF eklemek için bunu iOS'in fotoğraf veya dosya seçicisinde seçersiniz: uygulama yalnızca seçtiğiniz öğeyi alır ve diğer fotoğraflarınıza veya dosyalarınıza erişemez. Bu öğenin bir kopyasını özel depolama alanında saklar; belgeyi veya tekneyi sildiğinizde bu kopya da silinir. Bir fotoğraf veya dosya seçip sonra iptal ederseniz kopyası, form kapandığında ya da en geç uygulamayı bir sonraki açışınızda silinir."
+          }
+        ]
+      },
+      {
+        "h": "Bildirimler",
+        "blocks": [
+          {
+            "p": "Bildirimler, hatırlatmalarınıza ve belgelerinizin geçerlilik bitiş tarihlerine göre cihazda planlanır. Hiçbir sunucudan geçmezler. Varsayılan olarak kapalıdırlar; bunları uygulamanın ayarlarından açarsınız ve istediğiniz zaman aynı yerden veya cihazın ayarlarından kapatabilirsiniz."
+          }
+        ]
+      },
+      {
+        "h": "Abonelik",
+        "blocks": [
+          {
+            "p": "Teknem Pro aboneliğinin satın alınması, yenilenmesi ve iptali, Apple'ın gizlilik politikası kapsamında App Store tarafından yürütülür. Uygulama yalnızca bir aboneliğin aktif olup olmadığını, hangisi olduğunu (haftalık, aylık veya yıllık) ve ne zamana kadar geçerli olduğunu okur."
+          }
+        ]
+      },
+      {
+        "h": "Bağlantılar ve mesajlar",
+        "blocks": [
+          {
+            "p": "“Hakkında” ekranındaki ve ayarlardaki bağlantılar bir web sayfasını, App Store'u veya e-posta uygulamanızı açar. Uygulama, günlüğünüzden hiçbir bilgi göndermez."
+          },
+          {
+            "p": "Uygulamadan desteğe yazarsanız mesaj, sorunun anlaşılmasına yardımcı olmak için uygulama sürümü, cihazınızın modeli ve iOS sürümüyle birlikte hazırlanır. Bu satırları göndermeden önce görürsünüz ve silebilirsiniz. Mesajınız ve adresiniz yalnızca size yanıt vermek için kullanılır."
+          }
+        ]
+      },
+      {
+        "h": "Çocuklar",
+        "blocks": [
+          {
+            "p": "Teknem, çocuklar dahil hiç kimseden veri toplamaz."
+          }
+        ]
+      },
+      {
+        "h": "Değişiklikler",
+        "blocks": [
+          {
+            "p": "Bu politika değişirse yeni sürümü, güncelleme tarihiyle birlikte bu sayfada yayınlanacaktır."
+          }
+        ]
+      },
+      {
+        "h": "İletişim",
+        "blocks": [
+          {
+            "p": "Bu politika hakkında herhangi bir sorunuz varsa: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

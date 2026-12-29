@@ -1,0 +1,165 @@
+{
+  "support": {
+    "subtitle": "Jurnalul de întreținere al bărcii dvs.: întreținere, reparații, ore motor, combustibil și documente într-un singur loc",
+    "contact": "O întrebare, o idee sau o problemă legată de aplicație? Scrieți-mi la:<br>{email}",
+    "faq": [
+      {
+        "q": "De unde încep?",
+        "a": "Apăsați pe „Adaugă barca mea” și introduceți numele, tipul și motorul bărcii, cu orele afișate pe contorul de ore. Aplicația propune apoi mementouri de întreținere obișnuite (schimb de ulei, anozi, vopsea antivegetativă, iernare…): păstrați-le pe cele care vi se potrivesc; puteți modifica totul mai târziu. Aplicația are patru file: „La bord”, „Intretinere”, „Combustibil” și „Documente”."
+      },
+      {
+        "q": "Cum înregistrez o lucrare de întreținere sau o reparație?",
+        "a": "În fila „La bord”, apăsați pe „Intretinere efectuata” sau, în „Intretinere”, apăsați pe „+”, apoi pe „Notează un lucru efectuat”. Introduceți data, orele motorului și costul, apoi apăsați pe „Salvează”. Tot ce înregistrați apare în „Intretinere”, la „Jurnal”, cu un câmp de căutare."
+      },
+      {
+        "q": "Cum creez un memento?",
+        "a": "În „Intretinere”, apăsați pe „+”, apoi pe „Notificare nouă”. Un memento poate fi legat de o dată, de orele motorului sau de ambele; în acest ultim caz, contează scadența care survine prima. Exemplu: un schimb de ulei la fiecare 12 luni sau la fiecare 100 de ore. Pentru o sarcină care se face o singură dată, ștergeți numărul deja completat la „Apoi la fiecare” (în ambele locuri, dacă mementoul este legat și de orele motorului)."
+      },
+      {
+        "q": "Ce se întâmplă când apăs pe „Efectuat”?",
+        "a": "Aplicația vă cere data, orele motorului și costul. Când apăsați pe „Salvează”, aceasta adaugă lucrarea în jurnal și calculează următoarea scadență pornind de la ziua și orele respective. Un memento care nu se repetă dispare din listă; lucrarea rămâne în jurnal."
+      },
+      {
+        "q": "Ce înseamnă „Întârziat” și „Curând”?",
+        "a": "„Întârziat”: data sau orele prevăzute au fost depășite. „Curând”: scadența este în următoarele 30 de zile sau au mai rămas puține ore de funcționare a motorului până la ea (10% din interval, între 5 și 25 de ore). Fila „La bord” afișează primele cinci sarcini; apăsați pe „Întreținerea completă” pentru a le vedea pe celelalte."
+      },
+      {
+        "q": "Cum actualizez orele motorului?",
+        "a": "În fila „La bord”, apăsați pe „Ore motor” și copiați valoarea afișată de contorul de ore de la postul de comandă. O lucrare de întreținere sau o alimentare înregistrată cu un număr mai mare de ore face și ea contorul să avanseze, iar mementourile legate de orele motorului se actualizează imediat. Dacă ați greșit, apăsați din nou pe „Ore motor” și introduceți numărul corect, chiar dacă este mai mic. În cazul în care contorul de ore al bărcii a fost înlocuit, corectați și „La contorul de ore” în mementourile dvs."
+      },
+      {
+        "q": "Intervalele propuse sunt de încredere?",
+        "a": "Sunt intervale obișnuite, oferite cu titlu orientativ. Manualul motorului și cel al bărcii, asigurarea dvs. și reglementările locale au prioritate. Puteți modifica fiecare interval deschizând mementoul."
+      },
+      {
+        "q": "Cum se calculează consumul de combustibil?",
+        "a": "Între două alimentări complete pentru care sunt înregistrate orele motorului: litrii adăugați după prima, împărțiți la orele scurse. Alimentările parțiale făcute între ele sunt luate în calcul. Aveți deci nevoie de cel puțin două alimentări consecutive marcate „Rezervor plin”, fiecare cu orele sale. Valoarea afișată este media calculată pe toate alimentările dvs. Dacă aveți mai multe motoare, fiecare alimentare se ia în calcul pentru motorul ales; dacă un singur rezervor le alimentează pe toate, alegeți întotdeauna același motor. Cantitățile sunt exprimate în litri."
+      },
+      {
+        "q": "De ce nu primesc notificări?",
+        "a": "Notificările fac parte din Barca mea Pro. Verificați dacă opțiunea „Alerte scadențe” este activată în setările aplicației și dacă notificările aplicației sunt permise în configurările dispozitivului. Notificările sosesc la ora 9:00: în ziua fiecărui memento cu dată; cu 30 de zile înainte de expirarea unui document, cu 7 zile înainte, apoi chiar în ziua expirării. Pentru orele motorului, primiți o notificare în dimineața următoare atunci când contorul pe care îl înregistrați se apropie de orele scadente, apoi când le atinge: aplicația cunoaște doar orele pe care le introduceți. O sarcină a cărei dată a trecut deja nu declanșează o notificare nouă."
+      },
+      {
+        "q": "Ce este Barca mea Pro?",
+        "a": "Versiunea gratuită urmărește o singură barcă: jurnal de întreținere și reparații, ore motor, alimentări și mementouri în aplicație. Barca mea Pro adaugă un număr nelimitat de bărci, consumul de combustibil, prețul mediu pe litru și un grafic al cheltuielilor pe ani, documentele cu data lor de expirare, notificările și exportul în format CSV. Este un abonament cu reînnoire automată, săptămânal, lunar sau anual; prețul fiecărei opțiuni este afișat în aplicație, în moneda dvs."
+      },
+      {
+        "q": "Cum pot gestiona, anula sau restaura abonamentul?",
+        "a": "În aplicație, deschideți setările (roata dințată din fila „La bord”), apoi apăsați pe „Schimbare abonament sau anulare”. Puteți folosi și configurările contului Apple (Configurări > numele dvs. > Abonamente). Pentru a evita reînnoirea, anulați abonamentul cu cel puțin 24 de ore înainte de sfârșitul perioadei curente; abonamentul Barca mea Pro rămâne activ până atunci. Pe un dispozitiv nou conectat la același cont Apple, abonamentul este recunoscut în mod normal când deschideți aplicația. În caz contrar, apăsați pe „Restaurează achizițiile mele” pe ecranul de bun venit sau, dacă barca dvs. a fost deja adăugată, în setările aplicației."
+      },
+      {
+        "q": "Ce se întâmplă cu datele mele dacă renunț la abonament?",
+        "a": "Nu se șterge nimic. Bărcile pe care le-ați creat deja rămân disponibile, cu jurnalul, alimentările și mementourile lor. Puteți în continuare să deschideți, să modificați și să ștergeți documentele salvate deja; pentru a adăuga un document sau a atașa un fișier, trebuie să vă abonați din nou. Statisticile și exportul se opresc și ele, iar notificările se opresc la următoarea deschidere a aplicației."
+      },
+      {
+        "q": "Cum păstrez documentele bărcii?",
+        "a": "Cu Barca mea Pro, deschideți „Documente” și apăsați pe „+” în colțul din dreapta sus. Atașați o fotografie sau un PDF și introduceți o dată de expirare dacă documentul are una: asigurare, permis, verificare… Aplicația își păstrează propria copie, dar păstrați și originalul: dacă ștergeți aplicația, se șterg și documentele."
+      },
+      {
+        "q": "Cum urmăresc mai multe bărci?",
+        "a": "Cu Barca mea Pro, apăsați pe pictograma din stânga sus a filei „La bord”, apoi pe „Adaugă o barcă”. Același meniu vă permite să treceți de la o barcă la alta și să o modificați pe cea afișată."
+      },
+      {
+        "q": "Cum îmi export jurnalul?",
+        "a": "Cu Barca mea Pro, deschideți setările și alegeți „Export jurnal (CSV)” sau „Export alimentări (CSV)”. Fișierul conține datele bărcii afișate. Se deschide în Numbers sau Excel, cu separatorii obișnuiți pentru regiunea configurată pe dispozitivul dvs., și îl puteți trimite sau salva în Fișiere."
+      },
+      {
+        "q": "Unde sunt salvate datele mele și ce se întâmplă dacă schimb dispozitivul?",
+        "a": "Totul este salvat pe iPhone-ul sau iPad-ul dvs., fără cont. Nu există sincronizare între dispozitive. Datele dvs. fac parte din backupul dispozitivului (iCloud sau computer): când restaurați acest backup pe noul dispozitiv, le recuperați. Dacă ștergeți aplicația, datele se șterg."
+      }
+    ],
+    "privacy_summary": "Aplicația Barca mea nu colectează niciun fel de date. Bărcile, jurnalul, alimentările și documentele dvs. rămân pe iPhone-ul sau iPad-ul dvs."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Rezumat",
+        "blocks": [
+          {
+            "p": "Aplicația Barca mea nu colectează niciun fel de date. Tot ce înregistrați în aplicație rămâne pe iPhone-ul sau iPad-ul dvs."
+          },
+          {
+            "ul": [
+              "Fără cont, fără reclame, fără urmărire: aplicația nu conține instrumente de analiză sau publicitate.",
+              "Aplicația nu utilizează localizarea dvs. și nu trimite nimic din jurnalul dvs. către vreun server. Contactează doar App Store-ul Apple, pentru prețuri și abonament.",
+              "Abonamentul Barca mea Pro este gestionat de Apple: aplicația află doar ce tip de abonament este activ și până când, niciodată datele dvs. de plată."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Bărcile și jurnalul dvs.",
+        "blocks": [
+          {
+            "p": "Informațiile despre bărcile dvs. (nume, model, înmatriculare, port de bază, motoare), jurnalul de întreținere, alimentările, mementourile, costurile și notele sunt salvate în spațiul de stocare privat al aplicației, pe dispozitivul dvs. Nu sunt transmise nimănui, nici măcar dezvoltatorului."
+          },
+          {
+            "p": "Dacă ștergeți o barcă, se șterg și jurnalul, alimentările, mementourile și documentele acesteia. Dacă ștergeți aplicația, se șterg toate datele dvs. Acestea pot fi incluse în backupurile iCloud sau locale ale dispozitivului, pe care le gestionați chiar dvs. în configurările Apple."
+          },
+          {
+            "p": "Exportul creează un fișier CSV în momentul în care îl partajați; dvs. alegeți unde și cui îl trimiteți. Copia temporară păstrată pe dispozitiv este ștearsă la următoarea deschidere a aplicației."
+          }
+        ]
+      },
+      {
+        "h": "Fotografii și documente",
+        "blocks": [
+          {
+            "p": "Pentru a atașa o fotografie sau un PDF, alegeți elementul în selectorul de fotografii sau de fișiere din iOS: aplicația primește doar elementul ales și nu are acces la restul fotografiilor sau fișierelor dvs. Aceasta păstrează o copie în spațiul său de stocare privat, care este ștearsă când ștergeți documentul sau barca. Dacă alegeți o fotografie sau un fișier și apoi anulați, copia este ștearsă la închiderea formularului sau, cel târziu, la următoarea deschidere a aplicației."
+          }
+        ]
+      },
+      {
+        "h": "Notificări",
+        "blocks": [
+          {
+            "p": "Notificările sunt programate pe dispozitiv, pe baza mementourilor și a datelor de expirare ale documentelor dvs. Nu trec prin niciun server. Sunt dezactivate implicit; le activați în setările aplicației și le puteți dezactiva oricând, tot acolo sau în configurările dispozitivului."
+          }
+        ]
+      },
+      {
+        "h": "Abonament",
+        "blocks": [
+          {
+            "p": "Achiziționarea, reînnoirea și anularea abonamentului Barca mea Pro sunt gestionate de App Store, conform politicii de confidențialitate Apple. Aplicația citește doar dacă există un abonament activ, de ce tip este (săptămânal, lunar sau anual) și până când este valabil."
+          }
+        ]
+      },
+      {
+        "h": "Linkuri și mesaje",
+        "blocks": [
+          {
+            "p": "Linkurile de pe ecranul „Despre” și din setări deschid o pagină web, App Store-ul sau aplicația dvs. de e-mail. Aplicația nu trimite nicio informație din jurnalul dvs."
+          },
+          {
+            "p": "Dacă scrieți la asistență din aplicație, mesajul este pregătit cu versiunea aplicației, modelul dispozitivului și versiunea iOS, pentru a ajuta la înțelegerea problemei. Vedeți aceste rânduri înainte de trimitere și le puteți șterge. Mesajul și adresa dvs. sunt folosite exclusiv pentru a vă răspunde."
+          }
+        ]
+      },
+      {
+        "h": "Copii",
+        "blocks": [
+          {
+            "p": "Aplicația Barca mea nu colectează niciun fel de date, nici de la copii."
+          }
+        ]
+      },
+      {
+        "h": "Modificări",
+        "blocks": [
+          {
+            "p": "Dacă această politică se modifică, versiunea nouă va fi publicată pe această pagină cu data actualizării."
+          }
+        ]
+      },
+      {
+        "h": "Contact",
+        "blocks": [
+          {
+            "p": "Pentru orice întrebare legată de această politică: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

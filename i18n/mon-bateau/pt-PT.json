@@ -1,0 +1,165 @@
+{
+  "support": {
+    "subtitle": "O diário de manutenção do seu barco: manutenção, reparações, horas de motor, combustível e documentos, tudo num só local",
+    "contact": "Tem uma questão, uma ideia ou um problema com a aplicação? Escreva-me:<br>{email}",
+    "faq": [
+      {
+        "q": "Por onde começar?",
+        "a": "Toque em «Adicionar o meu barco» e indique o nome, o tipo e o motor do barco, com as horas mostradas no conta-horas. A aplicação propõe então lembretes de manutenção comuns (mudança de óleo, ânodos, antivegetativo, invernagem…): mantenha os que lhe interessam; poderá alterar tudo mais tarde. Tem quatro separadores: «A Bordo», «Manutenção», «Combustível» e «Documentos»."
+      },
+      {
+        "q": "Como registar uma manutenção ou uma reparação?",
+        "a": "No separador «A Bordo», toque em «Manutenção efetuada» ou, em «Manutenção», toque em «+» e depois em «Registar um trabalho feito». Indique a data, as horas de motor e o custo, e toque em «Guardar». Tudo o que registar aparece em «Manutenção», na secção «Diário», com um campo de pesquisa."
+      },
+      {
+        "q": "Como criar um lembrete?",
+        "a": "Em «Manutenção», toque em «+» e depois em «Novo lembrete». Um lembrete pode seguir uma data, as horas de motor ou ambas: nesse caso, conta o prazo que for atingido primeiro. Exemplo: mudança de óleo a cada 12 meses ou a cada 100 horas. Para uma tarefa a realizar apenas uma vez, apague o número já preenchido em «Depois a cada» (nos dois sítios, se o lembrete seguir também as horas de motor)."
+      },
+      {
+        "q": "O que acontece quando toco em «Concluído»?",
+        "a": "A aplicação pede-lhe a data, as horas de motor e o custo. Quando toca em «Guardar», a aplicação adiciona o trabalho ao diário e calcula o próximo prazo a partir desse dia e dessas horas. Um lembrete que não se repete sai da lista; o trabalho permanece no diário."
+      },
+      {
+        "q": "O que significam «Atrasado» e «Em Breve»?",
+        "a": "«Atrasado»: a data ou as horas previstas já foram ultrapassadas. «Em Breve»: o prazo termina nos próximos 30 dias, ou faltam poucas horas de motor para o atingir (10% do intervalo, entre 5 e 25 horas). O separador «A Bordo» mostra as cinco primeiras tarefas; toque em «Toda a manutenção» para ver as outras."
+      },
+      {
+        "q": "Como atualizar as horas de motor?",
+        "a": "No separador «A Bordo», toque em «Horas de Motor» e copie o valor do conta-horas do painel de comando. Uma manutenção ou um abastecimento registado com horas mais elevadas também faz avançar o conta-horas, e os lembretes por horas de motor são recalculados imediatamente. Em caso de erro, toque novamente em «Horas de Motor» e introduza o número correto, mesmo que seja inferior. Se o conta-horas do barco tiver sido substituído, corrija também «No conta-horas» nos seus lembretes."
+      },
+      {
+        "q": "Os intervalos sugeridos são fiáveis?",
+        "a": "São intervalos comuns, dados apenas como orientação. O manual do seu motor e o do seu barco, o seu seguro e a legislação local prevalecem sobre eles. Pode alterar cada intervalo abrindo o lembrete."
+      },
+      {
+        "q": "Como é calculado o consumo?",
+        "a": "Entre dois depósitos cheios cujas horas de motor estão registadas: os litros adicionados desde o primeiro, divididos pelas horas decorridas. Os abastecimentos parciais feitos entre ambos são contabilizados. É necessário, portanto, ter pelo menos dois abastecimentos consecutivos marcados como «Depósito cheio», cada um com as suas horas. O valor apresentado é a média de todos os seus abastecimentos. Com vários motores, cada abastecimento conta para o motor escolhido; se um único depósito os alimentar a todos, escolha sempre o mesmo motor. As quantidades são em litros."
+      },
+      {
+        "q": "Não recebo notificações. Porquê?",
+        "a": "As notificações fazem parte de O meu barco Pro. Verifique se «Alertas de prazos» está ativado nas definições da aplicação e se as respetivas notificações estão autorizadas nas definições do seu dispositivo. Chegam às 9 horas: no dia de cada lembrete com data; 30 dias antes da expiração de um documento, 7 dias antes e no próprio dia. Para as horas de motor, é avisado na manhã seguinte quando as horas que registou se aproximam das horas previstas e, depois, quando as atingem: a aplicação só conhece as horas que introduz. Uma tarefa cuja data já passou não aciona uma nova notificação."
+      },
+      {
+        "q": "O que é O meu barco Pro?",
+        "a": "A versão gratuita acompanha um barco: diário de manutenção e reparações, horas de motor, abastecimentos e lembretes na aplicação. O meu barco Pro acrescenta barcos ilimitados, consumo de combustível, preço médio por litro e gráfico de despesas por ano, documentos com a respetiva data de expiração, notificações e exportação em CSV. É uma subscrição com renovação automática, semanal, mensal ou anual; o preço de cada opção é mostrado na aplicação, na sua moeda."
+      },
+      {
+        "q": "Como gerir, cancelar ou restaurar a subscrição?",
+        "a": "Na aplicação, abra as definições (a engrenagem do separador «A Bordo») e toque em «Mudar de plano ou cancelar». Também pode usar as definições da sua Conta Apple (Definições > o seu nome > Subscrições). Para evitar a renovação, cancele pelo menos 24 horas antes do fim do período atual; a subscrição O meu barco Pro permanece ativa até lá. Num novo dispositivo com sessão iniciada na mesma Conta Apple, a subscrição é normalmente reconhecida ao abrir a aplicação. Caso contrário, toque em «Restaurar compras» no ecrã de boas-vindas ou, se o seu barco já tiver sido adicionado, nas definições da aplicação."
+      },
+      {
+        "q": "O que acontece aos meus dados se eu cancelar a subscrição?",
+        "a": "Nada é apagado. Os barcos que já criou permanecem acessíveis, com o seu diário, os seus abastecimentos e os seus lembretes. Pode continuar a abrir, editar e eliminar os documentos já guardados; para adicionar um novo ou anexar um ficheiro, tem de voltar a subscrever. As estatísticas e a exportação também deixam de funcionar, e as notificações param da próxima vez que abrir a aplicação."
+      },
+      {
+        "q": "Como guardar os documentos do barco?",
+        "a": "Com O meu barco Pro, abra «Documentos» e toque em «+», no canto superior direito. Anexe uma foto ou um PDF e indique a data de expiração, se o documento tiver uma: seguro, carta de navegador, inspeção… A aplicação guarda a sua própria cópia, mas conserve o original: eliminar a aplicação apaga também os documentos."
+      },
+      {
+        "q": "Como acompanhar vários barcos?",
+        "a": "Com O meu barco Pro, toque no ícone no canto superior esquerdo do separador «A Bordo», depois em «Adicionar um barco». O mesmo menu permite mudar de barco e editar o que está a ser mostrado."
+      },
+      {
+        "q": "Como exportar o meu diário?",
+        "a": "Com O meu barco Pro, abra as definições e escolha «Exportar o diário (CSV)» ou «Exportar abastecimentos (CSV)». O ficheiro refere-se ao barco apresentado. Abre no Numbers ou no Excel, com os separadores habituais da região definida no seu dispositivo, e pode enviá-lo ou guardá-lo na aplicação Ficheiros."
+      },
+      {
+        "q": "Onde são guardados os meus dados, e o que acontece se mudar de dispositivo?",
+        "a": "Tudo é guardado no seu iPhone ou iPad, sem conta. Não há sincronização entre dispositivos. Os seus dados fazem parte da cópia de segurança do seu dispositivo (iCloud ou computador): ao restaurar essa cópia de segurança num novo dispositivo, volta a tê-los. Eliminar a aplicação apaga-os."
+      }
+    ],
+    "privacy_summary": "A aplicação O meu barco não recolhe quaisquer dados. Os seus barcos, o seu diário, os seus abastecimentos e os seus documentos permanecem no seu iPhone ou iPad."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Em resumo",
+        "blocks": [
+          {
+            "p": "A aplicação O meu barco não recolhe quaisquer dados. Tudo o que regista na aplicação permanece no seu iPhone ou iPad."
+          },
+          {
+            "ul": [
+              "Sem conta, sem anúncios, sem rastreio: a aplicação não contém nenhuma ferramenta de análise nem de publicidade.",
+              "A aplicação não utiliza a sua localização e não envia nada do seu diário para nenhum servidor. Só contacta a App Store da Apple, para os preços e a subscrição.",
+              "A subscrição O meu barco Pro é tratada pela Apple: a aplicação só fica a saber qual é o plano ativo e até quando, nunca os seus dados de pagamento."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Os seus barcos e o seu diário",
+        "blocks": [
+          {
+            "p": "As informações dos seus barcos (nome, modelo, registo, porto base, motores), o seu diário de manutenção, os abastecimentos, os lembretes, os custos e as notas são guardados no armazenamento privado da aplicação, no seu dispositivo. Nada disto é transmitido a ninguém, nem mesmo ao programador."
+          },
+          {
+            "p": "Eliminar um barco apaga o diário, os abastecimentos, os lembretes e os documentos desse barco. Eliminar a aplicação apaga todos os seus dados. Estes podem estar incluídos nas cópias de segurança do seu dispositivo, no iCloud ou locais, geridas por si nas definições da Apple."
+          },
+          {
+            "p": "A exportação cria um ficheiro CSV no momento em que o partilha; cabe-lhe a si escolher para onde e a quem o enviar. A cópia temporária guardada no dispositivo é apagada da próxima vez que abrir a aplicação."
+          }
+        ]
+      },
+      {
+        "h": "Fotos e documentos",
+        "blocks": [
+          {
+            "p": "Para anexar uma foto ou um PDF, escolha-o no seletor de fotos ou de ficheiros do iOS: a aplicação recebe apenas o elemento escolhido e não tem acesso às restantes fotos nem aos restantes ficheiros. Guarda uma cópia no seu armazenamento privado, apagada quando elimina o documento ou o barco. Se escolher uma foto ou um ficheiro e depois cancelar, a cópia é apagada ao fechar o formulário ou, o mais tardar, da próxima vez que abrir a aplicação."
+          }
+        ]
+      },
+      {
+        "h": "Notificações",
+        "blocks": [
+          {
+            "p": "As notificações são programadas no próprio dispositivo, a partir dos seus lembretes e das datas de expiração dos seus documentos. Não passam por nenhum servidor. Estão desativadas por predefinição; pode ativá-las nas definições da aplicação e desativá-las a qualquer momento, nesse mesmo local ou nas definições do dispositivo."
+          }
+        ]
+      },
+      {
+        "h": "Subscrição",
+        "blocks": [
+          {
+            "p": "A compra, a renovação e o cancelamento de O meu barco Pro são geridos pela App Store, segundo a política de privacidade da Apple. A aplicação apenas verifica se existe uma subscrição ativa, qual é (semanal, mensal ou anual) e até quando."
+          }
+        ]
+      },
+      {
+        "h": "Links e mensagens",
+        "blocks": [
+          {
+            "p": "Os links do ecrã «Acerca de» e das definições abrem uma página web, a App Store ou a sua aplicação de correio eletrónico. A aplicação não envia qualquer informação do seu diário."
+          },
+          {
+            "p": "Se escrever para o suporte a partir da aplicação, a mensagem é preparada com a versão da aplicação, o modelo do seu dispositivo e a versão do iOS, para ajudar a compreender o problema. Vê estas linhas antes de enviar e pode eliminá-las. A sua mensagem e o seu endereço são utilizados apenas para lhe responder."
+          }
+        ]
+      },
+      {
+        "h": "Crianças",
+        "blocks": [
+          {
+            "p": "A aplicação O meu barco não recolhe quaisquer dados, nem mesmo de crianças."
+          }
+        ]
+      },
+      {
+        "h": "Alterações",
+        "blocks": [
+          {
+            "p": "Se esta política mudar, a nova versão será publicada nesta página com a data de atualização."
+          }
+        ]
+      },
+      {
+        "h": "Contacto",
+        "blocks": [
+          {
+            "p": "Para qualquer questão sobre esta política: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

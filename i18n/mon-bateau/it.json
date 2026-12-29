@@ -1,0 +1,165 @@
+{
+  "support": {
+    "subtitle": "Il registro di manutenzione della tua barca: manutenzione, riparazioni, ore motore, carburante e documenti in un unico posto",
+    "contact": "Una domanda, un'idea o un problema con l'app? Scrivimi:<br>{email}",
+    "faq": [
+      {
+        "q": "Da dove iniziare?",
+        "a": "Tocca «Aggiungi la mia barca» e inserisci il nome, il tipo e il motore della barca, con le ore indicate dal contaore. L'app propone quindi alcuni promemoria di manutenzione comuni (cambio dell'olio, anodi, antivegetativa, rimessaggio invernale…): tieni quelli che ti riguardano; potrai modificare tutto in seguito. L'app ha quattro schede: «A bordo», «Manutenzione», «Carburante» e «Documenti»."
+      },
+      {
+        "q": "Come registrare una manutenzione o una riparazione?",
+        "a": "Nella scheda «A bordo», tocca «Manutenzione eseguita» oppure, in «Manutenzione», tocca «+» e poi «Registra un lavoro effettuato». Inserisci la data, le ore motore e il costo, poi tocca «Salva». Tutto ciò che registri compare in «Manutenzione», sotto «Registro», con un campo di ricerca."
+      },
+      {
+        "q": "Come creare un promemoria?",
+        "a": "In «Manutenzione», tocca «+» e poi «Nuovo promemoria». Un promemoria può basarsi su una data, sulle ore motore o su entrambe: in quest'ultimo caso conta la prima delle due scadenze. Esempio: un cambio dell'olio ogni 12 mesi oppure ogni 100 ore. Per un lavoro da fare una sola volta, cancella il numero già inserito in «Poi ogni» (in entrambi i campi, se il promemoria segue anche le ore motore)."
+      },
+      {
+        "q": "Cosa accade quando tocco «Fatto»?",
+        "a": "L'app ti chiede la data, le ore motore e il costo. Quando tocchi «Salva», aggiunge il lavoro al registro e calcola la prossima scadenza a partire da quel giorno e da quelle ore. Un promemoria che non si ripete scompare dall'elenco; il lavoro rimane nel registro."
+      },
+      {
+        "q": "Cosa significano «In ritardo» e «Tra poco»?",
+        "a": "«In ritardo»: la data o le ore previste sono state superate. «Tra poco»: la scadenza cade entro i prossimi 30 giorni, oppure mancano poche ore motore (il 10% dell'intervallo, comunque tra 5 e 25 ore). La scheda «A bordo» mostra le prime cinque scadenze; tocca «Tutta la manutenzione» per vedere le altre."
+      },
+      {
+        "q": "Come aggiornare le ore motore?",
+        "a": "Nella scheda «A bordo», tocca «Ore motore» e riporta il valore indicato sul contaore del posto di pilotaggio. Anche una manutenzione o un rifornimento registrati con un numero di ore più alto fanno avanzare il contaore, e i promemoria basati sulle ore motore si aggiornano subito. In caso di errore, tocca di nuovo «Ore motore» e inserisci il valore corretto, anche se è più basso. Se il contaore della barca è stato sostituito, correggi anche «Al contaore» nei tuoi promemoria."
+      },
+      {
+        "q": "Gli intervalli suggeriti sono affidabili?",
+        "a": "Sono intervalli tipici, forniti a titolo indicativo. I manuali del motore e della barca, l'assicurazione e la normativa locale hanno la precedenza. Puoi modificare ogni intervallo aprendo il promemoria."
+      },
+      {
+        "q": "Come viene calcolato il consumo di carburante?",
+        "a": "Tra due pieni per i quali sono registrate le ore motore: i litri aggiunti dopo il primo, divisi per le ore trascorse. I rifornimenti parziali effettuati nel frattempo vengono conteggiati. Servono quindi almeno due rifornimenti consecutivi contrassegnati come «Pieno», ciascuno con le proprie ore motore. Il valore visualizzato è la media di tutti i tuoi rifornimenti. Con più motori, ogni rifornimento conta per il motore che scegli; se un unico serbatoio li alimenta tutti, scegli sempre lo stesso motore. Le quantità sono espresse in litri."
+      },
+      {
+        "q": "Perché non ricevo le notifiche?",
+        "a": "Le notifiche sono incluse in La mia barca Pro. Verifica che «Avvisi scadenze» sia attivato nelle impostazioni dell'app e che le notifiche dell'app siano consentite nelle impostazioni del tuo dispositivo. Arrivano alle 9:00: il giorno previsto da ogni promemoria con una data; 30 giorni prima della scadenza di un documento, 7 giorni prima e poi il giorno stesso. Per le ore motore, ricevi l'avviso la mattina successiva, quando il contaore che registri si avvicina alle ore previste e poi quando le raggiunge: l'app conosce solo le ore che inserisci. Un lavoro la cui data è già passata non genera una nuova notifica."
+      },
+      {
+        "q": "Che cos'è La mia barca Pro?",
+        "a": "La versione gratuita gestisce una sola barca: registro di manutenzione e riparazioni, ore motore, rifornimenti e promemoria all'interno dell'app. La mia barca Pro aggiunge un numero illimitato di barche, il consumo di carburante, il prezzo medio al litro e un grafico delle spese per anno, i documenti con la loro data di scadenza, le notifiche e l'esportazione in CSV. È un abbonamento a rinnovo automatico, settimanale, mensile o annuale; il prezzo di ciascuna opzione è indicato nell'app, nella tua valuta."
+      },
+      {
+        "q": "Come gestire, disdire o ripristinare l'abbonamento?",
+        "a": "Nell'app, apri le impostazioni (l'ingranaggio nella scheda «A bordo»), poi tocca «Cambia piano o annulla». Puoi anche usare le impostazioni del tuo Apple Account (Impostazioni > il tuo nome > Abbonamenti). Per evitare il rinnovo, disdici almeno 24 ore prima della fine del periodo in corso; La mia barca Pro rimane attiva fino a quel momento. Su un nuovo dispositivo collegato allo stesso Apple Account, l'abbonamento viene normalmente riconosciuto all'apertura dell'app. In caso contrario, tocca «Ripristina gli acquisti» nella schermata di benvenuto o, se hai già aggiunto la tua barca, nelle impostazioni dell'app."
+      },
+      {
+        "q": "Cosa succede ai miei dati se interrompo l'abbonamento?",
+        "a": "Niente viene cancellato. Le barche già create rimangono accessibili, con il loro registro, i rifornimenti e i promemoria. Puoi sempre aprire, modificare ed eliminare i documenti già salvati; per aggiungerne uno o allegare un file, devi abbonarti di nuovo. Si interrompono anche le statistiche e l'esportazione, così come le notifiche alla successiva apertura dell'app."
+      },
+      {
+        "q": "Come archiviare i documenti della barca?",
+        "a": "Con La mia barca Pro, apri «Documenti» e tocca «+», in alto a destra. Allega una foto o un PDF e inserisci una data di scadenza se il documento ne ha una: assicurazione, patente nautica, controllo… L'app ne conserva una propria copia, ma tieni l'originale: eliminare l'app cancella anche i documenti."
+      },
+      {
+        "q": "Come gestire più barche?",
+        "a": "Con La mia barca Pro, tocca l'icona in alto a sinistra nella scheda «A bordo», poi «Aggiungi una barca». Lo stesso menu permette di passare da una barca all'altra e di modificare quella visualizzata."
+      },
+      {
+        "q": "Come esportare il registro?",
+        "a": "Con La mia barca Pro, apri le impostazioni e scegli «Esporta il registro (CSV)» o «Esporta i rifornimenti (CSV)». Il file riguarda la barca visualizzata. Si apre in Numbers o Excel, con i separatori abituali della regione impostata sul tuo dispositivo, e puoi inviarlo o salvarlo nell'app File."
+      },
+      {
+        "q": "Dove sono salvati i miei dati e cosa succede se cambio dispositivo?",
+        "a": "Tutto è salvato sul tuo iPhone o iPad, senza account. Non c'è sincronizzazione tra dispositivi. I tuoi dati fanno parte del backup del tuo dispositivo (iCloud o computer): ripristinando quel backup sul nuovo dispositivo, li ritrovi. Se elimini l'app, i dati vengono cancellati."
+      }
+    ],
+    "privacy_summary": "La mia barca non raccoglie alcun dato. Le tue barche, il tuo registro, i tuoi rifornimenti e i tuoi documenti rimangono sul tuo iPhone o iPad."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "In breve",
+        "blocks": [
+          {
+            "p": "La mia barca non raccoglie alcun dato. Tutto ciò che registri nell'app rimane sul tuo iPhone o iPad."
+          },
+          {
+            "ul": [
+              "Nessun account, nessuna pubblicità, nessun tracciamento: l'app non contiene strumenti di analisi né pubblicitari.",
+              "L'app non utilizza la tua posizione e non invia nulla del tuo registro a un server. Contatta solo l'App Store di Apple, per i prezzi e l'abbonamento.",
+              "L'abbonamento La mia barca Pro è gestito da Apple: l'app viene a sapere soltanto quale piano è attivo e fino a quando, mai i tuoi dati di pagamento."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Le tue barche e il tuo registro",
+        "blocks": [
+          {
+            "p": "I dati delle tue barche (nome, modello, immatricolazione, porto di stazionamento, motori), il tuo registro di manutenzione, i rifornimenti, i promemoria, i costi e le note sono salvati nello spazio di archiviazione privato dell'app, sul tuo dispositivo. Non vengono trasmessi a nessuno, nemmeno allo sviluppatore."
+          },
+          {
+            "p": "Se elimini una barca, vengono cancellati il suo registro, i rifornimenti, i promemoria e i documenti. Se elimini l'app, vengono cancellati tutti i tuoi dati. Questi possono essere inclusi nei backup iCloud o locali del tuo dispositivo, che gestisci tu nelle impostazioni di Apple."
+          },
+          {
+            "p": "L'esportazione crea un file CSV nel momento in cui lo condividi; sei tu a scegliere dove e a chi inviarlo. La copia temporanea conservata sul dispositivo viene cancellata alla successiva apertura dell'app."
+          }
+        ]
+      },
+      {
+        "h": "Foto e documenti",
+        "blocks": [
+          {
+            "p": "Per allegare una foto o un PDF, usi il selettore di foto o di file di iOS: l'app riceve solo l'elemento scelto e non ha accesso alle altre tue foto né agli altri tuoi file. Ne conserva una copia nel suo spazio di archiviazione privato, cancellata quando elimini il documento o la barca. Se scegli una foto o un file e poi annulli, la copia viene cancellata alla chiusura del modulo o, al più tardi, alla successiva apertura dell'app."
+          }
+        ]
+      },
+      {
+        "h": "Notifiche",
+        "blocks": [
+          {
+            "p": "Le notifiche vengono programmate sul dispositivo, in base ai tuoi promemoria e alle date di scadenza dei tuoi documenti. Non passano attraverso alcun server. Sono disattivate per impostazione predefinita; le attivi nelle impostazioni dell'app e puoi disattivarle in qualsiasi momento, lì o nelle impostazioni del dispositivo."
+          }
+        ]
+      },
+      {
+        "h": "Abbonamento",
+        "blocks": [
+          {
+            "p": "L'acquisto, il rinnovo e la disdetta di La mia barca Pro sono gestiti dall'App Store, secondo l'informativa sulla privacy di Apple. L'app legge solo se un abbonamento è attivo, quale (settimanale, mensile o annuale) e fino a quando."
+          }
+        ]
+      },
+      {
+        "h": "Collegamenti e messaggi",
+        "blocks": [
+          {
+            "p": "I collegamenti nella schermata «Informazioni» e nelle impostazioni aprono una pagina web, l'App Store o la tua app di posta. L'app non invia alcuna informazione del tuo registro."
+          },
+          {
+            "p": "Se scrivi all'assistenza dall'app, il messaggio viene preparato con la versione dell'app, il modello del tuo dispositivo e la versione di iOS, per aiutare a capire il problema. Vedi queste righe prima dell'invio e puoi cancellarle. Il tuo messaggio e il tuo indirizzo vengono utilizzati solo per risponderti."
+          }
+        ]
+      },
+      {
+        "h": "Bambini",
+        "blocks": [
+          {
+            "p": "La mia barca non raccoglie alcun dato, nemmeno dai bambini."
+          }
+        ]
+      },
+      {
+        "h": "Modifiche",
+        "blocks": [
+          {
+            "p": "Se questa informativa viene modificata, la nuova versione sarà pubblicata su questa pagina con la relativa data di aggiornamento."
+          }
+        ]
+      },
+      {
+        "h": "Contatti",
+        "blocks": [
+          {
+            "p": "Per qualsiasi domanda su questa informativa: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

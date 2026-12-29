@@ -1,0 +1,165 @@
+{
+  "support": {
+    "subtitle": "Vedlikeholdsloggen for båten din: vedlikehold, reparasjoner, motortimer, drivstoff og dokumenter på ett sted",
+    "contact": "Har du et spørsmål, en idé eller et problem med appen? Skriv til meg:<br>{email}",
+    "faq": [
+      {
+        "q": "Hvor starter jeg?",
+        "a": "Trykk på «Legg til min båt» og oppgi navn, type og motor, med timene som vises på timetelleren. Appen foreslår deretter vanlige vedlikeholdspåminnelser (oljeskift, anoder, bunnstoff, vinterklargjøring…): behold dem som gjelder deg; du kan endre alt senere. Appen har fire faner: «Om bord», «Vedlikehold», «Brensel» og «Dokumenter»."
+      },
+      {
+        "q": "Hvordan registrerer jeg vedlikehold eller en reparasjon?",
+        "a": "På fanen «Om bord» trykker du på «Utført vedlikehold», eller i «Vedlikehold» trykker du på «+» og deretter på «Noter utført arbeid». Angi dato, motortimer og kostnad, og trykk på «Lagre». Alt du registrerer, vises i «Vedlikehold», under «Logg», med et søkefelt."
+      },
+      {
+        "q": "Hvordan oppretter jeg en påminnelse?",
+        "a": "I «Vedlikehold» trykker du på «+» og deretter på «Ny påminnelse». En påminnelse kan følge en dato, motortimer eller begge deler: da gjelder den fristen som kommer først. Eksempel: oljeskift hver 12. måned eller hver 100. time. For en oppgave som bare skal gjøres én gang, sletter du tallet som allerede står i «Deretter hver» (begge steder hvis påminnelsen også følger motortimer)."
+      },
+      {
+        "q": "Hva skjer når jeg trykker på «Utført»?",
+        "a": "Appen ber deg om dato, motortimer og kostnad. Når du trykker på «Lagre», legger den arbeidet til i loggen og beregner neste frist ut fra denne datoen og disse timene. En påminnelse som ikke gjentas, forsvinner fra listen; arbeidet blir værende i loggen."
+      },
+      {
+        "q": "Hva betyr «For sent» og «Snart»?",
+        "a": "«For sent»: den planlagte datoen eller det planlagte timetallet er passert. «Snart»: oppgaven forfaller innen 30 dager, eller det er få motortimer igjen til fristen (10 % av intervallet, mellom 5 og 25 timer). Fanen «Om bord» viser de fem første; trykk på «Alt vedlikehold» for å se de andre."
+      },
+      {
+        "q": "Hvordan oppdaterer jeg motortimene?",
+        "a": "På fanen «Om bord» trykker du på «Motortimer» og skriver av timetelleren ved styreposisjonen. Vedlikehold eller en tanking som registreres med et høyere timetall, flytter også telleren fremover, og påminnelsene basert på motortimer oppdateres med en gang. Hvis du har gjort en feil, trykker du på «Motortimer» igjen og skriver inn riktig tall, selv om det er lavere. Hvis timetelleren på båten er byttet ut, må du også rette «Ved timeteller» i påminnelsene dine."
+      },
+      {
+        "q": "Er de foreslåtte intervallene pålitelige?",
+        "a": "Det er vanlige intervaller, ment som veiledning. Håndbøkene for motoren og båten, forsikringen din og lokale regler går foran. Du kan endre hvert intervall ved å åpne påminnelsen."
+      },
+      {
+        "q": "Hvordan beregnes drivstofforbruket?",
+        "a": "Mellom to fulltankinger der motortimene er registrert: antall liter som er fylt på siden den første, delt på antall timer som har gått. Delvise tankinger imellom regnes med. Du trenger derfor minst to tankinger på rad merket «Full tank», hver med sine motortimer. Tallet som vises, er gjennomsnittet for alle tankingene dine. Med flere motorer teller hver tanking for motoren du velger; hvis én enkelt tank forsyner alle motorene, må du alltid velge samme motor. Mengdene er i liter."
+      },
+      {
+        "q": "Hvorfor får jeg ikke varslinger?",
+        "a": "Varslinger er en del av Min båt Pro. Sjekk at «Fristvarsler» er slått på i appens innstillinger, og at varslinger fra appen er tillatt i enhetens innstillinger. De kommer kl. 9 om morgenen: på dagen for hver påminnelse med dato; 30 dager før et dokument utløper, 7 dager før og deretter på selve dagen. For motortimer får du en varsling morgenen etter at timetallet du registrerer, nærmer seg fristen, og deretter når det når fristen: appen kjenner bare til timene du skriver inn. En oppgave der datoen allerede er passert, utløser ingen ny varsling."
+      },
+      {
+        "q": "Hva er Min båt Pro?",
+        "a": "Gratisversjonen følger én båt: logg over vedlikehold og reparasjoner, motortimer, tankinger og påminnelser i appen. Min båt Pro gir i tillegg ubegrenset antall båter, drivstofforbruk, gjennomsnittspris per liter og et diagram over utgifter per år, dokumenter med utløpsdato, varslinger og eksport til CSV. Det er et abonnement som fornyes automatisk, ukentlig, månedlig eller årlig; prisen for hvert alternativ vises i appen, i din valuta."
+      },
+      {
+        "q": "Hvordan administrerer, avslutter eller gjenoppretter jeg abonnementet?",
+        "a": "I appen åpner du innstillingene (tannhjulet på fanen «Om bord») og trykker deretter på «Bytt abonnement eller avslutt». Du kan også bruke innstillingene for Apple-kontoen din (Innstillinger > navnet ditt > Abonnementer). For å unngå fornyelse må du avslutte abonnementet minst 24 timer før slutten av den inneværende perioden; Min båt Pro forblir aktivt frem til da. På en ny enhet som er logget på samme Apple-konto, blir abonnementet vanligvis gjenkjent når du åpner appen. Hvis ikke, trykker du på «Gjenopprett kjøp» på velkomstskjermen eller, hvis båten allerede er lagt til, i appens innstillinger."
+      },
+      {
+        "q": "Hva skjer med dataene mine hvis jeg avslutter abonnementet?",
+        "a": "Ingenting slettes. Båtene du allerede har opprettet, er fortsatt tilgjengelige, med logg, tankinger og påminnelser. Du kan fortsatt åpne, redigere og slette dokumentene du allerede har lagret; for å legge til et nytt eller legge ved en fil må du abonnere på nytt. Statistikk og eksport stopper også, og det samme gjør varslingene neste gang du åpner appen."
+      },
+      {
+        "q": "Hvordan lagrer jeg båtdokumenter?",
+        "a": "Med Min båt Pro åpner du «Dokumenter» og trykker på «+» øverst til høyre. Legg ved et bilde eller en PDF, og oppgi en utløpsdato hvis dokumentet har en: forsikring, båtførerbevis, inspeksjon… Appen lagrer sin egen kopi, men ta vare på originalen: hvis du sletter appen, slettes også dokumentene."
+      },
+      {
+        "q": "Hvordan følger jeg flere båter?",
+        "a": "Med Min båt Pro trykker du på ikonet øverst til venstre på fanen «Om bord», og deretter på «Legg til en båt». I den samme menyen kan du bytte fra én båt til en annen og redigere den som vises."
+      },
+      {
+        "q": "Hvordan eksporterer jeg loggen min?",
+        "a": "Med Min båt Pro åpner du innstillingene og velger «Eksporter logg (CSV)» eller «Eksporter tankinger (CSV)». Filen gjelder båten som vises. Den åpnes i Numbers eller Excel, med de vanlige skilletegnene for området som er valgt på enheten din, og du kan sende den eller lagre den i Filer."
+      },
+      {
+        "q": "Hvor er dataene mine lagret, og hva skjer hvis jeg bytter enhet?",
+        "a": "Alt lagres på din iPhone eller iPad, uten konto. Det er ingen synkronisering mellom enheter. Dataene dine er en del av sikkerhetskopien av enheten (iCloud eller datamaskin): når du gjenoppretter denne sikkerhetskopien på den nye enheten, får du dem tilbake. Hvis du sletter appen, slettes dataene."
+      }
+    ],
+    "privacy_summary": "Min båt samler ikke inn noen data. Båtene, loggen, tankingene og dokumentene dine blir værende på din iPhone eller iPad."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Kort sagt",
+        "blocks": [
+          {
+            "p": "Min båt samler ikke inn noen data. Det du registrerer i appen, blir værende på din iPhone eller iPad."
+          },
+          {
+            "ul": [
+              "Ingen konto, ingen annonser, ingen sporing: appen inneholder ingen analyse- eller reklameverktøy.",
+              "Appen bruker ikke posisjonen din og sender ingenting fra loggen din til en server. Den kontakter bare Apples App Store, for priser og abonnementet.",
+              "Abonnementet Min båt Pro håndteres av Apple: appen får bare vite hvilket abonnement som er aktivt, og til når, aldri betalingsopplysningene dine."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Båtene dine og loggen din",
+        "blocks": [
+          {
+            "p": "Opplysningene om båtene dine (navn, modell, registrering, hjemmehavn, motorer), vedlikeholdsloggen, tankingene, påminnelsene, kostnadene og notatene dine lagres i appens private lagringsområde på enheten din. De gis ikke videre til noen, ikke engang til utvikleren."
+          },
+          {
+            "p": "Når du sletter en båt, slettes også loggen, tankingene, påminnelsene og dokumentene som hører til den. Når du sletter appen, slettes alle dataene dine. De kan være med i iCloud-sikkerhetskopier eller lokale sikkerhetskopier av enheten din, som du selv administrerer i Apples innstillinger."
+          },
+          {
+            "p": "Ved eksport opprettes en CSV-fil i det øyeblikket du deler den; du velger selv hvor den skal sendes, og til hvem. Den midlertidige kopien som beholdes på enheten, slettes neste gang du åpner appen."
+          }
+        ]
+      },
+      {
+        "h": "Bilder og dokumenter",
+        "blocks": [
+          {
+            "p": "For å legge ved et bilde eller en PDF velger du elementet i bilde- eller filvelgeren i iOS: appen mottar bare det du har valgt, og har ikke tilgang til resten av bildene eller filene dine. Den beholder en kopi i sitt private lagringsområde; kopien slettes når du sletter dokumentet eller båten. Hvis du velger et bilde eller en fil og deretter avbryter, slettes kopien når skjemaet lukkes, eller senest neste gang du åpner appen."
+          }
+        ]
+      },
+      {
+        "h": "Varslinger",
+        "blocks": [
+          {
+            "p": "Varslinger planlegges på enheten, ut fra påminnelsene dine og utløpsdatoene for dokumentene dine. De går ikke gjennom noen server. De er slått av som standard; du slår dem på i appens innstillinger og kan slå dem av når som helst, enten der eller i enhetens innstillinger."
+          }
+        ]
+      },
+      {
+        "h": "Abonnement",
+        "blocks": [
+          {
+            "p": "Kjøp, fornyelse og oppsigelse av Min båt Pro håndteres av App Store i henhold til Apples personvernerklæring. Appen leser bare om et abonnement er aktivt, hvilket (ukentlig, månedlig eller årlig) og til når."
+          }
+        ]
+      },
+      {
+        "h": "Lenker og meldinger",
+        "blocks": [
+          {
+            "p": "Lenkene på skjermen «Om» og i innstillingene åpner en nettside, App Store eller e-postappen din. Appen sender ingen informasjon fra loggen din."
+          },
+          {
+            "p": "Hvis du skriver til kundestøtte fra appen, klargjøres meldingen med appversjonen, enhetsmodellen og iOS-versjonen, slik at problemet blir lettere å forstå. Du ser disse linjene før du sender meldingen, og kan slette dem. Meldingen og adressen din brukes bare til å svare deg."
+          }
+        ]
+      },
+      {
+        "h": "Barn",
+        "blocks": [
+          {
+            "p": "Min båt samler ikke inn noen data, heller ikke fra barn."
+          }
+        ]
+      },
+      {
+        "h": "Endringer",
+        "blocks": [
+          {
+            "p": "Hvis denne personvernerklæringen endres, blir den nye versjonen publisert på denne siden med oppdateringsdato."
+          }
+        ]
+      },
+      {
+        "h": "Kontakt",
+        "blocks": [
+          {
+            "p": "For alle spørsmål om denne personvernerklæringen: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

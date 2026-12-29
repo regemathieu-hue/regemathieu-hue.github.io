@@ -1,0 +1,165 @@
+{
+  "support": {
+    "subtitle": "Veneesi huoltokirja: huollot, korjaukset, moottoritunnit, polttoaine ja asiakirjat yhdessä paikassa",
+    "contact": "Kysymys, idea tai ongelma sovelluksen kanssa? Kirjoita minulle:<br>{email}",
+    "faq": [
+      {
+        "q": "Mistä aloitan?",
+        "a": "Napauta ”Lisää veneeni” ja anna veneen nimi, tyyppi ja moottori sekä tuntimittarin näyttämät tunnit. Sovellus ehdottaa sen jälkeen tavallisia huoltomuistutuksia (öljynvaihto, anodit, antifouling-maalaus, talvikuntoon laitto…): säilytä ne, jotka koskevat sinua; voit muuttaa kaikkea myöhemmin. Sovelluksessa on neljä välilehteä: ”Veneessä”, ”Huolto”, ”Polttoaine” ja ”Dokumentit”."
+      },
+      {
+        "q": "Miten merkitsen huollon tai korjauksen?",
+        "a": "Napauta ”Veneessä”-välilehdellä ”Tehty huolto” tai napauta ”Huolto”-välilehdellä ”+” ja sitten ”Merkitse suoritettu työ”. Anna päivämäärä, moottoritunnit ja kustannukset ja napauta sitten ”Tallenna”. Kaikki merkitsemäsi näkyy ”Huolto”-välilehden kohdassa ”Päiväkirja”, jossa on myös hakukenttä."
+      },
+      {
+        "q": "Miten luon muistutuksen?",
+        "a": "Napauta ”Huolto”-välilehdellä ”+” ja sitten ”Uusi muistutus”. Muistutus voi perustua päivämäärään, moottoritunteihin tai molempiin, jolloin ratkaisee se, kumpi täyttyy ensin. Esimerkki: öljynvaihto 12 kuukauden tai 100 moottoritunnin välein. Jos tehtävä tehdään vain kerran, poista luku, joka on valmiina kentässä ”Sitten joka” (molemmissa kohdissa, jos muistutus perustuu myös moottoritunteihin)."
+      },
+      {
+        "q": "Mitä tapahtuu, kun napautan ”Tehty”?",
+        "a": "Sovellus pyytää päivämäärän, moottoritunnit ja kustannukset. Kun napautat ”Tallenna”, se lisää työn päiväkirjaan ja laskee seuraavan eräpäivän kyseisen päivän ja tuntimäärän perusteella. Muistutus, joka ei toistu, poistuu luettelosta; työ säilyy päiväkirjassa."
+      },
+      {
+        "q": "Mitä ”Myöhässä” ja ”Lähiaikoina” tarkoittavat?",
+        "a": "”Myöhässä”: suunniteltu päivämäärä on ohitettu tai tuntimäärä ylitetty. ”Lähiaikoina”: tehtävän eräpäivä on 30 päivän sisällä tai siihen on jäljellä enää vähän moottoritunteja (10 % huoltovälistä, kuitenkin vähintään 5 ja enintään 25 tuntia). ”Veneessä”-välilehdellä näkyy viisi ensimmäistä; napauta ”Koko huolto”, niin näet muut."
+      },
+      {
+        "q": "Miten päivitän moottoritunnit?",
+        "a": "Napauta ”Veneessä”-välilehdellä ”Moottoritunnit” ja kirjoita ohjauspaikan tuntimittarin lukema. Myös huolto tai tankkaus, johon merkitset suuremman tuntimäärän, siirtää mittaria eteenpäin, ja moottoritunteihin perustuvat muistutukset päivittyvät heti. Jos teit virheen, napauta uudelleen ”Moottoritunnit” ja anna oikea luku, vaikka se olisi pienempi. Jos veneen tuntimittari on vaihdettu, korjaa myös muistutustesi kohta ”Tuntimittarilla”."
+      },
+      {
+        "q": "Ovatko ehdotetut huoltovälit luotettavia?",
+        "a": "Ne ovat tavallisia huoltovälejä, jotka on annettu ohjeeksi. Moottorisi ja veneesi ohjekirjat, vakuutuksesi ja paikalliset määräykset ovat etusijalla. Voit muuttaa jokaista huoltoväliä avaamalla muistutuksen."
+      },
+      {
+        "q": "Miten polttoaineenkulutus lasketaan?",
+        "a": "Kulutus lasketaan kahden sellaisen täyden tankkauksen väliltä, joihin on merkitty moottoritunnit: ensimmäisen jälkeen lisätyt litrat jaetaan kuluneilla tunneilla. Täysien tankkausten välissä tehdyt osittaiset tankkaukset lasketaan mukaan. Tarvitset siis vähintään kaksi peräkkäistä tankkausta, joissa kummassakin on merkintä ”Täysi tankki” ja omat moottoritunnit. Näytettävä luku on keskiarvo kaikista tankkauksistasi. Jos moottoreita on useita, kukin tankkaus lasketaan valitsemallesi moottorille; jos ne kaikki saavat polttoaineensa samasta säiliöstä, valitse aina sama moottori. Määrät ilmoitetaan litroina."
+      },
+      {
+        "q": "Miksi en saa ilmoituksia?",
+        "a": "Ilmoitukset kuuluvat Veneeni Pro -tilaukseen. Tarkista, että ”Eräpäivävaroitukset” on käytössä sovelluksen asetuksissa ja että sovelluksen ilmoitukset on sallittu laitteesi asetuksissa. Ilmoitukset tulevat klo 9: kunkin päivämäärään perustuvan muistutuksen eräpäivänä; asiakirjoista 30 päivää ennen vanhentumista, 7 päivää ennen ja vielä vanhentumispäivänä. Moottoritunneista saat ilmoituksen seuraavana aamuna, kun merkitsemäsi tuntimittarin lukema lähestyy muistutuksen tuntimäärää, ja uudelleen, kun se saavuttaa sen: sovellus tietää vain ne tunnit, jotka annat itse. Tehtävästä, jonka päivämäärä on jo ohitettu, ei lähetetä uutta ilmoitusta."
+      },
+      {
+        "q": "Mikä on Veneeni Pro?",
+        "a": "Ilmaisversiolla voit seurata yhtä venettä: huolto- ja korjauspäiväkirja, moottoritunnit, tankkaukset ja muistutukset sovelluksessa. Veneeni Pro tuo lisäksi rajattomasti veneitä, polttoaineenkulutuksen, litran keskihinnan ja kaavion vuosittaisista kuluista, asiakirjat vanhentumispäivineen, ilmoitukset ja CSV-viennin. Se on automaattisesti uusiutuva tilaus, jonka jakso on viikko, kuukausi tai vuosi; kunkin vaihtoehdon hinta näkyy sovelluksessa omassa valuutassasi."
+      },
+      {
+        "q": "Miten hallitsen tilausta, peruutan sen tai palautan sen?",
+        "a": "Avaa sovelluksessa asetukset (”Veneessä”-välilehden hammasratas) ja napauta sitten ”Vaihda tila tai peruuta”. Voit käyttää myös Apple-tilisi asetuksia (Asetukset > oma nimesi > Tilaukset). Jos et halua, että tilaus uusiutuu, peruuta se vähintään 24 tuntia ennen nykyisen jakson päättymistä; Veneeni Pro pysyy voimassa siihen asti. Uudella laitteella, jolla on käytössä sama Apple-tili, tilaus tunnistetaan yleensä, kun avaat sovelluksen. Jos näin ei käy, napauta ”Palauta ostokset” tervetulonäkymässä tai, jos veneesi on jo lisätty, sovelluksen asetuksissa."
+      },
+      {
+        "q": "Mitä tiedoilleni tapahtuu, jos lopetan tilauksen?",
+        "a": "Mitään ei poisteta. Jo lisäämäsi veneet pysyvät käytettävissä päiväkirjoineen, tankkauksineen ja muistutuksineen. Voit edelleen avata, muokata ja poistaa jo tallentamiasi asiakirjoja; uuden asiakirjan lisääminen tai tiedoston liittäminen edellyttää, että tilaat uudelleen. Myös tilastot ja vienti poistuvat käytöstä, samoin ilmoitukset, kun seuraavan kerran avaat sovelluksen."
+      },
+      {
+        "q": "Miten säilytän veneen asiakirjoja?",
+        "a": "Jos sinulla on Veneeni Pro, avaa ”Dokumentit” ja napauta ”+” oikeassa yläkulmassa. Liitä kuva tai PDF-tiedosto ja anna vanhentumispäivä, jos asiakirjalla on sellainen: vakuutus, veneilyn pätevyyskirja, katsastus… Sovellus säilyttää oman kopionsa, mutta pidä alkuperäinen tallessa: sovelluksen poistaminen poistaa myös asiakirjat."
+      },
+      {
+        "q": "Miten seuraan useita veneitä?",
+        "a": "Jos sinulla on Veneeni Pro, napauta ”Veneessä”-välilehden vasemmassa yläkulmassa olevaa kuvaketta ja sitten ”Lisää vene”. Samasta valikosta voit vaihtaa veneestä toiseen ja muokata näkyvissä olevaa venettä."
+      },
+      {
+        "q": "Miten vien huoltokirjani tiedostoon?",
+        "a": "Jos sinulla on Veneeni Pro, avaa asetukset ja valitse ”Viehennä loki (CSV)” tai ”Viehennä tankkaus (CSV)”. Tiedosto koskee näkyvissä olevaa venettä. Se avautuu Numbersissa tai Excelissä, ja siinä käytetään laitteeseesi asetetun alueen tavallisia erottimia. Voit lähettää sen tai tallentaa sen Tiedostot-sovellukseen."
+      },
+      {
+        "q": "Mihin tietoni tallennetaan, ja mitä tapahtuu, jos vaihdan laitetta?",
+        "a": "Kaikki tallennetaan iPhoneesi tai iPadiisi ilman tiliä. Laitteiden välillä ei ole synkronointia. Tietosi sisältyvät laitteesi varmuuskopioon (iCloud tai tietokone): kun palautat varmuuskopion uuteen laitteeseen, saat ne takaisin. Sovelluksen poistaminen poistaa ne."
+      }
+    ],
+    "privacy_summary": "Veneeni-sovellus ei kerää mitään tietoja. Veneesi, huoltokirjasi, tankkauksesi ja asiakirjasi pysyvät iPhonessasi tai iPadissasi."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Yhteenveto",
+        "blocks": [
+          {
+            "p": "Veneeni-sovellus ei kerää mitään tietoja. Kaikki, mitä tallennat sovellukseen, pysyy iPhonessasi tai iPadissasi."
+          },
+          {
+            "ul": [
+              "Ei tiliä, ei mainoksia, ei seurantaa: sovelluksessa ei ole analytiikka- eikä mainostyökaluja.",
+              "Sovellus ei käytä sijaintiasi eikä lähetä mitään huoltokirjastasi palvelimelle. Se ottaa yhteyttä vain Applen App Storeen hintoja ja tilausta varten.",
+              "Veneeni Pro -tilauksen käsittelee Apple: sovellus saa tietää vain, mikä tilausvaihtoehto on voimassa ja mihin asti, ei koskaan maksutietojasi."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Veneesi ja huoltokirjasi",
+        "blocks": [
+          {
+            "p": "Veneidesi tiedot (nimi, malli, rekisteritunnus, kotisatama, moottorit), huoltokirjasi, tankkauksesi, muistutuksesi, kustannuksesi ja muistiinpanosi tallennetaan sovelluksen yksityiseen tallennustilaan laitteellesi. Niitä ei välitetä kenellekään, ei edes kehittäjälle."
+          },
+          {
+            "p": "Veneen poistaminen poistaa sen huoltokirjan, tankkaukset, muistutukset ja asiakirjat. Sovelluksen poistaminen poistaa kaikki tietosi. Ne voivat sisältyä laitteesi iCloud-varmuuskopioihin tai paikallisiin varmuuskopioihin, joita hallitset itse Applen asetuksissa."
+          },
+          {
+            "p": "Vienti luo CSV-tiedoston sillä hetkellä, kun jaat sen; sinä valitset, minne ja kenelle lähetät sen. Laitteeseen jäävä väliaikainen kopio poistetaan, kun seuraavan kerran avaat sovelluksen."
+          }
+        ]
+      },
+      {
+        "h": "Kuvat ja asiakirjat",
+        "blocks": [
+          {
+            "p": "Kun liität kuvan tai PDF-tiedoston, valitset sen iOS:n kuva- tai tiedostovalitsimessa: sovellus saa vain valitsemasi kohteen eikä pääse käsiksi muihin kuviisi tai tiedostoihisi. Se säilyttää yksityisessä tallennustilassaan kopion, joka poistetaan, kun poistat asiakirjan tai veneen. Jos valitset kuvan tai tiedoston ja sitten peruutat, sen kopio poistetaan, kun lomake suljetaan, tai viimeistään, kun seuraavan kerran avaat sovelluksen."
+          }
+        ]
+      },
+      {
+        "h": "Ilmoitukset",
+        "blocks": [
+          {
+            "p": "Ilmoitukset ajastetaan laitteessa muistutustesi perusteella ja asiakirjojesi vanhentumispäivien mukaan. Ne eivät kulje minkään palvelimen kautta. Ne ovat oletuksena pois päältä; otat ne käyttöön sovelluksen asetuksissa ja voit poistaa ne käytöstä milloin tahansa siellä tai laitteen asetuksissa."
+          }
+        ]
+      },
+      {
+        "h": "Tilaus",
+        "blocks": [
+          {
+            "p": "Veneeni Pro -tilauksen ostamisen, uusimisen ja peruuttamisen hoitaa App Store Applen tietosuojakäytännön mukaisesti. Sovellus lukee vain, onko tilaus voimassa, mikä tilaus on kyseessä (viikko, kuukausi vai vuosi) ja mihin asti se on voimassa."
+          }
+        ]
+      },
+      {
+        "h": "Linkit ja viestit",
+        "blocks": [
+          {
+            "p": "Linkit ”Tietoja”-näytössä ja asetuksissa avaavat verkkosivun, App Storen tai sähköpostisovelluksesi. Sovellus ei lähetä mitään tietoja huoltokirjastasi."
+          },
+          {
+            "p": "Jos kirjoitat tukeen sovelluksen kautta, viestiin lisätään valmiiksi sovelluksen versio, laitteesi malli ja iOS-versio, jotta ongelma on helpompi ymmärtää. Näet nämä rivit ennen lähettämistä ja voit poistaa ne. Viestiäsi ja osoitettasi käytetään vain sinulle vastaamiseen."
+          }
+        ]
+      },
+      {
+        "h": "Lapset",
+        "blocks": [
+          {
+            "p": "Veneeni-sovellus ei kerää mitään tietoja, ei myöskään lapsilta."
+          }
+        ]
+      },
+      {
+        "h": "Muutokset",
+        "blocks": [
+          {
+            "p": "Jos tämä käytäntö muuttuu, uusi versio julkaistaan tällä sivulla ja sen päivityspäivä ilmoitetaan."
+          }
+        ]
+      },
+      {
+        "h": "Yhteystiedot",
+        "blocks": [
+          {
+            "p": "Tätä käytäntöä koskevat kysymykset: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

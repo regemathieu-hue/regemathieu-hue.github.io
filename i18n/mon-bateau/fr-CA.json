@@ -1,0 +1,165 @@
+{
+  "support": {
+    "subtitle": "Le carnet d'entretien de votre bateau : entretien, réparations, heures moteur, carburant et papiers au même endroit",
+    "contact": "Une question, une idée ou un souci avec l'application ? Écrivez-moi :<br>{email}",
+    "faq": [
+      {
+        "q": "Par où commencer ?",
+        "a": "Touchez « Ajouter mon bateau » et donnez son nom, son type et son moteur, avec les heures affichées au compteur. L'application propose alors des rappels d'entretien courants (vidange, anodes, antifouling, hivernage…) : gardez ceux qui vous concernent, vous pourrez tout modifier ensuite. Elle a quatre onglets : « Bord », « Entretien », « Carburant » et « Documents »."
+      },
+      {
+        "q": "Comment noter un entretien ou une réparation ?",
+        "a": "Sur l'onglet « Bord », touchez « Entretien fait », ou, dans « Entretien », touchez « + » puis « Noter un travail fait ». Indiquez la date, les heures moteur et le coût, puis touchez « Enregistrer ». Tout ce que vous notez se retrouve dans « Entretien », sous « Journal », avec un champ de recherche."
+      },
+      {
+        "q": "Comment créer un rappel ?",
+        "a": "Dans « Entretien », touchez « + » puis « Nouveau rappel ». Un rappel peut suivre une date, les heures moteur, ou les deux : c'est alors la première des deux échéances qui compte. Exemple : la vidange tous les 12 mois ou toutes les 100 heures. Pour une tâche à faire une seule fois, effacez le nombre déjà inscrit dans « Puis tous les » (et dans « Puis toutes les », si le rappel suit les heures moteur)."
+      },
+      {
+        "q": "Que se passe-t-il quand je touche « C'est fait » ?",
+        "a": "L'application vous demande la date, les heures moteur et le coût. Quand vous touchez « Enregistrer », elle ajoute le travail au journal et calcule la prochaine échéance à partir de ce jour et de ces heures. Un rappel qui ne se répète pas quitte la liste ; le travail reste dans le journal."
+      },
+      {
+        "q": "Que veulent dire « En retard » et « Bientôt » ?",
+        "a": "« En retard » : la date ou les heures prévues sont dépassées. « Bientôt » : l'échéance tombe dans les 30 jours, ou il reste peu d'heures moteur avant elle (10 % de l'intervalle, entre 5 et 25 heures). L'onglet « Bord » montre les cinq premières ; touchez « Tout l'entretien » pour voir les autres."
+      },
+      {
+        "q": "Comment mettre à jour les heures moteur ?",
+        "a": "Sur l'onglet « Bord », touchez « Heures moteur » et recopiez le compteur du tableau de bord. Un entretien ou un plein noté avec des heures plus élevées fait aussi avancer le compteur, et les rappels aux heures moteur se recalculent aussitôt. En cas d'erreur, touchez de nouveau « Heures moteur » et saisissez le bon nombre, même s'il est plus bas. Si le compteur du bateau a été remplacé, corrigez aussi « Au compteur » dans vos rappels."
+      },
+      {
+        "q": "Les intervalles proposés sont-ils fiables ?",
+        "a": "Ce sont des intervalles courants, donnés à titre indicatif. Le manuel de votre moteur et celui de votre bateau, votre assurance et la réglementation font foi. Chaque intervalle se modifie en ouvrant le rappel."
+      },
+      {
+        "q": "Comment est calculée la consommation ?",
+        "a": "Entre deux pleins complets dont les heures moteur sont notées : les litres ajoutés depuis le premier, divisés par les heures écoulées. Les pleins partiels faits entre les deux sont comptés. Il faut donc au moins deux pleins marqués « Plein complet » qui se suivent, chacun avec ses heures. Le chiffre affiché est la moyenne sur tous vos pleins. Avec plusieurs moteurs, chaque plein compte pour le moteur choisi ; si un seul réservoir les alimente, choisissez toujours le même. Les quantités sont en litres."
+      },
+      {
+        "q": "Je ne reçois pas de notification, pourquoi ?",
+        "a": "Les notifications font partie de Mon bateau Pro. Vérifiez que « Alertes des échéances » est activé dans les réglages de l'application, et que ses notifications sont autorisées dans les réglages de votre appareil. Elles arrivent à 9 h : le jour de chaque échéance datée ; 30 jours avant l'expiration d'un document, 7 jours avant, puis le jour même. Pour les heures moteur, vous êtes prévenu le matin qui suit, quand le compteur que vous notez approche de l'échéance, puis quand il l'atteint : l'application ne connaît que les heures que vous saisissez. Une tâche dont la date est déjà passée n'en déclenche pas de nouvelle."
+      },
+      {
+        "q": "Qu'est-ce que Mon bateau Pro ?",
+        "a": "La version gratuite suit un bateau : journal d'entretien et de réparations, heures moteur, pleins et rappels dans l'application. Mon bateau Pro ajoute les bateaux sans limite, la consommation, le prix moyen du litre et le graphique des dépenses par année, les documents avec leur date d'expiration, les notifications et l'export en CSV. C'est un abonnement à renouvellement automatique, à la semaine, au mois ou à l'année ; le prix de chaque durée s'affiche dans l'application, dans votre devise."
+      },
+      {
+        "q": "Comment gérer, résilier ou restaurer l'abonnement ?",
+        "a": "Dans l'application, ouvrez les réglages (la roue dentée de l'onglet « Bord ») puis touchez « Changer de formule ou résilier ». Vous pouvez aussi passer par les réglages de votre compte Apple (Réglages > votre nom > Abonnements). Pour éviter le renouvellement, résiliez au moins 24 heures avant la fin de la période en cours ; Mon bateau Pro reste actif jusque-là. Sur un nouvel appareil relié au même compte Apple, l'abonnement est normalement reconnu à l'ouverture de l'application. Sinon, touchez « Restaurer mes achats » sur l'écran d'accueil ou, si votre bateau est déjà créé, dans les réglages de l'application."
+      },
+      {
+        "q": "Que deviennent mes données si j'arrête l'abonnement ?",
+        "a": "Rien n'est effacé. Vos bateaux déjà créés restent accessibles, avec leur journal, leurs pleins et leurs rappels. Vous pouvez toujours ouvrir, modifier et supprimer les documents déjà enregistrés ; pour en ajouter ou joindre un fichier, il faut reprendre l'abonnement. Les statistiques et l'export s'arrêtent aussi, de même que les notifications dès que vous rouvrez l'application."
+      },
+      {
+        "q": "Comment ranger les papiers du bateau ?",
+        "a": "Avec Mon bateau Pro, ouvrez « Documents » et touchez « + », en haut à droite. Joignez une photo ou un PDF, et indiquez une date d'expiration si le papier en a une : assurance, permis, contrôle… L'application garde sa propre copie, mais conservez l'original : supprimer l'application efface aussi les documents."
+      },
+      {
+        "q": "Comment suivre plusieurs bateaux ?",
+        "a": "Avec Mon bateau Pro, touchez l'icône en haut à gauche de l'onglet « Bord », puis « Ajouter un bateau ». Le même menu permet de passer d'un bateau à l'autre et de modifier celui qui est affiché."
+      },
+      {
+        "q": "Comment exporter mon carnet ?",
+        "a": "Avec Mon bateau Pro, ouvrez les réglages et choisissez « Exporter le journal (CSV) » ou « Exporter les pleins (CSV) ». Le fichier concerne le bateau affiché. Il s'ouvre dans Numbers ou Excel, avec les séparateurs habituels de la région réglée sur votre appareil, et vous pouvez l'envoyer ou l'enregistrer dans Fichiers."
+      },
+      {
+        "q": "Où sont enregistrées mes données, et que se passe-t-il si je change d'appareil ?",
+        "a": "Tout est enregistré sur votre iPhone ou votre iPad, sans compte. Il n'y a pas de synchronisation entre appareils. Vos données font partie de la sauvegarde de votre appareil (iCloud ou ordinateur) : en restaurant cette sauvegarde sur le nouvel appareil, vous les retrouvez. Supprimer l'application les efface."
+      }
+    ],
+    "privacy_summary": "Mon bateau ne collecte aucune donnée. Vos bateaux, votre journal, vos pleins et vos documents restent sur votre iPhone ou votre iPad."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "En résumé",
+        "blocks": [
+          {
+            "p": "Mon bateau ne collecte aucune donnée. Ce que vous enregistrez dans l'application reste sur votre iPhone ou votre iPad."
+          },
+          {
+            "ul": [
+              "Pas de compte, pas de publicité, pas de suivi : l'application ne contient aucun outil d'analyse ni de publicité.",
+              "L'application n'utilise pas votre position et n'envoie rien de votre carnet à un serveur. Elle ne contacte que l'App Store d'Apple, pour les prix et l'abonnement.",
+              "L'abonnement Mon bateau Pro est traité par Apple : l'application apprend seulement quelle formule est en cours et jusqu'à quand, jamais vos informations de paiement."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Vos bateaux et votre carnet",
+        "blocks": [
+          {
+            "p": "Les informations de vos bateaux (nom, modèle, immatriculation, port d'attache, moteurs), votre journal d'entretien, vos pleins, vos rappels, vos coûts et vos notes sont enregistrés dans le stockage privé de l'application, sur votre appareil. Ils ne sont transmis à personne, pas même au développeur."
+          },
+          {
+            "p": "Supprimer un bateau efface son journal, ses pleins, ses rappels et ses documents. Supprimer l'application efface toutes vos données. Elles peuvent être incluses dans les sauvegardes iCloud ou locales de votre appareil, que vous gérez vous-même dans les réglages d'Apple."
+          },
+          {
+            "p": "L'export crée un fichier CSV au moment où vous le partagez ; c'est vous qui choisissez à qui ou où l'envoyer. La copie temporaire gardée sur l'appareil est effacée à l'ouverture suivante de l'application."
+          }
+        ]
+      },
+      {
+        "h": "Photos et documents",
+        "blocks": [
+          {
+            "p": "Pour joindre une photo ou un PDF, vous le choisissez dans le sélecteur d'iOS : l'application ne reçoit que l'élément choisi et n'a pas accès au reste de vos photos ni de vos fichiers. Elle en garde une copie dans son stockage privé, effacée quand vous supprimez le document ou le bateau. Si vous choisissez une photo ou un fichier puis annulez, sa copie est effacée à la fermeture de la fiche, ou au plus tard à l'ouverture suivante de l'application."
+          }
+        ]
+      },
+      {
+        "h": "Notifications",
+        "blocks": [
+          {
+            "p": "Les notifications sont programmées sur l'appareil, à partir de vos rappels et des dates d'expiration de vos documents. Elles ne passent par aucun serveur. Elles sont désactivées par défaut ; vous les activez dans les réglages de l'application et pouvez les couper à tout moment, au même endroit ou dans les réglages de l'appareil."
+          }
+        ]
+      },
+      {
+        "h": "Abonnement",
+        "blocks": [
+          {
+            "p": "L'achat, le renouvellement et la résiliation de Mon bateau Pro sont gérés par l'App Store, selon la politique de confidentialité d'Apple. L'application lit seulement si un abonnement est en cours, lequel (semaine, mois ou année) et jusqu'à quand."
+          }
+        ]
+      },
+      {
+        "h": "Liens et messages",
+        "blocks": [
+          {
+            "p": "Les liens de l'écran « À propos » et des réglages ouvrent une page web, l'App Store ou votre application de messagerie. L'application n'envoie aucune information de votre carnet."
+          },
+          {
+            "p": "Si vous écrivez à l'assistance depuis l'application, le message est préparé avec la version de l'application, le modèle de votre appareil et la version d'iOS, pour aider à comprendre le problème. Vous voyez ces lignes avant l'envoi et pouvez les effacer. Votre message et votre adresse servent uniquement à vous répondre."
+          }
+        ]
+      },
+      {
+        "h": "Enfants",
+        "blocks": [
+          {
+            "p": "Mon bateau ne collecte aucune donnée, y compris auprès des enfants."
+          }
+        ]
+      },
+      {
+        "h": "Modifications",
+        "blocks": [
+          {
+            "p": "Si cette politique change, la nouvelle version sera publiée sur cette page avec sa date de mise à jour."
+          }
+        ]
+      },
+      {
+        "h": "Contact",
+        "blocks": [
+          {
+            "p": "Pour toute question concernant cette politique : {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

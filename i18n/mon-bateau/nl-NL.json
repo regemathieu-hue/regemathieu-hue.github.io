@@ -1,0 +1,165 @@
+{
+  "support": {
+    "subtitle": "Het onderhoudslogboek van uw boot: onderhoud, reparaties, motoruren, brandstof en documenten op één plek",
+    "contact": "Een vraag, een idee of een probleem met de app? Stuur me een bericht:<br>{email}",
+    "faq": [
+      {
+        "q": "Waar begin ik?",
+        "a": "Tik op “Voeg mijn boot toe” en vul de naam, het type en de motor van uw boot in, met het aantal uren dat de urenteller aangeeft. De app stelt vervolgens gangbare onderhoudsherinneringen voor (olie verversen, anodes, antifouling, winterklaar maken…): behoud de herinneringen die op u van toepassing zijn; u kunt alles later nog aanpassen. De app heeft vier tabbladen: “Aan boord”, “Onderhoud”, “Brandstof” en “Documenten”."
+      },
+      {
+        "q": "Hoe noteer ik onderhoud of een reparatie?",
+        "a": "Tik op het tabblad “Aan boord” op “Onderhoud uitgevoerd”, of tik in “Onderhoud” op “+” en daarna op “Werk gedaan noteren”. Voer de datum, de motoruren en de kosten in en tik vervolgens op “Opslaan”. Alles wat u noteert, verschijnt in “Onderhoud”, onder “Logboek”, met een zoekveld."
+      },
+      {
+        "q": "Hoe maak ik een herinnering aan?",
+        "a": "Tik in “Onderhoud” op “+” en daarna op “Nieuwe herinnering”. Een herinnering kan gebaseerd zijn op een datum, op motoruren of op beide: in dat laatste geval telt wat het eerst wordt bereikt. Voorbeeld: olie verversen om de 12 maanden of om de 100 uur. Wis voor een eenmalige taak het getal dat al is ingevuld bij “Dan elke” (en bij “Dan elk” als de herinnering ook op motoruren is gebaseerd)."
+      },
+      {
+        "q": "Wat gebeurt er als ik op “Gedaan” tik?",
+        "a": "De app vraagt om de datum, de motoruren en de kosten. Wanneer u op “Opslaan” tikt, wordt het werk toegevoegd aan het logboek en wordt de volgende vervaldatum berekend op basis van die dag en die uren. Een herinnering die niet wordt herhaald, verdwijnt uit de lijst; het werk blijft in het logboek staan."
+      },
+      {
+        "q": "Wat betekenen “Te laat” en “Binnenkort”?",
+        "a": "“Te laat”: de geplande datum of het geplande aantal uren is overschreden. “Binnenkort”: de vervaldatum valt binnen 30 dagen, of er resten nog maar weinig motoruren tot de taak moet worden uitgevoerd (10% van het interval, tussen 5 en 25 uur). Het tabblad “Aan boord” toont de eerste vijf taken; tik op “Alle onderhoud” om de andere te zien."
+      },
+      {
+        "q": "Hoe werk ik de motoruren bij?",
+        "a": "Tik op het tabblad “Aan boord” op “Motoruren” en neem de stand over van de urenteller op de stuurstand. Als u onderhoud of een tankbeurt met een hogere urenstand noteert, gaat de urenteller ook vooruit en worden de herinneringen op basis van motoruren direct bijgewerkt. Hebt u een fout gemaakt, tik dan opnieuw op “Motoruren” en voer het juiste aantal in, ook als dat lager is. Als de urenteller van de boot is vervangen, pas dan ook “Op urenteller” aan in uw herinneringen."
+      },
+      {
+        "q": "Zijn de voorgestelde intervallen betrouwbaar?",
+        "a": "Het zijn gangbare intervallen, bedoeld als richtlijn. De handleidingen van uw motor en uw boot, uw verzekering en de plaatselijke regelgeving gaan voor. U kunt elk interval aanpassen door de herinnering te openen."
+      },
+      {
+        "q": "Hoe wordt het brandstofverbruik berekend?",
+        "a": "Tussen twee tankbeurten waarbij de tank helemaal is gevuld en de motoruren zijn genoteerd: de liters die sinds de eerste zijn getankt, gedeeld door de verstreken uren. Gedeeltelijke tankbeurten daartussen worden meegeteld. U hebt dus minstens twee opeenvolgende tankbeurten nodig die zijn gemarkeerd als “Volle tank”, elk met de bijbehorende motoruren. Het weergegeven getal is het gemiddelde over al uw tankbeurten. Bij meerdere motoren telt elke tankbeurt voor de motor die u kiest; als één tank alle motoren voedt, kies dan altijd dezelfde motor. De hoeveelheden zijn in liters."
+      },
+      {
+        "q": "Waarom ontvang ik geen meldingen?",
+        "a": "Meldingen maken deel uit van Mijn boot Pro. Controleer of “Vervaldatummeldingen” is ingeschakeld in de instellingen van de app en of de meldingen van de app zijn toegestaan in de instellingen van uw apparaat. Ze komen om 9 uur ’s ochtends: voor elke herinnering met een datum op de dag zelf; voor een document 30 dagen voor de vervaldatum, 7 dagen ervoor en op de dag zelf. Bij motoruren krijgt u een melding op de ochtend nadat u een urenstand hebt genoteerd die het geplande aantal uren nadert, en opnieuw wanneer dat aantal is bereikt: de app kent alleen de uren die u zelf invoert. Een taak waarvan de datum al is verstreken, activeert geen nieuwe melding."
+      },
+      {
+        "q": "Wat is Mijn boot Pro?",
+        "a": "De gratis versie volgt één boot: onderhouds- en reparatielogboek, motoruren, tankbeurten en herinneringen in de app. Mijn boot Pro voegt daar het volgende aan toe: een onbeperkt aantal boten, het brandstofverbruik, de gemiddelde prijs per liter en een grafiek van de uitgaven per jaar, documenten met hun vervaldatum, meldingen en CSV-export. Het is een abonnement dat automatisch wordt verlengd, per week, per maand of per jaar; de prijs van elke optie wordt in de app getoond, in uw valuta."
+      },
+      {
+        "q": "Hoe kan ik het abonnement beheren, opzeggen of herstellen?",
+        "a": "Open in de app de instellingen (het tandwiel op het tabblad “Aan boord”) en tik op “Formule wijzigen of opzeggen”. U kunt ook de instellingen van uw Apple Account gebruiken (Instellingen > uw naam > Abonnementen). Om verlenging te voorkomen, zegt u het abonnement minstens 24 uur voor het einde van de huidige periode op; Mijn boot Pro blijft tot het einde van die periode actief. Op een nieuw apparaat waarop u bent ingelogd met dezelfde Apple Account, wordt het abonnement normaal gesproken herkend wanneer u de app opent. Als dat niet gebeurt, tikt u op “Mijn aankopen herstellen” op het welkomstscherm of, als uw boot al is toegevoegd, in de instellingen van de app."
+      },
+      {
+        "q": "Wat gebeurt er met mijn gegevens als ik het abonnement stopzet?",
+        "a": "Er wordt niets verwijderd. De boten die u al hebt aangemaakt, blijven beschikbaar, met hun logboek, tankbeurten en herinneringen. U kunt de documenten die u al hebt opgeslagen nog steeds openen, bewerken en verwijderen; om een document toe te voegen of een bestand bij te voegen, moet u zich opnieuw abonneren. Ook de statistieken en de export stoppen, net als de meldingen zodra u de app opnieuw opent."
+      },
+      {
+        "q": "Hoe bewaar ik de documenten van de boot?",
+        "a": "Met Mijn boot Pro opent u “Documenten” en tikt u rechtsboven op “+”. Voeg een foto of PDF bij en vul een vervaldatum in als het document er een heeft: verzekering, vaarbewijs, inspectie… De app bewaart een eigen kopie, maar bewaar ook het origineel: als u de app verwijdert, worden ook de documenten gewist."
+      },
+      {
+        "q": "Hoe volg ik meerdere boten?",
+        "a": "Met Mijn boot Pro tikt u op het pictogram linksboven op het tabblad “Aan boord” en daarna op “Voeg een boot toe”. Via hetzelfde menu kunt u van de ene boot naar de andere overschakelen en de weergegeven boot bewerken."
+      },
+      {
+        "q": "Hoe exporteer ik mijn logboek?",
+        "a": "Met Mijn boot Pro opent u de instellingen en kiest u “Logboek exporteren (CSV)” of “Tankbeurten exporteren (CSV)”. Het bestand betreft de weergegeven boot. Het wordt geopend in Numbers of Excel, met de gebruikelijke scheidingstekens voor de regio die op uw apparaat is ingesteld, en u kunt het versturen of bewaren in Bestanden."
+      },
+      {
+        "q": "Waar worden mijn gegevens opgeslagen, en wat gebeurt er als ik van apparaat wissel?",
+        "a": "Alles wordt opgeslagen op uw iPhone of iPad, zonder account. Er is geen synchronisatie tussen apparaten. Uw gegevens maken deel uit van de back-up van uw apparaat (iCloud of computer): wanneer u die back-up terugzet op het nieuwe apparaat, krijgt u ze terug. Als u de app verwijdert, worden ze gewist."
+      }
+    ],
+    "privacy_summary": "Mijn boot verzamelt geen gegevens. Uw boten, uw logboek, uw tankbeurten en uw documenten blijven op uw iPhone of iPad."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Kort samengevat",
+        "blocks": [
+          {
+            "p": "Mijn boot verzamelt geen gegevens. Wat u in de app noteert, blijft op uw iPhone of iPad."
+          },
+          {
+            "ul": [
+              "Geen account, geen advertenties, geen tracking: de app bevat geen analyse- of advertentietools.",
+              "De app gebruikt uw locatie niet en stuurt niets uit uw logboek naar een server. De app maakt alleen verbinding met de App Store van Apple, voor de prijzen en het abonnement.",
+              "Het abonnement Mijn boot Pro wordt door Apple afgehandeld: de app krijgt alleen te zien welk abonnement actief is en tot wanneer, nooit uw betaalgegevens."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Uw boten en uw logboek",
+        "blocks": [
+          {
+            "p": "De gegevens van uw boten (naam, model, registratie, thuishaven, motoren), uw onderhoudslogboek, tankbeurten, herinneringen, kosten en notities worden opgeslagen in de privéopslag van de app, op uw apparaat. Ze worden aan niemand doorgegeven, zelfs niet aan de ontwikkelaar."
+          },
+          {
+            "p": "Als u een boot verwijdert, worden het logboek, de tankbeurten, de herinneringen en de documenten van die boot gewist. Als u de app verwijdert, worden al uw gegevens gewist. Uw gegevens kunnen zijn opgenomen in de iCloud-back-ups of lokale back-ups van uw apparaat, die u zelf beheert in de instellingen van Apple."
+          },
+          {
+            "p": "Bij het exporteren wordt een CSV-bestand aangemaakt op het moment dat u het deelt; u kiest zelf waar u het naartoe stuurt, en naar wie. De tijdelijke kopie die op het apparaat wordt bewaard, wordt gewist wanneer u de app de volgende keer opent."
+          }
+        ]
+      },
+      {
+        "h": "Foto’s en documenten",
+        "blocks": [
+          {
+            "p": "Om een foto of PDF bij te voegen, kiest u die in de foto- of bestandskiezer van iOS: de app ontvangt alleen het gekozen item en heeft geen toegang tot de rest van uw foto’s of bestanden. De app bewaart in de privéopslag een kopie, die wordt gewist wanneer u het document of de boot verwijdert. Als u een foto of bestand kiest en vervolgens annuleert, wordt de kopie gewist wanneer het formulier wordt gesloten, of uiterlijk de volgende keer dat u de app opent."
+          }
+        ]
+      },
+      {
+        "h": "Meldingen",
+        "blocks": [
+          {
+            "p": "Meldingen worden op het apparaat ingepland, op basis van uw herinneringen en de vervaldatums van uw documenten. Ze gaan niet via een server. Ze zijn standaard uitgeschakeld; u schakelt ze in via de instellingen van de app en kunt ze op elk moment uitschakelen, daar of in de instellingen van het apparaat."
+          }
+        ]
+      },
+      {
+        "h": "Abonnement",
+        "blocks": [
+          {
+            "p": "De aankoop, verlenging en opzegging van Mijn boot Pro worden afgehandeld door de App Store, volgens het privacybeleid van Apple. De app leest alleen of er een abonnement actief is, welk abonnement dat is (per week, per maand of per jaar) en tot wanneer."
+          }
+        ]
+      },
+      {
+        "h": "Koppelingen en berichten",
+        "blocks": [
+          {
+            "p": "De koppelingen op het scherm “Info” en in de instellingen openen een webpagina, de App Store of uw e-mailapp. De app verzendt geen informatie uit uw logboek."
+          },
+          {
+            "p": "Als u vanuit de app een bericht stuurt naar de ondersteuning, wordt het bericht vooraf ingevuld met de versie van de app, het model van uw apparaat en de iOS-versie, om het probleem beter te kunnen begrijpen. U ziet deze regels voordat u het bericht verzendt en kunt ze verwijderen. Uw bericht en uw adres worden alleen gebruikt om u te antwoorden."
+          }
+        ]
+      },
+      {
+        "h": "Kinderen",
+        "blocks": [
+          {
+            "p": "Mijn boot verzamelt geen gegevens, ook niet van kinderen."
+          }
+        ]
+      },
+      {
+        "h": "Wijzigingen",
+        "blocks": [
+          {
+            "p": "Als dit privacybeleid verandert, wordt de nieuwe versie op deze pagina gepubliceerd met de datum van de update."
+          }
+        ]
+      },
+      {
+        "h": "Contact",
+        "blocks": [
+          {
+            "p": "Stuur een e-mail naar {email} voor vragen over dit privacybeleid."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "support": {
+    "subtitle": "Denník údržby vašej lode: údržba, opravy, motohodiny, palivo a dokumenty na jednom mieste",
+    "contact": "Máte otázku, nápad alebo problém s aplikáciou? Napíšte mi:<br>{email}",
+    "faq": [
+      {
+        "q": "Kde začať?",
+        "a": "Klepnite na „Pridať moju loď“ a zadajte jej meno, typ a motor spolu so stavom počítadla motohodín. Aplikácia vám potom navrhne bežné upozornenia na údržbu (výmena oleja, anódy, antifouling, zazimovanie…): ponechajte si tie, ktoré sa vás týkajú; neskôr môžete všetko zmeniť. Aplikácia má štyri karty: „Na palube“, „Údržba“, „Palivo“ a „Dokumenty“."
+      },
+      {
+        "q": "Ako zaznamenať údržbu alebo opravu?",
+        "a": "Na karte „Na palube“ klepnite na „Ukončená údržba“ alebo na karte „Údržba“ klepnite na „+“ a potom na „Zaznamenať vykonanú prácu“. Zadajte dátum, motohodiny a náklady a potom klepnite na „Uložiť“. Všetko, čo zaznamenáte, nájdete na karte „Údržba“ v časti „Denník“, kde je aj vyhľadávacie pole."
+      },
+      {
+        "q": "Ako vytvoriť upozornenie?",
+        "a": "Na karte „Údržba“ klepnite na „+“ a potom na „Nové upozornenie“. Upozornenie sa môže riadiť dátumom, motohodinami alebo oboma údajmi: v takom prípade platí to, čo nastane skôr. Príklad: výmena oleja každých 12 mesiacov alebo každých 100 motohodín. Pri jednorazovej úlohe vymažte číslo, ktoré je už vyplnené v poli „Potom každých“ (na oboch miestach, ak sa upozornenie riadi aj motohodinami)."
+      },
+      {
+        "q": "Čo sa stane, keď klepnem na „Vykonané“?",
+        "a": "Aplikácia sa opýta na dátum, motohodiny a náklady. Keď klepnete na „Uložiť“, pridá prácu do denníka a vypočíta ďalší termín od tohto dňa a týchto motohodín. Upozornenie, ktoré sa neopakuje, zo zoznamu zmizne; práca zostane v denníku."
+      },
+      {
+        "q": "Čo znamenajú „Počasť“ a „Čoskoro“?",
+        "a": "„Počasť“: plánovaný dátum alebo motohodiny už boli prekročené. „Čoskoro“: termín nastane do 30 dní alebo do neho zostáva málo motohodín (10 % intervalu, najmenej 5 a najviac 25 hodín). Karta „Na palube“ zobrazuje prvých päť úloh; ostatné zobrazíte klepnutím na „Celá údržba“."
+      },
+      {
+        "q": "Ako aktualizovať motohodiny?",
+        "a": "Na karte „Na palube“ klepnite na „Motohodiny“ a odpíšte stav počítadla motohodín z palubnej dosky pri kormidle. Ak zaznamenáte údržbu alebo tankovanie s vyšším počtom motohodín, počítadlo sa tiež posunie dopredu a upozornenia podľa motohodín sa hneď prepočítajú. Ak sa pomýlite, znova klepnite na „Motohodiny“ a zadajte správne číslo, aj keď je nižšie. Ak bolo počítadlo motohodín na lodi vymenené, opravte aj údaj „Na počítadle motohodín“ vo svojich upozorneniach."
+      },
+      {
+        "q": "Sú navrhované intervaly spoľahlivé?",
+        "a": "Sú to bežné intervaly uvedené len orientačne. Prednosť majú návody k vášmu motoru a lodi, podmienky vášho poistenia a miestne predpisy. Každý interval môžete zmeniť po otvorení upozornenia."
+      },
+      {
+        "q": "Ako sa počíta spotreba paliva?",
+        "a": "Medzi dvoma plnými nádržami, pri ktorých sú zaznamenané motohodiny: litre pridané od prvej z nich sa vydelia počtom uplynutých hodín. Čiastočné tankovania medzi nimi sa započítavajú. Potrebujete teda aspoň dve po sebe idúce tankovania označené ako „Plná nádrž“, každé so svojimi motohodinami. Zobrazený údaj je priemer zo všetkých vašich tankovaní. Pri viacerých motoroch sa každé tankovanie započíta k motoru, ktorý vyberiete; ak všetky motory zásobuje jedna nádrž, vyberte vždy ten istý. Množstvá sú uvádzané v litroch."
+      },
+      {
+        "q": "Prečo nedostávam hlásenia?",
+        "a": "Hlásenia sú súčasťou predplatného Moja loď Pro. Skontrolujte, či je v nastaveniach aplikácie zapnutá voľba „Upozornenia termínu“ a či sú v nastaveniach vášho zariadenia povolené hlásenia tejto aplikácie. Prichádzajú o 9:00: v deň každého upozornenia s dátumom; 30 dní pred vypršaním platnosti dokumentu, 7 dní pred ním a potom v samotný deň vypršania. Pri motohodinách dostanete hlásenie nasledujúce ráno po tom, ako sa vami zadaný stav počítadla priblíži k plánovaným motohodinám, a potom, keď ich dosiahne: aplikácia pozná len motohodiny, ktoré zadáte. Úloha, ktorej dátum už uplynul, nové hlásenie nevyvolá."
+      },
+      {
+        "q": "Čo je Moja loď Pro?",
+        "a": "Bezplatná verzia sleduje jednu loď: denník údržby a opráv, motohodiny, tankovania a upozornenia v aplikácii. Moja loď Pro pridáva neobmedzený počet lodí, spotrebu paliva, priemernú cenu za liter a graf výdavkov podľa rokov, dokumenty s dátumom vypršania platnosti, hlásenia a export do formátu CSV. Je to automaticky obnovované predplatné, týždenné, mesačné alebo ročné; cena každej možnosti sa zobrazuje v aplikácii vo vašej mene."
+      },
+      {
+        "q": "Ako spravovať, zrušiť alebo obnoviť predplatné?",
+        "a": "V aplikácii otvorte nastavenia (ozubené koliesko na karte „Na palube“) a potom klepnite na „Zmeniť plán alebo zrušiť“. Môžete použiť aj nastavenia svojho Apple účtu (Nastavenia > vaše meno > Odbery). Ak nechcete, aby sa predplatné obnovilo, zrušte ho aspoň 24 hodín pred koncom aktuálneho obdobia; Moja loď Pro zostane aktívna do konca tohto obdobia. Na novom zariadení prihlásenom do toho istého Apple účtu sa predplatné za normálnych okolností rozpozná pri otvorení aplikácie. Ak nie, klepnite na „Obnoviť nákupy“ na úvodnej obrazovke alebo, ak ste už svoju loď pridali, v nastaveniach aplikácie."
+      },
+      {
+        "q": "Čo sa stane s mojimi údajmi, ak zruším predplatné?",
+        "a": "Nič sa nevymaže. Lode, ktoré ste už vytvorili, zostanú prístupné spolu so svojím denníkom, tankovaniami a upozorneniami. Už uložené dokumenty môžete naďalej otvárať, upravovať a odstraňovať; ak chcete pridať nový dokument alebo priložiť súbor, musíte si predplatné znova aktivovať. Štatistiky a export tiež prestanú fungovať a rovnako aj hlásenia, keď aplikáciu nabudúce otvoríte."
+      },
+      {
+        "q": "Ako uložiť dokumenty k lodi?",
+        "a": "S predplatným Moja loď Pro otvorte kartu „Dokumenty“ a vpravo hore klepnite na „+“. Priložte fotku alebo PDF a zadajte dátum vypršania platnosti, ak ho dokument má: poistenie, preukaz vodcu plavidla, kontrola… Aplikácia si uchováva vlastnú kópiu, originál si však ponechajte: odstránením aplikácie sa vymažú aj dokumenty."
+      },
+      {
+        "q": "Ako sledovať viacero lodí?",
+        "a": "S predplatným Moja loď Pro klepnite na ikonu vľavo hore na karte „Na palube“ a potom na „Pridať loď“. V tej istej ponuke môžete prepínať medzi loďami a upraviť práve zobrazenú loď."
+      },
+      {
+        "q": "Ako exportovať denník?",
+        "a": "S predplatným Moja loď Pro otvorte nastavenia a vyberte „Exportovať denník (CSV)“ alebo „Exportovať tankovania (CSV)“. Súbor sa týka zobrazenej lode. Otvorí sa v aplikácii Numbers alebo Excel s oddeľovačmi obvyklými pre región nastavený na vašom zariadení a môžete ho odoslať alebo uložiť do aplikácie Súbory."
+      },
+      {
+        "q": "Kde sú uložené moje údaje a čo sa stane, ak vymením zariadenie?",
+        "a": "Všetko je uložené na vašom iPhone alebo iPade, bez účtu. Medzi zariadeniami neprebieha žiadna synchronizácia. Vaše údaje sú súčasťou zálohy vášho zariadenia (iCloud alebo počítač): keď túto zálohu obnovíte na novom zariadení, získate ich späť. Odstránením aplikácie sa vymažú."
+      }
+    ],
+    "privacy_summary": "Aplikácia Moja loď nezhromažďuje žiadne údaje. Vaše lode, denník, tankovania a dokumenty zostávajú na vašom iPhone alebo iPade."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Zhrnutie",
+        "blocks": [
+          {
+            "p": "Aplikácia Moja loď nezhromažďuje žiadne údaje. To, čo v aplikácii zaznamenáte, zostáva na vašom iPhone alebo iPade."
+          },
+          {
+            "ul": [
+              "Žiadny účet, žiadne reklamy, žiadne sledovanie: aplikácia neobsahuje žiadne analytické ani reklamné nástroje.",
+              "Aplikácia nepoužíva vašu polohu a z vášho denníka neodosiela nič na žiadny server. Spája sa len s obchodom App Store spoločnosti Apple kvôli cenám a predplatnému.",
+              "Predplatné Moja loď Pro spracúva spoločnosť Apple: aplikácia sa dozvie len to, ktorý plán je aktívny a dokedy, nikdy nie vaše platobné údaje."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Vaše lode a váš denník",
+        "blocks": [
+          {
+            "p": "Údaje o vašich lodiach (meno, model, registrácia, domovský prístav, motory), váš denník údržby, tankovania, upozornenia, náklady a poznámky sa ukladajú do súkromného úložiska aplikácie na vašom zariadení. Neposkytujú sa nikomu, ani vývojárovi."
+          },
+          {
+            "p": "Odstránením lode sa vymaže jej denník, tankovania, upozornenia a dokumenty. Odstránením aplikácie sa vymažú všetky vaše údaje. Tieto údaje môžu byť zahrnuté v zálohách vášho zariadenia na iCloude alebo v lokálnych zálohách, ktoré si spravujete sami v systémových nastaveniach Apple."
+          },
+          {
+            "p": "Pri exporte sa súbor CSV vytvorí v okamihu, keď ho zdieľate; sami si vyberáte, kam a komu ho pošlete. Dočasná kópia uložená v zariadení sa vymaže pri ďalšom otvorení aplikácie."
+          }
+        ]
+      },
+      {
+        "h": "Fotky a dokumenty",
+        "blocks": [
+          {
+            "p": "Ak chcete priložiť fotku alebo PDF, vyberiete si ich v okne systému iOS na výber fotiek alebo súborov: aplikácia dostane len položku, ktorú ste vybrali, a k ostatným fotkám ani súborom nemá prístup. Jej kópiu uchováva vo svojom súkromnom úložisku a vymaže ju, keď odstránite dokument alebo loď. Ak vyberiete fotku alebo súbor a potom úpravu zrušíte, kópia sa vymaže pri zatvorení formulára alebo najneskôr pri ďalšom otvorení aplikácie."
+          }
+        ]
+      },
+      {
+        "h": "Hlásenia",
+        "blocks": [
+          {
+            "p": "Hlásenia sa plánujú priamo na zariadení podľa vašich upozornení a dátumov vypršania platnosti vašich dokumentov. Neprechádzajú cez žiadny server. Predvolene sú vypnuté; zapnete ich v nastaveniach aplikácie a vypnúť ich môžete kedykoľvek, tam alebo v nastaveniach zariadenia."
+          }
+        ]
+      },
+      {
+        "h": "Predplatné",
+        "blocks": [
+          {
+            "p": "Nákup, obnovovanie a zrušenie predplatného Moja loď Pro zabezpečuje App Store v súlade so zásadami ochrany súkromia spoločnosti Apple. Aplikácia zisťuje len to, či je predplatné aktívne, ktoré (týždenné, mesačné alebo ročné) a dokedy."
+          }
+        ]
+      },
+      {
+        "h": "Odkazy a správy",
+        "blocks": [
+          {
+            "p": "Odkazy na obrazovke „O aplikácii“ a v nastaveniach otvárajú webovú stránku, App Store alebo vašu e-mailovú aplikáciu. Aplikácia neodosiela žiadne informácie z vášho denníka."
+          },
+          {
+            "p": "Ak napíšete podpore z aplikácie, do správy sa vopred vloží verzia aplikácie, model vášho zariadenia a verzia iOS, aby sa dal problém ľahšie pochopiť. Tieto riadky vidíte pred odoslaním a môžete ich vymazať. Vaša správa a vaša adresa sa použijú len na to, aby ste dostali odpoveď."
+          }
+        ]
+      },
+      {
+        "h": "Deti",
+        "blocks": [
+          {
+            "p": "Aplikácia Moja loď nezhromažďuje žiadne údaje, a to ani od detí."
+          }
+        ]
+      },
+      {
+        "h": "Zmeny",
+        "blocks": [
+          {
+            "p": "Ak sa tieto zásady zmenia, nová verzia bude zverejnená na tejto stránke s dátumom aktualizácie."
+          }
+        ]
+      },
+      {
+        "h": "Kontakt",
+        "blocks": [
+          {
+            "p": "Otázky k týmto zásadám posielajte na: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}
