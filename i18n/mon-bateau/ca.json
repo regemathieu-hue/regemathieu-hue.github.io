@@ -9,19 +9,19 @@
       },
       {
         "q": "Com puc registrar un manteniment o una reparació?",
-        "a": "A la pestanya «A bord», toqueu «Manteniment fet», o bé, a «Manteniment», toqueu «+» i després «Registre un treball fet». Indiqueu la data, les hores de motor i el cost, i després toqueu «Guardar». Tot el que registreu apareix a «Manteniment», a l'apartat «Diari», amb un camp de cerca."
+        "a": "A la pestanya «A bord», toqueu «Manteniment fet», o bé, a «Manteniment», toqueu «+» i després «Registrar un treball fet». Indiqueu la data, les hores de motor i el cost, i després toqueu «Guardar». Tot el que registreu apareix a «Manteniment», a l'apartat «Diari», amb un camp de cerca."
       },
       {
         "q": "Com es crea un recordatori?",
-        "a": "A «Manteniment», toqueu «+» i després «Recordatori nou». Un recordatori pot dependre d'una data, de les hores de motor o de totes dues coses: en aquest darrer cas, compta el que arribi primer. Exemple: un canvi d'oli cada 12 mesos o cada 100 hores. Per a una tasca que només s'ha de fer una vegada, esborreu el nombre que ja apareix a «Després cada» (i a «Després totes les», si el recordatori també depèn de les hores de motor)."
+        "a": "A «Manteniment», toqueu «+» i després «Recordatori nou». Un recordatori pot dependre d'una data, de les hores de motor o de totes dues coses: en aquest darrer cas, compta el que arribi primer. Exemple: un canvi d'oli cada 12 mesos o cada 100 hores. Per a una tasca que només s'ha de fer una vegada, esborreu el nombre que ja apareix a «Després cada» (als dos llocs, si el recordatori també depèn de les hores de motor)."
       },
       {
         "q": "Què passa quan toco «Fet»?",
         "a": "L'aplicació us demana la data, les hores de motor i el cost. Quan toqueu «Guardar», afegeix el treball al diari i calcula el venciment següent a partir d'aquell dia i d'aquelles hores. Un recordatori que no es repeteix desapareix de la llista; el treball es conserva al diari."
       },
       {
-        "q": "Què volen dir «Pendent» i «Aviat»?",
-        "a": "«Pendent»: la data o les hores previstes ja han passat. «Aviat»: la tasca venç en els 30 dies següents, o bé falten poques hores de motor perquè venci (el 10% de l'interval, entre 5 i 25 hores). La pestanya «A bord» mostra les cinc primeres tasques; toqueu «Tot el manteniment» per veure les altres."
+        "q": "Què volen dir «Vençut» i «Aviat»?",
+        "a": "«Vençut»: la data o les hores previstes ja han passat. «Aviat»: la tasca venç en els 30 dies següents, o bé falten poques hores de motor perquè venci (el 10% de l'interval, entre 5 i 25 hores). La pestanya «A bord» mostra les cinc primeres tasques; toqueu «Tot el manteniment» per veure les altres."
       },
       {
         "q": "Com puc actualitzar les hores de motor?",
@@ -45,7 +45,7 @@
       },
       {
         "q": "Com puc gestionar, cancel·lar o restaurar la subscripció?",
-        "a": "A l'aplicació, obriu la configuració (la roda dentada de la pestanya «A bord») i toqueu «Canviar de fórmula o cancel·lar». També podeu fer-ho des de la configuració del vostre compte d'Apple (Configuració > el vostre nom > Subscripcions). Per evitar la renovació, cancel·leu la subscripció almenys 24 hores abans del final del període en curs; El meu vaixell Pro continuarà actiu fins aleshores. En un dispositiu nou que tingui la sessió iniciada amb el mateix compte d'Apple, la subscripció normalment es reconeix quan obriu l'aplicació. Si no és així, toqueu «Restaura les meves compres» a la pantalla de benvinguda o, si ja heu afegit el vaixell, a la configuració de l'aplicació."
+        "a": "A l'aplicació, obriu la configuració (la roda dentada de la pestanya «A bord») i toqueu «Canviar de pla o cancel·lar». També podeu fer-ho des de la configuració del vostre compte d'Apple (Configuració > el vostre nom > Subscripcions). Per evitar la renovació, cancel·leu la subscripció almenys 24 hores abans del final del període en curs; El meu vaixell Pro continuarà actiu fins aleshores. En un dispositiu nou que tingui la sessió iniciada amb el mateix compte d'Apple, la subscripció normalment es reconeix quan obriu l'aplicació. Si no és així, toqueu «Restaurar les meves compres» a la pantalla de benvinguda o, si ja heu afegit el vaixell, a la configuració de l'aplicació."
       },
       {
         "q": "Què passa amb les meves dades si deixo la subscripció?",
@@ -57,11 +57,11 @@
       },
       {
         "q": "Com puc gestionar més d'un vaixell?",
-        "a": "Amb El meu vaixell Pro, toqueu la icona de dalt a l'esquerra de la pestanya «A bord» i després «Afegir una embarcació». El mateix menú permet canviar d'un vaixell a un altre i modificar el que es mostra."
+        "a": "Amb El meu vaixell Pro, toqueu la icona de dalt a l'esquerra de la pestanya «A bord» i després «Afegir un vaixell». El mateix menú permet canviar d'un vaixell a un altre i modificar el que es mostra."
       },
       {
         "q": "Com puc exportar el meu diari?",
-        "a": "Amb El meu vaixell Pro, obriu la configuració i trieu «Exportar el registre (CSV)» o «Exportar els repostatges (CSV)». El fitxer correspon al vaixell que es mostra. S'obre amb el Numbers o l'Excel, amb els separadors habituals de la regió definida al vostre dispositiu, i podeu enviar-lo o desar-lo a l'aplicació Arxius."
+        "a": "Amb El meu vaixell Pro, obriu la configuració i trieu «Exportar el diari (CSV)» o «Exportar els repostatges (CSV)». El fitxer correspon al vaixell que es mostra. S'obre amb el Numbers o l'Excel, amb els separadors habituals de la regió definida al vostre dispositiu, i podeu enviar-lo o desar-lo a l'aplicació Arxius."
       },
       {
         "q": "On s'emmagatzemen les meves dades, i què passa si canvio de dispositiu?",

@@ -5,11 +5,11 @@
     "faq": [
       {
         "q": "Por onde começar?",
-        "a": "Toque em “Adicionar meu barco” e informe o nome, o tipo e o motor do barco, com as horas exibidas no horímetro. O app então sugere lembretes de manutenção comuns (troca de óleo, anodos, tinta anti-incrustante, preparação para o inverno…): mantenha os que se aplicam a você; será possível alterar tudo depois. O app tem quatro abas: “A Bordo”, “Manutenção”, “Combustível” e “Documentos”."
+        "a": "Toque em “Adicionar meu barco” e informe o nome, o tipo e o motor do barco, com as horas exibidas no horímetro. O app então sugere lembretes de manutenção comuns (troca de óleo, anodos, tinta anti-incrustante, preparação para o inverno…): mantenha os que se aplicam a você; será possível alterar tudo depois. O app tem quatro abas: “A bordo”, “Manutenção”, “Combustível” e “Documentos”."
       },
       {
         "q": "Como registrar uma manutenção ou um reparo?",
-        "a": "Na aba “A Bordo”, toque em “Manutenção realizada” ou, em “Manutenção”, toque em “+” e depois em “Registrar um trabalho realizado”. Informe a data, as horas de motor e o custo e toque em “Salvar”. Tudo o que você registra aparece em “Manutenção”, na seção “Diário”, com um campo de busca."
+        "a": "Na aba “A bordo”, toque em “Manutenção realizada” ou, em “Manutenção”, toque em “+” e depois em “Registrar um trabalho realizado”. Informe a data, as horas de motor e o custo e toque em “Salvar”. Tudo o que você registra aparece em “Manutenção”, na seção “Diário”, com um campo de busca."
       },
       {
         "q": "Como criar um lembrete?",
@@ -20,12 +20,12 @@
         "a": "O app pede a data, as horas de motor e o custo. Quando você toca em “Salvar”, ele adiciona o trabalho ao diário e calcula o próximo vencimento a partir desse dia e dessas horas. Um lembrete que não se repete sai da lista; o trabalho permanece no diário."
       },
       {
-        "q": "O que significam “Atrasado” e “Em Breve”?",
-        "a": "“Atrasado”: a data ou as horas previstas já foram ultrapassadas. “Em Breve”: a tarefa vence nos próximos 30 dias, ou restam poucas horas de motor até o vencimento (10% do intervalo, entre 5 e 25 horas). A aba “A Bordo” mostra as cinco primeiras tarefas; toque em “Toda a manutenção” para ver as demais."
+        "q": "O que significam “Atrasado” e “Vence em breve”?",
+        "a": "“Atrasado”: a data ou as horas previstas já foram ultrapassadas. “Vence em breve”: a tarefa vence nos próximos 30 dias, ou restam poucas horas de motor até o vencimento (10% do intervalo, entre 5 e 25 horas). A aba “A bordo” mostra as cinco primeiras tarefas; toque em “Toda a manutenção” para ver as demais."
       },
       {
         "q": "Como atualizar as horas de motor?",
-        "a": "Na aba “A Bordo”, toque em “Horas de Motor” e copie o valor do horímetro do painel de comando. Uma manutenção ou um abastecimento registrado com horas mais altas também faz o horímetro avançar, e os lembretes por horas de motor são recalculados imediatamente. Em caso de erro, toque novamente em “Horas de Motor” e digite o número correto, mesmo que seja menor. Se o horímetro do barco foi substituído, corrija também “No horímetro” nos seus lembretes."
+        "a": "Na aba “A bordo”, toque em “Horas de motor” e copie o valor do horímetro do painel de comando. Uma manutenção ou um abastecimento registrado com horas mais altas também faz o horímetro avançar, e os lembretes por horas de motor são recalculados imediatamente. Em caso de erro, toque novamente em “Horas de motor” e digite o número correto, mesmo que seja menor. Se o horímetro do barco foi substituído, corrija também “No horímetro” nos seus lembretes."
       },
       {
         "q": "Os intervalos sugeridos são confiáveis?",
@@ -45,7 +45,7 @@
       },
       {
         "q": "Como gerenciar, cancelar ou restaurar a assinatura?",
-        "a": "No app, abra as configurações (a engrenagem da aba “A Bordo”) e toque em “Mudar de plano ou cancelar”. Você também pode usar os ajustes da sua Conta Apple (Ajustes > seu nome > Assinaturas). Para evitar a renovação, cancele pelo menos 24 horas antes do fim do período atual; o Meu barco Pro permanece ativo até lá. Em um novo dispositivo conectado à mesma Conta Apple, a assinatura normalmente é reconhecida quando você abre o app. Caso contrário, toque em “Restaurar minhas compras” na tela de boas-vindas ou, se o seu barco já tiver sido adicionado, nas configurações do app."
+        "a": "No app, abra as configurações (a engrenagem da aba “A bordo”) e toque em “Mudar de plano ou cancelar”. Você também pode usar os ajustes da sua Conta Apple (Ajustes > seu nome > Assinaturas). Para evitar a renovação, cancele pelo menos 24 horas antes do fim do período atual; o Meu barco Pro permanece ativo até lá. Em um novo dispositivo conectado à mesma Conta Apple, a assinatura normalmente é reconhecida quando você abre o app. Caso contrário, toque em “Restaurar compras” na tela de boas-vindas ou, se o seu barco já tiver sido adicionado, nas configurações do app."
       },
       {
         "q": "O que acontece com meus dados se eu cancelar a assinatura?",
@@ -57,7 +57,7 @@
       },
       {
         "q": "Como acompanhar vários barcos?",
-        "a": "Com o Meu barco Pro, toque no ícone no canto superior esquerdo da aba “A Bordo” e depois em “Adicionar um barco”. O mesmo menu permite alternar entre os barcos e editar o que está sendo exibido."
+        "a": "Com o Meu barco Pro, toque no ícone no canto superior esquerdo da aba “A bordo” e depois em “Adicionar um barco”. O mesmo menu permite alternar entre os barcos e editar o que está sendo exibido."
       },
       {
         "q": "Como exportar meu diário?",

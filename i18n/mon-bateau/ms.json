@@ -1,35 +1,35 @@
 {
   "support": {
-    "subtitle": "Log penyelenggaraan kapal anda: penyelenggaraan, pembaikan, jam enjin, bahan api dan dokumen di satu tempat",
+    "subtitle": "Log penyelenggaraan bot anda: penyelenggaraan, pembaikan, jam enjin, bahan api dan dokumen di satu tempat",
     "contact": "Ada soalan, idea atau masalah berkaitan aplikasi ini? Tulis kepada saya:<br>{email}",
     "faq": [
       {
         "q": "Di manakah saya perlu bermula?",
-        "a": "Ketik “Tambah kapal saya” dan masukkan nama, jenis serta enjinnya, bersama jam yang dipaparkan pada meter jam. Aplikasi kemudian mencadangkan peringatan penyelenggaraan biasa (tukar minyak enjin, anod, cat antikotoran, persediaan musim sejuk…): kekalkan yang berkaitan dengan anda; semuanya boleh diubah kemudian. Aplikasi ini mempunyai empat tab: “Di atas Kapal”, “Penjagaan”, “Bahan Bakar” dan “Dokumen”."
+        "a": "Ketik “Tambah bot saya” dan masukkan nama, jenis serta enjinnya, bersama jam yang dipaparkan pada meter jam. Aplikasi kemudian mencadangkan peringatan penyelenggaraan biasa (tukar minyak enjin, anod, cat antikotoran, persediaan musim sejuk…): kekalkan yang berkaitan dengan anda; semuanya boleh diubah kemudian. Aplikasi ini mempunyai empat tab: “Di Atas Bot”, “Penyelenggaraan”, “Bahan Api” dan “Dokumen”."
       },
       {
         "q": "Bagaimanakah cara mencatat penyelenggaraan atau pembaikan?",
-        "a": "Pada tab “Di atas Kapal”, ketik “Penjagaan dilakukan”, atau dalam “Penjagaan”, ketik “+” kemudian “Catat Kerja yang Dilakukan”. Masukkan tarikh, jam enjin dan kos, kemudian ketik “Simpan”. Semua yang anda catat dipaparkan dalam “Penjagaan”, di bawah “Log”, dengan medan carian."
+        "a": "Pada tab “Di Atas Bot”, ketik “Penyelenggaraan selesai”, atau dalam “Penyelenggaraan”, ketik “+” kemudian “Catat Kerja yang Dilakukan”. Masukkan tarikh, jam enjin dan kos, kemudian ketik “Simpan”. Semua yang anda catat dipaparkan dalam “Penyelenggaraan”, di bawah “Log”, dengan medan carian."
       },
       {
         "q": "Bagaimanakah cara mencipta peringatan?",
-        "a": "Dalam “Penjagaan”, ketik “+” kemudian “Ingatan Baru”. Peringatan boleh mengikut tarikh, jam enjin, atau kedua-duanya: dalam hal ini, yang mana tiba dahulu akan dikira. Contoh: tukar minyak enjin setiap 12 bulan atau setiap 100 jam. Untuk tugasan yang hanya perlu dibuat sekali, padamkan nombor yang sudah sedia diisi di bawah “Kemudian setiap” (di kedua-dua tempat jika peringatan itu juga mengikut jam enjin)."
+        "a": "Dalam “Penyelenggaraan”, ketik “+” kemudian “Peringatan Baharu”. Peringatan boleh mengikut tarikh, jam enjin, atau kedua-duanya: dalam hal ini, yang mana tiba dahulu akan dikira. Contoh: tukar minyak enjin setiap 12 bulan atau setiap 100 jam. Untuk tugasan yang hanya perlu dibuat sekali, padamkan nombor yang sudah sedia diisi di bawah “Kemudian setiap” (di kedua-dua tempat jika peringatan itu juga mengikut jam enjin)."
       },
       {
         "q": "Apakah yang berlaku apabila saya mengetik “Selesai”?",
         "a": "Aplikasi meminta tarikh, jam enjin dan kos. Apabila anda mengetik “Simpan”, aplikasi menambahkan kerja itu ke dalam log dan mengira tarikh akhir seterusnya berdasarkan tarikh dan jam enjin tersebut. Peringatan yang tidak berulang dikeluarkan daripada senarai; kerja itu kekal dalam log."
       },
       {
-        "q": "Apakah maksud “Lewat” dan “Segera”?",
-        "a": "“Lewat”: tarikh atau jam yang dirancang telah berlalu. “Segera”: tugasan perlu dibuat dalam tempoh 30 hari, atau hanya tinggal sedikit jam enjin sebelum tugasan itu perlu dibuat (10% daripada selang masa, antara 5 hingga 25 jam). Tab “Di atas Kapal” menunjukkan lima yang pertama; ketik “Semua penyelenggaraan” untuk melihat yang lain."
+        "q": "Apakah maksud “Lewat” dan “Tidak lama lagi”?",
+        "a": "“Lewat”: tarikh atau jam yang dirancang telah berlalu. “Tidak lama lagi”: tugasan perlu dibuat dalam tempoh 30 hari, atau hanya tinggal sedikit jam enjin sebelum tugasan itu perlu dibuat (10% daripada selang masa, antara 5 hingga 25 jam). Tab “Di Atas Bot” menunjukkan lima yang pertama; ketik “Semua penyelenggaraan” untuk melihat yang lain."
       },
       {
         "q": "Bagaimanakah cara mengemas kini jam enjin?",
-        "a": "Pada tab “Di atas Kapal”, ketik “Jam Enjin” dan salin bacaan meter jam di stesen kemudi. Penyelenggaraan atau pengisian minyak yang dicatat dengan jam yang lebih tinggi juga akan menaikkan bacaan meter, dan peringatan berdasarkan jam enjin dikemas kini serta-merta. Jika anda tersilap, ketik “Jam Enjin” sekali lagi dan masukkan nombor yang betul, walaupun lebih rendah. Jika meter jam kapal telah diganti, betulkan juga “Pada meter jam” dalam peringatan anda."
+        "a": "Pada tab “Di Atas Bot”, ketik “Jam Enjin” dan salin bacaan meter jam di stesen kemudi. Penyelenggaraan atau pengisian minyak yang dicatat dengan jam yang lebih tinggi juga akan menaikkan bacaan meter, dan peringatan berdasarkan jam enjin dikemas kini serta-merta. Jika anda tersilap, ketik “Jam Enjin” sekali lagi dan masukkan nombor yang betul, walaupun lebih rendah. Jika meter jam bot telah diganti, betulkan juga “Pada meter jam” dalam peringatan anda."
       },
       {
         "q": "Adakah selang masa yang dicadangkan boleh dipercayai?",
-        "a": "Ini ialah selang masa biasa, diberikan sebagai panduan. Manual enjin dan kapal anda, insurans anda serta peraturan tempatan perlu diutamakan. Anda boleh mengubah setiap selang masa dengan membuka peringatan berkenaan."
+        "a": "Ini ialah selang masa biasa, diberikan sebagai panduan. Manual enjin dan bot anda, insurans anda serta peraturan tempatan perlu diutamakan. Anda boleh mengubah setiap selang masa dengan membuka peringatan berkenaan."
       },
       {
         "q": "Bagaimanakah penggunaan bahan api dikira?",
@@ -37,38 +37,38 @@
       },
       {
         "q": "Mengapakah saya tidak menerima pemberitahuan?",
-        "a": "Pemberitahuan ialah sebahagian daripada Bot Saya Pro. Pastikan “Pengingat tarikh akhir” diaktifkan dalam tetapan aplikasi, dan pemberitahuannya dibenarkan dalam Seting peranti anda. Pemberitahuan tiba pada pukul 9 pagi: pada hari setiap peringatan bertarikh; bagi dokumen, 30 hari sebelum tarikh luput, 7 hari sebelum tarikh itu, kemudian pada hari itu sendiri. Bagi jam enjin, anda dimaklumkan pada pagi berikutnya apabila meter yang anda catat menghampiri jam yang ditetapkan, kemudian apabila meter itu mencapainya: aplikasi hanya mengetahui jam yang anda masukkan. Tugasan yang tarikhnya sudah berlalu tidak mencetuskan pemberitahuan baharu."
+        "a": "Pemberitahuan ialah sebahagian daripada Bot Saya Pro. Pastikan “Makluman tarikh akhir” diaktifkan dalam tetapan aplikasi, dan pemberitahuannya dibenarkan dalam Seting peranti anda. Pemberitahuan tiba pada pukul 9 pagi: pada hari setiap peringatan bertarikh; bagi dokumen, 30 hari sebelum tarikh luput, 7 hari sebelum tarikh itu, kemudian pada hari itu sendiri. Bagi jam enjin, anda dimaklumkan pada pagi berikutnya apabila meter yang anda catat menghampiri jam yang ditetapkan, kemudian apabila meter itu mencapainya: aplikasi hanya mengetahui jam yang anda masukkan. Tugasan yang tarikhnya sudah berlalu tidak mencetuskan pemberitahuan baharu."
       },
       {
         "q": "Apakah Bot Saya Pro?",
-        "a": "Versi percuma membolehkan anda memantau satu kapal: log penyelenggaraan dan pembaikan, jam enjin, pengisian minyak dan peringatan dalam aplikasi. Bot Saya Pro menambahkan bilangan kapal tanpa had, penggunaan bahan api, harga purata seliter dan graf perbelanjaan mengikut tahun, dokumen berserta tarikh luputnya, pemberitahuan dan eksport CSV. Ini ialah langganan yang diperbaharui secara automatik, sama ada mingguan, bulanan atau tahunan; harga bagi setiap pilihan dipaparkan dalam aplikasi, dalam mata wang anda."
+        "a": "Versi percuma membolehkan anda memantau satu bot: log penyelenggaraan dan pembaikan, jam enjin, pengisian minyak dan peringatan dalam aplikasi. Bot Saya Pro menambahkan bilangan bot tanpa had, penggunaan bahan api, purata harga setiap liter dan graf perbelanjaan mengikut tahun, dokumen berserta tarikh luputnya, pemberitahuan dan eksport CSV. Ini ialah langganan yang diperbaharui secara automatik, sama ada mingguan, bulanan atau tahunan; harga bagi setiap pilihan dipaparkan dalam aplikasi, dalam mata wang anda."
       },
       {
         "q": "Bagaimanakah cara mengurus, membatalkan atau memulihkan langganan saya?",
-        "a": "Dalam aplikasi, buka tetapan (ikon gear pada tab “Di atas Kapal”), kemudian ketik “Tukar rancangan atau batalkan”. Anda juga boleh menggunakan seting Akaun Apple anda (Seting > nama anda > Langganan). Untuk mengelakkan pembaharuan, batalkan sekurang-kurangnya 24 jam sebelum tempoh semasa tamat; Bot Saya Pro kekal aktif sehingga tempoh itu tamat. Pada peranti baharu yang didaftar masuk dengan Akaun Apple yang sama, langganan biasanya dikenal pasti apabila anda membuka aplikasi. Jika tidak, ketik “Pulihkan Pembelian Saya” pada skrin alu-aluan atau, jika kapal anda sudah ditambah, dalam tetapan aplikasi."
+        "a": "Dalam aplikasi, buka tetapan (ikon gear pada tab “Di Atas Bot”), kemudian ketik “Tukar rancangan atau batalkan”. Anda juga boleh menggunakan seting Akaun Apple anda (Seting > nama anda > Langganan). Untuk mengelakkan pembaharuan, batalkan sekurang-kurangnya 24 jam sebelum tempoh semasa tamat; Bot Saya Pro kekal aktif sehingga tempoh itu tamat. Pada peranti baharu yang didaftar masuk dengan Akaun Apple yang sama, langganan biasanya dikenal pasti apabila anda membuka aplikasi. Jika tidak, ketik “Pulihkan Pembelian Saya” pada skrin alu-aluan atau, jika bot anda sudah ditambah, dalam tetapan aplikasi."
       },
       {
         "q": "Apakah yang berlaku kepada data saya jika saya menghentikan langganan?",
-        "a": "Tiada apa-apa yang dipadam. Kapal yang telah anda cipta kekal tersedia, bersama log, pengisian minyak dan peringatannya. Anda masih boleh membuka, menyunting dan memadam dokumen yang telah disimpan; untuk menambah dokumen atau melampirkan fail, anda perlu melanggan semula. Statistik dan eksport juga terhenti, begitu juga pemberitahuan apabila anda membuka aplikasi pada kali seterusnya."
+        "a": "Tiada apa-apa yang dipadam. Bot yang telah anda cipta kekal tersedia, bersama log, pengisian minyak dan peringatannya. Anda masih boleh membuka, menyunting dan memadam dokumen yang telah disimpan; untuk menambah dokumen atau melampirkan fail, anda perlu melanggan semula. Statistik dan eksport juga terhenti, begitu juga pemberitahuan apabila anda membuka aplikasi pada kali seterusnya."
       },
       {
-        "q": "Bagaimanakah cara menyimpan dokumen kapal?",
+        "q": "Bagaimanakah cara menyimpan dokumen bot?",
         "a": "Dengan Bot Saya Pro, buka “Dokumen” dan ketik “+” di bahagian kanan atas. Lampirkan foto atau PDF, dan masukkan tarikh luput jika dokumen itu mempunyainya: insurans, lesen, pemeriksaan… Aplikasi menyimpan salinannya sendiri, tetapi simpanlah dokumen asal: memadam aplikasi juga akan memadamkan dokumen."
       },
       {
-        "q": "Bagaimanakah cara memantau beberapa buah kapal?",
-        "a": "Dengan Bot Saya Pro, ketik ikon di bahagian kiri atas tab “Di atas Kapal”, kemudian “Tambah kapal”. Menu yang sama membolehkan anda bertukar daripada satu kapal kepada kapal yang lain dan menyunting kapal yang dipaparkan."
+        "q": "Bagaimanakah cara memantau beberapa buah bot?",
+        "a": "Dengan Bot Saya Pro, ketik ikon di bahagian kiri atas tab “Di Atas Bot”, kemudian “Tambah bot”. Menu yang sama membolehkan anda bertukar daripada satu bot kepada bot yang lain dan menyunting bot yang dipaparkan."
       },
       {
         "q": "Bagaimanakah cara mengeksport log saya?",
-        "a": "Dengan Bot Saya Pro, buka tetapan dan pilih “Eksport log (CSV)” atau “Eksport pengisian minyak (CSV)”. Fail itu merangkumi kapal yang dipaparkan. Fail itu boleh dibuka dalam Numbers atau Excel, dengan pemisah yang biasa digunakan bagi rantau yang ditetapkan pada peranti anda, dan anda boleh menghantarnya atau menyimpannya dalam aplikasi Fail."
+        "a": "Dengan Bot Saya Pro, buka tetapan dan pilih “Eksport log (CSV)” atau “Eksport pengisian minyak (CSV)”. Fail itu merangkumi bot yang dipaparkan. Fail itu boleh dibuka dalam Numbers atau Excel, dengan pemisah yang biasa digunakan bagi rantau yang ditetapkan pada peranti anda, dan anda boleh menghantarnya atau menyimpannya dalam aplikasi Fail."
       },
       {
         "q": "Di manakah data saya disimpan, dan apakah yang berlaku jika saya menukar peranti?",
         "a": "Semuanya disimpan pada iPhone atau iPad anda, tanpa akaun. Tiada penyelarasan antara peranti. Data anda ialah sebahagian daripada sandaran peranti anda (iCloud atau komputer): apabila anda memulihkan sandaran itu pada peranti baharu, anda akan mendapat semula data anda. Memadam aplikasi akan memadamkan data tersebut."
       }
     ],
-    "privacy_summary": "Bot Saya tidak mengumpul sebarang data. Kapal, log, pengisian minyak dan dokumen anda kekal pada iPhone atau iPad anda."
+    "privacy_summary": "Bot Saya tidak mengumpul sebarang data. Bot, log, pengisian minyak dan dokumen anda kekal pada iPhone atau iPad anda."
   },
   "privacy": {
     "sections": [
@@ -88,13 +88,13 @@
         ]
       },
       {
-        "h": "Kapal dan log anda",
+        "h": "Bot dan log anda",
         "blocks": [
           {
-            "p": "Butiran kapal anda (nama, model, pendaftaran, pelabuhan asal, enjin), log penyelenggaraan, pengisian minyak, peringatan, kos dan nota anda disimpan dalam storan peribadi aplikasi, pada peranti anda. Semua ini tidak dihantar kepada sesiapa pun, termasuk pembangun aplikasi."
+            "p": "Butiran bot anda (nama, model, pendaftaran, pelabuhan asal, enjin), log penyelenggaraan, pengisian minyak, peringatan, kos dan nota anda disimpan dalam storan peribadi aplikasi, pada peranti anda. Semua ini tidak dihantar kepada sesiapa pun, termasuk pembangun aplikasi."
           },
           {
-            "p": "Memadam kapal akan memadamkan log, pengisian minyak, peringatan dan dokumennya. Memadam aplikasi akan memadamkan semua data anda. Data itu mungkin disertakan dalam sandaran iCloud atau sandaran setempat peranti anda, yang anda uruskan sendiri dalam seting Apple."
+            "p": "Memadam bot akan memadamkan log, pengisian minyak, peringatan dan dokumennya. Memadam aplikasi akan memadamkan semua data anda. Data itu mungkin disertakan dalam sandaran iCloud atau sandaran setempat peranti anda, yang anda uruskan sendiri dalam seting Apple."
           },
           {
             "p": "Pengeksportan mencipta fail CSV pada saat anda berkongsi fail itu; anda sendiri yang memilih ke mana dan kepada siapa fail itu dihantar. Salinan sementara yang disimpan pada peranti dipadam apabila anda membuka aplikasi pada kali seterusnya."
@@ -105,7 +105,7 @@
         "h": "Foto dan dokumen",
         "blocks": [
           {
-            "p": "Untuk melampirkan foto atau PDF, anda memilihnya dalam pemilih foto atau fail iOS: aplikasi hanya menerima item yang anda pilih dan tidak mempunyai akses kepada foto atau fail anda yang lain. Aplikasi menyimpan satu salinan dalam storan peribadinya, yang dipadam apabila anda memadam dokumen atau kapal itu. Jika anda memilih foto atau fail kemudian membatalkannya, salinannya dipadam apabila borang ditutup, atau selewat-lewatnya apabila anda membuka aplikasi pada kali seterusnya."
+            "p": "Untuk melampirkan foto atau PDF, anda memilihnya dalam pemilih foto atau fail iOS: aplikasi hanya menerima item yang anda pilih dan tidak mempunyai akses kepada foto atau fail anda yang lain. Aplikasi menyimpan satu salinan dalam storan peribadinya, yang dipadam apabila anda memadam dokumen atau bot itu. Jika anda memilih foto atau fail kemudian membatalkannya, salinannya dipadam apabila borang ditutup, atau selewat-lewatnya apabila anda membuka aplikasi pada kali seterusnya."
           }
         ]
       },

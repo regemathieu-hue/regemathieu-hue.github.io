@@ -32,7 +32,7 @@
         "a": "Są to typowe odstępy, podane orientacyjnie. Pierwszeństwo mają instrukcje obsługi silnika i łodzi, Twoje ubezpieczenie oraz lokalne przepisy. Każdy odstęp możesz zmienić, otwierając przypomnienie."
       },
       {
-        "q": "Jak obliczane jest zużycie paliwa?",
+        "q": "Jak obliczane jest spalanie?",
         "a": "Między dwoma tankowaniami do pełna, przy których zapisano motogodziny: litry dolane od pierwszego z nich podzielone przez liczbę godzin, które upłynęły. Częściowe tankowania pomiędzy nimi są uwzględniane. Potrzebujesz więc co najmniej dwóch kolejnych tankowań oznaczonych jako „Do pełna”, każdego z zapisanymi motogodzinami. Wyświetlana wartość to średnia ze wszystkich Twoich tankowań. Przy kilku silnikach każde tankowanie liczy się dla wybranego silnika; jeśli jeden zbiornik zasila wszystkie silniki, wybieraj zawsze ten sam. Ilości podawane są w litrach."
       },
       {
@@ -41,7 +41,7 @@
       },
       {
         "q": "Czym jest Moja łódź Pro?",
-        "a": "Bezpłatna wersja obejmuje jedną łódź: dziennik konserwacji i napraw, motogodziny, tankowania oraz przypomnienia w aplikacji. Wersja Moja łódź Pro dodaje nieograniczoną liczbę łodzi, zużycie paliwa, średnią cenę litra i wykres wydatków w poszczególnych latach, dokumenty z datą ważności, powiadomienia oraz eksport do pliku CSV. Jest to subskrypcja odnawiana automatycznie: tygodniowa, miesięczna lub roczna; cena każdej opcji jest podana w aplikacji, w Twojej walucie."
+        "a": "Bezpłatna wersja obejmuje jedną łódź: dziennik konserwacji i napraw, motogodziny, tankowania oraz przypomnienia w aplikacji. Wersja Moja łódź Pro dodaje nieograniczoną liczbę łodzi, spalanie, średnią cenę litra i wykres wydatków w poszczególnych latach, dokumenty z datą ważności, powiadomienia oraz eksport do pliku CSV. Jest to subskrypcja odnawiana automatycznie: tygodniowa, miesięczna lub roczna; cena każdej opcji jest podana w aplikacji, w Twojej walucie."
       },
       {
         "q": "Jak zarządzać subskrypcją, anulować ją lub przywrócić?",

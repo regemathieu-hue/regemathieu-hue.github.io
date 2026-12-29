@@ -9,7 +9,7 @@
       },
       {
         "q": "Bagaimana cara mencatat perawatan atau perbaikan?",
-        "a": "Di tab “Di Kapal”, ketuk “Perawatan dilakukan”, atau di dalam “Perawatan”, ketuk “+” lalu “Catat Pekerjaan yang Dilakukan”. Masukkan tanggal, jam mesin, dan biaya, lalu ketuk “Simpan”. Semua yang Anda catat akan muncul di dalam “Perawatan”, di bawah “Jurnal”, dengan kolom pencarian."
+        "a": "Di tab “Di Kapal”, ketuk “Perawatan selesai”, atau di dalam “Perawatan”, ketuk “+” lalu “Catat Pekerjaan yang Dilakukan”. Masukkan tanggal, jam mesin, dan biaya, lalu ketuk “Simpan”. Semua yang Anda catat akan muncul di dalam “Perawatan”, di bawah “Jurnal”, dengan kolom pencarian."
       },
       {
         "q": "Bagaimana cara membuat pengingat?",
@@ -20,8 +20,8 @@
         "a": "Aplikasi meminta tanggal, jam mesin, dan biaya. Ketika Anda mengetuk “Simpan”, aplikasi akan menambahkan pekerjaan ke dalam jurnal dan menghitung jatuh tempo berikutnya berdasarkan tanggal dan jam mesin tersebut. Pengingat yang tidak berulang akan hilang dari daftar; pekerjaannya tetap ada di jurnal."
       },
       {
-        "q": "Apa arti “Terlambat” dan “Segera”?",
-        "a": "“Terlambat”: tanggal atau jam mesin yang direncanakan sudah terlewat. “Segera”: tugas akan jatuh tempo dalam 30 hari, atau jam mesin yang tersisa sebelum jatuh tempo tinggal sedikit (10% dari interval, antara 5 dan 25 jam). Tab “Di Kapal” menampilkan lima yang pertama; ketuk “Semua perawatan” untuk melihat yang lain."
+        "q": "Apa arti “Terlambat” dan “Segera jatuh tempo”?",
+        "a": "“Terlambat”: tanggal atau jam mesin yang direncanakan sudah terlewat. “Segera jatuh tempo”: tugas akan jatuh tempo dalam 30 hari, atau jam mesin yang tersisa sebelum jatuh tempo tinggal sedikit (10% dari interval, antara 5 dan 25 jam). Tab “Di Kapal” menampilkan lima yang pertama; ketuk “Semua perawatan” untuk melihat yang lain."
       },
       {
         "q": "Bagaimana cara memperbarui jam mesin?",

@@ -5,7 +5,7 @@
     "faq": [
       {
         "q": "¿Por dónde empiezo?",
-        "a": "Toca «Añadir mi embarcación» e introduce su nombre, tipo y motor, junto con las horas que marca el cuentahoras. La aplicación propone entonces recordatorios de mantenimiento habituales (cambio de aceite, ánodos, antiincrustante, invernaje…): conserva los que se apliquen a tu caso; podrás modificarlo todo más adelante. La aplicación tiene cuatro pestañas: «A bordo», «Mantenimiento», «Combustible» y «Documentos»."
+        "a": "Toca «Añadir mi barco» e introduce su nombre, tipo y motor, junto con las horas que marca el cuentahoras. La aplicación propone entonces recordatorios de mantenimiento habituales (cambio de aceite, ánodos, antiincrustante, invernaje…): conserva los que se apliquen a tu caso; podrás modificarlo todo más adelante. La aplicación tiene cuatro pestañas: «A bordo», «Mantenimiento», «Combustible» y «Documentos»."
       },
       {
         "q": "¿Cómo anoto un mantenimiento o una reparación?",
@@ -13,7 +13,7 @@
       },
       {
         "q": "¿Cómo creo un recordatorio?",
-        "a": "En «Mantenimiento», toca «+» y después «Nueva recordatoria». Un recordatorio puede basarse en una fecha, en las horas de motor o en ambas: en ese caso, cuenta lo que llegue primero. Ejemplo: un cambio de aceite cada 12 meses o cada 100 horas. Para una tarea que se hace una sola vez, borra el número que ya aparece en «Luego cada» (en ambos sitios si el recordatorio también se basa en las horas de motor)."
+        "a": "En «Mantenimiento», toca «+» y después «Nuevo recordatorio». Un recordatorio puede basarse en una fecha, en las horas de motor o en ambas: en ese caso, cuenta lo que llegue primero. Ejemplo: un cambio de aceite cada 12 meses o cada 100 horas. Para una tarea que se hace una sola vez, borra el número que ya aparece en «Luego cada» (en ambos sitios si el recordatorio también se basa en las horas de motor)."
       },
       {
         "q": "¿Qué ocurre cuando toco «Hecho»?",
@@ -25,7 +25,7 @@
       },
       {
         "q": "¿Cómo actualizo las horas de motor?",
-        "a": "En la pestaña «A bordo», toca «Horas de motor» y copia las horas que marca el cuentahoras del puesto de gobierno. Un mantenimiento o un repostaje registrado con más horas también hace avanzar el cuentahoras, y los recordatorios por horas de motor se actualizan al instante. Si te has equivocado, vuelve a tocar «Horas de motor» e introduce el número correcto, aunque sea menor. Si se ha sustituido el cuentahoras del barco, corrige también «Al cuentahoras» en tus recordatorios."
+        "a": "En la pestaña «A bordo», toca «Horas de motor» y copia las horas que marca el cuentahoras del puesto de gobierno. Un mantenimiento o un repostaje registrado con más horas también hace avanzar el cuentahoras, y los recordatorios por horas de motor se actualizan al instante. Si te has equivocado, vuelve a tocar «Horas de motor» e introduce el número correcto, aunque sea menor. Si se ha sustituido el cuentahoras del barco, corrige también «En el cuentahoras» en tus recordatorios."
       },
       {
         "q": "¿Son fiables los intervalos sugeridos?",
@@ -57,7 +57,7 @@
       },
       {
         "q": "¿Cómo gestiono varios barcos?",
-        "a": "Con Mi barco Pro, toca el icono de la parte superior izquierda de la pestaña «A bordo» y después «Añadir una embarcación». El mismo menú te permite cambiar de un barco a otro y modificar el que se muestra."
+        "a": "Con Mi barco Pro, toca el icono de la parte superior izquierda de la pestaña «A bordo» y después «Añadir un barco». El mismo menú te permite cambiar de un barco a otro y modificar el que se muestra."
       },
       {
         "q": "¿Cómo exporto mi diario?",

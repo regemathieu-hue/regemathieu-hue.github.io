@@ -9,11 +9,11 @@
       },
       {
         "q": "Hogyan jegyezzek fel egy karbantartást vagy javítást?",
-        "a": "Az „A fedélzeten” fülön koppints a „Karbantartás elvégzve” gombra, vagy a „Karbantartás” fülön a „+” gombra, majd a „Munka elvégzésének rögzítése” elemre. Add meg a dátumot, az üzemórát és a költséget, majd koppints a „Mentés” gombra. Minden, amit rögzítesz, megjelenik a „Karbantartás” fül „Napló” részében, ahol keresőmező is van."
+        "a": "Az „A fedélzeten” fülön koppints a „Karbantartás elvégezve” gombra, vagy a „Karbantartás” fülön a „+” gombra, majd az „Elvégzett munka rögzítése” elemre. Add meg a dátumot, az üzemórát és a költséget, majd koppints a „Mentés” gombra. Minden, amit rögzítesz, megjelenik a „Karbantartás” fül „Napló” részében, ahol keresőmező is van."
       },
       {
         "q": "Hogyan hozhatok létre emlékeztetőt?",
-        "a": "A „Karbantartás” fülön koppints a „+” gombra, majd az „Új emlékeztető” elemre. Az emlékeztető dátumhoz, üzemórához vagy mindkettőhöz köthető: ez utóbbi esetben az számít, amelyik előbb bekövetkezik. Példa: olajcsere 12 havonta vagy 100 üzemóránként. Egyszeri feladat esetén töröld az „Ezután minden” mezőben előre kitöltött számot (mindkét helyen, ha az emlékeztető az üzemórát is követi)."
+        "a": "A „Karbantartás” fülön koppints a „+” gombra, majd az „Új emlékeztető” elemre. Az emlékeztető dátumhoz, üzemórához vagy mindkettőhöz köthető: ez utóbbi esetben az számít, amelyik előbb bekövetkezik. Példa: olajcsere 12 havonta vagy 100 üzemóránként. Egyszeri feladat esetén töröld az „Ismétlődés” mezőben előre kitöltött számot (mindkét helyen, ha az emlékeztető az üzemórát is követi)."
       },
       {
         "q": "Mi történik, amikor az „Elvégezve” gombra koppintok?",
@@ -25,7 +25,7 @@
       },
       {
         "q": "Hogyan frissíthetem az üzemórát?",
-        "a": "Az „A fedélzeten” fülön koppints az „Üzemóra” elemre, és írd be a kormányállásban lévő üzemóra-számláló állását. A magasabb üzemórával rögzített karbantartás vagy tankolás is előrébb viszi a számlálót, és az üzemórához kötött emlékeztetők azonnal frissülnek. Ha hibáztál, koppints újra az „Üzemóra” elemre, és írd be a helyes számot, akkor is, ha az alacsonyabb. Ha a hajó üzemóra-számlálóját kicserélték, javítsd ki az emlékeztetőidben az „Üzemóra-számlálónál” mezőt is."
+        "a": "Az „A fedélzeten” fülön koppints az „Üzemóra” elemre, és írd be a kormányállásban lévő üzemóra-számláló állását. A magasabb üzemórával rögzített karbantartás vagy tankolás is előrébb viszi a számlálót, és az üzemórához kötött emlékeztetők azonnal frissülnek. Ha hibáztál, koppints újra az „Üzemóra” elemre, és írd be a helyes számot, akkor is, ha az alacsonyabb. Ha a hajó üzemóra-számlálóját kicserélték, javítsd ki az emlékeztetőidben az „Ennél az óraállásnál” mezőt is."
       },
       {
         "q": "Megbízhatóak az ajánlott időközök?",
@@ -45,7 +45,7 @@
       },
       {
         "q": "Hogyan kezelhetem, mondhatom le vagy állíthatom vissza az előfizetést?",
-        "a": "Az alkalmazásban nyisd meg a beállításokat (a fogaskerék az „A fedélzeten” fülön), majd koppints az „Alapfoglalat váltása vagy megszüntetése” elemre. Az Apple-fiókod beállításait is használhatod (Beállítások > a neved > Előfizetések). A megújulás elkerüléséhez legalább 24 órával az aktuális időszak vége előtt mondd le az előfizetést; a Hajóm Pro addig aktív marad. Ha új készüléken ugyanabba az Apple-fiókba jelentkezel be, az alkalmazás a megnyitásakor általában felismeri az előfizetést. Ha mégsem, koppints a „Vásárlások visszaállítása” gombra az üdvözlőképernyőn, vagy ha már hozzáadtad a hajódat, az alkalmazás beállításaiban."
+        "a": "Az alkalmazásban nyisd meg a beállításokat (a fogaskerék az „A fedélzeten” fülön), majd koppints a „Csomag váltása vagy lemondása” elemre. Az Apple-fiókod beállításait is használhatod (Beállítások > a neved > Előfizetések). A megújulás elkerüléséhez legalább 24 órával az aktuális időszak vége előtt mondd le az előfizetést; a Hajóm Pro addig aktív marad. Ha új készüléken ugyanabba az Apple-fiókba jelentkezel be, az alkalmazás a megnyitásakor általában felismeri az előfizetést. Ha mégsem, koppints a „Vásárlások visszaállítása” gombra az üdvözlőképernyőn, vagy ha már hozzáadtad a hajódat, az alkalmazás beállításaiban."
       },
       {
         "q": "Mi történik az adataimmal, ha lemondom az előfizetést?",

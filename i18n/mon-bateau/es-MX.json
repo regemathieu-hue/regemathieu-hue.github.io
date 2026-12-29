@@ -5,15 +5,15 @@
     "faq": [
       {
         "q": "¿Por dónde empiezo?",
-        "a": "Toque “Agregar mi embarcación” e ingrese el nombre, el tipo y el motor del barco, junto con las horas que marca el horómetro. La app sugiere entonces recordatorios de mantenimiento comunes (cambio de aceite, ánodos, pintura antiincrustante, invernaje…): conserve los que se apliquen a su caso; podrá modificar todo después. La app tiene cuatro pestañas: “A Bordo”, “Mantenimiento”, “Combustible” y “Documentos”."
+        "a": "Toque “Agregar mi barco” e ingrese el nombre, el tipo y el motor del barco, junto con las horas que marca el horómetro. La app sugiere entonces recordatorios de mantenimiento comunes (cambio de aceite, ánodos, pintura antiincrustante, invernaje…): conserve los que se apliquen a su caso; podrá modificar todo después. La app tiene cuatro pestañas: “A bordo”, “Mantenimiento”, “Combustible” y “Documentos”."
       },
       {
         "q": "¿Cómo registro un mantenimiento o una reparación?",
-        "a": "En la pestaña “A Bordo”, toque “Mantenimiento realizado” o, en “Mantenimiento”, toque “+” y luego “Registrar un trabajo realizado”. Indique la fecha, las horas de motor y el costo, y luego toque “Guardar”. Todo lo que registre aparecerá en “Mantenimiento”, en la sección “Diario”, con un campo de búsqueda."
+        "a": "En la pestaña “A bordo”, toque “Mantenimiento realizado” o, en “Mantenimiento”, toque “+” y luego “Registrar un trabajo realizado”. Indique la fecha, las horas de motor y el costo, y luego toque “Guardar”. Todo lo que registre aparecerá en “Mantenimiento”, en la sección “Diario”, con un campo de búsqueda."
       },
       {
         "q": "¿Cómo creo un recordatorio?",
-        "a": "En “Mantenimiento”, toque “+” y luego “Nueva recordación”. Un recordatorio puede basarse en una fecha, en las horas de motor o en ambas: en ese caso, cuenta lo que llegue primero. Ejemplo: un cambio de aceite cada 12 meses o cada 100 horas. Para una tarea que se hace una sola vez, borre el número que ya aparece en “Luego cada” (en ambos lugares si el recordatorio también se basa en las horas de motor)."
+        "a": "En “Mantenimiento”, toque “+” y luego “Nuevo recordatorio”. Un recordatorio puede basarse en una fecha, en las horas de motor o en ambas: en ese caso, cuenta lo que llegue primero. Ejemplo: un cambio de aceite cada 12 meses o cada 100 horas. Para una tarea que se hace una sola vez, borre el número que ya aparece en “Luego cada” (en ambos lugares si el recordatorio también se basa en las horas de motor)."
       },
       {
         "q": "¿Qué sucede cuando toco “Hecho”?",
@@ -21,11 +21,11 @@
       },
       {
         "q": "¿Qué significan “Atrasado” y “Pronto”?",
-        "a": "“Atrasado”: ya pasó la fecha prevista o se superaron las horas previstas. “Pronto”: la tarea vence en los próximos 30 días o quedan pocas horas de motor para el vencimiento (el 10 % del intervalo, entre 5 y 25 horas). La pestaña “A Bordo” muestra las cinco primeras tareas; toque “Todo el mantenimiento” para ver las demás."
+        "a": "“Atrasado”: ya pasó la fecha prevista o se superaron las horas previstas. “Pronto”: la tarea vence en los próximos 30 días o quedan pocas horas de motor para el vencimiento (el 10 % del intervalo, entre 5 y 25 horas). La pestaña “A bordo” muestra las cinco primeras tareas; toque “Todo el mantenimiento” para ver las demás."
       },
       {
         "q": "¿Cómo actualizo las horas de motor?",
-        "a": "En la pestaña “A Bordo”, toque “Horas de motor” y copie las horas que marca el horómetro del puesto de mando. Un mantenimiento o una carga de combustible que se registre con más horas también hace avanzar el horómetro, y los recordatorios por horas de motor se actualizan de inmediato. Si se equivocó, vuelva a tocar “Horas de motor” e ingrese el número correcto, aunque sea menor. Si se reemplazó el horómetro del barco, corrija también “Al horómetro” en sus recordatorios."
+        "a": "En la pestaña “A bordo”, toque “Horas de motor” y copie las horas que marca el horómetro del puesto de mando. Un mantenimiento o una carga de combustible que se registre con más horas también hace avanzar el horómetro, y los recordatorios por horas de motor se actualizan de inmediato. Si se equivocó, vuelva a tocar “Horas de motor” e ingrese el número correcto, aunque sea menor. Si se reemplazó el horómetro del barco, corrija también “En el horómetro” en sus recordatorios."
       },
       {
         "q": "¿Son confiables los intervalos sugeridos?",
@@ -45,7 +45,7 @@
       },
       {
         "q": "¿Cómo administro, cancelo o restauro la suscripción?",
-        "a": "En la app, abra los ajustes (el engrane de la pestaña “A Bordo”) y luego toque “Cambiar de plan o cancelar”. También puede hacerlo desde la configuración de su cuenta de Apple (Configuración > su nombre > Suscripciones). Para evitar la renovación, cancele al menos 24 horas antes de que termine el periodo actual; Mi barco Pro seguirá activo hasta entonces. En un dispositivo nuevo con la sesión iniciada en la misma cuenta de Apple, normalmente la suscripción se reconoce al abrir la app. Si no es así, toque “Restaurar mis compras” en la pantalla de bienvenida o, si ya agregó su barco, en los ajustes de la app."
+        "a": "En la app, abra los ajustes (el engrane de la pestaña “A bordo”) y luego toque “Cambiar de plan o cancelar”. También puede hacerlo desde la configuración de su cuenta de Apple (Configuración > su nombre > Suscripciones). Para evitar la renovación, cancele al menos 24 horas antes de que termine el período actual; Mi barco Pro seguirá activo hasta entonces. En un dispositivo nuevo con la sesión iniciada en la misma cuenta de Apple, normalmente la suscripción se reconoce al abrir la app. Si no es así, toque “Restaurar mis compras” en la pantalla de bienvenida o, si ya agregó su barco, en los ajustes de la app."
       },
       {
         "q": "¿Qué pasa con mis datos si dejo la suscripción?",
@@ -57,7 +57,7 @@
       },
       {
         "q": "¿Cómo administro varios barcos?",
-        "a": "Con Mi barco Pro, toque el ícono de la parte superior izquierda de la pestaña “A Bordo” y luego “Agregar una embarcación”. El mismo menú le permite cambiar de un barco a otro y modificar el que se muestra."
+        "a": "Con Mi barco Pro, toque el ícono de la parte superior izquierda de la pestaña “A bordo” y luego “Agregar un barco”. El mismo menú le permite cambiar de un barco a otro y modificar el que se muestra."
       },
       {
         "q": "¿Cómo exporto mi diario?",

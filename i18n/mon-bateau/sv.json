@@ -9,11 +9,11 @@
       },
       {
         "q": "Hur registrerar jag underhåll eller en reparation?",
-        "a": "På fliken ”Ombord” trycker du på ”Underhåll utfört”, eller så trycker du på ”+” under ”Underhåll” och sedan på ”Registrera utförd arbete”. Ange datum, motortimmar och kostnad och tryck sedan på ”Spara”. Allt du registrerar visas i ”Underhåll”, under ”Loggbok”, där det också finns ett sökfält."
+        "a": "På fliken ”Ombord” trycker du på ”Underhåll utfört”, eller så trycker du på ”+” under ”Underhåll” och sedan på ”Registrera utfört arbete”. Ange datum, motortimmar och kostnad och tryck sedan på ”Spara”. Allt du registrerar visas i ”Underhåll”, under ”Loggbok”, där det också finns ett sökfält."
       },
       {
         "q": "Hur skapar jag en påminnelse?",
-        "a": "I ”Underhåll” trycker du på ”+” och sedan på ”Ny påminnelse”. En påminnelse kan följa ett datum, motortimmar eller båda: i så fall gäller det som inträffar först. Exempel: oljebyte var 12:e månad eller var 100:e timme. För en engångsuppgift raderar du talet som redan är ifyllt under ”Sedan varje” (på båda ställena om påminnelsen även följer motortimmar)."
+        "a": "I ”Underhåll” trycker du på ”+” och sedan på ”Ny påminnelse”. En påminnelse kan följa ett datum, motortimmar eller båda: i så fall gäller det som inträffar först. Exempel: oljebyte var 12:e månad eller var 100:e timme. För en engångsuppgift raderar du talet som redan är ifyllt under ”Upprepas efter” (på båda ställena om påminnelsen även följer motortimmar)."
       },
       {
         "q": "Vad händer när jag trycker på ”Utfört”?",
@@ -25,7 +25,7 @@
       },
       {
         "q": "Hur uppdaterar jag motortimmarna?",
-        "a": "På fliken ”Ombord” trycker du på ”Motortimmar” och skriver in det värde som timräknaren på instrumentpanelen visar. Underhåll eller en tankning som registreras med ett högre antal timmar flyttar också fram timräknaren, och påminnelser som följer motortimmar uppdateras direkt. Om du har gjort fel trycker du på ”Motortimmar” igen och anger rätt antal, även om det är lägre. Om båtens timräknare har bytts ut ska du också korrigera ”Vid timräknare” i dina påminnelser."
+        "a": "På fliken ”Ombord” trycker du på ”Motortimmar” och skriver in det värde som timräknaren på instrumentpanelen visar. Underhåll eller en tankning som registreras med ett högre antal timmar flyttar också fram timräknaren, och påminnelser som följer motortimmar uppdateras direkt. Om du har gjort fel trycker du på ”Motortimmar” igen och anger rätt antal, även om det är lägre. Om båtens timräknare har bytts ut ska du också korrigera ”Vid mätarställning” i dina påminnelser."
       },
       {
         "q": "Är de föreslagna intervallen tillförlitliga?",
@@ -37,7 +37,7 @@
       },
       {
         "q": "Varför får jag inga notiser?",
-        "a": "Notiser ingår i Min båt Pro. Kontrollera att ”Förfallodagsvarningar” är aktiverat i appens inställningar och att appens notiser är tillåtna i enhetens inställningar. Notiserna kommer kl. 9 på morgonen: på dagen för varje påminnelse med datum; 30 dagar innan ett dokument löper ut, 7 dagar innan och sedan på själva dagen. När det gäller motortimmar får du en notis följande morgon när det antal timmar du registrerar närmar sig det planerade antalet, och sedan när det uppnås: appen känner bara till de timmar du anger. En uppgift vars datum redan har passerat utlöser ingen ny notis."
+        "a": "Notiser ingår i Min båt Pro. Kontrollera att ”Förfallodagsnotiser” är aktiverat i appens inställningar och att appens notiser är tillåtna i enhetens inställningar. Notiserna kommer kl. 9 på morgonen: på dagen för varje påminnelse med datum; 30 dagar innan ett dokument löper ut, 7 dagar innan och sedan på själva dagen. När det gäller motortimmar får du en notis följande morgon när det antal timmar du registrerar närmar sig det planerade antalet, och sedan när det uppnås: appen känner bara till de timmar du anger. En uppgift vars datum redan har passerat utlöser ingen ny notis."
       },
       {
         "q": "Vad är Min båt Pro?",
@@ -45,7 +45,7 @@
       },
       {
         "q": "Hur hanterar, säger upp eller återställer jag prenumerationen?",
-        "a": "Öppna inställningarna i appen (kugghjulet på fliken ”Ombord”) och tryck sedan på ”Byt plan eller avboka”. Du kan också använda inställningarna för ditt Apple-konto (Inställningar > ditt namn > Prenumerationer). För att undvika förnyelse säger du upp prenumerationen minst 24 timmar före den pågående periodens slut; Min båt Pro är aktiv fram till dess. På en ny enhet som är inloggad på samma Apple-konto känns prenumerationen normalt igen när du öppnar appen. Om den inte gör det trycker du på ”Återställ köp” på välkomstskärmen eller, om din båt redan har lagts till, i appens inställningar."
+        "a": "Öppna inställningarna i appen (kugghjulet på fliken ”Ombord”) och tryck sedan på ”Byt plan eller säg upp”. Du kan också använda inställningarna för ditt Apple-konto (Inställningar > ditt namn > Prenumerationer). För att undvika förnyelse säger du upp prenumerationen minst 24 timmar före den pågående periodens slut; Min båt Pro är aktiv fram till dess. På en ny enhet som är inloggad på samma Apple-konto känns prenumerationen normalt igen när du öppnar appen. Om den inte gör det trycker du på ”Återställ köp” på välkomstskärmen eller, om din båt redan har lagts till, i appens inställningar."
       },
       {
         "q": "Vad händer med mina data om jag avslutar prenumerationen?",
@@ -61,7 +61,7 @@
       },
       {
         "q": "Hur exporterar jag min loggbok?",
-        "a": "Med Min båt Pro öppnar du inställningarna och väljer ”Exportera logg (CSV)” eller ”Exportera tankningar (CSV)”. Filen gäller den båt som visas. Den öppnas i Numbers eller Excel, med de vanliga avgränsarna för den region som är inställd på enheten, och du kan skicka den eller spara den i Filer."
+        "a": "Med Min båt Pro öppnar du inställningarna och väljer ”Exportera loggbok (CSV)” eller ”Exportera tankningar (CSV)”. Filen gäller den båt som visas. Den öppnas i Numbers eller Excel, med de vanliga avgränsarna för den region som är inställd på enheten, och du kan skicka den eller spara den i Filer."
       },
       {
         "q": "Var lagras mina data, och vad händer om jag byter enhet?",

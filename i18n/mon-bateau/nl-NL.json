@@ -9,23 +9,23 @@
       },
       {
         "q": "Hoe noteer ik onderhoud of een reparatie?",
-        "a": "Tik op het tabblad “Aan boord” op “Onderhoud uitgevoerd”, of tik in “Onderhoud” op “+” en daarna op “Werk gedaan noteren”. Voer de datum, de motoruren en de kosten in en tik vervolgens op “Opslaan”. Alles wat u noteert, verschijnt in “Onderhoud”, onder “Logboek”, met een zoekveld."
+        "a": "Tik op het tabblad “Aan boord” op “Onderhoud uitgevoerd”, of tik in “Onderhoud” op “+” en daarna op “Noteer uitgevoerd werk”. Voer de datum, de motoruren en de kosten in en tik vervolgens op “Bewaar”. Alles wat u noteert, verschijnt in “Onderhoud”, onder “Logboek”, met een zoekveld."
       },
       {
         "q": "Hoe maak ik een herinnering aan?",
-        "a": "Tik in “Onderhoud” op “+” en daarna op “Nieuwe herinnering”. Een herinnering kan gebaseerd zijn op een datum, op motoruren of op beide: in dat laatste geval telt wat het eerst wordt bereikt. Voorbeeld: olie verversen om de 12 maanden of om de 100 uur. Wis voor een eenmalige taak het getal dat al is ingevuld bij “Dan elke” (en bij “Dan elk” als de herinnering ook op motoruren is gebaseerd)."
+        "a": "Tik in “Onderhoud” op “+” en daarna op “Nieuwe herinnering”. Een herinnering kan gebaseerd zijn op een datum, op motoruren of op beide: in dat laatste geval telt wat het eerst wordt bereikt. Voorbeeld: olie verversen om de 12 maanden of om de 100 uur. Wis voor een eenmalige taak het getal dat al is ingevuld bij “Dan elke” (op beide plaatsen als de herinnering ook op motoruren is gebaseerd)."
       },
       {
         "q": "Wat gebeurt er als ik op “Gedaan” tik?",
-        "a": "De app vraagt om de datum, de motoruren en de kosten. Wanneer u op “Opslaan” tikt, wordt het werk toegevoegd aan het logboek en wordt de volgende vervaldatum berekend op basis van die dag en die uren. Een herinnering die niet wordt herhaald, verdwijnt uit de lijst; het werk blijft in het logboek staan."
+        "a": "De app vraagt om de datum, de motoruren en de kosten. Wanneer u op “Bewaar” tikt, wordt het werk toegevoegd aan het logboek en wordt de volgende vervaldatum berekend op basis van die dag en die uren. Een herinnering die niet wordt herhaald, verdwijnt uit de lijst; het werk blijft in het logboek staan."
       },
       {
         "q": "Wat betekenen “Te laat” en “Binnenkort”?",
-        "a": "“Te laat”: de geplande datum of het geplande aantal uren is overschreden. “Binnenkort”: de vervaldatum valt binnen 30 dagen, of er resten nog maar weinig motoruren tot de taak moet worden uitgevoerd (10% van het interval, tussen 5 en 25 uur). Het tabblad “Aan boord” toont de eerste vijf taken; tik op “Alle onderhoud” om de andere te zien."
+        "a": "“Te laat”: de geplande datum of het geplande aantal uren is overschreden. “Binnenkort”: de vervaldatum valt binnen 30 dagen, of er resten nog maar weinig motoruren tot de taak moet worden uitgevoerd (10% van het interval, tussen 5 en 25 uur). Het tabblad “Aan boord” toont de eerste vijf taken; tik op “Al het onderhoud” om de andere te zien."
       },
       {
         "q": "Hoe werk ik de motoruren bij?",
-        "a": "Tik op het tabblad “Aan boord” op “Motoruren” en neem de stand over van de urenteller op de stuurstand. Als u onderhoud of een tankbeurt met een hogere urenstand noteert, gaat de urenteller ook vooruit en worden de herinneringen op basis van motoruren direct bijgewerkt. Hebt u een fout gemaakt, tik dan opnieuw op “Motoruren” en voer het juiste aantal in, ook als dat lager is. Als de urenteller van de boot is vervangen, pas dan ook “Op urenteller” aan in uw herinneringen."
+        "a": "Tik op het tabblad “Aan boord” op “Motoruren” en neem de stand over van de urenteller op de stuurstand. Als u onderhoud of een tankbeurt met een hogere urenstand noteert, gaat de urenteller ook vooruit en worden de herinneringen op basis van motoruren direct bijgewerkt. Hebt u een fout gemaakt, tik dan opnieuw op “Motoruren” en voer het juiste aantal in, ook als dat lager is. Als de urenteller van de boot is vervangen, pas dan ook “Bij urenstand” aan in uw herinneringen."
       },
       {
         "q": "Zijn de voorgestelde intervallen betrouwbaar?",
@@ -45,7 +45,7 @@
       },
       {
         "q": "Hoe kan ik het abonnement beheren, opzeggen of herstellen?",
-        "a": "Open in de app de instellingen (het tandwiel op het tabblad “Aan boord”) en tik op “Formule wijzigen of opzeggen”. U kunt ook de instellingen van uw Apple Account gebruiken (Instellingen > uw naam > Abonnementen). Om verlenging te voorkomen, zegt u het abonnement minstens 24 uur voor het einde van de huidige periode op; Mijn boot Pro blijft tot het einde van die periode actief. Op een nieuw apparaat waarop u bent ingelogd met dezelfde Apple Account, wordt het abonnement normaal gesproken herkend wanneer u de app opent. Als dat niet gebeurt, tikt u op “Mijn aankopen herstellen” op het welkomstscherm of, als uw boot al is toegevoegd, in de instellingen van de app."
+        "a": "Open in de app de instellingen (het tandwiel op het tabblad “Aan boord”) en tik op “Abonnement wijzigen of opzeggen”. U kunt ook de instellingen van uw Apple Account gebruiken (Instellingen > uw naam > Abonnementen). Om verlenging te voorkomen, zegt u het abonnement minstens 24 uur voor het einde van de huidige periode op; Mijn boot Pro blijft tot het einde van die periode actief. Op een nieuw apparaat waarop u bent ingelogd met dezelfde Apple Account, wordt het abonnement normaal gesproken herkend wanneer u de app opent. Als dat niet gebeurt, tikt u op “Herstel aankopen” op het welkomstscherm of, als uw boot al is toegevoegd, in de instellingen van de app."
       },
       {
         "q": "Wat gebeurt er met mijn gegevens als ik het abonnement stopzet?",
@@ -61,7 +61,7 @@
       },
       {
         "q": "Hoe exporteer ik mijn logboek?",
-        "a": "Met Mijn boot Pro opent u de instellingen en kiest u “Logboek exporteren (CSV)” of “Tankbeurten exporteren (CSV)”. Het bestand betreft de weergegeven boot. Het wordt geopend in Numbers of Excel, met de gebruikelijke scheidingstekens voor de regio die op uw apparaat is ingesteld, en u kunt het versturen of bewaren in Bestanden."
+        "a": "Met Mijn boot Pro opent u de instellingen en kiest u “Exporteer logboek (CSV)” of “Exporteer tankbeurten (CSV)”. Het bestand betreft de weergegeven boot. Het wordt geopend in Numbers of Excel, met de gebruikelijke scheidingstekens voor de regio die op uw apparaat is ingesteld, en u kunt het versturen of bewaren in Bestanden."
       },
       {
         "q": "Waar worden mijn gegevens opgeslagen, en wat gebeurt er als ik van apparaat wissel?",

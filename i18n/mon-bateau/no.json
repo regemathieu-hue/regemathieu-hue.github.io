@@ -5,27 +5,27 @@
     "faq": [
       {
         "q": "Hvor starter jeg?",
-        "a": "Trykk på «Legg til min båt» og oppgi navn, type og motor, med timene som vises på timetelleren. Appen foreslår deretter vanlige vedlikeholdspåminnelser (oljeskift, anoder, bunnstoff, vinterklargjøring…): behold dem som gjelder deg; du kan endre alt senere. Appen har fire faner: «Om bord», «Vedlikehold», «Brensel» og «Dokumenter»."
+        "a": "Trykk på «Legg til min båt» og oppgi navn, type og motor, med timene som vises på timetelleren. Appen foreslår deretter vanlige vedlikeholdspåminnelser (oljeskift, anoder, bunnstoff, vinterklargjøring…): behold dem som gjelder deg; du kan endre alt senere. Appen har fire faner: «Om bord», «Vedlikehold», «Drivstoff» og «Dokumenter»."
       },
       {
         "q": "Hvordan registrerer jeg vedlikehold eller en reparasjon?",
-        "a": "På fanen «Om bord» trykker du på «Utført vedlikehold», eller i «Vedlikehold» trykker du på «+» og deretter på «Noter utført arbeid». Angi dato, motortimer og kostnad, og trykk på «Lagre». Alt du registrerer, vises i «Vedlikehold», under «Logg», med et søkefelt."
+        "a": "På fanen «Om bord» trykker du på «Utført vedlikehold», eller i «Vedlikehold» trykker du på «+» og deretter på «Registrer utført arbeid». Angi dato, motortimer og kostnad, og trykk på «Lagre». Alt du registrerer, vises i «Vedlikehold», under «Logg», med et søkefelt."
       },
       {
         "q": "Hvordan oppretter jeg en påminnelse?",
-        "a": "I «Vedlikehold» trykker du på «+» og deretter på «Ny påminnelse». En påminnelse kan følge en dato, motortimer eller begge deler: da gjelder den fristen som kommer først. Eksempel: oljeskift hver 12. måned eller hver 100. time. For en oppgave som bare skal gjøres én gang, sletter du tallet som allerede står i «Deretter hver» (begge steder hvis påminnelsen også følger motortimer)."
+        "a": "I «Vedlikehold» trykker du på «+» og deretter på «Ny påminnelse». En påminnelse kan følge en dato, motortimer eller begge deler: da gjelder den fristen som kommer først. Eksempel: oljeskift hver 12. måned eller hver 100. time. For en oppgave som bare skal gjøres én gang, sletter du tallet som allerede står i «Gjentas etter» (begge steder hvis påminnelsen også følger motortimer)."
       },
       {
         "q": "Hva skjer når jeg trykker på «Utført»?",
         "a": "Appen ber deg om dato, motortimer og kostnad. Når du trykker på «Lagre», legger den arbeidet til i loggen og beregner neste frist ut fra denne datoen og disse timene. En påminnelse som ikke gjentas, forsvinner fra listen; arbeidet blir værende i loggen."
       },
       {
-        "q": "Hva betyr «For sent» og «Snart»?",
-        "a": "«For sent»: den planlagte datoen eller det planlagte timetallet er passert. «Snart»: oppgaven forfaller innen 30 dager, eller det er få motortimer igjen til fristen (10 % av intervallet, mellom 5 og 25 timer). Fanen «Om bord» viser de fem første; trykk på «Alt vedlikehold» for å se de andre."
+        "q": "Hva betyr «Forfalt» og «Snart»?",
+        "a": "«Forfalt»: den planlagte datoen eller det planlagte timetallet er passert. «Snart»: oppgaven forfaller innen 30 dager, eller det er få motortimer igjen til fristen (10 % av intervallet, mellom 5 og 25 timer). Fanen «Om bord» viser de fem første; trykk på «Alt vedlikehold» for å se de andre."
       },
       {
         "q": "Hvordan oppdaterer jeg motortimene?",
-        "a": "På fanen «Om bord» trykker du på «Motortimer» og skriver av timetelleren ved styreposisjonen. Vedlikehold eller en tanking som registreres med et høyere timetall, flytter også telleren fremover, og påminnelsene basert på motortimer oppdateres med en gang. Hvis du har gjort en feil, trykker du på «Motortimer» igjen og skriver inn riktig tall, selv om det er lavere. Hvis timetelleren på båten er byttet ut, må du også rette «Ved timeteller» i påminnelsene dine."
+        "a": "På fanen «Om bord» trykker du på «Motortimer» og skriver av timetelleren ved styreposisjonen. Vedlikehold eller en tanking som registreres med et høyere timetall, flytter også telleren fremover, og påminnelsene basert på motortimer oppdateres med en gang. Hvis du har gjort en feil, trykker du på «Motortimer» igjen og skriver inn riktig tall, selv om det er lavere. Hvis timetelleren på båten er byttet ut, må du også rette «Ved timetall» i påminnelsene dine."
       },
       {
         "q": "Er de foreslåtte intervallene pålitelige?",

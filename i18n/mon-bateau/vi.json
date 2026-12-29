@@ -5,27 +5,27 @@
     "faq": [
       {
         "q": "Bắt đầu từ đâu?",
-        "a": "Chạm vào “Thêm chiếc thuyền của tôi” và nhập tên, loại và động cơ của thuyền, cùng số giờ hiển thị trên đồng hồ giờ máy. Sau đó, ứng dụng sẽ đề xuất các lời nhắc bảo trì phổ biến (thay dầu, anode chống ăn mòn, sơn chống hà, chuẩn bị qua đông…): giữ lại những mục phù hợp với bạn; sau này bạn có thể chỉnh sửa mọi thứ. Ứng dụng có bốn tab: “Trên tàu”, “Bảo trì”, “Xăng dầu” và “Tài liệu”."
+        "a": "Chạm vào “Thêm chiếc thuyền của tôi” và nhập tên, loại và động cơ của thuyền, cùng số giờ hiển thị trên đồng hồ giờ máy. Sau đó, ứng dụng sẽ đề xuất các lời nhắc bảo trì phổ biến (thay dầu, anode chống ăn mòn, sơn chống hà, chuẩn bị qua đông…): giữ lại những mục phù hợp với bạn; sau này bạn có thể chỉnh sửa mọi thứ. Ứng dụng có bốn tab: “Trên tàu”, “Bảo trì”, “Nhiên liệu” và “Tài liệu”."
       },
       {
         "q": "Làm thế nào để ghi nhận một công việc bảo trì hoặc sửa chữa?",
-        "a": "Trên tab “Trên tàu”, chạm vào “Đã thực hiện bảo trì”, hoặc trong tab “Bảo trì”, chạm vào “+” rồi chọn “Ghi nhận công việc đã thực hiện”. Nhập ngày, giờ máy và chi phí, sau đó chạm vào “Lưu”. Mọi thứ bạn ghi lại sẽ xuất hiện trong tab “Bảo trì”, ở phần “Nhật ký”, có kèm trường tìm kiếm."
+        "a": "Trên tab “Trên tàu”, chạm vào “Ghi nhận bảo trì”, hoặc trong tab “Bảo trì”, chạm vào “+” rồi chọn “Ghi nhận công việc đã thực hiện”. Nhập ngày, giờ máy và chi phí, sau đó chạm vào “Lưu”. Mọi thứ bạn ghi lại sẽ xuất hiện trong tab “Bảo trì”, ở phần “Nhật ký”, có kèm trường tìm kiếm."
       },
       {
         "q": "Tôi tạo lời nhắc như thế nào?",
-        "a": "Trong tab “Bảo trì”, chạm vào “+” rồi chọn “Nhắc nhở mới”. Một lời nhắc có thể dựa trên ngày, giờ máy hoặc cả hai: trong trường hợp đó, hạn nào đến trước sẽ được tính. Ví dụ: thay dầu mỗi 12 tháng hoặc mỗi 100 giờ. Đối với công việc chỉ thực hiện một lần, hãy xóa số đã điền sẵn trong mục “Sau đó mỗi” (ở cả hai chỗ nếu lời nhắc cũng dựa trên giờ máy)."
+        "a": "Trong tab “Bảo trì”, chạm vào “+” rồi chọn “Lời nhắc mới”. Một lời nhắc có thể dựa trên ngày, giờ máy hoặc cả hai: trong trường hợp đó, hạn nào đến trước sẽ được tính. Ví dụ: thay dầu mỗi 12 tháng hoặc mỗi 100 giờ. Đối với công việc chỉ thực hiện một lần, hãy xóa số đã điền sẵn trong mục “Sau đó mỗi” (ở cả hai chỗ nếu lời nhắc cũng dựa trên giờ máy)."
       },
       {
         "q": "Khi tôi chạm vào “Đã thực hiện” thì điều gì xảy ra?",
         "a": "Ứng dụng sẽ yêu cầu bạn nhập ngày, giờ máy và chi phí. Khi bạn chạm vào “Lưu”, ứng dụng sẽ thêm công việc vào nhật ký và tính hạn tiếp theo dựa trên ngày và số giờ đó. Một lời nhắc không lặp lại sẽ biến mất khỏi danh sách; công việc vẫn được giữ lại trong nhật ký."
       },
       {
-        "q": "“Trễ hạn” và “Sắp tới” có nghĩa là gì?",
-        "a": "“Trễ hạn”: đã qua ngày hoặc đã vượt số giờ máy dự kiến. “Sắp tới”: công việc sẽ đến hạn trong vòng 30 ngày, hoặc chỉ còn ít giờ máy trước khi đến hạn (10% chu kỳ, trong khoảng từ 5 đến 25 giờ). Tab “Trên tàu” hiển thị năm mục đầu tiên; chạm vào “Tất cả bảo trì” để xem các mục khác."
+        "q": "“Trễ hạn” và “Sắp đến hạn” có nghĩa là gì?",
+        "a": "“Trễ hạn”: đã qua ngày hoặc đã vượt số giờ máy dự kiến. “Sắp đến hạn”: công việc sẽ đến hạn trong vòng 30 ngày, hoặc chỉ còn ít giờ máy trước khi đến hạn (10% chu kỳ, trong khoảng từ 5 đến 25 giờ). Tab “Trên tàu” hiển thị năm mục đầu tiên; chạm vào “Tất cả mục bảo trì” để xem các mục khác."
       },
       {
         "q": "Làm thế nào để cập nhật số giờ máy?",
-        "a": "Trên tab “Trên tàu”, chạm vào “Giờ máy” và nhập lại số giờ trên đồng hồ giờ máy ở vị trí lái. Một công việc bảo trì hoặc một lần đổ nhiên liệu được ghi với số giờ cao hơn cũng sẽ làm tăng số giờ máy hiện tại, và các lời nhắc theo giờ máy sẽ được cập nhật ngay lập tức. Nếu nhập sai, hãy chạm lại vào “Giờ máy” và nhập con số đúng, ngay cả khi số đó thấp hơn. Nếu đồng hồ giờ máy của thuyền đã được thay, hãy sửa cả mục “Tại đồng hồ giờ máy” trong các lời nhắc của bạn."
+        "a": "Trên tab “Trên tàu”, chạm vào “Giờ máy” và nhập lại số giờ trên đồng hồ giờ máy ở vị trí lái. Một công việc bảo trì hoặc một lần đổ nhiên liệu được ghi với số giờ cao hơn cũng sẽ làm tăng số giờ máy hiện tại, và các lời nhắc theo giờ máy sẽ được cập nhật ngay lập tức. Nếu nhập sai, hãy chạm lại vào “Giờ máy” và nhập con số đúng, ngay cả khi số đó thấp hơn. Nếu đồng hồ giờ máy của thuyền đã được thay, hãy sửa cả mục “Khi giờ máy đạt” trong các lời nhắc của bạn."
       },
       {
         "q": "Các chu kỳ đề xuất có đáng tin cậy không?",
@@ -37,7 +37,7 @@
       },
       {
         "q": "Tại sao tôi không nhận được thông báo?",
-        "a": "Thông báo là tính năng của Thuyền của tôi Pro. Hãy kiểm tra xem “Thông báo hạn” đã được bật trong cài đặt của ứng dụng chưa, và thông báo của ứng dụng đã được cho phép trong cài đặt của thiết bị chưa. Thông báo được gửi lúc 9 giờ sáng: vào đúng ngày đến hạn của mỗi lời nhắc theo ngày; 30 ngày trước khi một tài liệu hết hạn, 7 ngày trước, rồi vào chính ngày đó. Đối với giờ máy, khi số giờ bạn ghi gần đến hạn, rồi khi số giờ đó đạt đến hạn, bạn sẽ được thông báo vào sáng hôm sau: ứng dụng chỉ biết số giờ mà bạn nhập. Một công việc có ngày đến hạn đã qua sẽ không kích hoạt thông báo mới."
+        "a": "Thông báo là tính năng của Thuyền của tôi Pro. Hãy kiểm tra xem “Thông báo đến hạn” đã được bật trong cài đặt của ứng dụng chưa, và thông báo của ứng dụng đã được cho phép trong cài đặt của thiết bị chưa. Thông báo được gửi lúc 9 giờ sáng: vào đúng ngày đến hạn của mỗi lời nhắc theo ngày; 30 ngày trước khi một tài liệu hết hạn, 7 ngày trước, rồi vào chính ngày đó. Đối với giờ máy, khi số giờ bạn ghi gần đến hạn, rồi khi số giờ đó đạt đến hạn, bạn sẽ được thông báo vào sáng hôm sau: ứng dụng chỉ biết số giờ mà bạn nhập. Một công việc có ngày đến hạn đã qua sẽ không kích hoạt thông báo mới."
       },
       {
         "q": "Thuyền của tôi Pro là gì?",
@@ -61,7 +61,7 @@
       },
       {
         "q": "Làm thế nào để xuất nhật ký của tôi?",
-        "a": "Với Thuyền của tôi Pro, hãy mở cài đặt và chọn “Xuất nhật ký (CSV)” hoặc “Xuất đổ nhiên liệu (CSV)”. Tệp này chứa dữ liệu của chiếc thuyền đang được hiển thị. Tệp mở được trong Numbers hoặc Excel, với các dấu phân cách thông thường của khu vực đã thiết lập trên thiết bị của bạn, và bạn có thể gửi đi hoặc lưu vào ứng dụng Tệp."
+        "a": "Với Thuyền của tôi Pro, hãy mở cài đặt và chọn “Xuất nhật ký (CSV)” hoặc “Xuất các lần đổ nhiên liệu (CSV)”. Tệp này chứa dữ liệu của chiếc thuyền đang được hiển thị. Tệp mở được trong Numbers hoặc Excel, với các dấu phân cách thông thường của khu vực đã thiết lập trên thiết bị của bạn, và bạn có thể gửi đi hoặc lưu vào ứng dụng Tệp."
       },
       {
         "q": "Dữ liệu của tôi được lưu ở đâu, và điều gì xảy ra nếu tôi đổi thiết bị?",

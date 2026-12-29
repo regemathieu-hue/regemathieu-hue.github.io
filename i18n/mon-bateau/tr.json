@@ -9,7 +9,7 @@
       },
       {
         "q": "Bir bakımı veya tamiri nasıl kaydedebilirim?",
-        "a": "“Teknede” sekmesinde “Yapılan bakım” seçeneğine dokunun veya “Bakım” sekmesinde önce “+” düğmesine, ardından “Yapılan İşin Kaydını Yap” seçeneğine dokunun. Tarihi, motor saatini ve maliyeti girin, sonra “Kaydet” düğmesine dokunun. Kaydettiğiniz her şey “Bakım” sekmesinin “Günlük” bölümünde, bir arama alanıyla birlikte görünür."
+        "a": "“Teknede” sekmesinde “Yapılan Bakım” seçeneğine dokunun veya “Bakım” sekmesinde önce “+” düğmesine, ardından “Yapılan İşi Kaydet” seçeneğine dokunun. Tarihi, motor saatini ve maliyeti girin, sonra “Kaydet” düğmesine dokunun. Kaydettiğiniz her şey “Bakım” sekmesinin “Günlük” bölümünde, bir arama alanıyla birlikte görünür."
       },
       {
         "q": "Hatırlatma nasıl oluşturulur?",
@@ -21,11 +21,11 @@
       },
       {
         "q": "“Gecikmiş” ve “Yakın Zamanda” ne anlama geliyor?",
-        "a": "“Gecikmiş”: planlanan tarih veya motor saati geçmiştir. “Yakın Zamanda”: işin son tarihine en fazla 30 gün ya da az sayıda motor saati kalmıştır (aralığın %10'u, 5 ile 25 saat arasında). “Teknede” sekmesi ilk beş işi gösterir; diğerlerini görmek için “Tüm bakımlar” seçeneğine dokunun."
+        "a": "“Gecikmiş”: planlanan tarih veya motor saati geçmiştir. “Yakın Zamanda”: işin son tarihine en fazla 30 gün ya da az sayıda motor saati kalmıştır (aralığın %10'u, 5 ile 25 saat arasında). “Teknede” sekmesi ilk beş işi gösterir; diğerlerini görmek için “Tüm Bakımlar” seçeneğine dokunun."
       },
       {
         "q": "Motor saatini nasıl güncelleyebilirim?",
-        "a": "“Teknede” sekmesinde “Motor Saati” seçeneğine dokunun ve kumanda panelindeki saat sayacında yazan değeri girin. Daha yüksek bir motor saatiyle kaydedilen bir bakım veya yakıt alımı da sayacı ilerletir ve motor saatine bağlı hatırlatmalar hemen güncellenir. Hata yaptıysanız yeniden “Motor Saati” seçeneğine dokunun ve daha düşük olsa bile doğru sayıyı girin. Teknenin saat sayacı değiştirildiyse hatırlatmalarınızdaki “Saat sayacına göre” alanını da düzeltin."
+        "a": "“Teknede” sekmesinde “Motor Saati” seçeneğine dokunun ve kumanda panelindeki saat sayacında yazan değeri girin. Daha yüksek bir motor saatiyle kaydedilen bir bakım veya yakıt alımı da sayacı ilerletir ve motor saatine bağlı hatırlatmalar hemen güncellenir. Hata yaptıysanız yeniden “Motor Saati” seçeneğine dokunun ve daha düşük olsa bile doğru sayıyı girin. Teknenin saat sayacı değiştirildiyse hatırlatmalarınızdaki “Saat sayacında” alanını da düzeltin."
       },
       {
         "q": "Önerilen aralıklar güvenilir mi?",
@@ -45,7 +45,7 @@
       },
       {
         "q": "Aboneliği nasıl yönetebilirim, iptal edebilirim veya geri yükleyebilirim?",
-        "a": "Uygulamada ayarları açın (“Teknede” sekmesindeki dişli simgesi), ardından “Abonelik değişikliği veya iptal et” seçeneğine dokunun. Bunu Apple Hesabı ayarlarınızdan da yapabilirsiniz (Ayarlar > adınız > Abonelikler). Yenilenmesini önlemek için mevcut dönemin bitiminden en az 24 saat önce iptal edin; Teknem Pro o zamana kadar aktif kalır. Aynı Apple Hesabı ile giriş yapılmış yeni bir cihazda abonelik normalde uygulamayı açtığınızda tanınır. Tanınmazsa karşılama ekranında veya, tekneniz zaten eklenmişse, uygulamanın ayarlarında “Satınalmalarımı Geri Yükle” seçeneğine dokunun."
+        "a": "Uygulamada ayarları açın (“Teknede” sekmesindeki dişli simgesi), ardından “Planı Değiştir veya İptal Et” seçeneğine dokunun. Bunu Apple Hesabı ayarlarınızdan da yapabilirsiniz (Ayarlar > adınız > Abonelikler). Yenilenmesini önlemek için mevcut dönemin bitiminden en az 24 saat önce iptal edin; Teknem Pro o zamana kadar aktif kalır. Aynı Apple Hesabı ile giriş yapılmış yeni bir cihazda abonelik normalde uygulamayı açtığınızda tanınır. Tanınmazsa karşılama ekranında veya, tekneniz zaten eklenmişse, uygulamanın ayarlarında “Satın Alımları Geri Yükle” seçeneğine dokunun."
       },
       {
         "q": "Aboneliğimi sonlandırırsam verilerime ne olur?",
@@ -53,7 +53,7 @@
       },
       {
         "q": "Teknenin belgelerini nasıl saklarım?",
-        "a": "Teknem Pro ile “Belgeler” sekmesini açın ve sağ üstteki “+” düğmesine dokunun. Bir fotoğraf veya PDF ekleyin ve belgenin geçerlilik bitiş tarihi varsa bunu girin: sigorta, amatör denizci belgesi, denetim… Uygulama kendi kopyasını saklar, ancak siz belgenin aslını saklamaya devam edin: uygulamayı silmek belgeleri de siler."
+        "a": "Teknem Pro ile “Belgeler” sekmesini açın ve sağ üstteki “+” düğmesine dokunun. Bir fotoğraf veya PDF ekleyin ve belgenin geçerlilik bitiş tarihi varsa bunu girin: sigorta, amatör denizci belgesi, kontrol… Uygulama kendi kopyasını saklar, ancak siz belgenin aslını saklamaya devam edin: uygulamayı silmek belgeleri de siler."
       },
       {
         "q": "Birden fazla tekne nasıl takip edilir?",
@@ -61,7 +61,7 @@
       },
       {
         "q": "Günlüğümü nasıl dışa aktarırım?",
-        "a": "Teknem Pro ile ayarları açın ve “Günlüğü ihracat et (CSV)” veya “Yakıt alımlarını ihracat et (CSV)” seçeneğini seçin. Dosya, görüntülenen teknenin verilerini içerir. Numbers veya Excel'de, cihazınızda ayarlı bölgenin alışılmış ayırıcılarıyla açılır; dosyayı gönderebilir veya Dosyalar uygulamasına kaydedebilirsiniz."
+        "a": "Teknem Pro ile ayarları açın ve “Günlüğü Dışa Aktar (CSV)” veya “Yakıt Alımlarını Dışa Aktar (CSV)” seçeneğini seçin. Dosya, görüntülenen teknenin verilerini içerir. Numbers veya Excel'de, cihazınızda ayarlı bölgenin alışılmış ayırıcılarıyla açılır; dosyayı gönderebilir veya Dosyalar uygulamasına kaydedebilirsiniz."
       },
       {
         "q": "Verilerim nerede saklanıyor ve cihaz değiştirirsem ne olur?",

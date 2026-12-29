@@ -5,15 +5,15 @@
     "faq": [
       {
         "q": "Mistä aloitan?",
-        "a": "Napauta ”Lisää veneeni” ja anna veneen nimi, tyyppi ja moottori sekä tuntimittarin näyttämät tunnit. Sovellus ehdottaa sen jälkeen tavallisia huoltomuistutuksia (öljynvaihto, anodit, antifouling-maalaus, talvikuntoon laitto…): säilytä ne, jotka koskevat sinua; voit muuttaa kaikkea myöhemmin. Sovelluksessa on neljä välilehteä: ”Veneessä”, ”Huolto”, ”Polttoaine” ja ”Dokumentit”."
+        "a": "Napauta ”Lisää veneeni” ja anna veneen nimi, tyyppi ja moottori sekä tuntimittarin näyttämät tunnit. Sovellus ehdottaa sen jälkeen tavallisia huoltomuistutuksia (öljynvaihto, anodit, antifouling-maalaus, talvikuntoon laitto…): säilytä ne, jotka koskevat sinua; voit muuttaa kaikkea myöhemmin. Sovelluksessa on neljä välilehteä: ”Veneessä”, ”Huolto”, ”Polttoaine” ja ”Asiakirjat”."
       },
       {
         "q": "Miten merkitsen huollon tai korjauksen?",
-        "a": "Napauta ”Veneessä”-välilehdellä ”Tehty huolto” tai napauta ”Huolto”-välilehdellä ”+” ja sitten ”Merkitse suoritettu työ”. Anna päivämäärä, moottoritunnit ja kustannukset ja napauta sitten ”Tallenna”. Kaikki merkitsemäsi näkyy ”Huolto”-välilehden kohdassa ”Päiväkirja”, jossa on myös hakukenttä."
+        "a": "Napauta ”Veneessä”-välilehdellä ”Tehty huolto” tai napauta ”Huolto”-välilehdellä ”+” ja sitten ”Merkitse tehty työ”. Anna päivämäärä, moottoritunnit ja kustannukset ja napauta sitten ”Tallenna”. Kaikki merkitsemäsi näkyy ”Huolto”-välilehden kohdassa ”Päiväkirja”, jossa on myös hakukenttä."
       },
       {
         "q": "Miten luon muistutuksen?",
-        "a": "Napauta ”Huolto”-välilehdellä ”+” ja sitten ”Uusi muistutus”. Muistutus voi perustua päivämäärään, moottoritunteihin tai molempiin, jolloin ratkaisee se, kumpi täyttyy ensin. Esimerkki: öljynvaihto 12 kuukauden tai 100 moottoritunnin välein. Jos tehtävä tehdään vain kerran, poista luku, joka on valmiina kentässä ”Sitten joka” (molemmissa kohdissa, jos muistutus perustuu myös moottoritunteihin)."
+        "a": "Napauta ”Huolto”-välilehdellä ”+” ja sitten ”Uusi muistutus”. Muistutus voi perustua päivämäärään, moottoritunteihin tai molempiin, jolloin ratkaisee se, kumpi täyttyy ensin. Esimerkki: öljynvaihto 12 kuukauden tai 100 moottoritunnin välein. Jos tehtävä tehdään vain kerran, poista luku, joka on valmiina kentässä ”Toistoväli” (molemmissa kohdissa, jos muistutus perustuu myös moottoritunteihin)."
       },
       {
         "q": "Mitä tapahtuu, kun napautan ”Tehty”?",
@@ -21,11 +21,11 @@
       },
       {
         "q": "Mitä ”Myöhässä” ja ”Lähiaikoina” tarkoittavat?",
-        "a": "”Myöhässä”: suunniteltu päivämäärä on ohitettu tai tuntimäärä ylitetty. ”Lähiaikoina”: tehtävän eräpäivä on 30 päivän sisällä tai siihen on jäljellä enää vähän moottoritunteja (10 % huoltovälistä, kuitenkin vähintään 5 ja enintään 25 tuntia). ”Veneessä”-välilehdellä näkyy viisi ensimmäistä; napauta ”Koko huolto”, niin näet muut."
+        "a": "”Myöhässä”: suunniteltu päivämäärä on ohitettu tai tuntimäärä ylitetty. ”Lähiaikoina”: tehtävän eräpäivä on 30 päivän sisällä tai siihen on jäljellä enää vähän moottoritunteja (10 % huoltovälistä, kuitenkin vähintään 5 ja enintään 25 tuntia). ”Veneessä”-välilehdellä näkyy viisi ensimmäistä; napauta ”Kaikki huollot”, niin näet muut."
       },
       {
         "q": "Miten päivitän moottoritunnit?",
-        "a": "Napauta ”Veneessä”-välilehdellä ”Moottoritunnit” ja kirjoita ohjauspaikan tuntimittarin lukema. Myös huolto tai tankkaus, johon merkitset suuremman tuntimäärän, siirtää mittaria eteenpäin, ja moottoritunteihin perustuvat muistutukset päivittyvät heti. Jos teit virheen, napauta uudelleen ”Moottoritunnit” ja anna oikea luku, vaikka se olisi pienempi. Jos veneen tuntimittari on vaihdettu, korjaa myös muistutustesi kohta ”Tuntimittarilla”."
+        "a": "Napauta ”Veneessä”-välilehdellä ”Moottoritunnit” ja kirjoita ohjauspaikan tuntimittarin lukema. Myös huolto tai tankkaus, johon merkitset suuremman tuntimäärän, siirtää mittaria eteenpäin, ja moottoritunteihin perustuvat muistutukset päivittyvät heti. Jos teit virheen, napauta uudelleen ”Moottoritunnit” ja anna oikea luku, vaikka se olisi pienempi. Jos veneen tuntimittari on vaihdettu, korjaa myös muistutustesi kohta ”Kun mittarissa”."
       },
       {
         "q": "Ovatko ehdotetut huoltovälit luotettavia?",
@@ -37,7 +37,7 @@
       },
       {
         "q": "Miksi en saa ilmoituksia?",
-        "a": "Ilmoitukset kuuluvat Veneeni Pro -tilaukseen. Tarkista, että ”Eräpäivävaroitukset” on käytössä sovelluksen asetuksissa ja että sovelluksen ilmoitukset on sallittu laitteesi asetuksissa. Ilmoitukset tulevat klo 9: kunkin päivämäärään perustuvan muistutuksen eräpäivänä; asiakirjoista 30 päivää ennen vanhentumista, 7 päivää ennen ja vielä vanhentumispäivänä. Moottoritunneista saat ilmoituksen seuraavana aamuna, kun merkitsemäsi tuntimittarin lukema lähestyy muistutuksen tuntimäärää, ja uudelleen, kun se saavuttaa sen: sovellus tietää vain ne tunnit, jotka annat itse. Tehtävästä, jonka päivämäärä on jo ohitettu, ei lähetetä uutta ilmoitusta."
+        "a": "Ilmoitukset kuuluvat Veneeni Pro -tilaukseen. Tarkista, että ”Eräpäiväilmoitukset” on käytössä sovelluksen asetuksissa ja että sovelluksen ilmoitukset on sallittu laitteesi asetuksissa. Ilmoitukset tulevat klo 9: kunkin päivämäärään perustuvan muistutuksen eräpäivänä; asiakirjoista 30 päivää ennen vanhentumista, 7 päivää ennen ja vielä vanhentumispäivänä. Moottoritunneista saat ilmoituksen seuraavana aamuna, kun merkitsemäsi tuntimittarin lukema lähestyy muistutuksen tuntimäärää, ja uudelleen, kun se saavuttaa sen: sovellus tietää vain ne tunnit, jotka annat itse. Tehtävästä, jonka päivämäärä on jo ohitettu, ei lähetetä uutta ilmoitusta."
       },
       {
         "q": "Mikä on Veneeni Pro?",
@@ -45,7 +45,7 @@
       },
       {
         "q": "Miten hallitsen tilausta, peruutan sen tai palautan sen?",
-        "a": "Avaa sovelluksessa asetukset (”Veneessä”-välilehden hammasratas) ja napauta sitten ”Vaihda tila tai peruuta”. Voit käyttää myös Apple-tilisi asetuksia (Asetukset > oma nimesi > Tilaukset). Jos et halua, että tilaus uusiutuu, peruuta se vähintään 24 tuntia ennen nykyisen jakson päättymistä; Veneeni Pro pysyy voimassa siihen asti. Uudella laitteella, jolla on käytössä sama Apple-tili, tilaus tunnistetaan yleensä, kun avaat sovelluksen. Jos näin ei käy, napauta ”Palauta ostokset” tervetulonäkymässä tai, jos veneesi on jo lisätty, sovelluksen asetuksissa."
+        "a": "Avaa sovelluksessa asetukset (”Veneessä”-välilehden hammasratas) ja napauta sitten ”Vaihda tilausta tai peruuta”. Voit käyttää myös Apple-tilisi asetuksia (Asetukset > oma nimesi > Tilaukset). Jos et halua, että tilaus uusiutuu, peruuta se vähintään 24 tuntia ennen nykyisen jakson päättymistä; Veneeni Pro pysyy voimassa siihen asti. Uudella laitteella, jolla on käytössä sama Apple-tili, tilaus tunnistetaan yleensä, kun avaat sovelluksen. Jos näin ei käy, napauta ”Palauta ostokset” tervetulonäkymässä tai, jos veneesi on jo lisätty, sovelluksen asetuksissa."
       },
       {
         "q": "Mitä tiedoilleni tapahtuu, jos lopetan tilauksen?",
@@ -53,7 +53,7 @@
       },
       {
         "q": "Miten säilytän veneen asiakirjoja?",
-        "a": "Jos sinulla on Veneeni Pro, avaa ”Dokumentit” ja napauta ”+” oikeassa yläkulmassa. Liitä kuva tai PDF-tiedosto ja anna vanhentumispäivä, jos asiakirjalla on sellainen: vakuutus, veneilyn pätevyyskirja, katsastus… Sovellus säilyttää oman kopionsa, mutta pidä alkuperäinen tallessa: sovelluksen poistaminen poistaa myös asiakirjat."
+        "a": "Jos sinulla on Veneeni Pro, avaa ”Asiakirjat” ja napauta ”+” oikeassa yläkulmassa. Liitä kuva tai PDF-tiedosto ja anna vanhentumispäivä, jos asiakirjalla on sellainen: vakuutus, veneilyn pätevyyskirja, katsastus… Sovellus säilyttää oman kopionsa, mutta pidä alkuperäinen tallessa: sovelluksen poistaminen poistaa myös asiakirjat."
       },
       {
         "q": "Miten seuraan useita veneitä?",
@@ -61,7 +61,7 @@
       },
       {
         "q": "Miten vien huoltokirjani tiedostoon?",
-        "a": "Jos sinulla on Veneeni Pro, avaa asetukset ja valitse ”Viehennä loki (CSV)” tai ”Viehennä tankkaus (CSV)”. Tiedosto koskee näkyvissä olevaa venettä. Se avautuu Numbersissa tai Excelissä, ja siinä käytetään laitteeseesi asetetun alueen tavallisia erottimia. Voit lähettää sen tai tallentaa sen Tiedostot-sovellukseen."
+        "a": "Jos sinulla on Veneeni Pro, avaa asetukset ja valitse ”Vie päiväkirja (CSV)” tai ”Vie tankkaukset (CSV)”. Tiedosto koskee näkyvissä olevaa venettä. Se avautuu Numbersissa tai Excelissä, ja siinä käytetään laitteeseesi asetetun alueen tavallisia erottimia. Voit lähettää sen tai tallentaa sen Tiedostot-sovellukseen."
       },
       {
         "q": "Mihin tietoni tallennetaan, ja mitä tapahtuu, jos vaihdan laitetta?",
