@@ -25,7 +25,7 @@
       },
       {
         "q": "Méditer me met mal à l'aise, est-ce normal ?",
-        "a": "Cela arrive : méditer peut faire remonter des souvenirs, de l'angoisse ou troubler le sommeil. Arrêtez la séance, ouvrez les yeux, bougez. Des séances plus courtes, les yeux ouverts, conviennent souvent mieux. Si la gêne dure ou vous inquiète, faites une pause et parlez-en à un médecin. L'article « Quand faire attention », dans « Méditer », en dit plus. Bonace n'est pas un soin et ne remplace ni un traitement, ni un professionnel."
+        "a": "Cela arrive : méditer peut faire remonter des souvenirs, de l'angoisse ou troubler le sommeil. Arrêtez la séance, ouvrez les yeux, bougez. Des séances plus courtes, les yeux ouverts, conviennent souvent mieux. Si la gêne dure ou vous inquiète, faites une pause et parlez-en à un médecin. L'article « Quand faire attention », dans « Méditer », en dit plus. Redoux n'est pas un soin et ne remplace ni un traitement, ni un professionnel."
       },
       {
         "q": "Comment recevoir un rappel ?",
@@ -33,7 +33,7 @@
       },
       {
         "q": "Que fait l'application avec Santé ?",
-        "a": "Rien sans votre accord. Si vous l'activez, page « Santé » des réglages, elle ajoute vos séances aux minutes de pleine conscience et, séparément, votre humeur à l'état d'esprit. Les histoires du soir n'y vont pas. À votre demande, elle peut aussi reprendre dans le carnet les séances qu'une autre application a notées dans Santé. Bonace n'envoie ces informations nulle part."
+        "a": "Rien sans votre accord. Si vous l'activez, page « Santé » des réglages, elle ajoute vos séances aux minutes de pleine conscience et, séparément, votre humeur à l'état d'esprit. Les histoires du soir n'y vont pas. À votre demande, elle peut aussi reprendre dans le carnet les séances qu'une autre application a notées dans Santé. Redoux n'envoie ces informations nulle part."
       },
       {
         "q": "Comment sauvegarder mon carnet ou changer d'iPhone ?",
@@ -45,10 +45,10 @@
       },
       {
         "q": "Sur quels appareils, et en quelles langues ?",
-        "a": "Bonace est faite pour l'iPhone, avec iOS 27 ou plus récent. Elle est en français seulement."
+        "a": "L'application est faite pour l'iPhone, avec iOS 27 ou plus récent. Elle est en français seulement."
       }
     ],
-    "privacy_summary": "Bonace ne collecte aucune donnée. Votre carnet, vos humeurs et vos séances restent sur votre iPhone."
+    "privacy_summary": "Redoux ne collecte aucune donnée. Votre carnet, vos humeurs et vos séances restent sur votre iPhone."
   },
   "privacy": {
     "sections": [
@@ -56,7 +56,7 @@
         "h": "En résumé",
         "blocks": [
           {
-            "p": "Bonace ne collecte aucune donnée. Ce que vous écrivez et ce que vous écoutez reste sur votre iPhone."
+            "p": "Redoux ne collecte aucune donnée. Ce que vous écrivez et ce que vous écoutez reste sur votre iPhone."
           },
           {
             "ul": [
@@ -77,7 +77,7 @@
             "p": "Ils peuvent être inclus dans la sauvegarde de votre iPhone, sur iCloud ou sur un ordinateur, que vous gérez vous-même dans les réglages d'Apple."
           },
           {
-            "p": "L'export du carnet crée un fichier sur votre iPhone ; c'est vous qui choisissez où le ranger et à qui l'envoyer. « Tout effacer », dans les réglages, ou la suppression de l'application effacent ces données. « Tout effacer » laisse dans l'app Santé ce que Bonace y a ajouté : vous pouvez l'y supprimer."
+            "p": "L'export du carnet crée un fichier sur votre iPhone ; c'est vous qui choisissez où le ranger et à qui l'envoyer. « Tout effacer », dans les réglages, ou la suppression de l'application effacent ces données. « Tout effacer » laisse dans l'app Santé ce que Redoux y a ajouté : vous pouvez l'y supprimer."
           }
         ]
       },
@@ -85,10 +85,10 @@
         "h": "Santé",
         "blocks": [
           {
-            "p": "Si vous l'autorisez, Bonace écrit vos séances (minutes de pleine conscience) et votre humeur dans l'app Santé d'Apple, et peut y lire, quand vous le demandez, les séances de pleine conscience notées par d'autres applications. Rien n'est lu ni écrit sans votre accord, donné séparément pour chaque type d'information, et vous pouvez le retirer à tout moment dans l'app Santé."
+            "p": "Si vous l'autorisez, Redoux écrit vos séances (minutes de pleine conscience) et votre humeur dans l'app Santé d'Apple, et peut y lire, quand vous le demandez, les séances de pleine conscience notées par d'autres applications. Rien n'est lu ni écrit sans votre accord, donné séparément pour chaque type d'information, et vous pouvez le retirer à tout moment dans l'app Santé."
           },
           {
-            "p": "Ces informations ne quittent pas votre iPhone par Bonace. Elles ne servent ni à la publicité, ni à aucune autre fin que d'afficher et d'enregistrer votre pratique."
+            "p": "Ces informations ne quittent pas votre iPhone par Redoux. Elles ne servent ni à la publicité, ni à aucune autre fin que d'afficher et d'enregistrer votre pratique."
           }
         ]
       },
@@ -104,7 +104,7 @@
         "h": "Voix",
         "blocks": [
           {
-            "p": "Les textes sont lus par la synthèse vocale d'Apple, sur l'iPhone. Bonace n'utilise pas le micro."
+            "p": "Les textes sont lus par la synthèse vocale d'Apple, sur l'iPhone. Redoux n'utilise pas le micro."
           }
         ]
       },
@@ -120,7 +120,7 @@
         "h": "Enfants",
         "blocks": [
           {
-            "p": "Bonace ne collecte aucune donnée, y compris auprès des enfants."
+            "p": "Redoux ne collecte aucune donnée, y compris auprès des enfants."
           }
         ]
       },
