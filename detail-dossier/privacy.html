@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr-FR" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Dossier – Politique de confidentialité</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="alternate" hreflang="en-US" href="https://regemathieu-hue.github.io/detail-dossier/en-US/privacy.html">
+  <link rel="alternate" hreflang="fr-FR" href="https://regemathieu-hue.github.io/detail-dossier/fr-FR/privacy.html">
+  <link rel="alternate" hreflang="x-default" href="https://regemathieu-hue.github.io/detail-dossier/privacy.html">
+  <script>
+  (function () {
+    var available = ["en-US", "fr-FR"], skip = ["fr-FR"], fallback = "en-US";
+    var langs = (navigator.languages || [navigator.language || ""]).map(String);
+    var target = null;
+    for (var i = 0; i < langs.length && !target; i++) {
+      var l = langs[i], base = l.split("-")[0].toLowerCase();
+      if (available.indexOf(l) >= 0) { target = l; break; }
+      if (base === "zh") {
+        var zh = /hant|tw|hk|mo/i.test(l) ? "zh-Hant" : "zh-Hans";
+        if (available.indexOf(zh) >= 0) { target = zh; break; }
+      }
+      for (var j = 0; j < available.length; j++) {
+        if (available[j].split("-")[0].toLowerCase() === base) { target = available[j]; break; }
+      }
+    }
+    target = target || fallback;
+    if (target && skip.indexOf(target) < 0) { location.replace(target + "/privacy.html"); }
+  })();
+  </script>
+</head>
+<body>
+
+  <p class="back"><a href="./">← Retour au support</a></p>
+
+  <h1>Politique de confidentialité</h1>
+  <p class="subtitle">Detail Dossier · Dernière mise à jour : 2027-01-01</p>
+  <p class="lang-switch"><a href="#languages">Autres langues ↓</a></p>
+
+  <h2>En résumé</h2>
+  <p>Le développeur de Detail Dossier ne reçoit aucune donnée de votre atelier ni de vos clients. Tout est enregistré sur votre appareil et, si vous utilisez iCloud, dans votre espace iCloud personnel.</p>
+  <ul>
+    <li>Pas de compte à créer, pas de publicité, pas de suivi : l'application ne contient aucun outil d'analyse ni de publicité.</li>
+    <li>Aucun serveur du développeur : l'application n'échange qu'avec Apple, pour iCloud et pour les achats.</li>
+    <li>Vos clients ne reçoivent que les messages et les documents que vous leur envoyez vous-même.</li>
+  </ul>
+
+  <h2>Ce que l'application enregistre</h2>
+  <p>Ce que vous notez ou choisissez :</p>
+  <ul>
+    <li>votre atelier : nom, adresse, téléphone, courriel, site, logo, conditions du certificat et plans de suivi ;</li>
+    <li>vos clients : nom, téléphone, courriel, langue, note, et le choix « Ne plus relancer » ;</li>
+    <li>leurs véhicules : modèle, immatriculation, numéro de série, couleur, note ;</li>
+    <li>les traitements, les inspections, les relances (date et moyen, pas le texte du message) et les réponses ;</li>
+    <li>les photos que vous prenez ou choisissez, réduites et débarrassées de leurs informations d'origine, dont le lieu ;</li>
+    <li>les certificats et les comptes rendus, en PDF, dès que vous touchez le bouton de partage, même si vous n'envoyez rien ensuite.</li>
+  </ul>
+  <p>Et ce qu'il lui faut pour fonctionner : les dates de création et de modification des fiches, les réglages des rappels, la formule active, un identifiant de votre compte iCloud fourni par Apple, et l'état de la synchronisation, dont les numéros des fiches supprimées, sans leur contenu.</p>
+  <p>Ces données sont dans le stockage privé de l'application. Elles peuvent être incluses dans les sauvegardes iCloud ou locales de votre appareil, que vous gérez avec les outils d'Apple.</p>
+
+  <h2>iCloud</h2>
+  <p>Si un compte iCloud est ouvert sur votre appareil, le dossier de l'atelier, avec ses photos et ses documents, est copié dans votre espace iCloud privé pour se retrouver sur vos autres appareils. Apple l'y garde chiffré ; le développeur n'y a pas accès. Sans compte iCloud, tout reste sur l'appareil.</p>
+  <p>Si vous changez de compte iCloud, rien n'est envoyé au nouveau compte sans votre accord. Une inspection commencée et pas encore tamponnée reste sur l'appareil où vous l'avez commencée.</p>
+
+  <h2>Messages et documents envoyés à vos clients</h2>
+  <p>Quand vous relancez un client, l'application prépare le message et le remet à l'application que vous choisissez (Messages, votre application de courriel ou une autre). Quand vous partagez un PDF, c'est pareil. C'est vous qui envoyez, et ce que devient l'envoi dépend ensuite de cette application.</p>
+  <p>Pour partager un PDF, une copie est faite sur l'appareil. Elle est effacée au partage suivant, quand vous supprimez une fiche sur cet appareil, ou au prochain démarrage complet de l'application.</p>
+
+  <h2>Autorisations</h2>
+  <ul>
+    <li>Appareil photo : demandé seulement quand vous touchez « Prendre une photo ». Les photos prises dans l'application ne sont pas ajoutées à votre photothèque.</li>
+    <li>Photos et contacts : vous choisissez une photo ou un contact dans la fenêtre du système. L'application ne voit que ce que vous choisissez, pas le reste.</li>
+    <li>Notifications : facultatives. Les rappels sont programmés sur l'appareil, sans passer par un serveur, et ne nomment personne.</li>
+  </ul>
+
+  <h2>Achats</h2>
+  <p>L'abonnement et l'achat à vie de Detail Dossier Pro sont traités par l'App Store, selon la politique de confidentialité d'Apple. L'application apprend seulement l'état de votre achat : la formule active, l'essai en cours, la date de fin, le renouvellement et son prix, et si le dernier paiement a été refusé. Elle ne voit jamais vos informations de paiement.</p>
+
+  <h2>Supprimer des données</h2>
+  <p>Supprimer un client ou un véhicule efface ses traitements, ses inspections, ses photos, ses documents et ses relances, sur cet appareil puis sur vos autres appareils et dans iCloud dès que la synchronisation passe. Les messages et les PDF déjà envoyés restent chez ceux qui les ont reçus, et les sauvegardes déjà faites de l'appareil ne changent pas.</p>
+  <p>Si le fichier de votre atelier s'abîme, l'application en garde une copie à part, sur l'appareil, avec les photos et les PDF, pour ne rien perdre. Supprimer une fiche ne la retire pas de cette copie, qui s'efface seulement avec l'application.</p>
+  <p>Supprimer l'application efface les données de l'appareil, mais pas la copie gardée dans votre espace iCloud : elle revient si vous réinstallez l'application avec le même compte. Cette copie se supprime dans les réglages iCloud d'Apple.</p>
+
+  <h2>Les données de vos clients</h2>
+  <p>Vous décidez de ce que vous notez sur vos clients et vous en êtes responsable : demandez-leur seulement ce qui sert au suivi, et répondez-leur s'ils veulent voir, corriger ou faire supprimer leur fiche. Pour vous y aider, les réglages signalent les fiches sans traitement, suivi ni inspection depuis trois ans, et « Ne plus relancer » respecte le choix d'un client.</p>
+
+  <h2>Écrire au développeur</h2>
+  <p>« Suggérer une idée » et « Signaler un problème », dans « À propos », ouvrent un courriel que vous relisez et envoyez vous-même. Il contient la version de l'application, le modèle de l'appareil et la version du système, rien de votre atelier. Votre adresse et votre message servent seulement à vous répondre.</p>
+
+  <h2>Enfants</h2>
+  <p>Detail Dossier est un outil professionnel. L'application n'envoie aucune donnée au développeur, y compris sur des enfants.</p>
+
+  <h2>Modifications</h2>
+  <p>Si cette politique change, la nouvelle version sera publiée sur cette page avec sa date de mise à jour.</p>
+
+  <h2>Contact</h2>
+  <p>Pour toute question concernant cette politique : <a href="mailto:regemathieu.applis@icloud.com">regemathieu.applis@icloud.com</a></p>
+
+  <h2 id="languages">Cette page dans d'autres langues</h2>
+  <ul class="languages">
+    <li><a href="en-US/privacy.html" hreflang="en-US" lang="en-US">English (US)</a></li>
+    <li><a href="fr-FR/privacy.html" hreflang="fr-FR" lang="fr-FR">Français (France)</a></li>
+  </ul>
+
+  <footer>© 2026 Mathieu REGE · <a href="../">Toutes mes applications</a></footer>
+
+</body>
+</html>
