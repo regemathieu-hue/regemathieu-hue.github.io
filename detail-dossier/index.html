@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr-FR" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Dossier – Support</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="alternate" hreflang="en-US" href="https://regemathieu-hue.github.io/detail-dossier/en-US/index.html">
+  <link rel="alternate" hreflang="fr-FR" href="https://regemathieu-hue.github.io/detail-dossier/fr-FR/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://regemathieu-hue.github.io/detail-dossier/index.html">
+  <script>
+  (function () {
+    var available = ["en-US", "fr-FR"], skip = ["fr-FR"], fallback = "en-US";
+    var langs = (navigator.languages || [navigator.language || ""]).map(String);
+    var target = null;
+    for (var i = 0; i < langs.length && !target; i++) {
+      var l = langs[i], base = l.split("-")[0].toLowerCase();
+      if (available.indexOf(l) >= 0) { target = l; break; }
+      if (base === "zh") {
+        var zh = /hant|tw|hk|mo/i.test(l) ? "zh-Hant" : "zh-Hans";
+        if (available.indexOf(zh) >= 0) { target = zh; break; }
+      }
+      for (var j = 0; j < available.length; j++) {
+        if (available[j].split("-")[0].toLowerCase() === base) { target = available[j]; break; }
+      }
+    }
+    target = target || fallback;
+    if (target && skip.indexOf(target) < 0) { location.replace(target + "/index.html"); }
+  })();
+  </script>
+</head>
+<body>
+
+  <h1>Detail Dossier</h1>
+  <p class="subtitle">Le carnet de suivi des detailers : céramiques et films posés, inspections à venir, certificats et relances des clients</p>
+  <p class="lang-switch"><a href="#languages">Autres langues ↓</a></p>
+
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Une question, une idée ou un souci avec l'application ? Écrivez-moi :<br><a href="mailto:regemathieu.applis@icloud.com">regemathieu.applis@icloud.com</a></p>
+  </div>
+
+  <h2>FAQ</h2>
+
+  <div class="faq-item">
+    <p class="faq-q">Par où commencer ?</p>
+    <p class="faq-a">Touchez « Nouveau traitement » et notez le client, son véhicule et ce que vous avez posé. Seuls le nom du client et le modèle du véhicule sont obligatoires ; l'icône de personne, à droite du nom, reprend un client depuis vos contacts. À l'enregistrement, le certificat s'affiche, et les inspections à venir apparaissent, une case par date. Pensez aussi à remplir « Votre atelier » dans « Réglages » : son nom figure sur le tampon, et ses coordonnées sur les documents.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Où retrouver un véhicule, et lui ajouter un traitement ?</p>
+    <p class="faq-a">Touchez la loupe en haut à droite de « À relancer » : tous vos véhicules y sont, avec une recherche par modèle, immatriculation ou client. Touchez un véhicule pour ouvrir sa fiche. Pour lui ajouter un traitement, touchez les trois points en haut de sa fiche, puis « Nouveau traitement ».</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Que veulent dire les cases ?</p>
+    <p class="faq-a">Chaque case est une inspection. Au-dessus, son échéance, comptée depuis la pose : 6 mois, 1 an, etc.<br><strong>Tampon rond</strong> : inspection faite.<br><strong>Cadre foncé</strong>, clair en mode sombre : la prochaine à faire.<br><strong>Pointillés</strong> : prévue plus tard.<br><strong>Rouge plein</strong> : en retard, avec le nombre de jours.<br><strong>Cadre rouge</strong> : client relancé, sans réponse pour l'instant.<br><strong>Cadre bleu</strong> : rendez-vous pris.<br><strong>Gris</strong> : inspection refusée, non faite, ou suivi arrêté.<br>Un véhicule apparaît dans « À relancer » 30 jours avant la date de son inspection.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Comment noter une inspection ?</p>
+    <p class="faq-a">Ouvrez la fiche du véhicule et touchez « Noter une inspection ». Pour chaque zone, choisissez « Bon », « À surveiller » ou « Abîmé » ; dans les deux derniers cas, vous pouvez écrire ce que vous voyez et ajouter jusqu'à trois photos. « Tout le reste est bon » remplit d'un coup les zones restantes. Terminez par « Tamponner l'inspection » : le compte rendu est prêt à partager.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Une inspection interrompue est-elle perdue ?</p>
+    <p class="faq-a">Non. Elle est gardée au fur et à mesure, même si l'application se ferme. Si vous la quittez, choisissez « Garder pour plus tard ». Pour la finir, touchez « Reprendre l'inspection » en haut de « À relancer » ou sur la fiche du véhicule. Elle reste sur l'appareil où vous l'avez commencée tant qu'elle n'est pas tamponnée.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">J'ai noté une inspection, une relance ou un refus par erreur, que faire ?</p>
+    <p class="faq-a">Sur la fiche du véhicule, dans « Historique », touchez les trois points à droite de la ligne, puis « Annuler cette ligne ». Le suivi est recalculé sans elle. Une inspection tamponnée ne se modifie pas : annulez-la et notez-en une autre. Si son compte rendu était déjà partagé, il reste dans l'historique, marqué comme annulé.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Comment relancer un client ?</p>
+    <p class="faq-a">Touchez « Relancer » : le message est déjà écrit, avec le véhicule, les dates, le nom et le téléphone de votre atelier, et vous pouvez le modifier. Il s'ouvre dans Messages, dans votre application de courriel ou dans une autre ; c'est toujours vous qui l'envoyez. Ensuite, notez la réponse dans « À relancer », sur la ligne du véhicule, avec « Réservé » ou « Refusé ». Sans réponse, le client est proposé de nouveau au bout de 14 jours. Après un refus, cette inspection n'est plus proposée ; la suivante le sera 30 jours avant sa date.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Un client ne veut plus être relancé, ou je ne suis plus son véhicule, que faire ?</p>
+    <p class="faq-a">Pour un client, touchez son nom sur la fiche du véhicule et activez « Ne plus relancer », puis « Enregistrer » : ses véhicules ne sont plus proposés, ses rendez-vous déjà pris et ses documents restent. Pour un traitement, touchez son nom sur la fiche du véhicule, puis « Arrêter le suivi », juste au-dessus de « Supprimer ce traitement », et enregistrez. Le suivi se reprend au même endroit.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Comment sont calculées les dates, et puis-je les changer ?</p>
+    <p class="faq-a">Elles partent du jour de la pose : une inspection faite en retard ne décale pas les suivantes. Une visite faite peu avant une date prévue, trois mois au plus, compte pour cette date.<br>Au départ, une céramique est à revoir à 6 mois puis tous les ans pendant 3 ans, un film PPF tous les ans pendant 5 ans ; un autre traitement n'a pas d'inspection tant que vous n'en prévoyez pas. « Plans de suivi », dans les réglages, change le rythme proposé pour les prochains traitements ; le nombre d'années se choisit sur chaque traitement, à « Durée du suivi ».<br>Pour un traitement déjà noté, touchez son nom sur la fiche du véhicule, puis « Modifier », sous les cases de « Inspections prévues », et enregistrez. Ces dates sont des repères : la notice du fabricant fait foi.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Certificats et comptes rendus : puis-je les corriger après l'envoi ?</p>
+    <p class="faq-a">Tant qu'un document n'est pas partagé, c'est un aperçu qui suit vos fiches. Au premier partage, il est numéroté et figé. Si vous corrigez ensuite une fiche, le document propose « Préparer une correction » : elle porte un nouveau numéro et annule l'ancien, qui reste dans l'historique. Vos conditions s'écrivent dans les réglages, à « Conditions du certificat », en français et en anglais ; chaque document est dans la langue de son client. Le certificat de votre atelier ne remplace pas la garantie du fabricant.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Comment marchent les rappels ?</p>
+    <p class="faq-a">Ils sont désactivés au départ et se règlent sur chaque appareil. Dans les réglages, ouvrez « Rappels », activez « Me prévenir » et choisissez l'heure. Vous recevez au plus une notification par jour, seulement quand il y a du nouveau : une inspection approche ou prend du retard, ou un client relancé n'a pas répondu. Elle ne nomme personne. Si rien n'arrive, vérifiez que les notifications de Detail Dossier sont autorisées dans les réglages de l'appareil.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Mon dossier est-il sur tous mes appareils ?</p>
+    <p class="faq-a">Oui, sur vos iPhone et iPad connectés au même compte iCloud, avec les photos et les documents, sans rien activer. L'état se voit dans les réglages, à la ligne « iCloud ». Sans compte iCloud, l'application marche normalement et le dossier reste sur l'appareil. Un client supprimé l'est sur tous vos appareils.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Que comprend la version gratuite, et qu'ajoute Detail Dossier Pro ?</p>
+    <p class="faq-a">La version gratuite comprend les relances, les inspections, les certificats, les rappels et iCloud, pour 10 véhicules suivis à la fois. Un véhicule dont le suivi est terminé ou arrêté ne compte pas. Pro enlève cette limite et imprime votre logo sur les certificats et les comptes rendus. Il se prend par an, avec 14 jours d'essai gratuit pour un nouvel abonné, ou à vie, en un seul paiement. Les prix sont affichés dans « Detail Dossier Pro », dans les réglages.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Comment annuler l'abonnement ou retrouver un achat ?</p>
+    <p class="faq-a">Dans les réglages, ouvrez « Detail Dossier Pro », puis « Gérer ou annuler l'abonnement ». Pro reste jusqu'à la fin de la période déjà payée. Ensuite, rien n'est effacé : vous gardez vos véhicules, vos rappels et vos documents. Seuls s'arrêtent le logo sur les nouveaux documents et l'ajout de véhicules au-delà de 10. Sur un nouvel appareil, « Restaurer un achat » retrouve votre formule avec le même compte App Store. Si vous prenez l'achat à vie pendant un abonnement, pensez à annuler celui-ci : il ne s'arrête pas tout seul.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Comment supprimer un client ou un véhicule ?</p>
+    <p class="faq-a">Sur la fiche du véhicule, touchez les trois points en haut, puis « Supprimer le véhicule » ; si le client n'en a pas d'autre, sa fiche est supprimée avec. Pour un client, touchez son nom, puis « Supprimer ce client » tout en bas : tous ses véhicules sont supprimés aussi. Les traitements, inspections, photos, documents et relances sont effacés pour de bon. Les réglages signalent aussi les « Fiches anciennes », sans suivi depuis trois ans, que vous pouvez supprimer une par une.</p>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">Sur quels appareils et dans quelles langues ?</p>
+    <p class="faq-a">iPhone et iPad, avec iOS ou iPadOS 17 au minimum. L'application est en français et en anglais, selon la langue de l'appareil. Les messages et les documents sont dans la langue choisie pour chaque client, français ou anglais.</p>
+  </div>
+
+
+  <h2>Politique de confidentialité</h2>
+  <div class="card">
+    <p>Le développeur ne reçoit aucune donnée de votre atelier ni de vos clients. Tout reste sur votre appareil et, si vous l'utilisez, dans votre espace iCloud personnel.<br><br>
+    <a href="privacy.html">Lire la politique de confidentialité complète →</a></p>
+  </div>
+
+  <h2 id="languages">Cette page dans d'autres langues</h2>
+  <ul class="languages">
+    <li><a href="en-US/index.html" hreflang="en-US" lang="en-US">English (US)</a></li>
+    <li><a href="fr-FR/index.html" hreflang="fr-FR" lang="fr-FR">Français (France)</a></li>
+  </ul>
+
+  <footer>© 2026 Mathieu REGE · <a href="../">Toutes mes applications</a></footer>
+
+</body>
+</html>

@@ -58,6 +58,7 @@ ar-SA, ca, cs, da, de-DE, el, en-AU, en-CA, en-GB, en-US, es-ES, es-MX, fi, fr-C
 | Carnet de plongée (Dive Log) | https://regemathieu-hue.github.io/carnet-de-plongee/ | https://regemathieu-hue.github.io/carnet-de-plongee/privacy.html |
 | Carnet de ruches (français seulement) | https://regemathieu-hue.github.io/carnet-de-ruches/ | https://regemathieu-hue.github.io/carnet-de-ruches/privacy.html |
 | Convert Everything | https://regemathieu-hue.github.io/convert-everything/ | https://regemathieu-hue.github.io/convert-everything/privacy.html |
+| Detail Dossier (français et anglais) | https://regemathieu-hue.github.io/detail-dossier/ | https://regemathieu-hue.github.io/detail-dossier/privacy.html |
 | Flashbooth | https://regemathieu-hue.github.io/flashbooth/ | https://regemathieu-hue.github.io/flashbooth/privacy.html |
 | Lilune | https://regemathieu-hue.github.io/lilune/ | https://regemathieu-hue.github.io/lilune/privacy.html |
 | Mon bateau (My Boat) | https://regemathieu-hue.github.io/mon-bateau/ | https://regemathieu-hue.github.io/mon-bateau/privacy.html |

@@ -1,0 +1,212 @@
+{
+  "support": {
+    "subtitle": "The detailer’s logbook: ceramic coating and PPF jobs, upcoming inspections, certificates, and customer follow-ups",
+    "contact": "A question, an idea, or a problem with the app? Write to me:<br>{email}",
+    "faq": [
+      {
+        "q": "Where do I start?",
+        "a": "Tap “New treatment” and enter the customer, their vehicle, and what you applied. Only the customer’s name and the vehicle’s model are required. To pull a customer from your contacts, tap the person icon to the right of the name. When you save, the certificate opens and the upcoming inspections appear, one box per date. Be sure to fill in “Your shop” in “Settings” too: your shop’s name goes on the stamp, and its contact details go on your documents."
+      },
+      {
+        "q": "Where do I find a vehicle, and how do I add a treatment to it?",
+        "a": "Tap the magnifying glass at the top right of “Follow-ups”: all your vehicles are there, and you can search by model, license plate, or customer. Tap a vehicle to open its record. To add a treatment, tap the three dots at the top of the record, then “New treatment.”"
+      },
+      {
+        "q": "What do the boxes mean?",
+        "a": "Each box is an inspection. Above it is when it’s due, counted from the day of the treatment: 6 months, 1 year, and so on.<br><strong>Round stamp</strong>: inspection done.<br><strong>Dark outline</strong> (light in dark mode): the next one to do.<br><strong>Dashed outline</strong>: scheduled for later.<br><strong>Solid red</strong>: overdue, and by how many days.<br><strong>Red outline</strong>: customer contacted, no reply yet.<br><strong>Blue outline</strong>: appointment booked.<br><strong>Gray</strong>: inspection declined, not done, or follow-up stopped.<br>A vehicle appears in “Follow-ups” 30 days before its inspection date."
+      },
+      {
+        "q": "How do I log an inspection?",
+        "a": "Open the vehicle’s record and tap “Log an inspection.” For each area, choose “Good,” “Monitor,” or “Damaged”; for the last two, you can describe what you see and add up to three photos. “Mark the rest as good” fills in the remaining areas all at once. To finish, tap “Stamp the inspection,” and the report is ready to share."
+      },
+      {
+        "q": "If I get interrupted during an inspection, do I lose it?",
+        "a": "No. It’s saved as you go, even if the app closes. If you close it partway through, choose “Keep for later.” To pick it back up, tap “Resume inspection” at the top of “Follow-ups” or on the vehicle’s record. Until you stamp it, it stays on the device where you started it."
+      },
+      {
+        "q": "I logged an inspection, a customer contact, or a declined inspection by mistake. What should I do?",
+        "a": "On the vehicle’s record, under “History,” tap the three dots to the right of the entry, then “Remove this entry.” The inspection schedule is recalculated without it. A stamped inspection can’t be edited: remove it and log a new one. If its report was already shared, the report stays in the history, with a note that the inspection was removed."
+      },
+      {
+        "q": "How do I contact a customer?",
+        "a": "Tap “Contact.” The message is already written, with the vehicle, the dates, and your shop’s name and phone number, and you can edit it. It opens in Messages, your email app, or another app, and nothing goes out until you send it yourself. Then log the reply in “Follow-ups,” on the vehicle’s row, with “Booked” or “Declined.” If there’s no reply, the customer comes up again after 14 days. Once an inspection is declined, it won’t come up again; the next one will, 30 days before its date."
+      },
+      {
+        "q": "What if a customer doesn’t want to be contacted anymore, or I no longer follow up on their vehicle?",
+        "a": "To stop contacting a customer, tap their name on the vehicle’s record, turn on “Don’t contact again,” then tap “Save.” Their vehicles won’t come up anymore, but booked appointments and documents stay. To stop following up on a treatment, tap its name on the vehicle’s record, then “Stop follow-up,” just above “Delete treatment,” and save. You can resume follow-up in the same place."
+      },
+      {
+        "q": "How are the dates calculated, and can I change them?",
+        "a": "They’re counted from the day you applied the treatment, so an inspection done late doesn’t push back the ones after it. An inspection done a little early, up to three months before a scheduled date, counts for that date.<br>By default, ceramic coatings are due for inspection at 6 months, then once a year through year 3. PPF is due once a year through year 5. Any other treatment has no inspections until you schedule some. To change the schedule suggested for future treatments, open “Inspection schedules” in the app’s settings. You choose the number of years on each treatment, under “Follow-up period.”<br>To change the dates for a treatment you’ve already logged, tap its name on the vehicle’s record, then “Edit,” below the boxes in “Scheduled inspections,” and save. These dates are a guide: the manufacturer’s instructions prevail."
+      },
+      {
+        "q": "Can I correct a certificate or report after I’ve sent it?",
+        "a": "Until you share a document, it’s a preview that updates along with your records. The first time you share it, it gets its number and becomes final. If you correct a record after that, the document offers “Prepare a correction.” The corrected document gets a new number and voids the old one, which stays in the history. Write your terms in the app’s settings, under “Certificate terms.” There’s a version in English and one in French, since each document is in its customer’s language. Your shop’s certificate does not replace the manufacturer’s warranty."
+      },
+      {
+        "q": "How do reminders work?",
+        "a": "They’re off by default, and you set them up on each device. In the app’s settings, open “Reminders,” turn on “Notify me,” and choose the time. You get at most one notification a day, and only when there’s something new: an inspection is coming up or overdue, or a customer you contacted hasn’t replied. It never shows customer names. If you don’t get any, check that notifications for Detail Dossier are allowed in your device’s settings."
+      },
+      {
+        "q": "Are my records on all my devices?",
+        "a": "Yes. Your records, with their photos and documents, appear on all your iPhones and iPads signed in to the same iCloud account, and there’s nothing to turn on. You can see the status in the app’s settings, on the “iCloud” row. Without an iCloud account, the app works normally and your records stay on the device. A customer you delete is deleted on all your devices."
+      },
+      {
+        "q": "What does the free version include, and what does Detail Dossier Pro add?",
+        "a": "The free version includes customer messages, inspections, certificates, reminders, and iCloud, for up to 10 vehicles tracked at once. A vehicle whose follow-up is finished or stopped doesn’t count. Pro removes that limit and prints your logo on certificates and reports. You can get it as a yearly subscription, with a 14-day free trial for new subscribers, or as a lifetime purchase, with a one-time payment. You’ll find the prices under “Detail Dossier Pro” in the app’s settings."
+      },
+      {
+        "q": "How do I cancel the subscription or restore a purchase?",
+        "a": "In the app’s settings, open “Detail Dossier Pro,” then “Manage or cancel subscription.” Pro stays active until the end of the period you’ve already paid for. After that, nothing is deleted: you keep your vehicles, your reminders, and your documents. You lose only two things: your logo on new documents, and the ability to add vehicles beyond 10. On a new device, tap “Restore purchases” to get your plan back with the same Apple Account. If you buy the lifetime plan while you have a subscription, remember to cancel the subscription: it won’t stop on its own."
+      },
+      {
+        "q": "How do I delete a customer or a vehicle?",
+        "a": "On the vehicle’s record, tap the three dots at the top, then “Delete vehicle”; if the customer has no other vehicle, their record is deleted with it. To delete a customer, tap their name, then “Delete customer” at the very bottom: all their vehicles are deleted too. Treatments, inspections, photos, documents, and contact history are deleted for good. “Old records,” in the app’s settings, also flags customers with no follow-up for three years, and you can delete them one at a time."
+      },
+      {
+        "q": "Which devices and languages does the app support?",
+        "a": "iPhone and iPad, with iOS 17 or iPadOS 17 or later. The app is in English or French, depending on your device’s language. Messages and documents are in the language chosen for each customer, English or French."
+      }
+    ],
+    "privacy_summary": "The developer receives no data from your shop or your customers. Everything stays on your device and, if you use iCloud, in your personal iCloud storage."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "In short",
+        "blocks": [
+          {
+            "p": "The developer of Detail Dossier receives no data from your shop or your customers. Everything is saved on your device and, if you use iCloud, in your personal iCloud storage."
+          },
+          {
+            "ul": [
+              "No account to create, no ads, no tracking: the app contains no analytics or advertising tools.",
+              "No server run by the developer: the app communicates only with Apple, for iCloud and for purchases.",
+              "Your customers receive only the messages and documents that you send them yourself."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "What the app stores",
+        "blocks": [
+          {
+            "p": "What you enter or choose:"
+          },
+          {
+            "ul": [
+              "your shop: name, address, phone, email, website, logo, certificate terms, and inspection schedules;",
+              "your customers: name, phone, email, language, note, and the “Don’t contact again” setting;",
+              "their vehicles: model, license plate, VIN, color, and note;",
+              "treatments, inspections, contact history (date and method, not the text of the message), and replies;",
+              "the photos you take or choose, reduced in size and stripped of their original metadata, including location;",
+              "certificates and reports, saved as PDFs as soon as you tap the share button, even if you don’t send anything afterward."
+            ]
+          },
+          {
+            "p": "And what it needs to work: the dates records were created and modified, your reminder settings, your active plan, an identifier that Apple provides for your iCloud account, and the sync status, including the ID numbers of deleted records, but not their content."
+          },
+          {
+            "p": "This data is kept in the app’s private storage. It may be included in your device’s iCloud or local backups, which you manage with Apple’s own tools."
+          }
+        ]
+      },
+      {
+        "h": "iCloud",
+        "blocks": [
+          {
+            "p": "If your device is signed in to an iCloud account, your shop’s records, with their photos and documents, are copied to your private iCloud storage so that they appear on your other devices. Apple keeps them encrypted there; the developer has no access to them. Without an iCloud account, everything stays on the device."
+          },
+          {
+            "p": "If you switch to another iCloud account, nothing is sent to the new account without your permission. An inspection you’ve started but not yet stamped stays on the device where you started it."
+          }
+        ]
+      },
+      {
+        "h": "Messages and documents sent to your customers",
+        "blocks": [
+          {
+            "p": "When you contact a customer, the app prepares the message and passes it to the app you choose (Messages, your email app, or another one). The same goes for sharing a PDF. You are the one who sends it, and what happens to it after that depends on that app."
+          },
+          {
+            "p": "To share a PDF, the app makes a copy on the device. This copy is erased the next time you share a PDF, when you delete a record on this device, or the next time the app fully restarts."
+          }
+        ]
+      },
+      {
+        "h": "Permissions",
+        "blocks": [
+          {
+            "ul": [
+              "Camera: requested only when you tap “Take a photo.” Photos taken in the app are not added to your photo library.",
+              "Photos and contacts: you choose a photo or a contact in the system picker. The app sees only what you choose, nothing else.",
+              "Notifications: optional. Reminders are scheduled on the device, without going through a server, and never show customer names."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Purchases",
+        "blocks": [
+          {
+            "p": "The Detail Dossier Pro subscription and lifetime purchase are handled by the App Store, under Apple’s privacy policy. The app sees only the status of your purchase: your active plan, any free trial in progress, the end date, whether it renews and at what price, and whether the last payment was declined. It never sees your payment information."
+          }
+        ]
+      },
+      {
+        "h": "Deleting data",
+        "blocks": [
+          {
+            "p": "Deleting a customer or a vehicle erases their treatments, inspections, photos, documents, and contact history, on this device, then on your other devices and in iCloud once syncing goes through. Messages and PDFs you’ve already sent stay with the people who received them, and existing backups of your device do not change."
+          },
+          {
+            "p": "If the file that holds your shop’s records gets damaged, the app sets a copy of it aside on the device, with the photos and PDFs, so that nothing is lost. Deleting a record does not remove it from that copy, which is erased only when you delete the app."
+          },
+          {
+            "p": "Deleting the app erases the data on the device, but not the copy kept in your iCloud storage: your records come back if you reinstall the app with the same iCloud account. You can delete that copy in your device’s iCloud settings."
+          }
+        ]
+      },
+      {
+        "h": "Your customers’ data",
+        "blocks": [
+          {
+            "p": "You decide what to record about your customers, and you are responsible for it: ask them only for what you need for follow-up, and respond to them if they want to see their record, correct it, or have it deleted. To help you with this, the app’s settings flag records with no treatment, follow-up, or inspection for three years, and “Don’t contact again” lets you respect a customer’s choice."
+          }
+        ]
+      },
+      {
+        "h": "Emailing the developer",
+        "blocks": [
+          {
+            "p": "“Suggest an idea” and “Report a problem,” in “About,” open an email that you review and send yourself. It contains the app version, the device model, and the system version, and nothing about your shop. Your address and your message are used only to reply to you."
+          }
+        ]
+      },
+      {
+        "h": "Children",
+        "blocks": [
+          {
+            "p": "Detail Dossier is a professional tool. The app sends no data to the developer, and that includes data about children."
+          }
+        ]
+      },
+      {
+        "h": "Changes",
+        "blocks": [
+          {
+            "p": "If this policy changes, the new version will be published on this page with the date it was updated."
+          }
+        ]
+      },
+      {
+        "h": "Contact",
+        "blocks": [
+          {
+            "p": "For any question about this policy: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}
