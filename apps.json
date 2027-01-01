@@ -15,7 +15,7 @@
     { "id": "convert-everything", "name": "Convert Everything", "updated": "2026-05-02" },
     { "id": "fait-tout", "name": "Fait-tout", "updated": "2026-11-30" },
     { "id": "fishingmate", "name": "FishingMate", "locales": ["fr-FR", "en-US"], "updated": "2026-12-16" },
-    { "id": "flashbooth", "name": "Flashbooth", "updated": "2026-12-24" },
+    { "id": "flashbooth", "name": "Flashbooth", "updated": "2027-01-01" },
     { "id": "lilune", "name": "Lilune", "updated": "2026-11-21" },
     { "id": "logis", "name": "Logis", "locales": ["fr-FR", "en-US"], "updated": "2026-12-16" },
     { "id": "mon-bateau", "name": "My Boat", "names": { "fr-FR": "Mon bateau", "fr-CA": "Mon bateau", "ar-SA": "قاربي", "ca": "El meu vaixell", "cs": "Moje loď", "da": "Min båd", "de-DE": "Mein Boot", "el": "Το σκάφος μου", "es-ES": "Mi barco", "es-MX": "Mi barco", "fi": "Veneeni", "he": "הסירה שלי", "hi": "मेरी नाव", "hr": "Moj brod", "hu": "Hajóm", "id": "Kapalku", "it": "La mia barca", "ja": "マイボート", "ko": "내 보트", "ms": "Bot Saya", "nl-NL": "Mijn boot", "no": "Min båt", "pl": "Moja łódź", "pt-BR": "Meu barco", "pt-PT": "O meu barco", "ro": "Barca mea", "ru": "Моя лодка", "sk": "Moja loď", "sv": "Min båt", "th": "เรือของฉัน", "tr": "Teknem", "uk": "Мій човен", "vi": "Thuyền của tôi", "zh-Hans": "我的船", "zh-Hant": "我的船" }, "updated": "2026-12-28" },
