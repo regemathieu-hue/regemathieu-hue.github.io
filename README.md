@@ -20,7 +20,7 @@ validate_i18n.py                 vérifie qu'une traduction a la même structure
 <appli>/<langue>/index.html      support traduit        (généré, ne pas éditer)
 <appli>/<langue>/privacy.html    politique traduite     (généré, ne pas éditer)
 _redirections/                   pages à copier dans les anciens dépôts
-m/index.html                     page ouverte par les étiquettes de Clubothèque quand l'appli n'est pas installée
+m/index.html                     page ouverte par les étiquettes de Clubothèque quand l'appli n'est pas installée (français et anglais, écrite à la main)
 .well-known/apple-app-site-association   liens que l'iPhone ouvre dans une appli (Clubothèque : /m/)
 .nojekyll                        sans lui, GitHub Pages ne publie pas .well-known (ni les dossiers en _, publiés avec lui)
 ```
@@ -57,6 +57,7 @@ ar-SA, ca, cs, da, de-DE, el, en-AU, en-CA, en-GB, en-US, es-ES, es-MX, fi, fr-C
 | Redoux (français seulement) | https://regemathieu-hue.github.io/redoux/ | https://regemathieu-hue.github.io/redoux/privacy.html |
 | Carnet de plongée (Dive Log) | https://regemathieu-hue.github.io/carnet-de-plongee/ | https://regemathieu-hue.github.io/carnet-de-plongee/privacy.html |
 | Carnet de ruches (français seulement) | https://regemathieu-hue.github.io/carnet-de-ruches/ | https://regemathieu-hue.github.io/carnet-de-ruches/privacy.html |
+| Clubothèque (français et anglais) | https://regemathieu-hue.github.io/clubotheque/ | https://regemathieu-hue.github.io/clubotheque/privacy.html |
 | Convert Everything | https://regemathieu-hue.github.io/convert-everything/ | https://regemathieu-hue.github.io/convert-everything/privacy.html |
 | Detail Dossier (français et anglais) | https://regemathieu-hue.github.io/detail-dossier/ | https://regemathieu-hue.github.io/detail-dossier/privacy.html |
 | Flashbooth | https://regemathieu-hue.github.io/flashbooth/ | https://regemathieu-hue.github.io/flashbooth/privacy.html |

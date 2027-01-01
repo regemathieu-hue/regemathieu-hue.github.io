@@ -6,26 +6,82 @@
   <meta name="robots" content="noindex">
   <title>Étiquette Clubothèque</title>
   <link rel="stylesheet" href="../assets/style.css">
+  <style>
+    .langue { font: inherit; font-size: 15px; color: var(--link); background: none; border: 0; padding: 12px 0; margin: 0 0 20px; cursor: pointer; }
+    [hidden] { display: none; }
+    .version + .version { margin-top: 64px; }
+  </style>
 </head>
 <body>
 
-  <h1>Ce code appartient à une étiquette Clubothèque</h1>
-  <p class="subtitle">Un club ou une association s'en sert pour suivre le matériel qu'il prête.</p>
+  <!-- Les deux langues sont dans la page : sans JavaScript, elles s'affichent l'une après l'autre. -->
+  <div class="version" lang="fr" data-titre="Étiquette Clubothèque">
+    <button class="langue" type="button" lang="en" data-vers="en" hidden>English</button>
 
-  <h2>Vous êtes responsable du matériel</h2>
-  <div class="card">
-    <p>L'étiquette s'ouvre dans l'application Clubothèque, sur iPhone et iPad (iOS 17 ou plus récent).</p>
-    <p><strong>Clubothèque est installée :</strong> ouvrez-la, touchez « Scanner » et visez l'étiquette.</p>
-    <p><strong>Elle ne l'est pas :</strong> installez-la, demandez une invitation au propriétaire du registre, acceptez-la sur cet appareil, puis scannez l'étiquette de nouveau.</p>
+    <h1>Ce code appartient à une étiquette Clubothèque</h1>
+    <p class="subtitle">Un club ou une association s'en sert pour suivre le matériel qu'il prête.</p>
+
+    <h2>Vous êtes responsable du matériel</h2>
+    <div class="card">
+      <p>L'étiquette s'ouvre dans l'application Clubothèque, sur iPhone et iPad (iOS 17 ou plus récent).</p>
+      <p><strong>Clubothèque est installée&nbsp;:</strong> ouvrez-la, touchez «&nbsp;Scanner&nbsp;» et visez l'étiquette.</p>
+      <p><strong>Clubothèque n'est pas installée&nbsp;:</strong> installez-la depuis l'App Store, demandez une invitation à la personne qui a créé le registre, acceptez-la sur cet appareil, puis scannez l'étiquette de nouveau.</p>
+    </div>
+
+    <h2>Vous avez emprunté ou trouvé ce matériel</h2>
+    <div class="card">
+      <p>Rapportez-le au club ou à l'association qui le prête&nbsp;: son nom est écrit sur l'étiquette. Vous n'avez rien à installer.</p>
+      <p>Le code, lui, ne contient aucun nom&nbsp;: cette page ne peut pas dire à qui est le matériel.</p>
+    </div>
+
+    <footer>Aucun suivi et aucun cookie sur cette page. L'adresse de cette page contient le code de l'objet&nbsp;: il reste sur votre appareil et n'est pas envoyé au site.</footer>
   </div>
 
-  <h2>Vous avez emprunté ou trouvé ce matériel</h2>
-  <div class="card">
-    <p>Rapportez-le au club ou à l'association qui le prête. Vous n'avez rien à installer.</p>
-    <p>L'étiquette ne contient aucun nom : cette page ne peut pas dire à qui est le matériel.</p>
+  <div class="version" lang="en" data-titre="Clubothèque tag">
+    <button class="langue" type="button" lang="fr" data-vers="fr" hidden>Français</button>
+
+    <h1>This code is on a Clubothèque tag</h1>
+    <p class="subtitle">A club or organization uses it to keep track of its equipment.</p>
+
+    <h2>You manage the equipment</h2>
+    <div class="card">
+      <p>The tag opens in the Clubothèque app, on iPhone and iPad (iOS 17 or later).</p>
+      <p><strong>If Clubothèque is installed:</strong> open it, tap “Scan” and point the camera at the tag.</p>
+      <p><strong>If Clubothèque isn't installed:</strong> install it from the App Store, ask the person who created the inventory to invite you, accept the invitation on this device, then scan the tag again.</p>
+    </div>
+
+    <h2>You borrowed or found this equipment</h2>
+    <div class="card">
+      <p>Please return it to the club or organization named on the tag. You don't need to install anything.</p>
+      <p>The code itself doesn't contain any names, so this page can't tell you who the equipment belongs to.</p>
+    </div>
+
+    <footer>No tracking and no cookies on this page. The address of this page contains the item's code. That code stays on your device and is not sent to the website.</footer>
   </div>
 
-  <footer>Aucun suivi et aucun cookie sur cette page. La partie de l'adresse qui désigne l'objet reste sur votre appareil : elle n'est pas envoyée au site.</footer>
+  <script>
+    // Montre une seule langue, d'après celles du navigateur. Rien n'est enregistré ni envoyé, et l'adresse ne change pas.
+    (function () {
+      var versions = document.querySelectorAll('.version');
+      function montrer(langue) {
+        versions.forEach(function (version) {
+          version.hidden = version.lang !== langue;
+          if (!version.hidden) { document.title = version.dataset.titre; }
+        });
+        document.documentElement.lang = langue;
+      }
+      document.querySelectorAll('.langue').forEach(function (bouton) {
+        bouton.hidden = false;
+        bouton.addEventListener('click', function () {
+          montrer(bouton.dataset.vers);
+          document.querySelector('.version:not([hidden]) .langue').focus();
+        });
+      });
+      var voulues = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'])
+        .map(function (code) { return code.slice(0, 2).toLowerCase(); });
+      montrer(voulues.find(function (code) { return code === 'fr' || code === 'en'; }) || 'en');
+    })();
+  </script>
 
 </body>
 </html>

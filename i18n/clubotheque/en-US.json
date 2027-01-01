@@ -1,0 +1,270 @@
+{
+  "support": {
+    "subtitle": "Keep track of your club’s or organization’s equipment: what’s out, who has it, and what’s overdue",
+    "contact": "Have a question, an idea, or a problem with the app? Write to me:<br>{email}",
+    "faq": [
+      {
+        "q": "Where do I start?",
+        "a": "If your club already has an inventory in Clubothèque, ask the person who created it for an invitation. Otherwise, enter your club’s name and your own, then tap “Create inventory.” Everything you record will show your name. Next, tap “Add an item.” As soon as you’ve added your first item, “Check out,” “Scan,” and “Return” appear at the bottom of the main screen."
+      },
+      {
+        "q": "How do I add equipment, a set, or jerseys by size?",
+        "a": "In “Catalog,” tap the + button. All you need is a name and a quantity: “Just one,” “Several,” or “By size.” The app suggests S, M, and L; you can rename them and add more. Each item gets a number. Everything else is optional: photo, storage location, condition, value, barcode.<br>You can archive an item you no longer use: on its page, tap the three dots, then “Archive…” in the menu. It keeps its history, and you can add it back to the catalog later. If it has never been checked out, you’ll see “Delete…” instead."
+      },
+      {
+        "q": "How do I check out equipment to someone?",
+        "a": "Tap “Check out,” choose what’s going out or scan the tags, then tap “Continue.” Tap the borrower’s name, or add a new borrower right there. Then choose when the equipment is due back: “End of season,” “Specific date,” or “No due date” for a checkout that will never be overdue. Finally, tap the yellow button at the bottom: nothing is recorded until you do."
+      },
+      {
+        "q": "How do I record a return, even a partial one?",
+        "a": "Tap “Return,” then the borrower. Count what’s being returned, or tap “All here.” Then tap the yellow button at the bottom: nothing is recorded until you do. Anything you don’t count is still due back.<br>If a piece is damaged or lost, tap “Damaged or missing?” below the item: you can add a note and a photo. A damaged piece can still be checked out. A missing piece is no longer due back from the borrower, but it isn’t counted as available, either. Later, when a piece is repaired or turns up, tap “Repaired” or “Found” on the item’s page."
+      },
+      {
+        "q": "What does the main screen show?",
+        "a": "Each row shows who has the equipment and when it’s due back. “Overdue” checkouts are at the top, on a red band that shows how many days late they are. Next come “This week,” “Later,” and “No due date.” A checkout becomes overdue the day after the equipment was due back. Tap a row to see the borrower and their history."
+      },
+      {
+        "q": "How do I give a borrower more time, or change the end-of-season date?",
+        "a": "On the borrower’s page, tap “Extend” and choose the new return date. The “End of season” date is set in “Settings” by the person who created the inventory. Changing it also moves every checkout due back at the end of the season to the new date."
+      },
+      {
+        "q": "I made a mistake recording a checkout or a return. What can I do?",
+        "a": "Open the item’s page or the borrower’s page. Under “History,” tap the entry, then “Cancel checkout” or “Cancel return.” Canceling a checkout also cancels its returns. If you don’t see the entry, tap “Show all.” Canceled entries stay in the history, crossed out, with the name of the person who canceled them."
+      },
+      {
+        "q": "How do I remind someone who hasn’t returned the equipment?",
+        "a": "Tap “Remind” next to the overdue checkout on the main screen, or on the borrower’s page. The message is already written and lists the equipment to return; you can edit it. It opens in Messages, in your email app, or in another app: you’re always the one who sends it. If the borrower is a minor, it’s addressed to their parent."
+      },
+      {
+        "q": "How do I print tags?",
+        "a": "In “Catalog,” tap “Tags” and choose how many you need for each item. Each sheet holds 10 tags, 3.5 × 2 in (9 × 5 cm) each. Cut at the corner marks and punch out the circle so you can attach them. “Print” sends them to your printer, and “Share the PDF” sends them to another app. If you rename an item or store it somewhere else, its tag still scans; only the printed text is out of date.<br>An item that already has a barcode doesn’t need a tag: open its page, tap the three dots, then “Edit,” then “Use its barcode.”"
+      },
+      {
+        "q": "How do I use the tags?",
+        "a": "Tap “Scan” on the main screen and point your camera at the tag: the item’s page opens, with “Check out” if there are any left and “Return” if any are out. While you’re recording a checkout, each tag you scan adds its item; for a set, enter how many, or which sizes. The iPhone’s Camera app can read the tags too. Someone who doesn’t have the app lands on a web page that explains what the tag is for, without saying anything about the equipment or the borrower. If your device can’t scan, tap “Choose from the catalog.”"
+      },
+      {
+        "q": "What should I record about a borrower, especially a minor?",
+        "a": "Only a name is required: the person’s or the team’s. Add a phone number or email address so you can remind them; you can pull it from your contacts. For a child, turn on “Minor”: the app keeps the name and contact info of the parent or guardian, not the child’s contact info."
+      },
+      {
+        "q": "Does the borrower need to install the app?",
+        "a": "No. They won’t receive anything, either, except the messages you send them yourself."
+      },
+      {
+        "q": "How can several people manage the same inventory?",
+        "a": "Only the owner, the person who created the inventory, can invite others. On the main screen, tap the three dots, then “Managers,” then “Invite someone.” Apple’s sharing window opens. Each invitation works only for the person you send it to. They need an iPhone or iPad and an iCloud account. Have them install Clubothèque first, then open the invitation and tap “Join the inventory.”<br>“Can edit” lets them record checkouts and returns; “View only” lets them see everything without changing it. Either way, they can see the borrowers and their contact info, including parents’ contact info."
+      },
+      {
+        "q": "How do I remove someone, stop sharing, or leave an inventory?",
+        "a": "In “Managers,” the owner taps a person’s access level to change it or to remove that person. “Stop sharing…” removes everyone. The owner keeps everything, and whatever each person recorded stays in the inventory, under their name. Anyone who was invited can use “Leave inventory…” to leave on their own."
+      },
+      {
+        "q": "What does “Needs review” mean?",
+        "a": "It means that a return may not have been recorded, or that two managers recorded the same checkout or the same return without seeing each other’s entry, for example while offline. The app keeps everything, then asks you what happened. On the main screen, tap the row that says, for example, “1 to review,” then choose the right answer."
+      },
+      {
+        "q": "Does it work offline, or without iCloud?",
+        "a": "Yes. When you’re offline, you can still record everything; your changes go to iCloud once you’re back online, and the other managers see them after that. Without an iCloud account, the inventory stays on your device and everything works, except inviting someone or joining someone else’s inventory."
+      },
+      {
+        "q": "I’m getting a new phone. Will I keep everything?",
+        "a": "Yes, if you use the same iCloud account: your inventories come back on their own. Without iCloud, they’re only on the old device and in its backups."
+      },
+      {
+        "q": "How do return reminders work?",
+        "a": "They’re notifications on your own device, and they’re off at first. On the main screen, tap the three dots, then “Settings.” Turn on “Return reminders” and choose the time. You get at most one notification a day for each inventory: on the day the equipment is due back, the next day if it hasn’t been returned, then once a week. The notification doesn’t name the borrower or the equipment. The setting applies only to this inventory, on this device."
+      },
+      {
+        "q": "What’s free, and what does Clubothèque Pro add?",
+        "a": "The free version includes one inventory of your own and 20 items, with every feature, including sharing and tags. A set counts as one item, no matter how many pieces it has. Archived items and inventories that others share with you don’t count.<br>“Clubothèque Pro,” in “Settings,” removes these limits. It’s a one-time purchase, with no subscription; the price is shown on the purchase button. It covers the inventories you created, and the managers you invite to them benefit too, without paying anything. In someone else’s inventory, it’s their purchase that counts, not yours.<br>Without Pro, once you reach 20 items, you can still check out equipment and record returns, but you can’t add an item or put one back in the catalog. On a new device, tap “Restore purchase” to get Pro back."
+      },
+      {
+        "q": "What if the inventory owner leaves the club?",
+        "a": "The inventory is in their iCloud storage, and it can’t be transferred to someone else yet. As long as they don’t delete it or stop sharing it, you can keep using it. When you start a new inventory, have it created by someone who plans to stay."
+      },
+      {
+        "q": "How do I delete a borrower or an inventory?",
+        "a": "You can delete a borrower once they’ve returned everything. On the main screen, tap the three dots, then “Borrowers.” Open their page, tap “Edit,” then “Delete this borrower…”: their name and contact info disappear for all managers, and the item history stays, without their name. People who haven’t borrowed anything in a long time appear under “OK to delete?” in the borrower list; nothing is deleted automatically.<br>To delete an inventory, its owner opens “Managers,” then taps “Delete inventory…”: it disappears everywhere, for all managers, and nothing can be recovered."
+      },
+      {
+        "q": "Which devices and languages does it support?",
+        "a": "iPhone and iPad, with iOS 17 or iPadOS 17 or later. There is no Android version. The app is in English or French, depending on your device’s language."
+      }
+    ],
+    "privacy_summary": "The developer doesn’t receive any data about your club or your borrowers. The inventory stays on your device, in your iCloud storage if you use it, and with the managers you invite."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "Summary",
+        "blocks": [
+          {
+            "p": "The developer of Clubothèque doesn’t receive any data about your club or your borrowers. The inventory is stored on your device and, if you use iCloud, in your personal iCloud storage."
+          },
+          {
+            "ul": [
+              "No account to create, no ads, no tracking: the app contains no analytics or advertising tools.",
+              "No developer server: the app communicates only with Apple, for iCloud and for the purchase. If you’ve allowed it in your device’s settings, Apple may show the developer usage statistics and crash reports, without your name or anything from your inventories.",
+              "If you share an inventory, the managers you invite see all of it, including contact info for borrowers and parents."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "What the app stores",
+        "blocks": [
+          {
+            "p": "What you record or choose:"
+          },
+          {
+            "ul": [
+              "the inventory: name of the club or organization, end-of-season date;",
+              "the equipment: name, quantities, sizes, storage location, number, condition, value, barcode, and photo;",
+              "the borrowers: name or team, phone number or email address, name of the person to contact. For a minor, the name and contact info of the parent or guardian, instead of the child’s contact info;",
+              "checkouts, returns, extensions, repairs, missing equipment that was found, and corrections: date, time, due date, quantities, condition, note, photo, and name of the manager who recorded them;",
+              "your name, as you type it, to sign what you record;",
+              "photos, reduced in size and stripped of their original information, including where they were taken."
+            ]
+          },
+          {
+            "p": "Only names are required: the inventory’s, each item’s, each borrower’s, and your own. With view-only access, you aren’t asked for yours."
+          },
+          {
+            "p": "And what the app needs in order to work: modification dates, reminder settings, sync status, an identifier for your iCloud account, provided by Apple, the list of people who have access to each inventory, and whether Clubothèque Pro has been purchased."
+          },
+          {
+            "p": "This data is in the app’s private storage. It may be included in your device’s iCloud or local backups, which you manage with Apple’s tools."
+          }
+        ]
+      },
+      {
+        "h": "iCloud",
+        "blocks": [
+          {
+            "p": "If your device is signed in to an iCloud account, your inventories, with their photos, are copied to your private iCloud storage, even if you don’t share them with anyone. That’s how they appear on your other devices. Apple keeps them encrypted in iCloud; the developer has no access to them. Without an iCloud account, everything stays on the device."
+          },
+          {
+            "p": "If you switch to a different iCloud account, your inventories aren’t sent to the new account without your consent. The old account keeps its copy, and the managers you invited from that account still have access to it. To prevent this, stop sharing the inventory or delete it before you switch. Inventories that others share with you are removed from the device, and come back if you return to the old account."
+          }
+        ]
+      },
+      {
+        "h": "Sharing between managers",
+        "blocks": [
+          {
+            "p": "An inventory is shared only if its owner invites someone, through Apple’s sharing window. It stays in the owner’s iCloud storage, along with what the others record in it. Each invitation is personal: if it’s passed on to someone else, it won’t work for them."
+          },
+          {
+            "ul": [
+              "Anyone who is invited, even with view-only access, receives the entire inventory on their devices: equipment, borrowers, contact info (including contact info for parents), photos, notes, and history.",
+              "Managers see who has access to the inventory: the name provided by Apple or, if there isn’t one, the email address or phone number that was invited.",
+              "If the owner removes someone or stops sharing, that person’s copy is deleted from their devices the next time those devices sync. What they recorded stays in the inventory, under their name.",
+              "If the owner has purchased Clubothèque Pro, the managers of their inventories can see that they did, but not the date or the price."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Tags and codes",
+        "blocks": [
+          {
+            "p": "A printed tag shows the item’s number and name, its storage location, and the name of the inventory. Its code contains only a web address and two random identifiers, with no borrower or manager names."
+          },
+          {
+            "p": "Codes are read on the device, and camera images aren’t kept. When someone who doesn’t have the app opens this code, they land on a page of this website. The identifiers aren’t sent to the website. The website’s host, GitHub, logs visitors’ IP addresses for security, including when you read the help page or this policy."
+          }
+        ]
+      },
+      {
+        "h": "Messages to borrowers",
+        "blocks": [
+          {
+            "p": "When you remind a borrower, Clubothèque prepares the message and hands it to the app you choose (Messages, your email app, or another one). You’re the one who sends it, and what happens to it after that depends on the app you chose. Clubothèque doesn’t keep this message."
+          }
+        ]
+      },
+      {
+        "h": "Permissions",
+        "blocks": [
+          {
+            "ul": [
+              "Camera: the app asks for access only when you scan a tag or take a photo. Photos taken in the app aren’t added to your photo library.",
+              "Photos and contacts: you choose a photo or a contact in a window provided by the system. The app sees only what you choose, nothing else.",
+              "Notifications: optional. Reminders are scheduled on the device, without going through a server. They show the name of the inventory and the number of checkouts, without naming any borrower."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Purchase",
+        "blocks": [
+          {
+            "p": "Clubothèque Pro is a one-time purchase handled by the App Store, under Apple’s privacy policy. The app learns only the date of the purchase, and whether it’s valid, pending, or refunded. After a refund, it keeps that purchase’s identifier on the device so that it handles the refund only once. It never sees your payment information."
+          }
+        ]
+      },
+      {
+        "h": "Deleting data",
+        "blocks": [
+          {
+            "ul": [
+              "Deleting a borrower, which is possible once they’ve returned everything, removes their name and contact info, and the parent’s name and contact info, for all managers the next time their devices sync. Checkouts stay in the item history, without the borrower’s name. Notes and photos stay too, so don’t put names or faces in them.",
+              "Deleting an item that has never been checked out removes it from view. Its details and photo stay stored, but hidden, until the inventory is deleted.",
+              "Deleting an inventory, which only its owner can do, erases it from your device and from iCloud, then from your other devices and those of the managers you invited, the next time they sync. Your name and the reminder setting stay on the device as long as the app is installed."
+            ]
+          },
+          {
+            "p": "Messages already sent and tags already printed stay where they are, and existing device backups don’t change. If an inventory becomes unreadable on the device, the app sets its file aside, then deletes that file once the inventory has come back from iCloud. If the inventory isn’t in iCloud, the file stays until the app is deleted."
+          },
+          {
+            "p": "Deleting the app erases the data on the device, but not the copy kept in your iCloud storage: it comes back if you reinstall the app with the same account. To erase everything, first delete your inventories in the app, and leave the ones that belong to others."
+          }
+        ]
+      },
+      {
+        "h": "Your borrowers’ data",
+        "blocks": [
+          {
+            "p": "Your club or organization decides what it records about its borrowers and is responsible for it. Ask only for what’s needed to lend out the equipment, tell borrowers who can see the inventory, and respond if they want to see their information, correct it, or have it deleted."
+          },
+          {
+            "p": "To help with this, the app suggests deleting a borrower 12 months after their last return, if nothing is missing; the owner can change this period. Borrowers with no recorded returns aren’t suggested, and nothing is deleted automatically."
+          }
+        ]
+      },
+      {
+        "h": "Writing to the developer",
+        "blocks": [
+          {
+            "p": "“Suggest an idea” and “Report a problem,” in “About,” open an email that you review and send yourself. It contains the app version, the device model, and the system version, but nothing from your inventory. Your email address and your message are used only to reply to you and to improve the app. You can ask to see them or have them deleted at any time."
+          }
+        ]
+      },
+      {
+        "h": "Children",
+        "blocks": [
+          {
+            "p": "Clubothèque is intended for the adults who take care of the equipment. A borrower may be a child: in that case, record only their name and their parent’s contact info. The app doesn’t send the developer anything you record, whether about children or adults."
+          }
+        ]
+      },
+      {
+        "h": "Changes",
+        "blocks": [
+          {
+            "p": "If this policy changes, the new version will be published on this page with its update date."
+          }
+        ]
+      },
+      {
+        "h": "Contact",
+        "blocks": [
+          {
+            "p": "For any question about this policy: {email}"
+          }
+        ]
+      }
+    ]
+  }
+}

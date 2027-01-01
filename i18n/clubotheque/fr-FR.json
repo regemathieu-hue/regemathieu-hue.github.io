@@ -1,0 +1,270 @@
+{
+  "support": {
+    "subtitle": "Le registre du matériel prêté par votre club ou votre association : ce qui est dehors, chez qui, et ce qui est en retard",
+    "contact": "Une question, une idée ou un souci avec l'application ? Écrivez-moi :<br>{email}",
+    "faq": [
+      {
+        "q": "Par où commencer ?",
+        "a": "Si votre club a déjà un registre dans Clubothèque, demandez une invitation à la personne qui l'a créé. Sinon, écrivez le nom de votre club et le vôtre, puis touchez « Créer le registre ». Votre nom signera ce que vous notez. Touchez ensuite « Ajouter un objet ». Dès le premier objet, « Prêter », « Scanner » et « Rendre » apparaissent en bas de l'accueil."
+      },
+      {
+        "q": "Comment ajouter du matériel, un lot ou des maillots par taille ?",
+        "a": "Dans « Catalogue », touchez le bouton +. Il suffit d'un nom et d'un nombre : « Un seul », « Plusieurs » ou « Par taille ». S, M et L sont proposées ; vous pouvez les renommer et en ajouter d'autres. Un numéro est donné à chaque objet. Le reste est facultatif : photo, rangement, état, valeur, code-barres.<br>Un objet que vous ne prêtez plus s'archive : sur sa fiche, touchez les trois points, puis « Archiver… ». Il garde son historique et peut revenir au catalogue. S'il n'a jamais été prêté, c'est « Supprimer… » qui s'affiche."
+      },
+      {
+        "q": "Comment prêter ?",
+        "a": "Touchez « Prêter », choisissez ce qui part, ou scannez les étiquettes, puis « Continuer ». Touchez le nom de l'emprunteur, ou ajoutez-le sur place. Dites enfin quand le matériel est à rendre : « Fin de saison », « Une date », ou « Sans date » pour un prêt qui ne sera jamais en retard. Touchez enfin le bouton jaune, en bas : rien n'est noté avant."
+      },
+      {
+        "q": "Comment noter un retour, même en partie ?",
+        "a": "Touchez « Rendre », puis l'emprunteur. Comptez ce qui revient, ou touchez « Tout est là ». Touchez ensuite le bouton jaune, en bas : rien n'est noté avant. Ce que vous ne comptez pas reste à rendre.<br>Pour une pièce en mauvais état ou perdue, touchez « Abîmé ou manquant ? » sous l'objet : vous pouvez ajouter une note et une photo. Une pièce abîmée peut encore être prêtée. Une pièce manquante n'est plus réclamée à l'emprunteur, mais elle est retirée du stock disponible. Plus tard, « Réparé » et « Retrouvé », sur la fiche de l'objet, remettent les choses en ordre."
+      },
+      {
+        "q": "Comment lire l'accueil ?",
+        "a": "Chaque ligne dit chez qui est le matériel et quand il doit revenir. Les prêts « En retard » sont en haut, sur une bande rouge, avec le nombre de jours. Viennent ensuite « Cette semaine », « Plus tard » et « Sans date ». Un prêt est en retard dès le lendemain du jour prévu. Touchez une ligne pour voir l'emprunteur et son historique."
+      },
+      {
+        "q": "Comment prolonger un prêt, ou changer la fin de saison ?",
+        "a": "Sur la fiche de l'emprunteur, touchez « Prolonger » et choisissez la nouvelle date de retour. La date de « Fin de saison » est fixée par la personne qui a créé le registre, dans « Réglages » : la changer déplace tous les prêts à rendre en fin de saison."
+      },
+      {
+        "q": "Je me suis trompé en notant un prêt ou un retour, que faire ?",
+        "a": "Ouvrez la fiche de l'objet ou de l'emprunteur. Dans « Historique », touchez la ligne, puis « Annuler le prêt » ou « Annuler le retour ». Annuler un prêt annule aussi ses retours. Si vous ne voyez pas la ligne, touchez « Tout voir ». Ce qui est annulé y reste, barré, avec le nom de la personne qui l'a annulé."
+      },
+      {
+        "q": "Comment relancer quelqu'un qui n'a pas rendu ?",
+        "a": "Touchez « Relancer », à côté du prêt en retard sur l'accueil, ou sur la fiche de l'emprunteur. Le message est déjà écrit, avec le matériel à rendre, et vous pouvez le modifier. Il s'ouvre dans Messages, dans votre application de courriel ou dans une autre : c'est toujours vous qui l'envoyez. Pour un mineur, il s'adresse au parent."
+      },
+      {
+        "q": "Comment imprimer des étiquettes ?",
+        "a": "Dans « Catalogue », touchez « Étiquettes » et choisissez combien il en faut pour chaque objet. Une feuille porte 10 étiquettes de 9 sur 5 cm, à découper sur les repères et à percer au rond pour les attacher. « Imprimer » les envoie à votre imprimante, « Partager le PDF » les donne à une autre application. Si l'objet change de nom ou de place, son étiquette se scanne toujours ; seul le texte imprimé n'est plus à jour.<br>Un objet qui a déjà un code-barres peut s'en passer : ouvrez sa fiche, touchez les trois points, « Modifier », puis « Utiliser son code-barres »."
+      },
+      {
+        "q": "Comment se servir des étiquettes ?",
+        "a": "Touchez « Scanner » à l'accueil et visez l'étiquette : la fiche de l'objet s'ouvre, avec « Prêter » s'il en reste et « Rendre » s'il en est sorti. Pendant un prêt, chaque étiquette lue ajoute son objet ; pour un lot, dites combien, ou quelles tailles. L'appareil photo de l'iPhone les lit aussi. Une personne qui n'a pas l'application arrive sur une page qui lui explique à quoi sert l'étiquette, sans rien dire du matériel ni de l'emprunteur. Si votre appareil ne peut pas scanner, touchez « Choisir dans le catalogue »."
+      },
+      {
+        "q": "Que noter sur un emprunteur, surtout s'il est mineur ?",
+        "a": "Seul le nom, ou celui de l'équipe, est obligatoire. Un téléphone ou un courriel sert à le relancer ; vous pouvez le reprendre dans vos contacts. Pour un enfant, activez « Mineur » : l'application garde le nom et le contact du parent responsable, pas le contact de l'enfant."
+      },
+      {
+        "q": "L'emprunteur doit-il installer l'application ?",
+        "a": "Non. Il ne reçoit rien non plus, sauf les messages que vous lui envoyez vous-même."
+      },
+      {
+        "q": "Comment tenir le registre à plusieurs ?",
+        "a": "Seul le propriétaire, la personne qui a créé le registre, peut inviter. Sur l'accueil, touchez les trois points, puis « Responsables » et « Inviter quelqu'un ». La fenêtre de partage d'Apple s'ouvre. Chaque invitation ne vaut que pour la personne à qui vous l'envoyez. Il lui faut un iPhone ou un iPad, et un compte iCloud. Qu'elle installe d'abord Clubothèque, puis ouvre l'invitation et touche « Rejoindre le registre ».<br>« Peut modifier » permet de noter les prêts et les retours, « Lecture seule » permet de tout regarder. Dans les deux cas, la personne voit les emprunteurs et leurs contacts, y compris ceux des parents."
+      },
+      {
+        "q": "Comment retirer quelqu'un, arrêter le partage ou quitter un registre ?",
+        "a": "Dans « Responsables », le propriétaire touche l'accès d'une personne pour le changer, ou pour la retirer. « Arrêter le partage… » retire tout le monde. Le propriétaire garde tout, et ce que chacun a noté reste, à son nom. Une personne invitée peut partir d'elle-même avec « Quitter le registre… »."
+      },
+      {
+        "q": "Que veut dire « À vérifier » ?",
+        "a": "Un retour n'a peut-être pas été noté, ou deux responsables ont noté le même prêt ou le même retour sans se voir, par exemple sans réseau. L'application garde tout, puis vous demande ce qui s'est passé. Touchez la ligne sur l'accueil et choisissez la bonne réponse."
+      },
+      {
+        "q": "Est-ce que ça marche sans réseau, et sans iCloud ?",
+        "a": "Oui. Sans réseau, tout se note quand même ; vos changements partent vers iCloud quand il revient, et les autres responsables les voient ensuite. Sans compte iCloud, le registre reste sur votre appareil et tout fonctionne, sauf inviter quelqu'un ou rejoindre le registre d'un autre."
+      },
+      {
+        "q": "Je change de téléphone, est-ce que je garde tout ?",
+        "a": "Oui, avec le même compte iCloud : vos registres reviennent tout seuls. Sans iCloud, ils ne sont que sur l'ancien appareil et dans ses sauvegardes."
+      },
+      {
+        "q": "Comment marchent les rappels ?",
+        "a": "Ils sont éteints au départ. Sur l'accueil, touchez les trois points, puis « Réglages ». Activez « Rappel des retours » et choisissez l'heure. Vous recevez au plus une notification par jour et par registre : le jour prévu du retour, le lendemain s'il manque, puis chaque semaine. Elle ne nomme ni l'emprunteur ni le matériel. Le réglage vaut pour ce registre, sur cet appareil."
+      },
+      {
+        "q": "Qu'est-ce qui est gratuit, et qu'ajoute Clubothèque Pro ?",
+        "a": "La version gratuite comprend un registre à vous et 20 objets, avec toutes les fonctions, partage et étiquettes compris. Un lot compte pour un seul objet, quel que soit le nombre de pièces. Les objets archivés et les registres que d'autres partagent avec vous ne comptent pas.<br>« Clubothèque Pro », dans « Réglages », enlève ces limites. C'est un achat unique, sans abonnement ; le prix est écrit sur le bouton d'achat. Il vaut pour les registres que vous avez créés, et les responsables que vous y invitez en profitent sans rien payer. Dans le registre d'un autre, c'est son achat qui compte, pas le vôtre.<br>Sans Pro, une fois à 20 objets, vous continuez à prêter et à rendre. Vous ne pouvez plus ajouter d'objet, ni en remettre un au catalogue. Sur un nouvel appareil, « Restaurer l'achat » le retrouve."
+      },
+      {
+        "q": "Et si le propriétaire du registre quitte le club ?",
+        "a": "Le registre est dans son espace iCloud, et il ne peut pas encore passer à quelqu'un d'autre. Tant que cette personne ne le supprime pas et n'arrête pas le partage, vous continuez à vous en servir. Pour un nouveau registre, choisissez dès le départ quelqu'un qui reste."
+      },
+      {
+        "q": "Comment effacer un emprunteur ou un registre ?",
+        "a": "Pour un emprunteur qui a tout rendu, touchez les trois points de l'accueil, puis « Emprunteurs ». Ouvrez sa fiche, touchez « Modifier », puis « Effacer cet emprunteur… » : son nom et ses contacts disparaissent pour tous les responsables, et l'historique des objets reste, sans son nom. Quand quelqu'un n'a rien emprunté depuis longtemps, la liste des emprunteurs le propose dans « À effacer ? » ; rien ne s'efface tout seul.<br>Pour un registre, son propriétaire ouvre « Responsables », puis « Supprimer le registre… ». Il disparaît partout, chez tous les responsables, et rien ne peut être retrouvé."
+      },
+      {
+        "q": "Sur quels appareils et dans quelles langues ?",
+        "a": "iPhone et iPad, avec iOS ou iPadOS 17 au minimum. Il n'y a pas de version Android. L'application est en français et en anglais, selon la langue de l'appareil."
+      }
+    ],
+    "privacy_summary": "Le développeur ne reçoit aucune donnée de votre club ni de vos emprunteurs. Le registre reste sur votre appareil, dans votre espace iCloud si vous l'utilisez, et chez les responsables que vous invitez."
+  },
+  "privacy": {
+    "sections": [
+      {
+        "h": "En résumé",
+        "blocks": [
+          {
+            "p": "Le développeur de Clubothèque ne reçoit aucune donnée de votre club ni de vos emprunteurs. Le registre est enregistré sur votre appareil et, si vous utilisez iCloud, dans votre espace iCloud personnel."
+          },
+          {
+            "ul": [
+              "Pas de compte à créer, pas de publicité, pas de suivi : l'application ne contient aucun outil d'analyse ni de publicité.",
+              "Aucun serveur du développeur : l'application n'échange qu'avec Apple, pour iCloud et pour l'achat. Si vous l'avez accepté dans les réglages de votre appareil, Apple peut montrer au développeur des chiffres d'usage et des rapports de plantage, sans votre nom ni rien de vos registres.",
+              "Si vous partagez un registre, les responsables que vous invitez le voient en entier, contacts des emprunteurs et des parents compris."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Ce que l'application enregistre",
+        "blocks": [
+          {
+            "p": "Ce que vous notez ou choisissez :"
+          },
+          {
+            "ul": [
+              "le registre : nom du club ou de l'association, date de fin de saison ;",
+              "le matériel : nom, quantités, tailles, rangement, numéro, état, valeur, code-barres et photo ;",
+              "les emprunteurs : nom ou équipe, téléphone ou courriel, nom de la personne à joindre. Pour un mineur, le nom et le contact du parent responsable, à la place du contact de l'enfant ;",
+              "les prêts, les retours, les prolongations, les réparations, le matériel retrouvé et les corrections : date, heure, retour prévu, quantités, état, note, photo, et nom du responsable qui les a notés ;",
+              "votre nom, tel que vous l'écrivez, pour signer ce que vous notez ;",
+              "les photos, réduites et débarrassées de leurs informations d'origine, dont le lieu."
+            ]
+          },
+          {
+            "p": "Seuls le nom du registre, celui d'un objet, celui d'un emprunteur et le vôtre sont nécessaires. En lecture seule, le vôtre n'est pas demandé."
+          },
+          {
+            "p": "Et ce qu'il faut à l'application pour fonctionner : les dates de modification, les réglages des rappels, l'état de la synchronisation, un identifiant de votre compte iCloud fourni par Apple, la liste des personnes qui ont accès à chaque registre, et si Clubothèque Pro est acheté."
+          },
+          {
+            "p": "Ces données sont dans le stockage privé de l'application. Elles peuvent être incluses dans les sauvegardes iCloud ou locales de votre appareil, que vous gérez avec les outils d'Apple."
+          }
+        ]
+      },
+      {
+        "h": "iCloud",
+        "blocks": [
+          {
+            "p": "Si un compte iCloud est ouvert sur votre appareil, vos registres, avec leurs photos, sont copiés dans votre espace iCloud privé, même si vous ne les partagez avec personne. Ils se retrouvent ainsi sur vos autres appareils. Apple les garde chiffrés dans iCloud ; le développeur n'y a pas accès. Sans compte iCloud, tout reste sur l'appareil."
+          },
+          {
+            "p": "Si vous changez de compte iCloud, vos registres ne sont pas envoyés au nouveau compte sans votre accord. L'ancien compte garde sa copie, et les responsables que vous y aviez invités y ont toujours accès : pour l'éviter, arrêtez le partage ou supprimez le registre avant de changer. Les registres que d'autres partagent avec vous quittent l'appareil, et reviennent si vous reprenez l'ancien compte."
+          }
+        ]
+      },
+      {
+        "h": "Partage entre responsables",
+        "blocks": [
+          {
+            "p": "Un registre n'est partagé que si son propriétaire invite quelqu'un, par la fenêtre de partage d'Apple. Il reste dans l'espace iCloud du propriétaire, avec ce que les autres y notent. Chaque invitation est personnelle : transmise à une autre personne, elle n'ouvre rien."
+          },
+          {
+            "ul": [
+              "Toute personne invitée, même en lecture seule, reçoit sur ses appareils le registre entier : matériel, emprunteurs, contacts, y compris ceux des parents, photos, notes et historique.",
+              "Les responsables voient qui a accès au registre : le nom transmis par Apple ou, à défaut, l'adresse ou le numéro invité.",
+              "Si le propriétaire retire quelqu'un ou arrête le partage, la copie de cette personne est effacée de ses appareils à leur prochaine synchronisation. Ce qu'elle a noté reste dans le registre, à son nom.",
+              "Si le propriétaire a acheté Clubothèque Pro, les responsables de ses registres le voient, sans date ni prix."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Étiquettes et codes",
+        "blocks": [
+          {
+            "p": "Une étiquette imprimée montre le numéro et le nom de l'objet, son rangement et le nom du registre. Son code ne contient que l'adresse d'une page et deux identifiants tirés au hasard : aucun nom d'emprunteur ni de responsable."
+          },
+          {
+            "p": "Les codes sont lus sur l'appareil, et les images de l'appareil photo ne sont pas gardées. Quand une personne qui n'a pas l'application ouvre ce code, elle arrive sur une page de ce site. Les identifiants ne sont pas envoyés au site. Son hébergeur, GitHub, enregistre l'adresse IP des visiteurs pour la sécurité, aussi quand vous lisez l'aide ou cette politique."
+          }
+        ]
+      },
+      {
+        "h": "Messages aux emprunteurs",
+        "blocks": [
+          {
+            "p": "Quand vous relancez un emprunteur, l'application prépare le message et le remet à l'application que vous choisissez (Messages, votre application de courriel ou une autre). C'est vous qui l'envoyez, et ce que devient l'envoi dépend ensuite de cette application. Clubothèque ne garde pas ce message."
+          }
+        ]
+      },
+      {
+        "h": "Autorisations",
+        "blocks": [
+          {
+            "ul": [
+              "Appareil photo : demandé seulement quand vous scannez une étiquette ou prenez une photo. Les photos prises dans l'application ne sont pas ajoutées à votre photothèque.",
+              "Photos et contacts : vous choisissez une photo ou un contact dans la fenêtre du système. L'application ne voit que ce que vous choisissez, pas le reste.",
+              "Notifications : facultatives. Les rappels sont programmés sur l'appareil, sans passer par un serveur. Ils donnent le nom du registre et le nombre de prêts, sans nommer d'emprunteur."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Achat",
+        "blocks": [
+          {
+            "p": "Clubothèque Pro est un achat unique traité par l'App Store, selon la politique de confidentialité d'Apple. L'application apprend seulement la date de l'achat, et s'il est valable, en attente ou remboursé. Après un remboursement, elle garde sur l'appareil l'identifiant de cet achat, pour ne traiter ce remboursement qu'une fois. Elle ne voit jamais vos informations de paiement."
+          }
+        ]
+      },
+      {
+        "h": "Supprimer des données",
+        "blocks": [
+          {
+            "ul": [
+              "Effacer un emprunteur, possible quand il a tout rendu, retire son nom et ses contacts, ainsi que le nom et les contacts du parent, chez tous les responsables à leur prochaine synchronisation. Les prêts restent dans l'historique des objets, sans son nom. Les notes et les photos restent aussi : n'y mettez ni nom ni visage.",
+              "Supprimer un objet qui n'a jamais été prêté le retire de l'écran. Sa fiche et sa photo restent enregistrées, sans être affichées, jusqu'à la suppression du registre.",
+              "Supprimer un registre, ce que seul son propriétaire peut faire, l'efface de votre appareil et d'iCloud, puis des autres appareils, les vôtres et ceux des responsables invités, à leur prochaine synchronisation. Votre nom et le réglage des rappels restent sur l'appareil tant que l'application y est."
+            ]
+          },
+          {
+            "p": "Les messages et les étiquettes déjà envoyés ou imprimés restent où ils sont, et les sauvegardes déjà faites d'un appareil ne changent pas. Si un registre devient illisible sur l'appareil, l'application le met de côté, puis l'efface une fois le registre revenu d'iCloud. S'il n'est pas dans iCloud, ce fichier reste jusqu'à la suppression de l'application."
+          },
+          {
+            "p": "Supprimer l'application efface les données de l'appareil, mais pas la copie gardée dans votre espace iCloud : elle revient si vous réinstallez l'application avec le même compte. Pour tout effacer, supprimez d'abord vos registres dans l'application, et quittez ceux des autres."
+          }
+        ]
+      },
+      {
+        "h": "Les données de vos emprunteurs",
+        "blocks": [
+          {
+            "p": "Votre club ou votre association décide de ce qu'il note sur ses emprunteurs et en est responsable. Demandez seulement ce qui sert au prêt, dites-leur qui peut voir le registre, et répondez-leur s'ils veulent voir, corriger ou faire effacer leurs informations."
+          },
+          {
+            "p": "Pour vous y aider, l'application propose d'effacer un emprunteur douze mois après son dernier retour, si rien ne manque ; le propriétaire peut régler ce délai. Les fiches sans aucun retour ne sont pas proposées, et rien ne s'efface tout seul."
+          }
+        ]
+      },
+      {
+        "h": "Écrire au développeur",
+        "blocks": [
+          {
+            "p": "« Suggérer une idée » et « Signaler un problème », dans « À propos », ouvrent un courriel que vous relisez et envoyez vous-même. Il contient la version de l'application, le modèle de l'appareil et la version du système, rien de votre registre. Votre adresse et votre message servent seulement à vous répondre et à améliorer l'application. Vous pouvez demander à tout moment à les voir ou à les faire effacer."
+          }
+        ]
+      },
+      {
+        "h": "Enfants",
+        "blocks": [
+          {
+            "p": "Clubothèque s'adresse aux adultes qui s'occupent du matériel. Un emprunteur peut être un enfant : notez alors seulement son nom et le contact de son parent. L'application n'envoie rien au développeur de ce que vous notez, ni sur les enfants ni sur les adultes."
+          }
+        ]
+      },
+      {
+        "h": "Modifications",
+        "blocks": [
+          {
+            "p": "Si cette politique change, la nouvelle version sera publiée sur cette page avec sa date de mise à jour."
+          }
+        ]
+      },
+      {
+        "h": "Contact",
+        "blocks": [
+          {
+            "p": "Pour toute question concernant cette politique : {email}"
+          }
+        ]
+      }
+    ]
+  }
+}
