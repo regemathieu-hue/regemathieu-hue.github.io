@@ -22,6 +22,10 @@
       {
         "q": "Com evito que els convidats surtin de l'aplicació?",
         "a": "Faci servir el mode quiosc de Flashbooth i activi l'Accés guiat d'iOS (Configuració › Accessibilitat › Accés guiat) per bloquejar l'iPad a l'app."
+      },
+      {
+        "q": "Qui són les persones de les imatges de l'App Store?",
+        "a": "Fotos il·lustratives d'un banc d'imatges gratuït (Pexels). Les persones fotografiades no tenen cap relació amb l'aplicació i la seva imatge no implica cap recomanació."
       }
     ],
     "privacy_summary": "Flashbooth no recull cap dada personal, tret que la galeria iCloud estigui activada. Les fotos es queden al seu dispositiu, llevat que decideixi compartir-les."

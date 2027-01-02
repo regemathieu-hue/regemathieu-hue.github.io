@@ -22,6 +22,10 @@
       {
         "q": "Hvordan hindrer jeg gjestene i å forlate appen?",
         "a": "Bruk kioskmodusen i Flashbooth, og slå på Begrenset tilgang i iOS (Innstillinger › Tilgjengelighet › Begrenset tilgang) for å låse iPad-en til appen."
+      },
+      {
+        "q": "Hvem er personene på bildene i App Store?",
+        "a": "Illustrasjonsbilder fra en gratis bildebank (Pexels). Personene på bildene har ingen tilknytning til appen, og at de er avbildet, er ikke en anbefaling."
       }
     ],
     "privacy_summary": "Flashbooth samler ikke inn noen personopplysninger, med mindre iCloud-galleriet er slått på. Bildene blir på enheten din, med mindre du velger å dele dem."

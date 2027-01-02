@@ -22,6 +22,10 @@
       {
         "q": "Làm sao để ngăn khách mời thoát khỏi ứng dụng?",
         "a": "Hãy dùng chế độ kiosk của Flashbooth và bật Truy cập được hướng dẫn của iOS (Cài đặt › Trợ năng › Truy cập được hướng dẫn) để khóa iPad trong ứng dụng."
+      },
+      {
+        "q": "Những người trong hình ảnh trên App Store là ai?",
+        "a": "Ảnh minh họa từ thư viện ảnh miễn phí (Pexels). Những người trong ảnh không có liên hệ nào với ứng dụng và hình ảnh của họ không hàm ý giới thiệu ứng dụng."
       }
     ],
     "privacy_summary": "Flashbooth không thu thập bất kỳ dữ liệu cá nhân nào, trừ khi thư viện iCloud được bật. Ảnh luôn ở trên thiết bị của bạn, trừ khi bạn chọn chia sẻ."

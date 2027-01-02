@@ -22,6 +22,10 @@
       {
         "q": "Hoe voorkom ik dat gasten de app verlaten?",
         "a": "Gebruik de kioskmodus van Flashbooth en schakel Begeleide toegang van iOS in (Instellingen › Toegankelijkheid › Begeleide toegang) om de iPad op de app te vergrendelen."
+      },
+      {
+        "q": "Wie zijn de mensen op de afbeeldingen in de App Store?",
+        "a": "Illustratieve foto's uit een gratis fotodatabank (Pexels). De afgebeelde personen hebben geen enkele band met de app en hun afbeelding houdt geen aanbeveling in."
       }
     ],
     "privacy_summary": "Flashbooth verzamelt geen persoonsgegevens, tenzij de iCloud-galerie is ingeschakeld. De foto’s blijven op uw apparaat, tenzij u ervoor kiest ze te delen."

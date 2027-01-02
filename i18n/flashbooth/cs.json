@@ -22,6 +22,10 @@
       {
         "q": "Jak zabránit hostům v opuštění aplikace?",
         "a": "Použijte režim kiosku ve Flashboothu a zapněte Asistovaný přístup v iOS (Nastavení › Zpřístupnění › Asistovaný přístup), abyste iPad uzamkli v aplikaci."
+      },
+      {
+        "q": "Kdo jsou lidé na obrázcích v App Storu?",
+        "a": "Ilustrační fotografie z bezplatné fotobanky (Pexels). Zobrazené osoby nemají s aplikací nic společného a jejich podoba neznamená doporučení."
       }
     ],
     "privacy_summary": "Flashbooth neshromažďuje žádné osobní údaje, pokud není zapnutá galerie iCloud. Fotky zůstávají ve vašem zařízení, pokud se je sami nerozhodnete sdílet."

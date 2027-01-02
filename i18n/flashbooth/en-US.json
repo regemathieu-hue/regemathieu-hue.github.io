@@ -22,6 +22,10 @@
       {
         "q": "How do I stop guests from leaving the app?",
         "a": "Use Flashbooth's kiosk mode, and turn on iOS Guided Access (Settings › Accessibility › Guided Access) to lock the iPad to the app."
+      },
+      {
+        "q": "Who are the people in the App Store images?",
+        "a": "Illustrative photos from a free stock photo library (Pexels). The people pictured have no connection with the app, and their appearance does not imply endorsement."
       }
     ],
     "privacy_summary": "Flashbooth collects no personal data unless the iCloud gallery is turned on. Photos stay on your device unless you choose to share them."

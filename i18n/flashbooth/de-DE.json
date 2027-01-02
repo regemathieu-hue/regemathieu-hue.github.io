@@ -22,6 +22,10 @@
       {
         "q": "Wie verhindere ich, dass Gäste die App verlassen?",
         "a": "Verwenden Sie den Kiosk-Modus von Flashbooth und aktivieren Sie den Geführten Zugriff von iOS (Einstellungen › Bedienungshilfen › Geführter Zugriff), um das iPad auf die App festzulegen."
+      },
+      {
+        "q": "Wer sind die Personen auf den Bildern im App Store?",
+        "a": "Symbolfotos aus einer kostenlosen Bilddatenbank (Pexels). Die abgebildeten Personen stehen in keiner Verbindung zur App; ihre Abbildung stellt keine Empfehlung dar."
       }
     ],
     "privacy_summary": "Flashbooth erhebt keine personenbezogenen Daten, außer wenn die iCloud-Galerie aktiviert ist. Die Fotos bleiben auf Ihrem Gerät, es sei denn, Sie entscheiden sich, sie zu teilen."

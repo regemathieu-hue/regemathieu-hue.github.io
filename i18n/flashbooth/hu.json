@@ -22,6 +22,10 @@
       {
         "q": "Hogyan akadályozhatom meg, hogy a vendégek kilépjenek az alkalmazásból?",
         "a": "Használja a Flashbooth kioszk módját, és kapcsolja be az iOS Irányított hozzáférés funkcióját (Beállítások › Kisegítő lehetőségek › Irányított hozzáférés), hogy az iPadet az alkalmazásra zárolja."
+      },
+      {
+        "q": "Kik láthatók az App Store képein?",
+        "a": "Illusztrációs fotók egy ingyenes képadatbázisból (Pexels). A képeken látható személyeknek nincs kapcsolatuk az alkalmazással, szereplésük nem jelent ajánlást."
       }
     ],
     "privacy_summary": "A Flashbooth semmilyen személyes adatot nem gyűjt, kivéve, ha az iCloud-galéria be van kapcsolva. A fotók az Ön készülékén maradnak, hacsak Ön nem dönt a megosztásuk mellett."

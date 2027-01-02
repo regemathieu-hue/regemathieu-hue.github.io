@@ -22,6 +22,10 @@
       {
         "q": "Konukların uygulamadan çıkmasını nasıl engellerim?",
         "a": "Flashbooth'un kiosk modunu kullanın ve iPad'i uygulamaya kilitlemek için iOS'un Güdümlü Erişim özelliğini (Ayarlar › Erişilebilirlik › Güdümlü Erişim) etkinleştirin."
+      },
+      {
+        "q": "App Store görsellerindeki kişiler kim?",
+        "a": "Temsilî fotoğraflar ücretsiz bir fotoğraf kitaplığından (Pexels) alınmıştır. Fotoğraflardaki kişilerin uygulamayla hiçbir ilgisi yoktur; görüntüleri tavsiye anlamına gelmez."
       }
     ],
     "privacy_summary": "iCloud galerisi açık olmadığı sürece Flashbooth hiçbir kişisel veri toplamaz. Fotoğraflar, paylaşmayı seçmediğiniz sürece aygıtınızda kalır."

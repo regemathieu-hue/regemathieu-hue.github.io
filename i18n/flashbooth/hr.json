@@ -22,6 +22,10 @@
       {
         "q": "Kako spriječiti goste da izađu iz aplikacije?",
         "a": "Koristite kiosk način rada aplikacije Flashbooth i uključite Vođeni pristup u iOS-u (Postavke › Pristupačnost › Vođeni pristup) kako biste zaključali iPad na aplikaciju."
+      },
+      {
+        "q": "Tko su osobe na slikama u App Storeu?",
+        "a": "Ilustrativne fotografije iz besplatne baze fotografija (Pexels). Prikazane osobe nisu ni na koji način povezane s aplikacijom, a njihov prikaz ne znači preporuku."
       }
     ],
     "privacy_summary": "Flashbooth ne prikuplja nikakve osobne podatke, osim ako je iCloud galerija uključena. Fotografije ostaju na vašem uređaju, osim ako ih ne odlučite podijeliti."

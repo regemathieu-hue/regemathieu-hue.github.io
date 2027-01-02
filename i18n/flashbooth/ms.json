@@ -22,6 +22,10 @@
       {
         "q": "Bagaimana untuk menghalang tetamu daripada keluar dari aplikasi?",
         "a": "Gunakan mod kiosk Flashbooth, dan aktifkan Akses Berpandu iOS (Seting › Kebolehcapaian › Akses Berpandu) untuk mengunci iPad pada aplikasi."
+      },
+      {
+        "q": "Siapakah orang dalam imej di App Store?",
+        "a": "Foto ilustrasi daripada pustaka foto percuma (Pexels). Orang dalam foto tidak mempunyai kaitan dengan aplikasi ini, dan kemunculan mereka bukan satu saranan."
       }
     ],
     "privacy_summary": "Flashbooth tidak mengumpul sebarang data peribadi, melainkan galeri iCloud dihidupkan. Foto kekal pada peranti anda, melainkan anda memilih untuk berkongsi."

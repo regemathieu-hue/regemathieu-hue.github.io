@@ -22,6 +22,10 @@
       {
         "q": "Hur hindrar jag gästerna från att lämna appen?",
         "a": "Använd kioskläget i Flashbooth och aktivera Guidad åtkomst i iOS (Inställningar › Hjälpmedel › Guidad åtkomst) för att låsa din iPad till appen."
+      },
+      {
+        "q": "Vilka är personerna på bilderna i App Store?",
+        "a": "Illustrationsbilder från en gratis bildbank (Pexels). Personerna på bilderna har ingen koppling till appen, och deras medverkan är ingen rekommendation."
       }
     ],
     "privacy_summary": "Flashbooth samlar inte in några personuppgifter, om inte iCloud-galleriet är aktiverat. Bilderna stannar på din enhet om du inte själv väljer att dela dem."

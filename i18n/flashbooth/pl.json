@@ -22,6 +22,10 @@
       {
         "q": "Jak uniemożliwić gościom wyjście z aplikacji?",
         "a": "Proszę użyć trybu kiosku Flashbooth i włączyć Dostęp nadzorowany w iOS (Ustawienia › Dostępność › Dostęp nadzorowany), aby zablokować iPada na tej aplikacji."
+      },
+      {
+        "q": "Kim są osoby na obrazach w App Store?",
+        "a": "Zdjęcia poglądowe z bezpłatnego banku zdjęć (Pexels). Przedstawione osoby nie są w żaden sposób związane z aplikacją, a ich wizerunek nie oznacza rekomendacji."
       }
     ],
     "privacy_summary": "Flashbooth nie gromadzi żadnych danych osobowych, chyba że galeria iCloud jest włączona. Zdjęcia pozostają na Państwa urządzeniu, chyba że zdecydują się Państwo je udostępnić."

@@ -22,6 +22,10 @@
       {
         "q": "Come impedire agli invitati di uscire dall'app?",
         "a": "Usi la modalità chiosco di Flashbooth e attivi Accesso Guidato di iOS (Impostazioni › Accessibilità › Accesso Guidato) per bloccare l'iPad sull'app."
+      },
+      {
+        "q": "Chi sono le persone nelle immagini dell'App Store?",
+        "a": "Foto illustrative provenienti da una banca immagini gratuita (Pexels). Le persone ritratte non hanno alcun legame con l'app e la loro immagine non costituisce una raccomandazione."
       }
     ],
     "privacy_summary": "Flashbooth non raccoglie alcun dato personale, salvo se la galleria iCloud è attivata. Le foto restano sul suo dispositivo, a meno che non scelga di condividerle."

@@ -22,6 +22,10 @@
       {
         "q": "Como impedir que os convidados saiam do app?",
         "a": "Use o modo quiosque do Flashbooth e ative o Acesso Guiado do iOS (Ajustes › Acessibilidade › Acesso Guiado) para travar o iPad no app."
+      },
+      {
+        "q": "Quem são as pessoas nas imagens da App Store?",
+        "a": "Fotos ilustrativas de um banco de imagens gratuito (Pexels). As pessoas fotografadas não têm nenhuma relação com o app, e sua imagem não representa uma recomendação."
       }
     ],
     "privacy_summary": "O Flashbooth não coleta nenhum dado pessoal, a menos que a galeria do iCloud esteja ativada. As fotos ficam no seu aparelho, a menos que você escolha compartilhá-las."

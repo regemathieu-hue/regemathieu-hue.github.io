@@ -22,6 +22,10 @@
       {
         "q": "Cum îi împiedic pe invitați să părăsească aplicația?",
         "a": "Folosiți modul chioșc al Flashbooth și activați Accesul ghidat din iOS (Configurări › Accesibilitate › Acces ghidat) pentru a bloca iPad-ul pe aplicație."
+      },
+      {
+        "q": "Cine sunt persoanele din imaginile din App Store?",
+        "a": "Fotografii ilustrative dintr-o bancă de imagini gratuită (Pexels). Persoanele fotografiate nu au nicio legătură cu aplicația, iar imaginea lor nu reprezintă o recomandare."
       }
     ],
     "privacy_summary": "Flashbooth nu colectează nicio dată personală, cu excepția cazului în care galeria iCloud este activată. Pozele rămân pe dispozitivul dvs., cu excepția cazului în care alegeți să le partajați."

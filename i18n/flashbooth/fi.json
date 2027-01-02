@@ -22,6 +22,10 @@
       {
         "q": "Miten estän vieraita poistumasta sovelluksesta?",
         "a": "Käyttäkää Flashboothin kioskitilaa ja ottakaa käyttöön iOS:n Ohjattu käyttö (Asetukset › Käyttöapu › Ohjattu käyttö), jotta iPad lukittuu sovellukseen."
+      },
+      {
+        "q": "Keitä App Storen kuvissa olevat ihmiset ovat?",
+        "a": "Kuvituskuvat ovat peräisin ilmaisesta kuvapankista (Pexels). Kuvissa esiintyvillä henkilöillä ei ole yhteyttä sovellukseen, eikä heidän esiintymisensä ole suositus."
       }
     ],
     "privacy_summary": "Flashbooth ei kerää mitään henkilötietoja, ellei iCloud-galleria ole käytössä. Kuvat pysyvät laitteellanne, ellette itse päätä jakaa niitä."

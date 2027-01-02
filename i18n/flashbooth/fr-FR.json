@@ -22,6 +22,10 @@
       {
         "q": "Comment empêcher les invités de quitter l'application ?",
         "a": "Utilisez le mode présentoir de Flashbooth, et activez l'Accès guidé d'iOS (Réglages › Accessibilité › Accès guidé) pour verrouiller l'iPad sur l'app."
+      },
+      {
+        "q": "Qui sont les personnes sur les images de l'App Store ?",
+        "a": "Photos d'illustration issues d'une banque d'images gratuite (Pexels). Les personnes photographiées n'ont aucun lien avec l'application ; leur image ne vaut pas recommandation."
       }
     ],
     "privacy_summary": "Flashbooth ne collecte aucune donnée personnelle, sauf si la galerie iCloud est activée. Les photos restent sur votre appareil, sauf si vous choisissez de les partager."
